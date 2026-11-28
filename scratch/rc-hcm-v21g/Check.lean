@@ -3,6 +3,7 @@ import ZInQKernel.Contrib.OneProof.RC.PMAdelic.Geometry
 import ZInQKernel.Contrib.OneProof.RC.PMWire.Fibre
 import ZInQKernel.Contrib.OneProof.RC.HCMV21.LevelDeuringInjective
 import ZInQKernel.Contrib.OneProof.RC.HCMV21.PrimeModelReach
+import ZInQKernel.Contrib.OneProof.RC.HCMV21.SeparableTeeth
 import ZInQKernel.Contrib.OneProof.RC.GoodRowWire.Assembly
 
 open ZInQ.Manuscript.RC
@@ -76,3 +77,22 @@ open ZInQ.Manuscript.RC
 #print axioms HCMV21.isNonconstant_of_comp
 #print axioms HCMV21.separableReach_of_primeModel
 #print axioms HCMV21.levelDeuringClass_injective_primeModel
+-- rc-hcm-v21g-teeth: fixup declarations without a print
+#print axioms HCMV21.natCast_over
+#print axioms HCMV21.frO
+#print axioms HCMV21.frO_left
+#print axioms HCMV21.frO_unit
+#print axioms HCMV21.natCast_field
+#print axioms HCMV21.surjective_frO
+#print axioms HCMV21.instIsMonHomOverSchemeSpecOfZModFrOX
+-- rc-hcm-v21g-teeth: SeparableTeeth.lean
+#print axioms HCMV21.not_isSeparable_of_pow_mem
+#print axioms HCMV21.affineLine
+#print axioms HCMV21.isIntegral_affineLine
+#print axioms HCMV21.frobeniusAffineLine
+#print axioms HCMV21.pow_eq_expand
+#print axioms HCMV21.X_mul_expand_ne
+#print axioms HCMV21.not_isSeparableMor_frobenius_affineLine
+#print axioms HCMV21.isNonconstant_primeFrobBC
+#print axioms HCMV21.not_forall_exists_pow_eq_functionField
+#print axioms HCMV21.not_isSeparableMor_primeFrobBC
