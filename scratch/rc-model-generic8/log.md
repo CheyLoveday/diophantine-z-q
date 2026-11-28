@@ -24,3 +24,13 @@ ModelGeneric6 docstring files.
 - Fix notes: AddEquiv.mapAddSubgroup membership via AddSubgroup.mem_map_equiv; FiniteAlong composite needs the
   RingHom.Finite ascription (unification of `_` timed out); item 2 uses DivisionRing.toRatAlgebra, so the
   char-0 statement must not carry a separate [Algebra ℚ K].
+- Residue.lean (e1)(i): wittToLift (W(k) → K'), wittToLift_injective, exists_dominating
+  (IsLocalRing.exists_factor_valuationRing), wittToA, mem_range_of_mem (A lies over W(k): W(k) valuation ring,
+  W(k) → A reflects units), residueMapA (vendored residueMap), residueMapA_constantCoeff,
+  residueMapA_bijective (SZRaynaud.Ambient.residue_isAlgebraic_of_isAlgebraic at O := A.comap, hw := rfl;
+  IsAlgClosed.ringHom_bijective_of_isIntegral), residueEquiv ψ, residueEquiv_residue. Builds.
+- R4.lean (e3): pointCast_rfl, ptRel_reduceHom, isElliptic_map_subtype/residue, natCast_ne_zero_of_residue,
+  step_reduce (one prime step: model over A from the vendored odd reduction theorem / veluQuotient2 over A,
+  step curves = Vélu quotients by the bridges' first components with vendored φ₀; points by R1'/R2;
+  good reduction read off the residue step curve), formulaSeam_reduce (R4, induction along FormulaSeam,
+  PtRel form, generic in the target curves). Builds. R3 not used.
