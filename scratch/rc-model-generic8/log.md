@@ -53,3 +53,4 @@ ModelGeneric6 docstring files.
   (a second structure, as the brief warned); the main proof now never makes wittLocalAlgebra an instance.
 - Special.lean: atkinSum_map_ringEquiv, pairClassesMap_atkinImage (ψ-transport of R0 Atkin classes),
   atkinLevel_moduli_special_aux (the INTERFACE statement, proved). Builds; axioms propext/choice/Quot.sound.
+- Interface.lean: the INTERFACE block's namespace/open lines and atkinLevel_moduli_special, byte-identical to the block (checked by script); proof := atkinLevel_moduli_special_aux. Builds; axioms [propext, Classical.choice, Quot.sound].
