@@ -8,6 +8,16 @@ that replaces an older one says so, and the older line stays.
   marked "delegated" were decided under that delegation. Every earlier decision stands, including the rule that a
   same-count swap to a stronger statement is declined (2026-11-24, 2026-11-26), and a later decision by the
   maintainer replaces any of them. ([#269](https://github.com/Deicyde/diophantine-z-q/pull/269))
+- 2026-11-28 (delegated): When an author copy meets the version condition of the journal-text line below but no
+  independent record confirms the statement's number, the row is LEAF in the strict count and GLUE in the strictest,
+  with that residual in its flag (first: `afConradThm514`).
+- 2026-11-28 (delegated): A sentence printed in a refereed paper and attributed to a refereed theorem that implies it
+  and has passed a reading counts as printed in the strict count, not in the strictest; the row records the
+  attribution as its strictest residual (first: `gaudronRemondDuke163Bost`, Duke 163 p. 2101 with GR1 Cor. 8.4).
+- 2026-11-28 (delegated): A copy of the version of record counts as the journal text when the publisher makes that
+  version free, whether fetched from the publisher's file store or from an established institutional repository,
+  once its typeset pages match Crossref's record; the reviews row records the copy's sha256 and where it came from
+  (Hoffstein–Luo, Math. Res. Lett. 4; Weil, Acta Math. 52).
 - 2026-11-28 (delegated): Journal text. An author-posted copy counts as the copy read when it is the version of record
   or the author's final version, posted at or after acceptance, and the statement's number in the journal version is
   confirmed by an independent record of that version (the publisher's page or preview, Crossref, zbMATH or

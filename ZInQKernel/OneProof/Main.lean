@@ -1,4 +1,4 @@
-import ZInQKernel.OneProof.H.TailZ116
+import ZInQKernel.OneProof.H.TailZ117
 import ZInQKernel.MainGreenTao
 import ZInQKernel.Contrib.OneProof.DeRhamRange
 import ZInQKernel.Contrib.OneProof.PoleCompletenessFromRCGenuineFinal
@@ -328,6 +328,21 @@ with no hypotheses: `ZInQ.Contrib.CMHeight62Full.cmHeight62_unconditional` is `c
 every finite place (`CMHeight62Full/FinalAssembly.lean`). No leaf enters. `OpenResearchLeaves86` is the new generation
 and `HDec.HSyn.sixContactMin_of_open108` the new top (32 → 31 assumptions).
 
+y3-milne-1128 (`TailZ116`, fork PR #261, `Contrib/OneProof/DelignePrintShapedMilne/`) builds its generation from the cmj
+chain's `OpenResearchLeaves83CMJ`: `deligneCanonicalModelY3EveryPrint` is filled by
+`DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_milne` from `voightQMComplexModuliPrint` and four rows from
+Boutot–Carayol (Astérisque 196–197, III 1.4 and Prop. (1.5)) and Milne (Clay Math. Proc. 4, Thm 14.8 and §14), and
+`cmHeight62` by `cmHeight62_unconditional`; `cornutVatsalCMReciprocityPrint` and `fineModuliCanonicalModelGlue` leave.
+`OpenResearchLeaves87` is the new generation and `HDec.HSyn.sixContactMin_of_open109` the new top (31 → 33 assumptions).
+
+glue-leaves-1128 (`TailZ117`, autofold, fork PRs #223, #224, #232) replaces three fields by equivalent printed leaves,
+at the same count: `silverbergZarhinThm34` by `silverbergZarhinThm34Printed` (SGA 7 I, Exp. IX, Th. 3.6, the Néron
+model taken as given; `ZInQ.OneProof.SZ34Printed.silverbergZarhinThm34_iff_printed`), `afCharpolyDS965` by
+`afConradThm514` (Conrad's Theorem 5.14 in the appendix to Ribet–Stein; `AfTateLam.Conrad.afCharpolyDS965_iff_conrad`)
+and `gaudronRemondSec9LowerGR1Weak` by `gaudronRemondDuke163Bost` (Gaudron–Rémond, Duke 163, p. 2101, for g ≥ 1, with
+g = 0 proved; `ZInQ.GRDuke163.gaudronRemondDuke163Bost_iff`). `OpenResearchLeaves88` is the new generation and
+`HDec.HSyn.sixContactMin_of_open110` the new top (33 → 33 assumptions).
+
 The hypotheses of `frozenTarget` are therefore exactly the open statements. Discharging one means replacing a field or
 hypothesis by its proof; the theorem's statement then loses that hypothesis.
 -/
@@ -338,13 +353,13 @@ namespace ZInQ.OneProof
 its genuine Selmer condition, the Cassels–Tate pairing on the curves `E_ℓ`, and Silverman's rank-one forward
 implication (Appendix C, Evidence 16.5.5). Pole completeness (Theorem 5.2) uses only these last three inputs. -/
 theorem _root_.ZInQ.OneProof.frozenTarget
-    (r : HDec.HSyn.OpenResearchLeaves87) (t : HDec.HSyn.OpenTextbookLeaves18) (l : HDec.HSyn.OpenAddedLeaves31)
+    (r : HDec.HSyn.OpenResearchLeaves88) (t : HDec.HSyn.OpenTextbookLeaves18) (l : HDec.HSyn.OpenAddedLeaves31)
     (hRC : ZInQ.Manuscript.SelmerTwoPower.RestrictedConverseGenuine)
     (hCT : ZInQ.Manuscript.PoleS12.CasselsTatePairingCurves)
     (hRank : ZInQ.Manuscript.PoleS12.SilvermanRank.SilvermanAEC_C_16_5_5_RankOne) :
     ZInQ.FrozenTarget :=
   ZInQ.exists_bounded_integer_polynomial_defining_integers_of_sixContactMin_poleCompleteness
-    (HDec.HSyn.sixContactMin_of_open109 r t l)
+    (HDec.HSyn.sixContactMin_of_open110 r t l)
     (ZInQ.Manuscript.PoleS12.SilvermanRank.poleCompleteness_of_rankOne hRC hCT
       (ZInQ.Manuscript.PoleS12.SilvermanRank.rankOne_of_aec hRank))
 
