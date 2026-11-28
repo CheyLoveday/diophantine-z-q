@@ -518,7 +518,7 @@ clearing_model
 
 ## Second pass: briefs, cheapest first
 
-**Cheap:** R1 and R2 (rewire to the faithful-pin variants; consumers exist); C2; C1 and B1 (after Jack on S3, S6);
+**Cheap, pending a ruling:** R1 and R2 (rewire to the faithful-pin variants; consumers exist). `primRegularityInputs_of_ILP` reads as ILP ⇒ the current form, so R1 (and possibly R2) may be a strictly stronger hypothesis at the same count, which the 11-24 fold rule forbids unless the forms are equivalent; it waits on the type-checked scan's fold direction and Jack's ruling. **Cheap:** C2; C1 and B1 (after Jack on S3, S6);
 K1; R5-drop; R6; D3; C3; fix the doubled `CalibrationInputsP`/`CalibrationInputsR` names.
 **Medium:** R3–R4 (one (4.6), shared u_prim); B2, B3; D1; C4; K2; K6 (port); R7; R5-derive.
 **Big:** R8–R10; B4–B6; D2; K3–K5; K6 (genuine class).
