@@ -11,7 +11,8 @@ stronger bound, and a replacement of the row by a stronger statement is declined
 is printed in Gaudron–Rémond, *Polarisations et isogénies*, Duke Math. J. 163 (2014), the paper the manuscript cites
 (§9): on p. 2101, for an abelian variety A of dimension g ≥ 1 over a number field, with h_F the height of
 [GR1, §2.3] (the setting of p. 2058), and on pp. 2098 and 2102 for the abelian varieties met in the proofs. The
-print attributes the bound to Bost and does not prove it there (a report).
+print attributes the bound to Bost and does not prove it there; its proof is GR1 Cor. 8.4 (p. 400), which Duke
+p. 2098 cites for it, with the numerical weakening of GR1 p. 352.
 
 The row also covers g = 0, which the print does not. That case is proved here: an abelian variety of dimension 0 is
 `Spec K`, each of its group models has a single complex point at each embedding τ, and the height computed on any
@@ -259,7 +260,8 @@ end DimZero
 /-! ## The printed statement -/
 
 /-- **Gaudron–Rémond, *Polarisations et isogénies*, Duke Math. J. 163 (2014), 2057–2108, p. 2101** (§9,
-"Conclusion des démonstrations", proof of the main theorems; a report of Bost's lower bound):
+"Conclusion des démonstrations", proof of the main theorems; the bound is attributed to Bost, and its proof is GR1
+Cor. 8.4):
 
 * p. 2058 (setting and normalization): "Soient donc k un corps de nombres et A une variété abélienne sur k de
   dimension g ≥ 1. […] où h_F(A) est la hauteur de Faltings stable de A (avec la normalisation originale de
