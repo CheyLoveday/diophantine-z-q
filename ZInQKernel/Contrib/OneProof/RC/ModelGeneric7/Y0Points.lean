@@ -65,10 +65,10 @@ noncomputable def coverPair {n : ℕ} [NeZero (n + 2)] (h₅ : 5 ≤ ell)
 
 set_option maxHeartbeats 1000000 in
 set_option backward.isDefEq.respectTransparency false in
-/-- **The computation lemma of `Pinned.Y0LevelPoints`** (3b (i)): at a cover point `f`, the
-reading is the class of the pair `shortCoverPair f` read on the cover. The preamble repeats the
-`let` lines of `Y0LevelPoints` (`RC/ModelLevels3/Y0LevelPoints.lean:42-63`); `equivalent` is
-the copied internal step. -/
+/-- **The computation lemma of `Pinned.Y0LevelPoints`** (3b (i)): at a cover point `f`, the reading is the
+class of the pair `shortCoverPair f` read on the cover. The preamble copies the `let` and `have` lines of
+`RC/ModelLevels3/Y0LevelPoints.lean:41-63` verbatim at base SHA aba99b7b2e3eea8804ebeffd1834ba5f31fa9c7e;
+`equivalent` is the copied internal step. -/
 theorem Y0LevelPoints_comp_inclusion {n : ℕ} [NeZero (n + 2)] (h₅ : 5 ≤ ell)
     (htame : ¬ ell ∣ (n + 2) * (n + 2).totient) (h₂ : 2 ≤ n + 2)
     (f : UniversalExactOrderAlgebra ell (n + 2) h₅ htame →ₐ[LocalIntegers ell] k) :
@@ -134,8 +134,8 @@ theorem Y0LevelPoints_comp_inclusion {n : ℕ} [NeZero (n + 2)] (h₅ : 5 ≤ el
 
 set_option maxHeartbeats 1000000 in
 set_option backward.isDefEq.respectTransparency false in
-/-- Every `k`-point of the pinned level algebra comes from a point of the universal exact-order
-cover (`degreeZeroInvariants_restrict_surjective`). -/
+/-- Every `k`-point of the pinned level algebra comes from a point of the universal exact-order cover
+(`degreeZeroInvariants_restrict_surjective`); the preamble repeats `RC/ModelLevels3/Y0LevelPoints.lean:41-53` at base SHA aba99b7b2e3eea8804ebeffd1834ba5f31fa9c7e. -/
 theorem exists_comp_inclusion {n : ℕ} [NeZero (n + 2)] (h₅ : 5 ≤ ell)
     (htame : ¬ ell ∣ (n + 2) * (n + 2).totient) (h₂ : 2 ≤ n + 2)
     (x : Pinned.Y0LevelAlgebra h₅ htame h₂ →ₐ[LocalIntegers ell] k) :
