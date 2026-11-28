@@ -11,7 +11,8 @@ the field `neronSchemeExtensionDedekind` of `OpenResearchLeaves72` with it and p
 proofs of the fields `r9a` and `r9b`. `RC/ModelTarget/LocalReading.lean` derives
 `NeronExt.NeronDVRLocal` from it (`ZInQ.Manuscript.RC.ModelTarget.neronDVRLocal`), and
 `FaltingsDVR/FaltingsFinalReduction.lean` and `SZThm33/SemistableComparisonReverse.lean` also
-apply it.
+apply it. So does `SZ34Printed.lean`, for the Néron models in
+`ZInQ.OneProof.SZ34Printed.silverbergZarhinThm34_of_printed`, which `TailZ117.lean` uses.
 
 The proof follows BLR §6.4 and §6.5. A Néron model exists over a henselian DVR (ported input).
 Over a DVR `O`, take it over the strict henselization `P`, spread it to an étale stage `O → R`,

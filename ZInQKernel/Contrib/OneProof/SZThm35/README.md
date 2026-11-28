@@ -9,8 +9,11 @@ the Galois criterion `SilverbergZarhinThm33` (their Thm. 3.3). The chain uses it
 `HDec.HSyn.OpenResearchLeaves76` has the leaf field `silverbergZarhinThm34` in place of the field
 `silverbergZarhinThm35` of `HDec.HSyn.OpenResearchLeaves75`, and
 `HDec.HSyn.openResearchLeaves75_of_OpenResearchLeaves76` fills that field with
-`SZRaynaud.silverbergZarhinThm35_of_sz34`. Every declaration of the directory is in the namespace
-`SZRaynaud`; no file of the directory contains `sorry`.
+`SZRaynaud.silverbergZarhinThm35_of_sz34`. `ZInQKernel/OneProof/H/TailZ117.lean` also reaches the
+directory, through `Contrib/OneProof/SZ34Printed.lean`, which imports `Thm35.lean` and uses
+`isSemistableResT_of_hasSemistableReductionSZ`, `isIso_neronModelComparison_of_neron` and
+`isDiscreteValuationRing_of_finite_separable`. Every declaration of the directory is in the
+namespace `SZRaynaud`; no file of the directory contains `sorry`.
 
 ## Main results
 
@@ -78,6 +81,10 @@ is not imported by any file of the directory; outside the directory only
   hypothesis. Since `HasSemistableReductionSZ` is existential (some Néron model with
   `IsSemistableResT`), the leaf also asserts that a Néron model exists over each prolongation; the
   docstring cites Bosch–Lütkebohmert–Raynaud, *Néron Models*, §1.4, Thm. 3, locator unverified.
+  On the chain it is no longer a field: `TailZ117.lean` replaces it by
+  `silverbergZarhinThm34Printed` (SGA 7 I, Exp. IX, Th. 3.6, with the Néron model given) and
+  derives it with `ZInQ.OneProof.SZ34Printed.silverbergZarhinThm34_of_printed`, which proves that
+  the Néron models exist (`NeronDVR.neronSchemeExtensionDedekind_proof`).
 * **Why Thm. 3.4 is needed.** `SilverbergZarhinThm33` takes the potential semistability disjunction
   as a hypothesis of its whole equivalence; the docstring of `silverbergZarhinThm33_proof` says the
   reverse implication uses it. `silverbergZarhinThm35_of_sz34` supplies it from Thm. 3.4: the Galois
