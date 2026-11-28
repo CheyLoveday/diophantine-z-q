@@ -40,3 +40,7 @@ ModelGeneric6 docstring files.
   addOrderOf_reduceHom, codRestrictAlg, restrict_eq_of_reading, Y0LevelPoints_residue (the descent for a short
   good-reduction model V over A with a generator P on V_L). Builds.
   Fix note: a `let` of the codRestricted AlgHom inside the main proof timed out (whnf); moved to a named def.
+- DescentGeneral.lean (e1)(iv): variableChange_map_inv, ptRel_changePoints, reduceHom_changePoints (integral
+  variable change commutes with reduction on prime-to-residue torsion), addOrderOf_changePoints,
+  mapAddSubgroup_zmultiples, Y0LevelPoints_residue_of_model (descent for any good-reduction model via Mathlib's
+  toShortNF over A; 2, 3 units of A). Builds.
