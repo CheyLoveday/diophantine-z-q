@@ -280,8 +280,10 @@ Representations:
 * "separable" is `IsSeparableMor` and "nonconstant" is `IsNonconstant`.
 
 Since `r = 0` is allowed, the candidate is only as strong as `IsSeparableMor`
-(teeth: `base_genericPoint_of_isNonconstant`; that `primeFrobBC` itself is not
-`IsSeparableMor` is open, see the report). -/
+(teeth: `base_genericPoint_of_isNonconstant`; teeth (b) proved: `primeFrobBC`
+itself is not `IsSeparableMor` when `dim = 1` (`not_isSeparableMor_primeFrobBC`,
+with `isNonconstant_primeFrobBC`, `RC/HCMV21/SeparableTeeth.lean`), so `r = 0` fails
+at an admissible `ψ`). -/
 def SilvermanII212PrimeModel : Prop :=
   ∀ (q : ℕ) [Fact q.Prime] (k : Type) [Field k] [Algebra (ZMod q) k]
     [IsAlgClosure (ZMod q) k] (A : PkgI3.AbVar (ZMod q)) (E : PkgI3.AbVar k),
