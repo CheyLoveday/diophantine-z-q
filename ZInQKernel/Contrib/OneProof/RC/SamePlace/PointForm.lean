@@ -28,7 +28,7 @@ model `Pinned.Y0Level` with values in `K`, i.e. a map
 `pointForm.symm ((Pinned.Y0LevelPoints h₅ htame h₂).symm x.val)`, through the tree's actual point
 reading `Pinned.Y0LevelPoints`; it is injective.
 
-Provenance: assembly of Mathlib and tree results, on the spot (c). -/
+Provenance: assembly of Mathlib (`Over.mapPullbackAdj`, `Spec.homEquivAlgHom`) and tree results (`ModelTarget.residue_structure`); not an ON THE SPOT step. -/
 
 set_option autoImplicit false
 set_option backward.isDefEq.respectTransparency false

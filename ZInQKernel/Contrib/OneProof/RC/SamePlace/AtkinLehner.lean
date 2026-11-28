@@ -21,8 +21,8 @@ Let `K` be algebraically closed with `(N : K) ≠ 0` and `(2 : K) ≠ 0`, `q` a 
   `g`, written with exactly the class expression of the INTERFACE block
   (`ModelGeneric6.atkinImage`). `sigmaQ q` is `sigmaAt` at `Q = q^(v_q N)`
   (`TauCeti.Nat.isExactDivisor_primePow`): the moduli-side `X.W q` (never `J ∘ atkin ∘ J⁻¹`).
-  The choice of the separable seam does not change the class (uniqueness of separable quotients);
-  that comparison is SP2's and is not used here.
+  Independence of the seam and of `Quot.out` is expected (uniqueness of separable quotients)
+  but not proved here; it is SP2's X.W comparison, and nothing here uses it.
 * (c) `surjective_of_isSeam`: in characteristic `ell` with `finrankAlong K ι` prime to `ell`, a
   seam is surjective on `K`-points (`SeparableAlong` from the vendored
   `Algebra.IsSeparable.of_coprime_finrank_expChar`, then the vendored

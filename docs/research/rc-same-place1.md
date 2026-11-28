@@ -55,7 +55,7 @@ Throughout, `K : Type` is a field with `[DecidableEq K]`. The `LocalIntegers ell
 ### Item 2 (Supersingular.lean)
 
 * `IsSupersingular (ell : ℕ) (E : WeierstrassCurve K) [E.IsElliptic] : Prop := Submodule.torsionBy ℤ E.toAffine.Point (ell : ℤ) = ⊥`.
-  This is the standard definition. `ell` is an explicit argument; the predicate is not defined through `ringChar K`.
+  This is the standard definition for `K` algebraically closed of characteristic `ell` (Silverman V.3.1(a), UNVERIFIED); over a non-closed field it is weaker. `ell` is an explicit argument; the predicate is not defined through `ringChar K`.
 * `isSupersingular_iff`: `IsSupersingular ell E ↔ ∀ P, (ell : ℤ) • P = 0 → P = 0`.
 * `torsionBy_eq_bot_congr (e : G ≃+ H) n`: `torsionBy ℤ G n = ⊥ ↔ torsionBy ℤ H n = ⊥`.
 * `isSupersingular_variableChange`: `IsSupersingular ell (v • E) ↔ IsSupersingular ell E`, through
@@ -152,8 +152,8 @@ These blocks follow generic7's variant terms: a provenance line sits above each 
 
 * `smulSubgroup_cyclic` adapts the order computation of `ModelGeneric6.isAddCyclic_map_atkinSum`
   (RC/ModelGeneric6/Cyclicity.lean:140-159, base 8b140cd2a).
-* In `uniformizer_involutive`, the away-from-`ell` branch and the centrality step adapt `Adelic.atkin_involutive`
-  (RC/Adelic/Operations.lean:166-178 and :180-189, base 8b140cd2a).
+* `uniformizer_involutive` adapts `Adelic.atkin_involutive` (RC/Adelic/Operations.lean:136-189, base 8b140cd2a), with
+  `m = ell` and `single R q (divisionUnit ell h)` for `atkinAdele`; the `t = q` branch is new (`divisionUnit_sq`).
 
 The private `divisionUnit` and `diagonal_scalar_val` are reached with `open private`; no private declaration is edited.
 
@@ -168,7 +168,7 @@ I read the types only and did not paste the block anywhere.
   `rfl` against an `AlgHom` with ring map `atkinLevel`; generic7's `atkinLevelAlg` is that `AlgHom`.
 * **σ_Q**: its value is the block's class expression, with seam data `IsSeam`, `FiniteAlong` and `finrankAlong = Q`.
 
-A separate scratch check confirmed that `point` and `frobTwistSS` elaborate at `K = PMGeometry.ResidueAt v`.
+A separate scratch check, not committed (scratch/rc-same-place1/log.md:28), confirmed that `point` and `frobTwistSS` elaborate at `K = PMGeometry.ResidueAt v`; the instantiation itself is in What remains.
 That needs `open scoped Classical` for `DecidableEq`, as the tree does.
 
 ## What remains
@@ -181,6 +181,7 @@ That needs `open scoped Classical` for `DecidableEq`, as the tree does.
 | X.W comparison for every separable seam (uniqueness of separable quotients up to variable change) | SP2 | medium | Silverman, *The Arithmetic of Elliptic Curves*, 1986, Prop. III.4.12 (textbook route only, never a leaf; UNVERIFIED) |
 | point_frob (identification of `frobTwist` with generic7's `PairClasses.map` along Frobenius; naturality of `Y0LevelPoints`) | SP2 (with generic7's naturality) | medium | this run's `pointForm_residueFrob` and `frobeniusAlgHom_eq_frobenius` give the pointForm half |
 | SamePlaceData assembly; CMDiagram and HeckePacket agreements, with PointW as a hypothesis | SP2 | medium | assembly |
+| Instantiation at `ResidueAt v` (`point`, `frobTwistSS`, `sigmaQSS`; `hNk` and `h2k` from `CharP`, `5 ≤ ell` and `¬ ell ∣ N`) | SP2 (X assembly) | cheap extraction | tree instances RC/WitnessSpec/CurveAtPlace.lean:72, :76, :80 |
 | PointW and the final sp (the point_W assembly) | the point_W assembly | cheap extraction (once the inputs land) | generic8's `atkinLevel_moduli_special`, generic7's `atkinLevelAlg` and `Wint` lemma, SP2's X.W comparison, and this run's `pointForm_comp_map`, `point` and `sigmaQ` |
 | A direct proof of frobenius_sq (removing the dependence on O) | unassigned | large missing theory | supersingular curves have a model over F_{ell²} with Frobenius = [±ell] (Waterhouse, *Abelian varieties over finite fields*, Ann. Sci. ENS 1969, Thm. 4.1, UNVERIFIED) |
 | O itself (`OperatorComparison`: hecke, atkin, frobenius) | hCM lane | large missing theory | ELLIOT; Jetchev–Kane does not print them (see Known issues) |
@@ -195,7 +196,7 @@ That needs `open scoped Classical` for `DecidableEq`, as the tree does.
   * .fleet/rc-model-target.md:25-26;
   * docs/research/rc-model-neron.md:69, :82;
   * docs/research/rc-model-generic4.md:51, :53, :55, :69, :70;
-  * docs/research/rc-goodrow-wire.md:111 (the relations row; Relations.hecke keeps that owner) and :147-149
+  * docs/research/rc-goodrow-wire.md:114 (the relations row; Relations.hecke keeps that owner) and :150-152
     (HeckePacket.source_eq and target_eq, which SP2 now states through X.T).
 * **Accepted duplicates, for the fold**:
   * `smulSubgroup_cyclic` duplicates generic7's Cyclicity piece;
@@ -205,7 +206,7 @@ That needs `open scoped Classical` for `DecidableEq`, as the tree does.
   `Quot.out`. Independence of both choices (so that σ_Q is the canonical moduli map) is SP2's X.W comparison and
   is not used or claimed here. In characteristic `ell`, a seam followed by Frobenius is still a seam, so only
   separable seams (degree `Q`) are allowed, and `SepSeam` records the degree.
-* **`IsSupersingular` takes `ell` explicitly** and is meant for `K` of characteristic `ell`. It is not
+* **`IsSupersingular` takes `ell` explicitly** and is meant for `K` algebraically closed of characteristic `ell`. It is not
   `ringChar`-based; for such `K` the two agree.
 * **`sigmaQ` and `sigmaQSS` take `hNk : (N : K) ≠ 0` and `h2k : (2 : K) ≠ 0` as arguments**, the inputs of
   `atkinImage`. At `ResidueAt v` these follow from `CharP`, `5 ≤ ell` and `¬ ell ∣ N`; SP2's assembly supplies them.
@@ -226,9 +227,9 @@ That needs `open scoped Classical` for `DecidableEq`, as the tree does.
 | --- | --- | --- |
 | Supersingular pairs as the double cosets `B^×\B̂^×/R̂^×`; the standard supersingularity definition `E[ell] = 0` used for X.Point | 8462–8468 | OK (definition only; the class correspondence is J, GLUE) |
 | Each supersingular curve has a model over F_{ell²} with scalar Frobenius; its cyclic subgroups are stable; so the coarse points are F_{ell²}-rational | 8469–8473 | unverified (not formalized; recorded as the direct route to frobenius_sq) |
-| Special-fibre points of the good-reduction model at the place (`point`, `pointForm`) | 8476–8479 | gap filled (pointForm, an assembly of Mathlib and tree results, provenance (c)) |
+| Special-fibre points of the good-reduction model at the place (`point`, `pointForm`) | 8476–8479 | gap filled (pointForm, an assembly of Mathlib and tree results) |
 | Hecke compatibility | 8479–8486 | unverified (X.T is SP2's; not built here) |
 | Atkin–Lehner `W_{p^e}` on supersingular points (σ_Q as a moduli map; preservation of supersingularity) | 8486–8489 | gap filled (σ_Q through a separable seam; preservation of the supersingular locus proved, provenance (c)) |
 | Frobenius acts on the supersingular set (twist; preservation of the locus) | 8489–8490 | gap filled (Frobenius twist on pair classes and supersingularity proved, provenance (c)) |
 | Frobenius acts as the right division-uniformizer operation | 8489–8490 | unverified (this is O.frobenius, ELLIOT; used, not proved) |
-| Uniformizer eigenvalue +1 (the uniformizer operation is an involution; `Π² = −ell`) | 8490–8492 | OK (uniformizer_involutive proved; frobenius_sq follows from O) |
+| The uniformizer operation is an involution (`Π² = −ell`; not printed) | 8489–8492 | gap filled (`uniformizer_involutive`, on the spot (c), route R4); P_M's uniformizer eigenvalue +1 itself is `P_uniformizer` (RC/PM/Stage.lean:163), not checked here |

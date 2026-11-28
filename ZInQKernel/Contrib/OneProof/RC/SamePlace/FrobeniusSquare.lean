@@ -65,7 +65,9 @@ theorem divisionUnit_sq :
   rw [divisionUnit_val, QuaternionAlgebra.mk_mul_mk]
   ext <;> simp
 
-/-- **The division uniformizer permutation is an involution** (tex 8489–8490; ruling R4). -/
+-- Adapted from `Adelic.atkin_involutive` (RC/Adelic/Operations.lean:136-189, base 8b140cd2a), with `m = ell` and
+-- `single R q (divisionUnit ell h)` for `atkinAdele`; the `t = q` branch is new (`divisionUnit_sq`).
+/-- **The division uniformizer permutation is an involution** (not printed; needed for `frobenius_sq`; ruling R4). -/
 theorem uniformizer_involutive : Function.Involutive (Adelic.uniformizer ell h N hN) := by
   let R := LevelR ell h N hN
   let q : Prime := ⟨ell, Fact.out⟩
@@ -101,9 +103,9 @@ theorem uniformizer_involutive : Function.Involutive (Adelic.uniformizer ell h N
       change algebraMap ℤ_[t.val] (Bp t.val (-1) (-(ell : ℚ))) (v : ℤ_[t.val]) = _
       rw [hv]
       rfl
+  -- Adapted from `Adelic.atkin_involutive` (RC/Adelic/Operations.lean:180-189, base 8b140cd2a).
   unfold Adelic.uniformizer
   refine rightClassPerm_involutive _ _ u ?_ ⟨r, hunit⟩ ?_
-  -- Adapted from `Adelic.atkin_involutive` (RC/Adelic/Operations.lean:180-189, base 8b140cd2a).
   · intro z
     apply Subtype.ext
     funext t

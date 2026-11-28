@@ -46,7 +46,9 @@ Remains:
   * the hCM-class -> ssPoint bridge;
   * the X.W comparison for every separable seam;
   * point_frob;
-  * the SamePlaceData assembly, and the CMDiagram and HeckePacket agreements with PointW as a hypothesis.
+  * the SamePlaceData assembly, and the CMDiagram and HeckePacket agreements with PointW as a hypothesis;
+  * the instantiation at ResidueAt v (point, frobTwistSS, sigmaQSS); a scratch check elaborated point and frobTwistSS
+    there, not committed.
 * The point_W assembly: PointW and the final sp.
 * Unassigned: a direct moduli proof of frobenius_sq (tex 8469–8473; UNVERIFIED).
 
@@ -58,3 +60,4 @@ No leaf is proposed. No INTERFACE change is proposed.
 Report: docs/research/rc-same-place1.md. Log: scratch/rc-same-place1/log.md.
 
 Final SHA before this file: 8f2a435ae. This file is the last commit on wip/rc-same-place1.
+Fixup after the reviewer's two-lens review (11-28, items (A)-(G)): the commit after 6bae0fb39, which edits this file.
