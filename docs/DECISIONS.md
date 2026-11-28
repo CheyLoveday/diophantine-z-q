@@ -25,6 +25,9 @@ that replaces an older one says so, and the older line stays.
 - 2026-11-28 (delegated): A proof by precise citation of its main input meets the proof condition of the
   Darmon–Diamond–Taylor line in the strict count; standard steps it leaves implicit are recorded as the row's
   strictest residual (first: `carayolThmAFrob`, Darmon–Diamond–Taylor 3.1(d) from Carayol's Théorème (A)).
+- 2026-11-28 (delegated): Scans served by GDZ and numdam are the publishers' authorized digitizations and count as lawful
+  copies (copy: scan), as for Fontaine 1982; a third-party scan that neither the author nor the publisher hosts does
+  not (`modularHTCoeff`; the Bloch–Kato citations behind Appendix E).
 - 2026-11-28 (delegated): Journal text. An author-posted copy counts as the copy read when it is the version of record
   or the author's final version, posted at or after acceptance, and the statement's number in the journal version is
   confirmed by an independent record of that version (the publisher's page or preview, Crossref, zbMATH or
