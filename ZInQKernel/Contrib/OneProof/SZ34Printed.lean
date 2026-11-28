@@ -61,9 +61,10 @@ subrings `V` of `E` lying over `O` (each the local ring of `S'` at its point, a 
 point is read on the Néron model of `A_E` over the trait `Spec V`: every Néron model (`ReductSplit.GroupModelO` with
 `IsNeronModel`: smooth, separated, quasi-compact, with the Néron mapping property for smooth schemes) has special
 fibre whose identity component is an extension of an abelian variety by a torus over the residue field
-(`DictModels.RaynaudOr.IsSemistableResT`). Reading steps: the embedding of `K'` into a fixed algebraic closure is a
-choice; "the Néron model" is read as "every Néron model" (unique up to unique isomorphism); the generic point of `S'`
-imposes nothing. -/
+(`DictModels.RaynaudOr.IsSemistableResT`). Reading steps: `S` is specialized to the trait `Spec O` (Silverberg–Zarhin's
+setting); the embedding of `K'` into a fixed algebraic closure is a choice; "the Néron model" is read as "every Néron
+model" (unique up to unique isomorphism); the generic point of `S'` imposes nothing. Silverberg–Zarhin cite the theorem
+as "Proposition 3.6 of [7]" (p. 406); SGA 7 I prints it as Théorème 3.6. -/
 def SilverbergZarhinThm34Printed : Prop :=
   ∀ (K : Type) [Field K] (O : ValuationSubring K) [IsDiscreteValuationRing O]
     (A : PkgI3.AbVar K),
