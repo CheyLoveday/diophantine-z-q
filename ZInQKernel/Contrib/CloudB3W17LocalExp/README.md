@@ -58,11 +58,11 @@ theorem CloudB3W17LocalExp.mumfordComplexTorus_comm (g : ℕ) (X : Type) [Topolo
       (e : BPAnalytic.Torus Λ ≃ₘ^ω⟮𝓘(ℂ, Fin g → ℂ), 𝓘(ℂ, Fin g → ℂ)⟯ X), ∀ a b, e (a + b) = e a * e b
 ```
 
-is the conclusion of `UnifPrinted.MumfordComplexTorus`, a printed leaf of an H103 reduction on the
-unmerged branch `wip/unif-printed`, in the commutative case, with `T2Space` dropped (not needed). It
-is **not** a discharge of that leaf: the leaf quantifies over all `Group` structures, and
-commutativity of a general compact connected complex Lie group is not proved here. For abelian
-varieties it is not needed — `A.Pt ℂ` is commutative (`ZInQKernel/HDecomp/Objects.lean:177`).
+is the conclusion of `UnifPrinted.MumfordComplexTorus`, a printed leaf of an H103 reduction that is
+not on main, in the commutative case, with `T2Space` dropped (not needed). It is **not** a discharge
+of that leaf: the leaf quantifies over all `Group` structures, and commutativity of a general compact
+connected complex Lie group is not proved here. For abelian varieties it is not needed: `A.Pt ℂ` is
+commutative (`ZInQKernel/HDecomp/Objects.lean:177`).
 
 ## Inputs
 
