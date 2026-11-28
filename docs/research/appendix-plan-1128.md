@@ -363,3 +363,170 @@ All surfaced in this one pass except the SamePlace branch (11-27); a recency-cor
 **For Jack:** departure 6 (seeds at every total type vs. prepared types), departures 14–15 (Colmez/Milne
 7.1/Fontaine in place of Scholze and an uncited step) and H-1's strict-count cost, departure 16 (Raynaud/EGA for
 uncited smooth projectivity in §4), and departure 20 (`hRank` vs. Kolyvagin with BCDT).
+
+# Second pass: the six main-text fields (§§7.3, 8, 9)
+
+Same base, marks and format. Three readers took §8 (calibration, common_coordinate, base_zero), §7.3 with
+§9.1–9.4 (eq35, prim_regular) and §8.3–8.4 with §9.5–9.6 (clearing_model). They read the Lean at 4cf2d1088 with
+`git show`/`git grep`. The Lean cells are static readings. The reviewer's type-checked scan owns the Lean
+column for these fields, and its CHECKED/UNCHECKED marks settle any disagreement when it lands. Spot-checks:
+the two `CalibrationInputsP` structures (Contrib/OneProof/RC/Wiring/CalPointBlockZ.lean:398, Contrib/OneProof/RC/Wiring/CalibrationPrints.lean:405); tex 4345 "The
+conductor-one height formula" (uncited); Milne I.2.8 only at 4547; no Iwasawa citation; tex 3866 "permits $a=0$";
+`clearingInputsG3Q2_of_zero` (Contrib/OneProof/RC/Wiring/ClearingFullNonVacuity.lean:79); `PrimRegularityInputsILP` (Contrib/OneProof/RC/Wiring/InnerLimitAddressPin.lean:612);
+`eq35Target_of_inputsARP` (Contrib/OneProof/RC/Wiring/GenuineEq35ILP.lean:173); `regularityInputsActual_iff` (Contrib/OneProof/RC/CoefModules/Collapse.lean:307);
+tex 5070 `\cite[6.3.3--6.3.4]{nekovar}`; tex 4922–4923 restricts the base clause to full corank one.
+
+## Second pass: where the Lean departs from §§7.3, 8, 9
+
+| # | field | departure | kind |
+|---|---|---|---|
+| S1 | calibration | `CalibrationModelH` (Contrib/OneProof/RC/Wiring/CalibrationLeaf3.lean:102) takes per-address data tied to nothing genuine: Ш and torsion orders, periods, pullbacks, the Milne identity `hmilne`, the moving prime, and an existential Kummer model whose `hK`/`hDW` amount to the pre-Milne valuation formula; Lemma `ex:arith-central-specialization` (3895–3986) has no object on the wired route | bundle, conclusion-shaped |
+| S2 | calibration | the moving-prime fields `rmov amov chimov Bexp cE` are free, not the family character of Prop `ex:arith-moving-character` (3500) | decoupled |
+| S3 | calibration | the unwired Lit/R/Z/P routes replace the uncited step at 4007–4018 by nine `CalibrationBookProps` (Contrib/OneProof/RC/Wiring/CalibrationLeafLit.lean:110), three of them not printed in the tex (Milne I.2.1 last sentence, I.4.15; Nekovář 5.4.1) | reroute if wired; for Jack |
+| S4 | calibration | `hA1` (connected special fibre of the Weil restriction, 4128–4130, uncited) and `hcancel` are fields | bundle |
+| S5 | common_coordinate | `CommonCoordinateInputsNF` (Contrib/OneProof/RC/Wiring/CommonCoordinate9.lean:39) is (4.7) plus ε_x = 1 on empty families plus u_prim ∈ F; `NaturalStep` and the coefficient datum `C : TateCoef` are existential, while the text fixes K = ℚ(√k) | conclusion-shaped |
+| S6 | common_coordinate | the unwired GenuineS route adds `MilneADT_I_2_8` and `IwasawaGenerators`; the tex cites Milne I.2.8 only at 4547 (§9.1) and Iwasawa nowhere | reroute of an uncited step if wired; for Jack |
+| S7 | common_coordinate | `exists_genuineFamilyMovingCharacter` (Contrib/CloudB3E1RingClass/CurveData.lean:157) takes all of `RCSteps D` but uses only `St.companion`, so as stated it cannot discharge a leaf without circularity | form |
+| S8 | base_zero | `BaseZeroCoreText` (Contrib/OneProof/RC/Wiring/BaseZeroText.lean): `CU` is a matrix window, `cz` is independent of z, `ψ` is an arbitrary chain map, `central` is abstract; for torsion P the core is the conclusion (Contrib/OneProof/RC/Wiring/Leaves.lean:562–573); the Smith/semicontinuity step (4354–4361) is bypassed (the two-term `Dm` is an input) | conclusion-shaped |
+| S9 | base_zero | the uncited conductor-one height formula (4345) is supplied by `CSTThm11Split` (Cai–Shu–Tian 1.1, which the tex cites at 2428 and 8269) with a GLUE Artin factorization | reroute of an uncited step (benign) |
+| S10 | base_zero | `baseZeroInputsCST_of_leaf` (Contrib/OneProof/RC/BaseZeroAssembly/Assembly.lean:171) also consumes `HeightOneTarget` at x = 0, so base_zero depends on prim_regular, which the lemma does not need | coupling |
+| S11 | eq35 | eq35 picks `uprim` existentially and carries its own (4.6) at every rough companion (h, k′); `post.calibration` asks (4.6) again, only at (h_x, k) for `D.uPrim`. (4.6) at the varying companions is open inside eq35 | bundle; asked twice; for Jack |
+| S12 | eq35 | `RetainedOuterModels` (Contrib/RC53Assist/OuterRealization/RetainedClass.lean:450) are existential; `IsGenuineTwoTermModel` (:749) asks for some genuine Selmer datum not tied to the instance; each step's `SelmerNonquadStep` (Contrib/CloudB3RC53/SwitchInputs/Plug.lean:407) is met by finite models (Contrib/OneProof/RC/Wiring/Leaves.lean:355–362) | existential family |
+| S13 | eq35 | the (5.1) cap clause `T.nOf l ≤ eq51Cap ℓ A l.length` is never used ("the size bound is not used", Contrib/OneProof/RC/Wiring/GenuineEq35H.lean:88–92); the proved `residualRankCounts_genuine` (Contrib/CloudB3RC53/Mattuck/ResidualGenuine.lean:54) is not wired | dead clause |
+| S14 | eq35, prim_regular | both consumers read only u ∈ Λ[1/2]; given one genuine `[k →0 k]` fibre per 𝔭 each field is equivalent to that conclusion (Contrib/OneProof/RC/Wiring/Leaves.lean:135–140; `regularityInputsGPK_iff_of_unitFibre`); Φ is existential and each `model c` arbitrary | conclusion-shaped |
+| S15 | prim_regular | vacuity trap: tied to the finite-level modules, every fibre is zero (`regularityInputsActual_iff : … ↔ u = 0`); the text's complex (4979) is the Λ-adic inner limit of Lemma 9.1 at 𝔭. Faithful-pin variants exist and are unwired: `PrimRegularityInputsILP`, `Eq35InputsGenuineABoundedRP` (Contrib/OneProof/RC/Wiring/GenuineEq35ILP.lean:69), also `…ILG`, `…ILA` | trap; unwired variants |
+| S16 | prim_regular | the x = 0 clause asserts regularity at the base of every final family; the text asserts it only at "the unknown full-corank-one base" (4922–4923, 5196–5199) | scope; for Jack |
+| S17 | eq35 | Nekovář 6.3.3–6.3.4 (4896, 5070) is never stated; U = U^⊥ enters per step as GLUE `LocalizationDualityInput` (Contrib/CloudB3RC53/SwitchInputs/ExactSequences.lean:336) or field `hU`; rank-two detection as `hdet`/`DetectingPrime`; the proved detection and Chebotarev pieces are unwired | bundle |
+| S18 | clearing_model | `clearingInputsG3_of_G3Q2` drops `below`, `lies`, `two`, `hqq`: the two-place data is inert; `hdet` is generic (d_q ≤ 4), so det Ā_q = t⁴/(1+t)² is never derived | bundle |
+| S19 | clearing_model | `Identification3.Mf`, `Δf` are free, so the family-Selmer clause holds for any complex; K is existential and `dK hK cE tK` are free naturals | conclusion-shaped |
+| S20 | clearing_model | `FullCore.budget : BudgetInputsAt` takes the (5.7) bound and (5.7d) on abstract modules; the proved `budget_57`, `moving_J_length_le`, `det_valuation_stable`, `total_rank_budget_of_singular_disks` are off-route | bundle; proved steps unwired |
+| S21 | clearing_model | `z`, `lam`, `η` are free; `OrigCoordLink3` is the definition of ũ and holds with ũ = 0 (`clearingInputsG3Q2_of_zero`); λ is not tied to PD(−, j⁻¹c(z)), η is not the universal correction | conclusion-shaped |
+| S22 | clearing_model | three printed citations drop out of the deduction: `\cite[Proposition 7.8.8(ii)]{nekovar}` (3483; the print `NekovarProp788ii` is used only in the unconsumed `support_qis`), `\cite[5.1.1--5.1.6 and 6.3.4]{nekovar}` (5276; no counterpart), `\cite[Sections 6.2.5--6.2.8 and Theorem 6.3.4]{nekovar}` (3833; only a hypothesis of the unwired `PairedFunctionalIntegral`) | citations carry no weight |
+| S23 | all six | demanded in Branch 1 too (Contrib/OneProof/RC/Skeleton/Steps.lean:36–40) | scope |
+
+## §8.5 calibration: Prop `ex:arith-central-calibration`, (4.6) (3987–4141)
+
+| step (tex) | citation as printed | Lean at main (static) | mark |
+|---|---|---|---|
+| H¹_tors = E(K)[2^∞], Selmer sequence, self-duality, ranks (4007–4018) | none | wired: inside `hK`; unwired `calibrationShape_of_literature` (Contrib/OneProof/RC/Wiring/CalibrationLeafLit.lean:203) | V |
+| rank one and finite Ш at known simple zeros (4020–4021) | `Lemma~\ref{lem:forward-rank}` (proof: `\cite[Theorem A]{bcdt}`, `\cite[Theorem 1, pp.~4--5]{kolyvagin}`, 1091–1094) | `Prints.kolyvagin : KolyvaginThm1Printed` (Contrib/CloudB3RC53/Prints.lean:82); `shaA` free | V |
+| sum/difference isogenies, regulator ratio (4022–4024, 4082–4090) | none | `regulator_inputs_sumDiff` (Contrib/OneProof/RC/Height/Discharge.lean:67), proved | V |
+| isogeny identity (4025–4029, 4106–4112) | `\cite[proof of I.7.3, (7.3.1)]{milne}` | `Central.MilneIsogenyInvariance` (Contrib/OneProof/RC/Central/Calibration.lean:81) as per-address field `hmilne` | V |
+| active split places, −4 (4032–4036) | none | existential `Bact`, `hact`; `hvprim_of_model_and_local_blocks` (Contrib/CloudB3RC53/Calibration/CentralBlocks.lean:103) | V |
+| moving prime lengths cancel (4066–4075) | Prop `ex:arith-moving-character` | free fields (S2); `movingFields_of_nondiv` (Contrib/CloudB3RC53/Calibration/MovingFields.lean:28) | V |
+| periods ab = 4 (4090–4104) | none | fields `aPull bPull hab gam kap hcv`; `padicValRat_period_ratio` (Contrib/OneProof/RC/Central/Calibration.lean:272) | V |
+| Φ(E₀^(k)) ≅ Ẽ₀[2] (4116–4127) | `\cite[Theorem~5.3 and Remark~5.4.1, pp.~299--300]{edixhoven}` | `EdixhovenComponentNumberIso` (Contrib/CloudB3RC53/Calibration/EdixhovenModel.lean:198), "PRINT as GLUE" | V |
+| connected fibre, c_p(𝒜) = 1 (4128–4130) | none | field `hA1` (S4) | V |
+| assembly (4136–4141) | none | `calibration_46` (Contrib/OneProof/RC/Central/Calibration.lean:360), `calibrationTarget_of_H` (Contrib/OneProof/RC/Wiring/CalibrationLeaf3.lean:368) | V |
+
+The feeding Lemma `ex:arith-central-specialization` (3895–3986) follows on an unwired point-half route:
+`InnerLimit45Base` (Contrib/OneProof/RC/BaseZeroLimit/Boundary.lean:108) for (4.5) from "Cai--Chen--Liu, Theorem 2.15 \cite{ccl}"
+(2918); `centralClassFunctional` and its two valuations (Contrib/OneProof/RC/Wiring/CalPointKmIdent.lean:103–121);
+`actualPointData` (Contrib/CloudB3E1RingClass/CalPointActual.lean:143). Its specialization over A = Λ_(t) (3926–3945) has
+no Lean counterpart.
+
+## §8.5 common_coordinate: Lemma `ex:arith-common-coordinate`, (4.7) (4142–4328)
+
+| step (tex) | citation as printed | Lean at main (static) | mark |
+|---|---|---|---|
+| β_R(v,iw) = β_P(jv,w) (4159–4167) | `\cite[Sections 6.4.1--6.4.3]{nekovar}` | `pairedFunctional_natural` (Contrib/CloudB3RC53/CommonCoordinate/Naturality.lean:136) for an abstract pairing; inside existential `NaturalStep` | V |
+| z_R = e_q i(z_P) (4168–4177) | (4.1), `\cite{ccl}` | point-factor conjunct of `NaturalStep` | V |
+| δ_q = q⁴ l_q (4178–4182) | none | `frobeniusTrace_proved` (Contrib/OneProof/RC/Wiring/CommonCoordinate9.lean:30) | V |
+| (4.7) from the support triangle (4183–4187) | `\cite[Proposition 7.8.8(ii)]{nekovar}` (3483) | `CommonCoordinateTrianglesLF.hstep` (Contrib/OneProof/RC/Wiring/CommonCoordinate6.lean:51) | V |
+| ε_q ∈ Λ^×; e_q a unit; integral η; ũ_x = ε_x u_prim,x (4188–4231) | none | `LamUnitF` (existential); `resG_eU_mul`, `residual_l_eq_e_sq`, `eval_etaU`, proved | V |
+| one moving character for all of Q (4232–4280) | Props `ex:app-final-family`, `ex:arith-moving-character`; Lemma `ex:limits-inner-limit` | `GenuineFamilyMovingCharacter` (Contrib/OneProof/RC/Wiring/InnerLimitFamilyPinGenuine.lean:77), GenuineS only | V |
+| independence of the Frobenius lift (4282–4310) | none | `correctionFactor_lift_independent`, `etaU_lift_independent`, proved | V |
+
+## §8.5 base_zero: Lemma `ex:arith-base-zero` (4330–4376)
+
+| step (tex) | citation as printed | Lean at main (static) | mark |
+|---|---|---|---|
+| finite free primitive complex, integral functional (4338–4343) | Prop `ex:arith-paired-functional` (proof: `\cite[Sections 6.2.5--6.2.8 and Theorem 6.3.4]{nekovar}`, 3833) | abstract fields of `BaseZeroCoreText` | V |
+| L′(E/K,1) = 0 makes the point torsion (4344–4346) | none | `HeegnerDataSqrt` (Contrib/OneProof/RC/Wiring/Height.lean:82), `hheight_of_CST` (Contrib/OneProof/RC/Height/BaseZeroCST.lean:120), `CSTThm11Split` (S9) | V |
+| (4.5) makes z₀ = 0 (4346–4348) | none | `limit : InnerLimit45Base`; conclusion-shaped (`nonempty_innerLimit45Base_iff`, Contrib/OneProof/RC/BaseZeroLimit/NonVacuity.lean:371) | V |
+| central dimensions (1,1) (4350–4353) | none | `CentralSelmerComparison` (Contrib/OneProof/RC/BaseZeroLimit/Central.lean:80) | V |
+| Smith reduction, semicontinuity (4354–4361) | none | none on the leaf; `baseZeroEndToEnd` (Contrib/CloudB3RC53/BaseZeroEndToEnd/EndToEnd.lean:270) starts from the two-term form | V |
+| u_prim,0(0) = 0; ũ₀ = ε₀ u_prim,0 (4363–4373) | Lemma `ex:arith-common-coordinate` | `baseZeroTarget_of_leaves` (Contrib/OneProof/RC/BaseZeroAssembly/Assembly.lean:191) | V |
+
+## §7.3 and §9.1–9.4: eq35 and prim_regular
+
+`pre.eq35 : Eq35InputsGenuineABoundedR` (Contrib/OneProof/RC/Wiring/GenuineEq35R.lean:91) has one consumer, `eq35Target_of_inputsAR`
+(:151). `post.prim_regular : PrimRegularityInputsHPK` (Contrib/OneProof/RC/Wiring/GenuineSwitchHPK.lean:237) has two, which read
+only u_prim ∈ Λ[1/2]. §9's citations: Milne I.4.10/I.5.1 (4526), I.2.3/I.2.8 (4547), Nekovář 7.8.8(ii) (4616),
+6.3.3–6.3.4 (4896, 5070); §7.3: CST Thm 1.1 (2428); Chebotarev uncited (4755, 4809, 5108).
+
+| item (tex) | citation | Lean at main (static) | how |
+|---|---|---|---|
+| (3.5), Prop `ex:sec7-genus-lower` (2418–2459) | `\cite[Theorem 1.1]{cst}` for (3.4); forward references for (3.5) | `Eq35Target` (Contrib/OneProof/RC/Wiring/Data.lean:200); `eq35_of_eq55_eq46_absorbed` (Contrib/OneProof/RC/Uniform/LambdaHalf.lean:526) | follows; (4.6) bundled (S11). V |
+| Lemma `ex:limits-inner-limit` (4391–4451) | none | `exists_finiteFreeModel`, `ex_limits_inner_limit_*` (RC/Limits/), all proved | proved, not used by the live fields. V |
+| Lemma `ex:limits-residual-bound`, (5.1) (4453–4648) | `\cite[I.4.10 and I.5.1]{milne}`, `\cite[I.2.3 and I.2.8]{milne}`, `\cite[Proposition 7.8.8(ii)]{nekovar}` | prints with the printed numbering (Contrib/CloudB3RC53/RankCounts/GlobalPrints.lean:107, 127; Contrib/OneProof/RC/Limits/LocalPrints.lean:72, 94; `NekovarProp788ii`); `residualRankCounts_genuine` | follows, unwired (S13). V |
+| Lemma `ex:limits-outer-evaluation`, (5.2)–(5.3) (4651–4745) | none | `OInf` DVR (Contrib/OneProof/RC/Limits/OuterDVR.lean:134), `ex_limits_outer_evaluation_*`; the residual Selmer comparison (4695–4704) not formalized | proved, unwired. V |
+| Lemma `ex:limits-kernel-detection`, (5.4) (4748–4831) | none (Chebotarev uncited) | `coboundary_of_vanishes_on_kernel` (Contrib/OneProof/RC/Uniform/KernelDetection.lean:186), `exists_newPrime_frob` (Contrib/OneProof/RC/Uniform/ChebotarevRealization.lean:195), `exactChebotarevRealization_stage` | proved; bundled as `DetectingPrime`/`hdet` (S17). V |
+| Lemma `ex:limits-derivative-switch` (4834–4908) | `\cite[Sections 6.3.3--6.3.4]{nekovar}` | GLUE `LocalizationDualityInput`; `relaxed_image_eq_span`, `switch_new_H1_spanned` (Contrib/OneProof/RC/Uniform/Switch.lean) | algebra proved; duality per step (S17). V |
+| Prop `ex:limits-uniform-lower-bound`, (5.5) and height-one regularity (4909–5202) | Lemma 9.3, `\cite[6.3.3--6.3.4]{nekovar}` (5070), Props `ex:arith-finite-heegner`, `ex:arith-paired-functional` | `uniform_lower_bound_of_switchProcess` (Contrib/OneProof/RC/Uniform/OuterContradiction.lean:249), `exists_primitiveKernelVector`, `regular_of_homologyPK`, `mem_range_lambdaHalf_iff_forall_height_one` | follows; models existential (S12, S14); base scope (S16). V |
+
+## §§8.3–8.4, 9.5–9.6 clearing_model: (5.6)–(5.9) (5208–5645)
+
+`PostLeaves.clearing_model : ClearingInputsG3Q2` (Contrib/OneProof/RC/Wiring/ClearingFull.lean:80). Citations: one in §9.5 (5276), one
+in the field's part of §8.3 (3483), one in §8.4 (3833); §9.6 none.
+
+| item (tex) | citation | Lean at main (static) | how |
+|---|---|---|---|
+| §8.3 support comparisons (3470–3499) | `\cite[Proposition 7.8.8(ii)]{nekovar}` | tame model and full condition proved (Contrib/CloudB3RC53/ClearingComplex/FullConditionTame.lean, Contrib/CloudB3RC53/ClearingComplex/FullConditionSelmer.lean); `NekovarProp788ii`, `Identification3.support_qis` | proved or printed, none consumed (S22). V |
+| Lemma `ex:limits-fixed-field-budget`, (5.6), (5.7a)–(5.7d), (5.7), (5.8) (5208–5485) | `\cite[5.1.1--5.1.6 and 6.3.4]{nekovar}` (5276) | `sum_dims_57a` (Contrib/OneProof/RC/Determinant/BudgetLength.lean:371), `budget_57` (Contrib/OneProof/RC/Determinant/Budget.lean:166), unwired; `budget_rank`; (5.8) `newLocal_family_pole_genuine` (Contrib/OneProof/RC/Determinant/Genuine.lean:65), proved; the lift (5394–5430) as ELLIOT fields | order followed; cohomology bundled (S18–S20). V |
+| Prop `ex:arith-paired-functional`, Def `ex:arith-coordinate`, η (3705–3892, 4210–4224) | `\cite[Sections 6.2.5--6.2.8 and Theorem 6.3.4]{nekovar}` (3833) | `pairedFunctional` (Contrib/CloudB3RC53/PairedFunctional/ConeInverse.lean:144), `pairedFunctionalIntegral_proof`, unwired; a = 0 literal in `coordLink_of_orig3`; η free | rerouted by omission (S21). V |
+| Prop `ex:limits-fixed-field-clearing`, (5.9) (5487–5645) | none | `coordComputation_km` (Contrib/CloudB3RC53/ClearingComplex/CoordE1b.lean:212), `fixed_field_clearing` (Contrib/OneProof/RC/Determinant/Output.lean:139), `clearingTarget_of_G3Q2` (Contrib/OneProof/RC/Wiring/ClearingFull.lean:111); generic patterns (Contrib/CloudB3RC53/ClearingComplex/Patterns.lean:30–35) replace central specialization (uncited step) | algebra proved; only open input `OrigCoordLink3`. V |
+
+## Second pass: decomposition still needed
+
+calibration
+- B1. Rewire to `CalPoint.CalibrationInputsP W.toRCData` through `CalibrationInputsZ.toH` (Contrib/OneProof/RC/Wiring/KmIdentPinned.lean:546). Cheap; brings in S3, so after Jack's ruling.
+- B2. `theorem calPointInputs_of_actual (A : ActualPointInputs ℓ k G hcurve hdiv) (B : CalibrationBookProps) : KummerPointInputs B …` from `actualKummerPointInputs` (Contrib/CloudB3E1RingClass/CalPointActual.lean:303). Medium.
+- B3. `theorem moving_of_genuine (G : GenuineFamilyMovingCharacter K ℓ F.Q) (i : ℕ) : ∃ (cE Bexp : ℕ) (χ : ℤ), (χ = 1 ∨ χ = -1) ∧ (2:ℤ)^Bexp ∣ (G.r i : ℤ) - 1 ∧ ¬ (2:ℤ)^(cE+1) ∣ apE ℓ (G.r i) - 2*χ ∧ cE + 1 ≤ Bexp`, then `rmov := G.r i`. Medium.
+- B4–B6. `hmilne` over a genuine Weil restriction with Ш over K; `hA1` from a Néron-model statement (needs a source); `hDW` through Nekovář 7.8.8(ii). Big.
+
+common_coordinate
+- C1. Rewire to `CommonCoordinateInputsGenuineS W.toRCData` (Contrib/OneProof/RC/Wiring/CommonCoordinate19Leaf.lean:74). Cheap; brings in S6.
+- C2. `exists_genuineFamilyMovingCharacter'` with `(hc : CompanionTarget D) (hodd : ¬ D.OddEmptyUnit)` in place of `RCSteps D` (S7). Cheap.
+- C3. Pin `∃ C : TateCoef (Ecurve ℓ), Nonempty (C.K ≃ₐ[ℚ] QuadraticField D.kfin) ∧ …`. Cheap to medium.
+- C4. `hstep` through the genuine pairing (`PlaceRetentionG.pairedFunctional_natural`, `NaturalStepG`). Medium.
+
+base_zero
+- D1. `theorem twoTerm_of_finiteFree {A} [CommRing A] [IsDiscreteValuationRing A] (C : CochainComplex (ModuleCat A) ℤ) (hfree) (hdim : central dimensions (1,1)) : generically acyclic ∨ ∃ m Dm, C ≃ [A^{m+1} →Dm A^{m+1}] ⊕ unit disks`. Medium.
+- D2. `cz` from the conjugate transport of z, `ψ` from the comparison of Prop `ex:arith-paired-functional`. Big.
+- D3. Drop or document the `HeightOneTarget` use (S10). Cheap.
+
+eq35 and prim_regular
+- R1. `prim_regular : PrimRegularityInputsILP W.toRCData`, consumed by `primRegularityInputs_of_ILP` and `heightOneTarget_of_ILP` (Contrib/OneProof/RC/Wiring/InnerLimitAddressPin.lean:626, 630). Cheap; avoids the trap S15.
+- R2. `eq35 : Eq35InputsGenuineABoundedRP W`, consumed by `eq35Target_of_inputsARP`. Cheap.
+- R3. One (4.6) for every ring instance, `Calib46At W uprimOf C₀`, with `post.calibration` its restriction to (h_x, k) (S11). Medium; Jack's call.
+- R4. `uprimOf i := (Dfin i).stage.u` from a `MovingRetainedLimit` of `AddressMovingFamily ℓ i.h W`. Medium.
+- R5. Drop the unused (5.1) cap (cheap) or derive it from `residualRankCounts_genuine` (medium).
+- R6. Add the full-corank-one hypothesis to the x = 0 clause (S16). Cheap.
+- R7. State `Nekovar633_634` and prove `localizationDualityInput_of_nekovar`. Medium.
+- R8. `detectingPrimeExists_of_kernel` from the proved detection pieces plus the bridge to genuine cohomology. Medium to big.
+- R9. Outer models from the inner limit and (5.3), with homology-level steps. Big.
+- R10. Genuine realizations of the ILP pin's finite fibres at every odd height-one 𝔭. Big.
+
+clearing_model
+- K1. `theorem budgetInputsAt_of_57 (h57a : ∀ n, finrank k (HC n) = ![2,dK,dK,2] n) (hQ : ∑ n, finrank k (HQ n) ≤ 8) (hmodel …) (hcE : v₂(r+1−a_i) ≤ cE) … : BudgetInputsAt B fr dK hK cE tK` from the proved budget lemmas. Cheap; still abstract in C_K.
+- K2. `theorem Identification3Q2.det_pair (M) (q) (hscal) : ∏ v over q, (M.A v).det ≡ t⁴/(1+t)² mod 2`, deriving `dq` (S18). Medium.
+- K3. Pin K to the companion field and `dK hK tK cE` to Sel₂(E/K), E(K)[2^∞], H²(C_K)_tors and the moving-character constant. Big (Selmer over K undefined).
+- K4. A genuine family coefficient module and local conditions (S19). Big.
+- K5. `budget_of_support (h788 : NekovarProp788ii K) (hdual : NekovarSelfDuality516 K …)`, so that 3483 and 5276 enter the closure. Big.
+- K6. Port the provenance of z, λ, η (`origCoordLink_of_actual_dictionary`, Contrib/RC53Assist/CoordProvenance/CohomologyLift.lean:452) from `Identification2G` to `Identification3`. Medium for the port; big for the genuine class.
+
+## Second pass: briefs, cheapest first
+
+**Cheap:** R1 and R2 (rewire to the faithful-pin variants; consumers exist); C2; C1 and B1 (after Jack on S3, S6);
+K1; R5-drop; R6; D3; C3; fix the doubled `CalibrationInputsP`/`CalibrationInputsR` names.
+**Medium:** R3–R4 (one (4.6), shared u_prim); B2, B3; D1; C4; K2; K6 (port); R7; R5-derive.
+**Big:** R8–R10; B4–B6; D2; K3–K5; K6 (genuine class).
+
+The inner-limit pin recurs under eq35, prim_regular and base_zero and under both the leaf and faithful framings;
+it is the robust item. No recency correction applies (all from this pass).
+
+**For Jack (second pass):** S3 and S6 (citations the tex never prints, if the better-shaped routes are wired); S11
+((4.6) asked twice, once with a free u_prim); S16 (regularity at the base without full corank one); S22 (three
+Nekovář citations carry no weight in the deduction of (5.9)); S9 (Cai–Shu–Tian for an uncited step, likely
+acceptable).
