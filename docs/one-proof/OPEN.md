@@ -15,7 +15,7 @@ removes it. See
 
 **30 hypotheses of the H part** (in the bundles `OpenAddedLeaves31`, `OpenResearchLeaves87`), plus three hypotheses outside the H part (`hRC`, `hCT`, `hRank`, from which Lean proves pole completeness, Theorem 5.2 of the 11/5 manuscript), listed at the end.
 
-* **Strict count: 19 published / 11 glue** (the strictest flagged reading; 20/10 without the one strictest-reading flag).
+* **Strict count: 20 published / 10 glue** (the strictest flagged reading; 21/9 without the one strictest-reading flag).
 * LEAF means a published, refereed theorem stated over genuine definitions in its printed form, or a direct
   instance of it (a special case that needs no argument). GLUE is everything else: a consequence of one theorem,
   a composite of several, project glue, or a leaf whose published form is still pending a reading (`kinds.tsv`,
@@ -116,7 +116,7 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 * [`dsThm966Printed`](#dsthm966printed) (LEAF): Deligne-Serre, Thm 4.1 with (4.1.1), pp. 513-514: f != 0 of type (1, eps), eigenvector of T_p (p not dividing N) with eigenvalues a_p => rho : G_Q -> GL_2(C), unramified outside N, Tr rho(Frob_p) = a_p, det rho(Frob_p) = eps(p)
 * [`modularHTCoeff`](#modularhtcoeff) (GLUE; pending-review): Content: Deligne, Sem. Bourbaki 355 (1969/1971); Faltings, Math. Ann. 278 (1987); Saito, Invent. Math. 129 (1997); Kato, Asterisque 295 (2004) sections 9.2-9.4, (9.2.2), pp. 187-188 (V_{F_lambda}(f) over F_lambda; read by the locator audit, row R13) and 11.3 (UNVERIFIED). Existence form printed in Taylor, Galois representations, Ann. Fac. Sci. Toulouse Math. (6) 13 (2004); Gee, Modularity lifting theorems, Essent. Number Theory 1 (2022), Fact 4.20 in section 4.19, p. 28 of arXiv:2202.05818v2 (AI-read; a survey Fact with no citation, proof only sketched in Remark 4.22, so a report; journal numbering UNVERIFIED)
 * [`bergerSurveyF`](#bergersurveyf) (GLUE; pending-reading): Berger, Représentations p-adiques et équations différentielles, Invent. Math. 148 (2002), 219-284 (bibitem berger2002; theorem number UNVERIFIED, 0.6 or 0.7); definitions: Fontaine, Astérisque 223 (1994), Exp. III 1.8.5 pp. 134-135 and 5.6.1 p. 166, Exp. II 4.2.4-4.2.5 p. 86; corroborating: Colmez, Espaces vectoriels de dimension finie et représentations de de Rham, Astérisque 319 (2008), 117-186, Théorème 0.1 p. 118 (ColmezThm01 in Contrib/OneProof/PanBergerRefereed.lean, basis form); IsPstF (dimension form, BergerBst.IsAdmissible) over BstFOf in Contrib/OneProof/PanBergerFontaine.lean
-* [`panThm104F`](#panthm104f) (GLUE; pending-reading): Pan, The Fontaine-Mazur conjecture in the residually reducible case, arXiv:1901.07166v2 (the version the manuscript cites; the version read), Thm 1.0.4 with Conj. 1.0.1, pp. 5 and 2; published J. Amer. Math. Soc. 35 (2022), 1031-1169, whose numbering is unchecked; Fontaine, Astérisque 223 (1994), Exp. II §3.1 p. 81 and §4.2 p. 86, Exp. III 1.8.5 pp. 134-135 and 5.6.1 p. 166; PanThm104F in Contrib/OneProof/PanBergerRefereed.lean (= PanDict.PanPrintedF)
+* [`panThm104F`](#panthm104f) (LEAF): Pan, The Fontaine-Mazur conjecture in the residually reducible case, arXiv:1901.07166v2 (the version the manuscript cites; the version read), Thm 1.0.4 with Conj. 1.0.1, pp. 5 and 2; published J. Amer. Math. Soc. 35 (2022), 1031-1169 (DOI 10.1090/jams/991), where it is Theorem 1.0.4 (zbMATH Open, Zbl 1502.11062; journal pages not compared); Fontaine, Astérisque 223 (1994), Exp. II §3.1 p. 81 and §4.2 p. 86, Exp. III 1.8.5 pp. 134-135 and 5.6.1 p. 166; PanThm104F in Contrib/OneProof/PanBergerRefereed.lean (= PanDict.PanPrintedF)
 * [`fontaine1982HTAbVar`](#fontaine1982htabvar) (LEAF): Fontaine, Formes différentielles et modules de Tate des variétés abéliennes sur les corps locaux, Invent. Math. 65 (1982), 379-409, Théorème 2 (Tate, Raynaud) and its proof, p. 388 (standing hypotheses 0.1 p. 379, §1.1 p. 381, §3 p. 387; T_p(X), 3.1 p. 388); Fontaine1982HTAbVar in Contrib/OneProof/TatePrints/Rows.lean
 * [`milneThm71Projective`](#milnethm71projective) (LEAF): J. S. Milne, Abelian varieties, in G. Cornell, J. H. Silverman (eds.), Arithmetic Geometry (Storrs 1984), Springer 1986, 103-150, section 7, Theorem 7.1 (author's retyped edition, p. 10; definitions p. 2-3); EGA II, Publ. Math. IHES 8 (1961), (4.1.1), (4.1.3.1), pp. 71-72
 * [`colmez1992DeRhamAbVarModel`](#colmez1992derhamabvarmodel) (LEAF): P. Colmez, Périodes p-adiques des variétés abéliennes, Math. Ann. 292 (1992), 629-644, Théorème 5.2 (i)-(ii), p. 639 (setting p. 638; B+_DR p. 632; proof pp. 639-641)
@@ -133,7 +133,6 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 | [`javanpeykarThm111An`](#javanpeykarthm111an) | research | consequence | GLUE | note | long-pole | T4 | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
 | [`milneShimuraFamilyPrint`](#milneshimurafamilyprint) | research | consequence | GLUE | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`modularHTCoeff`](#modularhtcoeff) | research | consequence | GLUE | pending-review | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open (last released by the project: #191 landed as additive code without a fold. Its premise `NewformGeometricComparison` is stronger than `ModularHTCoeff` (it fixes one of the row's two normalizations and adds algebraic coefficients...) |
-| [`panThm104F`](#panthm104f) | research | published | GLUE | pending-reading | long-pole | T4 | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | open |
 | [`pazukiCor13Upper`](#pazukicor13upper) | research | consequence | GLUE | note | long-pole | T4 | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
 | [`silverbergZarhinThm34`](#silverbergzarhinthm34) | research | consequence | GLUE | note | good-first |  | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 1 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/223)) |
 | [`colmez1992DeRhamAbVarModel`](#colmez1992derhamabvarmodel) | added | published | LEAF | note | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
@@ -153,6 +152,7 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 | [`milneThm125Pts`](#milnethm125pts) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`milneTorsionCount`](#milnetorsioncount) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`milneZeroPreservingHomLN`](#milnezeropreservinghomln) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
+| [`panThm104F`](#panthm104f) | research | published | LEAF | note | long-pole | T4 | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | open |
 | [`raynaudLNM119Normal`](#raynaudlnm119normal) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`voightQMComplexModuliPrint`](#voightqmcomplexmoduliprint) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`hRC`](#hrc) | frozenTarget | manuscript hypothesis | GLUE | note |  |  | [Deicyde #83](https://github.com/Deicyde/diophantine-z-q/issues/83) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/83)) |
@@ -335,26 +335,6 @@ HTNewAssembly.ModularHTCoeff
 > print's definition). Replaces modularHTPrinted: the assembly lemma dim_E (V tensor C_l(w))^G =
 > htMult(rho dual, -w) (trace-form isomorphism V tensor C_l = Hom(E^n, C_l)), HTDual and the
 > coefficient extension E in Qbar_l are proved in Lean (ModularHTCoeff.lean).
-
-### panThm104F
-
-* Bundle field `HDec.HSyn.OpenResearchLeaves87.panThm104F`; kind **published**, strict **GLUE**; flag: pending reading (JAMS text check; lead 2026-11-26): the 11-26 reading was of arXiv:1901.07166v2 and the journal text (J. Amer. Math. Soc. 35 (2022)) is unread; the owner kept this statement GLUE on 11-25 for that check, so the reading does not raise it. Reading: adversarial AI reading 11-26 (docs/research/pb-adversarial-readings.md; three independent lenses from the page images and the v2 LaTeX source: fidelity FAITHFUL, skeptic no mismatch for p >= 5, red team every deviation a weakening implied by the print): direct instance at p >= 5 of Pan, J. Amer. Math. Soc. 35 (2022), Thm 1.0.4 with Conj. 1.0.1, read in arXiv:1901.07166v2 pp. 2, 5, 6-7 (continuous irreducible rho, finitely ramified, odd, distinct Hodge-Tate weights with HT(eps) = -1, geometric Frobenius, iota_p; conclusion read as an eigenform away from the level, attached by traces at almost all primes, up to a continuous twist, weaker in form and equal in content); 'potentially semi-stable in the sense of Fontaine' = Fontaine, Asterisque 223 (1994), Exp. III 5.6.1 p. 166 in the printed equivalent form of 1.8.5 pp. 134-135, B_st identified with its image BstFOf (Exp. II 4.2.4-4.2.5 p. 86; #194); the maintainer 11-26: with no human reader available the adversarial AI reading stands in for the human reading (evidence AI-READ).
-* Source: Pan, The Fontaine-Mazur conjecture in the residually reducible case, arXiv:1901.07166v2 (the version the manuscript cites; the version read), Thm 1.0.4 with Conj. 1.0.1, pp. 5 and 2; published J. Amer. Math. Soc. 35 (2022), 1031-1169, whose numbering is unchecked; Fontaine, Astérisque 223 (1994), Exp. II §3.1 p. 81 and §4.2 p. 86, Exp. III 1.8.5 pp. 134-135 and 5.6.1 p. 166; PanThm104F in Contrib/OneProof/PanBergerRefereed.lean (= PanDict.PanPrintedF)
-* packet [R7](#packet-r7); label long-pole (statement checks first; Lean only at Mathlib scale); tier T4 (model triage, unreviewed); discussion: [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37).
-* Human readings recorded: none.
-* Status: open.
-
-```lean
-HDec.PkgI4.PanBergerRefereed.PanThm104F
-```
-
-> Pan, The Fontaine-Mazur conjecture in the residually reducible case, Theorem 1.0.4 with
-> Conjecture 1.0.1, read in arXiv:1901.07166v2 (pp. 5 and 2), the version the manuscript cites;
-> published in J. Amer. Math. Soc. 35 (2022), whose numbering is unchecked. Here p >= 5, with
-> potential semistability in Fontaine's sense (Astérisque 223 (1994), Exp. III, 5.6.1, in the
-> equivalent form of 1.8.5). Same statement as the replaced panPrintedF, token for token; only the
-> source of the definitions changes from Brinon-Conrad's notes to Fontaine's exposés;
-> panPrintedF_of_thm104F.
 
 ### pazukiCor13Upper
 
@@ -717,6 +697,26 @@ Y3Buzzard.ZeroPreservingIsHomLN
 > prints quoted and unprinted steps written out in
 > ZInQKernel/Contrib/OneProof/Y3FullThreeRepZ30/README.md.
 
+### panThm104F
+
+* Bundle field `HDec.HSyn.OpenResearchLeaves87.panThm104F`; kind **published**, strict **LEAF**; flag: journal-text check under the decision of 2026-11-28 (delegated; docs/DECISIONS.md, #269): the copy read, arXiv:1901.07166v2, is the last version, submitted 2021-09-03 02:11 UTC, after Crossref registered the journal DOI 10.1090/jams/991 (created 2021-09-01 09:26 UTC; published online 2021-11-15), so it is the author's final version, posted after acceptance (acceptance inferred from the DOI registration; the AMS page serves a bot check); zbMATH Open, Zbl 1502.11062 (J. Am. Math. Soc. 35, No. 4, 1031-1169 (2022)), names the theorem as Theorem 1.0.4 ('the author can prove the Fontaine-Mazur conjecture completely in the regular case when p >= 5 (Theorem 1.0.4)'); the journal pages were not compared; LEAF under that decision. Reading: adversarial AI reading 11-26 (docs/research/pb-adversarial-readings.md; three independent lenses from the page images and the v2 LaTeX source: fidelity FAITHFUL, skeptic no mismatch for p >= 5, red team every deviation a weakening implied by the print): direct instance at p >= 5 of Pan, J. Amer. Math. Soc. 35 (2022), Thm 1.0.4 with Conj. 1.0.1, read in arXiv:1901.07166v2 pp. 2, 5, 6-7 (continuous irreducible rho, finitely ramified, odd, distinct Hodge-Tate weights with HT(eps) = -1, geometric Frobenius, iota_p; conclusion read as an eigenform away from the level, attached by traces at almost all primes, up to a continuous twist, weaker in form and equal in content); 'potentially semi-stable in the sense of Fontaine' = Fontaine, Asterisque 223 (1994), Exp. III 5.6.1 p. 166 in the printed equivalent form of 1.8.5 pp. 134-135, B_st identified with its image BstFOf (Exp. II 4.2.4-4.2.5 p. 86; #194); the maintainer 11-26: with no human reader available the adversarial AI reading stands in for the human reading (evidence AI-READ).
+* Source: Pan, The Fontaine-Mazur conjecture in the residually reducible case, arXiv:1901.07166v2 (the version the manuscript cites; the version read), Thm 1.0.4 with Conj. 1.0.1, pp. 5 and 2; published J. Amer. Math. Soc. 35 (2022), 1031-1169 (DOI 10.1090/jams/991), where it is Theorem 1.0.4 (zbMATH Open, Zbl 1502.11062; journal pages not compared); Fontaine, Astérisque 223 (1994), Exp. II §3.1 p. 81 and §4.2 p. 86, Exp. III 1.8.5 pp. 134-135 and 5.6.1 p. 166; PanThm104F in Contrib/OneProof/PanBergerRefereed.lean (= PanDict.PanPrintedF)
+* packet [R7](#packet-r7); label long-pole (statement checks first; Lean only at Mathlib scale); tier T4 (model triage, unreviewed); discussion: [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37).
+* Human readings recorded: none.
+* Status: open.
+
+```lean
+HDec.PkgI4.PanBergerRefereed.PanThm104F
+```
+
+> Pan, The Fontaine-Mazur conjecture in the residually reducible case, Theorem 1.0.4 with
+> Conjecture 1.0.1, read in arXiv:1901.07166v2 (pp. 5 and 2), the version the manuscript cites;
+> published in J. Amer. Math. Soc. 35 (2022), whose numbering is unchecked. Here p >= 5, with
+> potential semistability in Fontaine's sense (Astérisque 223 (1994), Exp. III, 5.6.1, in the
+> equivalent form of 1.8.5). Same statement as the replaced panPrintedF, token for token; only the
+> source of the definitions changes from Brinon-Conrad's notes to Fontaine's exposés;
+> panPrintedF_of_thm104F.
+
 ### raynaudLNM119Normal
 
 * Bundle field `HDec.HSyn.OpenResearchLeaves87.raynaudLNM119Normal`; kind **published**, strict **LEAF**; flag: adversarial AI reading 11-27 (docs/research/y3-adversarial-readings.md, section 11, unit U13; three independent lenses on three model families from the page images of the publisher's preview of LNM 119 (Ch. XI PDF SHA-256 3263d919ad13c3a777a2b0ffeb8b73ceafdc2a4ae109339170afa564f0fd9960, Ch. XII 4d4926d534b86997d761054c0f7d03d9656fe7d63bb6aaa9f3f57b64f618423a), every quote checked mechanically): fidelity and skeptic FAITHFUL WITH CAVEATS (MINOR), red team FAITHFUL WITH CAVEATS (MAJOR: docstring bridges for the readings of 'projectif' and for disconnected bases, fixed); no mismatch: direct instance over affine noetherian normal bases, after the stated identifications, of Raynaud, LNM 119 (1970), Ch. XI, p. 159, 'si G est un S-schema abelien, Grothendieck a montre que G etait projectif sur S (cf. XI 1.4 ci-dessous)', S normal, restated in Ch. XII, p. 185; the page of XI 1.4 itself was not read; LNM 119 ruled published by the maintainer on 2026-11-27; LEAF under the maintainer's general rule of 2026-11-26.
@@ -863,4 +863,4 @@ ZInQ.Manuscript.PoleS12.SilvermanRank.SilvermanAEC_C_16_5_5_RankOne
 | cmHeight62 | proof | Claude Code lanes, at Jack's request | yes | https://github.com/Deicyde/diophantine-z-q/pull/252 |
 
 
-<!-- render stamp: claims-free d233f41de8b3e628, output 50dd955bf0a45afb -->
+<!-- render stamp: claims-free 031ce4571ca383dc, output 2a35ccac9fcc042c -->

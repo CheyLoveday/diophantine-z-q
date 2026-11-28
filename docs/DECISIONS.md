@@ -7,14 +7,15 @@ that replaces an older one says so, and the older line stays.
   lanes: "I don't have any clarity on those decisions, do whatever you think is best for the project." The lines
   marked "delegated" were decided under that delegation. Every earlier decision stands, including the rule that a
   same-count swap to a stronger statement is declined (2026-11-24, 2026-11-26), and a later decision by the
-  maintainer replaces any of them. (DECISIONS-PR)
+  maintainer replaces any of them. ([#269](https://github.com/Deicyde/diophantine-z-q/pull/269))
 - 2026-11-28 (delegated): Journal text. An author-posted copy counts as the copy read when it is the version of record
-  or the author's final version, posted at or after acceptance, and the statement's number and page in the journal
-  version are confirmed by an independent record of that version (the publisher's page or preview, Crossref, zbMATH
-  or MathSciNet). The flag names the copy and says that the journal pages were not compared, as for Milne's retyped
-  Storrs edition (2026-11-27). A preprint posted before acceptance does not count by itself: the latest
-  post-acceptance version is read if there is one, and otherwise the row stays GLUE until the journal text is read.
-  ([#224](https://github.com/Deicyde/diophantine-z-q/pull/224), [#231](https://github.com/Deicyde/diophantine-z-q/pull/231), `panThm104F`)
+  or the author's final version, posted at or after acceptance, and the statement's number in the journal version is
+  confirmed by an independent record of that version (the publisher's page or preview, Crossref, zbMATH or
+  MathSciNet), with its page where such a record gives it. The flag names the copy and says that the journal pages
+  were not compared, as for Milne's retyped Storrs edition (2026-11-27). A preprint posted before acceptance does not
+  count by itself: the latest post-acceptance version is read if there is one, and otherwise the row stays GLUE until
+  the journal text is read. First applied to `panThm104F` ([#269](https://github.com/Deicyde/diophantine-z-q/pull/269)).
+  ([#224](https://github.com/Deicyde/diophantine-z-q/pull/224), [#231](https://github.com/Deicyde/diophantine-z-q/pull/231))
 - 2026-11-28 (delegated): A sentence printed in a refereed source that weakens a theorem proved there can be read as a
   row's printed form (the `cmjDegreePrint` precedent, 2026-11-26): `gaudronRemondSec9LowerGR1Weak` is rated on a
   three-lens reading of the weakening on GR1 p. 352 if that page prints it in the row's setting, and otherwise stays
@@ -37,8 +38,10 @@ that replaces an older one says so, and the older line stays.
 - 2026-11-28 (delegated): Work from private trees (`hRC`, Appendix E) enters main like any contribution: public
   add-only pull requests under `ZInQKernel/Contrib/` with no private identifiers, the CI discharge check, a review by
   a reviewer who did not write the work, and a fold with the hash guard and the push gate. Cited statements enter as
-  GLUE rows until a reading rates them, and a fold that raises the count lands only if the strict GLUE count does not
-  rise; any other count rise waits for the maintainer. ([#83](https://github.com/Deicyde/diophantine-z-q/issues/83))
+  GLUE rows until a reading rates them. A fold that raises the count lands only if the strict GLUE count does not
+  rise, or if every GLUE row it adds is a published statement still waiting for a reading of a lawful copy rather
+  than an argument of the project (steps found only in the manuscript are proved in Lean, not added as rows); any
+  other count rise waits for the maintainer. ([#83](https://github.com/Deicyde/diophantine-z-q/issues/83))
 - 2026-11-26: The adversarial AI reading counts only against real text: each lens works from a named copy of the
   source, whose sha256 is recorded in the reviews.tsv row, and every quote is checked against that file's text, not
   recall (the maintainer, 2026-11-26: "I just want to make sure the AI is actually comparing against REAL TEXT not
