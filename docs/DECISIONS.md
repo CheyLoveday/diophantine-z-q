@@ -25,8 +25,9 @@ that replaces an older one says so, and the older line stays.
   theorem; the stalk formulas of [#260](https://github.com/Deicyde/diophantine-z-q/pull/260) and [#264](https://github.com/Deicyde/diophantine-z-q/pull/264) do not clear it by themselves.
 - 2026-11-28 (delegated): A Séminaire Bourbaki exposé published in the seminar's volumes counts as published for a
   statement whose proof the exposé contains, as the Clay volume and Astérisque 196–197 did (the maintainer,
-  2026-11-28); a three-lens reading is still required. First case: Deligne, Travaux de Shimura, Sém. Bourbaki 389,
-  for `milneShimuraFamilyPrint`.
+  2026-11-28); a three-lens reading is still required. First considered for `milneShimuraFamilyPrint`: Deligne,
+  Travaux de Shimura, Sém. Bourbaki 389, asserts the analytic comparison without proof (1.12, p. 131; 4.15 and 4.17,
+  p. 150), so it does not qualify there and the row stays GLUE.
 - 2026-11-28 (delegated): Darmon–Diamond–Taylor, Fermat's Last Theorem (Current Developments in Mathematics 1995,
   International Press 1997) counts as published, like the Clay volume, and may be read in the authors' 2007 revision
   under the journal-text line above. The reading checks that the article proves the statement used, by argument or
