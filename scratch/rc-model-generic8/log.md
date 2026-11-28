@@ -54,3 +54,5 @@ ModelGeneric6 docstring files.
 - Special.lean: atkinSum_map_ringEquiv, pairClassesMap_atkinImage (ψ-transport of R0 Atkin classes),
   atkinLevel_moduli_special_aux (the INTERFACE statement, proved). Builds; axioms propext/choice/Quot.sound.
 - Interface.lean: the INTERFACE block's namespace/open lines and atkinLevel_moduli_special, byte-identical to the block (checked by script); proof := atkinLevel_moduli_special_aux. Builds; axioms [propext, Classical.choice, Quot.sound].
+- ResidueAt.lean: residueAt_natCast_ne_zero, residueAt_two_ne_zero, atkinLevel_moduli_special_residueAt (corollary at ResidueAt v under resRing). Builds.
+- Report: docs/research/rc-model-generic8.md. Result: INTERFACE theorem proved; no leaf; no error verdict.
