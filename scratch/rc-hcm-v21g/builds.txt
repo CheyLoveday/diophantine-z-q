@@ -62,7 +62,7 @@ ZInQKernel.OneProof.Main: OK (Build completed successfully (19896 jobs).)
 ZInQKernel.OneProof.Discharges: OK (Build completed successfully (2 jobs).)
 
 ## Part (2) builds (tails only)
-ZInQKernel.Contrib.OneProof.RC.HCMV21.LevelDeuringInjective (at 2630f292, the top of the part (2) chain): OK (Build completed successfully); axiom prints of the part (2) declarations: propext, Classical.choice, Quot.sound (scratch/rc-hcm-v21g/axioms.txt).
+ZInQKernel.Contrib.OneProof.RC.HCMV21.LevelDeuringInjective (at 2630f292, the top of the part (2) chain) (reconstructed in the fixup: OK from scratch/rc-hcm-v21g/log.md:21; the SHA from the commit history): OK (Build completed successfully); axiom prints of the part (2) declarations: propext, Classical.choice, Quot.sound (scratch/rc-hcm-v21g/axioms.txt).
 
 ## Fixup builds (tails only)
 ZInQKernel.Contrib.OneProof.RC.GoodRowWire.Assembly: OK (Build completed successfully (13747 jobs).); stageRows, oddStagedOfSamePlace: [propext, Classical.choice, Quot.sound]
@@ -71,5 +71,5 @@ ZInQKernel.Contrib.OneProof.RC.HCMV21.LevelDeuringInjective: OK (Build completed
 ZInQKernel.Contrib.OneProof.RC.HCMV21.LevelDeuringInjective (item 6): OK (Build completed successfully (13568 jobs).)
 ZInQKernel.Contrib.OneProof.RC.HCMV21.PrimeModelReach (item 6): OK (Build completed successfully (13571 jobs).)
 ZInQKernel.Contrib.OneProof.RC.Odd.Statements (item 6): OK (Build completed successfully (9058 jobs).)
-ZInQKernel.Contrib.OneProof.RC.GoodRowWire.Assembly (item 6; the first attempt was stopped by the session's 10-minute background limit, rerun): OK (Build completed successfully (13747 jobs).)
+ZInQKernel.Contrib.OneProof.RC.GoodRowWire.Assembly (item 6; the first attempt was stopped by a 10-minute tool limit (scratch/rc-hcm-v21g-fixup/log.md:32), rerun; whether its lake and lean processes had exited before the rerun started: not recorded): OK (Build completed successfully (13747 jobs).)
 Check.lean: 61 axiom prints, all [propext, Classical.choice, Quot.sound] (scratch/rc-hcm-v21g-fixup/axioms.txt)

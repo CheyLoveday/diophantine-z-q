@@ -1,6 +1,6 @@
 # rc-hcm-v21g: level-one fixes, the JetchevKane split, level-N Deuring in Lean
 
-> **Fixed by rc-hcm-v21g-fixup:** see .fleet/rc-hcm-v21g-fixup.md (reach premises, order lemma without `VoightCor4237`, reach derived from Silverman II.2.12 for a reference over `F_q`, `O` threaded through the GoodRow wiring).
+> **Superseded by .fleet/rc-hcm-v21g-fixup.md; the text below predates the fixup** (reach premises, order lemma without `VoightCor4237`, reach derived from Silverman II.2.12 for a reference over `F_q`, `O` threaded through the GoodRow wiring).
 
 **Scoped stop after injectivity.** Parts (0) and (1) are complete. Part (2) fixes a supersingular reference pair `(E₀, ⟨P₀⟩)` over `F_q^al`. For it, part (2) proves in Lean:
 - the map `levelDeuringClass` from isomorphism classes of supersingular enhanced curves of level `N` to `ClassSet (levelOrder q h N hN)`;

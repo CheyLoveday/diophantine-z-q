@@ -85,7 +85,14 @@ def IsSeparableIsogeny {A B : PkgI3.AbVar k} (f : Hom A B) : Prop :=
   IsNonconstant f.hom ∧ IsSeparableMor f.hom
 
 /-- Every supersingular curve is reached from `E₀` by a separable isogeny
-`E₀ → E` (the source-fixed instance of `SeparableIsogenyExists`). -/
+`E₀ → E` (the source-fixed instance of `SeparableIsogenyExists`).
+
+GLUE as a statement (a specialization of Voight p. 786); derivable in Lean, for a
+supersingular reference `A_k` over `k = F_q^al`, with `A` over `F_q` and
+`q % 4 = 3`, from `SilvermanII212PrimeModel` (UNVERIFIED, rating UNCERTAIN)
+together with `VoightThm4232Invertible`, `VoightThm4219` and
+`QuaternionRamificationUniqueness` (`separableReach_of_primeModel`,
+`RC/HCMV21/PrimeModelReach.lean`). -/
 def SeparableReach (E₀ : PkgI3.AbVar k) : Prop :=
   ∀ E : PkgI3.AbVar k, IsSupersingular E → ∃ φ : Hom E₀ E, IsSeparableIsogeny φ
 
@@ -196,8 +203,8 @@ Separable-scope dependencies (Voight's proof in this scope rests on):
   Rating of `SeparableReach`: derivable in Lean from `SilvermanII212PrimeModel`
   (UNVERIFIED, rating UNCERTAIN) for a reference `A_k` with `A` over `F_q`
   (`separableReach_of_primeModel`, `RC/HCMV21/PrimeModelReach.lean`), together
-  with `VoightThm4232Invertible`, `VoightThm4219` and
-  `QuaternionRamificationUniqueness`;
+  with `VoightThm4232Invertible`, `VoightThm4219`,
+  `QuaternionRamificationUniqueness` and `hq : q % 4 = 3`;
 * Voight Prop. 42.2.16 (GLUE, Nehrkorn);
 * Voight Exercise 16.11 (step 8(b), not built);
 * the Silverman III.4.11 reading of Lemma 42.2.7;
@@ -270,8 +277,10 @@ statement rests on Lemma 42.2.9, p. 788 (`ι(End(E_I)) = O_R(I)`). Here `I` is
 the image of a placement of `Hom(E, E₀)` (the class `[I]` attached to `E` by the
 42.3.2 functor), `O_R(I)` its right order, and the identification sends
 `γ ∈ End(E)` to the element `x` with `ι(α ∘ γ) = ι(α) x` for all `α`; that this
-is an injective ring map into `O_R(I)` is proved in Lean, and the candidate is
-its surjectivity. Separable scope: `I` is integral (contained in `S`) and
+is an injective ring map into `O_R(I)` is proved in Lean; the candidate states its
+surjectivity, which Lean also proves without it, from `VoightThm4219` and
+`QuaternionRamificationUniqueness`, for orders of (-1, -q) with q % 4 = 3
+(`exists_endRight_eq_of_mem_rightRing`; Status below). Separable scope: `I` is integral (contained in `S`) and
 contains an integer prime to `q`, so `nrd(I)` is prime to `q`. The right order
 of `I` and the element attached to `γ` both change by the same conjugation when
 the placement is moved by a right unit, so the statement for one placement of a

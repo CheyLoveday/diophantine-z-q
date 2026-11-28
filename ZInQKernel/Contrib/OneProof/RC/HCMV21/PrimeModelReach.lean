@@ -192,8 +192,8 @@ theorem isNonconstant_of_ne_zero [IsAlgClosed k] {A B : PkgI3.AbVar k} (α : Hom
   exact Subsingleton.elim _ _
 
 /-- **Teeth (a).** A nonconstant map between one-dimensional abelian varieties
-sends the generic point to the generic point, so `IsSeparableMor f` is the
-separability of the extension of function fields `k(A) / f^* k(B)`. -/
+sends the generic point to the generic point, so the base ring of
+`IsSeparableMor f` is the stalk at the generic point of `B`, which is `k(B)`. -/
 theorem base_genericPoint_of_isNonconstant {A B : PkgI3.AbVar k} (hB : B.dim = 1)
     (f : A.X ⟶ B.X) (hf : IsNonconstant f) :
     haveI : IsIntegral A.X.left := GeometricallyIntegral.isIntegral_of_subsingleton A.X.hom
