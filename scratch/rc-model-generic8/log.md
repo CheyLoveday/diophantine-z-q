@@ -44,3 +44,7 @@ ModelGeneric6 docstring files.
   variable change commutes with reduction on prime-to-residue torsion), addOrderOf_changePoints,
   mapAddSubgroup_zmultiples, Y0LevelPoints_residue_of_model (descent for any good-reduction model via Mathlib's
   toShortNF over A; 2, 3 units of A). Builds.
+- Classes.lean: exists_coverPoint (open private short_specialized, exactOrderPointOfGenerator_specialized),
+  quot_mk_eq_of_ptRel, mem_map_iff_of_ptRel, atkinSum_le_torsion, map_atkinSum_reduceHom (P5). Builds.
+- ResidueAtkin.lean: Y0LevelPoints_residue_atkin — the Atkin class on ResidueField A for any R0 seam G of W_res
+  at (N/Q) • reduce P: item 2 over L + R4 + descent + P5. Builds.
