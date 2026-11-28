@@ -1,0 +1,14 @@
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:364:0: 'ZInQ.Manuscript.RC.ModelGeneric8.vcInvHom_eq_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:365:0: 'ZInQ.Manuscript.RC.ModelGeneric8.cyclicQuotientCurve_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:366:0: 'ZInQ.Manuscript.RC.ModelGeneric8.isSeam_changePoints'' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:367:0: 'ZInQ.Manuscript.RC.ModelGeneric8.isSeam_changePoints_symm'' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:368:0: 'ZInQ.Manuscript.RC.ModelGeneric8.isSeam_changePoints_of_variant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:369:0: 'ZInQ.Manuscript.RC.ModelGeneric8.isSeam_changePoints_symm_of_variant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:370:0: 'ZInQ.Manuscript.RC.ModelGeneric8.exists_seam_of_pairClasses_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (13594 jobs).

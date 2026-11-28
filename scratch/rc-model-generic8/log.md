@@ -1,0 +1,26 @@
+# rc-model-generic8 results log
+
+Base: c39148f77947715a666ddbc5547b05d9d2c03c38 (generic7 hand-off). Setup checks: generic7 report, fleet note and
+`def atkinLevelAlg` present; diff from aba99b7b2 touches only docs/.fleet/scratch/RC/ModelGeneric7 and the two
+ModelGeneric6 docstring files.
+
+## Item 1 (doc fixes) — commit fd515b585
+- (a) axioms of the seven named declarations printed whole: scratch/rc-model-generic7/builds/axioms-full.tail;
+  all exactly [propext, Classical.choice, Quot.sound].
+- (b)-(k) applied; Y0Points.lean docstrings re-wrapped in place (205 lines kept); module rebuilt
+  (scratch/rc-model-generic8/builds/Y0Points-item1-rebuild.tail).
+
+## Item 2 modules (RC/ModelGeneric8/)
+- ChangeSeam.lean (e2): vcInvHom_eq_symm, map_vcInvHom, cyclicQuotientCurve_smul (hc re-derived from
+  iterate_cqjStep_vcState), finrankAlong_eq_one_of_surjective, isSeam_changePoints' and
+  isSeam_changePoints_symm' (char-free variants, finrankAlong = 1; adapted from SeamLift.lean:55-72, :81-87),
+  the originals recovered in char 0 (isSeam_changePoints_of_variant, _symm_of_variant), finiteAlong_comp,
+  seam_conj, ker_conj, map_conj, exists_seam_variableChange, exists_seam_of_pairClasses_eq. Builds.
+- Cardinal.lean (d)/(f): mk_wittVector, charZero_wittVector (open private WittLift.charZero),
+  mk_fractionRing_wittVector, mk_liftField, charZero_liftField, aleph0_le_mk_of_isAlgClosed, countable_qbar,
+  mk_residueAt_le. Builds.
+- Readings.lean (d): levelPointOfRat, levelPointOfRat_surjective, Y0LevelPoints_levelPointOfRat,
+  levelPointOfRat_atkin, Y0LevelPoints_atkinLevel_formulaSeam (item 2 on Y0LevelPoints). Builds.
+- Fix notes: AddEquiv.mapAddSubgroup membership via AddSubgroup.mem_map_equiv; FiniteAlong composite needs the
+  RingHom.Finite ascription (unification of `_` timed out); item 2 uses DivisionRing.toRatAlgebra, so the
+  char-0 statement must not carry a separate [Algebra ℚ K].

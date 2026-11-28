@@ -1,0 +1,8 @@
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Cardinal.lean:125:0: 'ZInQ.Manuscript.RC.ModelGeneric8.mk_wittVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Cardinal.lean:126:0: 'ZInQ.Manuscript.RC.ModelGeneric8.charZero_wittVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Cardinal.lean:127:0: 'ZInQ.Manuscript.RC.ModelGeneric8.mk_fractionRing_wittVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Cardinal.lean:128:0: 'ZInQ.Manuscript.RC.ModelGeneric8.mk_liftField' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Cardinal.lean:129:0: 'ZInQ.Manuscript.RC.ModelGeneric8.charZero_liftField' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Cardinal.lean:130:0: 'ZInQ.Manuscript.RC.ModelGeneric8.countable_qbar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Cardinal.lean:131:0: 'ZInQ.Manuscript.RC.ModelGeneric8.mk_residueAt_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (13594 jobs).
