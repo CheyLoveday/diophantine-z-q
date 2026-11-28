@@ -11,7 +11,8 @@ variety `J` over `ℚ` isomorphic to `J₁(N)` by `13·10⁶·N¹²`. Von Känel
 characterization `IsStableFaltingsHeight` of the stable Faltings height.
 
 The theorem below passes from one to the other. To identify `IsStableFaltingsHeight J x` with
-`stableFaltingsHeight J = x` it uses `ZInQ.SSFaltings.isStableFaltingsHeight_iffF`, whose inputs are:
+`stableFaltingsHeight J = x` it uses `ZInQ.SSFaltings.isStableFaltingsHeight_iffF`, whose inputs
+are:
 - existence of Néron models;
 - the base-change property `FaltingsSemistableHeightBC`;
 - the semistable reduction theorem.
