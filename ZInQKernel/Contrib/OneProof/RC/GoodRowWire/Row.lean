@@ -9,7 +9,7 @@ import ZInQKernel.Contrib.OneProof.RC.O7Assemble.ActualFamily
 For a stage setup `s`, a stage `i` with prime `p := (s.q.stage i).p`, the hypothesis
 `hB : (N φ(N)).primeFactors ⊆ s.B` (with `N := StageKummer.level ℓ`) and the same-place data
 `S`, `stageRow` is the `GoodRow` that `PMWire.oddStagedOfGoodRows` takes at stage `i`
-(`RC/PMWire/Assembly.lean:120–122`), with `R := LocalIntegers p`:
+(`RC/PMWire/Assembly.lean:122–124`), with `R := LocalIntegers p`:
 
 * `closed`, `M`, `smoothM`, `reducedM`, `separatedM`, `denseGeneric`, `source`: the pinned
   integral model `Pinned.Y0Level h₅ htame h₂` of the levels lane (`RC/ModelLevels3`) and its
@@ -69,7 +69,7 @@ variable [((EcurveZ ℓ)⁄ℚ).IsElliptic]
 /-- **The `GoodRow` at stage `i`** from the pinned integral model (levels and neron lanes), the
 good cubic of `EcurveZ ℓ` (target lane, `hΔ := StageKummer.goodAt s i`), the integral
 Atkin–Lehner extension (generic5 lane) and the same-place data `S` (same-place lane). Its type
-is the type of `G i` in `PMWire.oddStagedOfGoodRows` (`RC/PMWire/Assembly.lean:120–122`) with
+is the type of `G i` in `PMWire.oddStagedOfGoodRows` (`RC/PMWire/Assembly.lean:122–124`) with
 `R i := LocalIntegers (s.q.stage i).p`. -/
 def stageRow {X : PMAdelic.CoarseFibre} (i : ℕ) (S : StageSamePlace s hN hB X i) :
     PMWire.GoodRow (LocalIntegers (s.q.stage i).p) (s.q.stage i).p (StageKummer.level ℓ)
