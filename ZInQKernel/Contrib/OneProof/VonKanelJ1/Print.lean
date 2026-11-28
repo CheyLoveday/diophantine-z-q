@@ -30,7 +30,7 @@ identification of the kernel's infimum with the semistable Néron value (N1, SS1
 §4. `deligne_shift_absorbed` records that `17·10³ ≤ 13·10⁶` would also absorb Deligne's shift
 `(g/2) log π` for `g ≤ N²`.
 
-No `sorry`, no `axiom`. -/
+No placeholder proofs and no new axioms. -/
 
 noncomputable section
 
