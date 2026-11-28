@@ -3,14 +3,17 @@ import ZInQKernel.Contrib.OneProof.NeronDVR.RelativeSquare
 import ZInQKernel.Contrib.OneProof.FaltingsDVR.FaltingsDVRReduction
 
 /-!
-# Silverberg–Zarhin, Theorem 3.4, as printed: semistable reduction of the Néron model, which is presupposed
+# Grothendieck's semistable reduction theorem (SGA 7 I, Exp. IX, Th. 3.6), with the Néron model given
 
 The row `silverbergZarhinThm34` (`SZRaynaud.SilverbergZarhinThm34`) states Grothendieck's semistable reduction theorem
 through `SZRaynaud.HasSemistableReductionSZ`, which is existential: it asserts that a Néron model exists over each
-prolongation of the valuation, and that it has semistable reduction. Silverberg–Zarhin's notion of semistable reduction
-(Def. 3.1, p. 405) is a property of the Néron model, whose existence the print presupposes (§3, pp. 404–405). The human
-readings of 2026-11-26 (CheyLoveday) rated the row a consequence for exactly this reason and noted that a restatement
-taking the Néron model as given would be a direct instance.
+prolongation of the valuation, and that it has semistable reduction. The theorem is proved in SGA 7 I, Exp. IX, where
+Théorème 3.6 (p. 351) states it for the Néron model of `A_{K'}` over the normalization `S'` (Déf. 3.4, p. 349, through
+Prop. 3.2(i), p. 347); the Néron model's existence is taken from §3.2.1 (p. 348). Silverberg–Zarhin, Ann. Inst. Fourier
+45 (1995), Theorem 3.4, restate the theorem and cite SGA 7 for its proof. The human readings of 2026-11-26
+(CheyLoveday, of SGA 7 I Exp. IX Th. 3.6, Déf. 3.4, Prop. 3.2(i), §3.2.1 and §3.4.0, and of Silverberg–Zarhin Thm 3.4)
+rated the row a consequence because it asserts the Néron model's existence, and noted that a restatement taking the
+Néron model as given would be a direct instance.
 
 * `SilverbergZarhinThm34Printed`: that restatement. Every Néron model over every prolongation has semistable reduction,
   the reading of "the Néron model" used by `SZRaynaud.SilverbergZarhinThm35` (Néron models are unique up to unique
@@ -32,29 +35,35 @@ open CategoryTheory
 
 namespace ZInQ.OneProof.SZ34Printed
 
-/-- **Silverberg–Zarhin, *Semistable reduction and torsion subgroups of abelian varieties*, Ann. Inst. Fourier 45
-(1995), 403–420, Theorem 3.4, pp. 405–406** (printed form; proof in the print: "See Proposition 3.6 of [7]", SGA 7 I,
-Exp. IX, Th. 3.6):
+/-- **Grothendieck, SGA 7 I (LNM 288, 1972), Exposé IX, Théorème 3.6, p. 351 (théorème de réduction semi-stable)**,
+with the Néron model given; restated with a citation of SGA 7 for the proof as Silverberg–Zarhin, *Semistable
+reduction and torsion subgroups of abelian varieties*, Ann. Inst. Fourier 45 (1995), 403–420, Theorem 3.4,
+pp. 405–406.
 
-* Theorem 3.4, pp. 405–406: "(Semistable reduction theorem-Grothendieck). — Suppose X is an abelian variety over a
-  field F and v is a discrete valuation on F. Then there is a finite Galois extension L of F such that X has
-  semistable reduction at the extensions of v to L."
-* Definition 3.1, p. 405: "If X is an abelian variety over a field F, and v is a discrete valuation on F, then X has
-  […] (ii) semistable reduction at v if X_v^0 is an extension of an abelian variety by an affine torus".
-* §3, pp. 404–405: "Suppose X is an abelian variety over a field F, and v is a discrete valuation on F with residue
-  field k and valuation ring R. The Néron model 𝒳 of X at v is a smooth separated model of X over R such that for every
-  smooth scheme 𝒴 over R and morphism f : 𝒴 ⊗_R F → X over F there is a unique morphism f_R : 𝒴 → 𝒳 over R which
-  extends f. The generic fiber of 𝒳 can be canonically identified with X, and 𝒳 is a commutative group scheme over R
-  whose group structure extends that of X. Let X_v = 𝒳 ⊗_R k and let X_v^0 denote the identity component of the
-  special fiber X_v."
+* Théorème 3.6, p. 351: "Soient S un schéma noethérien régulier connexe de dimension 1, K le corps des fonctions
+  rationnelles de S, A_K un schéma abélien sur K. Alors il existe une extension finie galoisienne K' de K, telle que
+  le schéma abélien A_K' = A_K ⊗_K K' ait réduction semi-stable (3.4) sur le normalisé S' de S dans K'."
+* Définition 3.4, p. 349: "… on dit que le schéma abélien A_K sur K a réduction semi-stable sur S si les conditions
+  équivalentes (i) et (ii) de 3.2 sont vérifiées."
+* Proposition 3.2, p. 347, for A the Néron model of A_K over S: "(i) Pour tout s ∈ S, A_s^0 est de rang unipotent
+  nul, i.e. (2.1.5) est une extension d'un schéma abélien par un tore."
+* §3.2.1, p. 348: the Néron model exists and is separated of finite type over S, and for every closed point s ∈ S,
+  "S' = Spec(O_{S,s}) est un trait, et A ×_S S' n'est autre que le modèle de Néron de A_K sur S'"; §3.4.0, p. 349:
+  semistability "se ramène immédiatement par localisation au cas où S est un trait".
+* Silverberg–Zarhin, Theorem 3.4, pp. 405–406: "Then there is a finite Galois extension L of F such that X has
+  semistable reduction at the extensions of v to L" (Def. 3.1(ii), p. 405: "X_v^0 is an extension of an abelian
+  variety by an affine torus"; the Néron model is presupposed, §3, pp. 404–405).
 
-Lean form: `F = K` with the discrete valuation ring `O`; `L = E` a finite Galois extension of `K` inside the fixed
-algebraic closure; "the extensions of v to L" are the valuation subrings `V` of `E` lying over `O`; "X has semistable
-reduction at w" is read for the Néron model 𝒳 of `A_E` over `V`, presupposed by the print, as: every Néron model
-(`ReductSplit.GroupModelO` with `IsNeronModel`: smooth, separated, quasi-compact, with the Néron mapping
-property for smooth schemes) has special fibre whose identity component is an extension of an abelian variety
-by a torus over the residue field (`DictModels.RaynaudOr.IsSemistableResT`; Def. 3.1(ii)). Reading steps: the
-embedding of `L` into a fixed algebraic closure is a choice; "the Néron model" is read as "every Néron model". -/
+Lean form: `S = Spec O` for the discrete valuation ring `O` of `K`; `K' = E`, a finite Galois extension of `K` inside
+the fixed algebraic closure; the closed points of the normalization `S'` of `S` in `E` correspond to the valuation
+subrings `V` of `E` lying over `O` (each the local ring of `S'` at its point, a discrete valuation ring,
+`SZRaynaud.isDiscreteValuationRing_of_finite_separable`); by §3.2.1 and §3.4.0 the condition of Prop. 3.2(i) at that
+point is read on the Néron model of `A_E` over the trait `Spec V`: every Néron model (`ReductSplit.GroupModelO` with
+`IsNeronModel`: smooth, separated, quasi-compact, with the Néron mapping property for smooth schemes) has special
+fibre whose identity component is an extension of an abelian variety by a torus over the residue field
+(`DictModels.RaynaudOr.IsSemistableResT`). Reading steps: the embedding of `K'` into a fixed algebraic closure is a
+choice; "the Néron model" is read as "every Néron model" (unique up to unique isomorphism); the generic point of `S'`
+imposes nothing. -/
 def SilverbergZarhinThm34Printed : Prop :=
   ∀ (K : Type) [Field K] (O : ValuationSubring K) [IsDiscreteValuationRing O]
     (A : PkgI3.AbVar K),
