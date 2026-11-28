@@ -143,10 +143,11 @@ exterior powers of sheaves of modules to compare it with. The Lean computes its 
 the comparison is a Lean theorem: `relOmega f`, defined relative to the constant presheaf `R`, is
 isomorphic to the textbook `Ω_{X/S}` of Stacks Tag 01UM (`relOmegaIsoStacksOmega`), which
 `StacksOmega.lean` builds because Mathlib has no sheaf of relative differentials. The rows restated
-over the sheaf are
-`GaudronRemondThm14GR1` and `GaudronRemondSec9LowerGR1Weak`, with the height formula of
-`IsGR1StableHeightOriginal`. Nothing under `ZInQKernel/OneProof/` imports this directory, directly
-or through other modules (`ZInQKernel/Contrib/AllContrib.lean` does), and the bundle's fields
-`gaudronRemondThm14GR1` and `gaudronRemondSec9LowerGR1Weak` are stated over
-`IsGR1StableHeightOriginal`; the bundle is the hypothesis `r` of `ZInQ.OneProof.frozenTarget`
-(`ZInQKernel/OneProof/Main.lean`).
+over the sheaf are `GaudronRemondThm14GR1` and `GaudronRemondSec9LowerGR1Weak`, with the height
+formula of `IsGR1StableHeightOriginal`. Nothing under `ZInQKernel/OneProof/` imports this directory,
+directly or through other modules (`ZInQKernel/Contrib/AllContrib.lean` does). The bundle's fields
+`gaudronRemondThm14GR1` and `gaudronRemondDuke163Bost` are stated over `IsGR1StableHeightOriginal`,
+and the bundle is the hypothesis `r` of `ZInQ.OneProof.frozenTarget`
+(`ZInQKernel/OneProof/Main.lean`). `ZInQKernel/OneProof/H/TailZ117.lean` replaced the field
+`gaudronRemondSec9LowerGR1Weak` by `gaudronRemondDuke163Bost` (Gaudron–Rémond, Duke 163, p. 2101),
+which is equivalent to it (`ZInQ.GRDuke163.gaudronRemondDuke163Bost_iff`).
