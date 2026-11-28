@@ -34,3 +34,9 @@ ModelGeneric6 docstring files.
   step curves = Vélu quotients by the bridges' first components with vendored φ₀; points by R1'/R2;
   good reduction read off the residue step curve), formulaSeam_reduce (R4, induction along FormulaSeam,
   PtRel form, generic in the target curves). Builds. R3 not used.
+- Descent.lean (e1)(ii)-(iii)(+ the injectivity route of (iv)): coverCoord, cover_surjective,
+  cover_algHom_ext, cover_mem_of_coord, coverPoint, coverPair_coverPoint, coverPoint_coord (open private
+  markedReading_coordinates of ModelGeneric2/DetectorPair), subtypeAlg, residueAlg, isShortNF_map,
+  addOrderOf_reduceHom, codRestrictAlg, restrict_eq_of_reading, Y0LevelPoints_residue (the descent for a short
+  good-reduction model V over A with a generator P on V_L). Builds.
+  Fix note: a `let` of the codRestricted AlgHom inside the main proof timed out (whnf); moved to a named def.
