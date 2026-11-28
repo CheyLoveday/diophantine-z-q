@@ -4,8 +4,9 @@
 record a definitional reading: Mathlib has no sheaf of relative differentials, so the tree's
 `HeightModelM3.stalkOmega 𝒢 s` is the stalk formula `𝒪_{S,s} ⊗_{𝒪_{𝒢,e(s)}} Ω[𝒪_{𝒢,e(s)}/𝓞_L]`
 and `HeightModelM2.globalOmega 𝒢` stands in for `Γ(S, e*Ω¹)`. This directory builds the sheaf
-`e*Ω¹_{𝒢/𝓞_L}` from Mathlib's presheaf of relative differentials, sheafification and pullback. It
-proves that its stalk at `s` is linearly isomorphic to the stalk formula, that `Γ(S, e*Ω¹)` maps
+`e*Ω¹_{𝒢/𝓞_L}` from Mathlib's presheaf of relative differentials, sheafification and pullback, and
+proves its `Ω¹` isomorphic to the textbook `Ω_{X/S}` of Stacks Tag 01UM. It also proves that its
+stalk at `s` is linearly isomorphic to the stalk formula, that `Γ(S, e*Ω¹)` maps
 injectively onto `globalOmega`, and that the global sections of the top exterior power `ε*Ω^g`,
 taken as `⋀^g e*Ω¹` or as `e^*(⋀^g Ω¹)`, map injectively onto `printedDetLattice`. It restates the
 rows `GaudronRemondThm14GR1` and `GaudronRemondSec9LowerGR1Weak` over the sheaf (not the
@@ -25,6 +26,14 @@ at `x : X`, not the tree's `HeightModelM3.stalkOmega`.
   `dSheaf f U : Γ(X, U) → Γ(U, Ω¹_{X/R})` is additive, satisfies the Leibniz rule, vanishes on the
   image of `R` and commutes with restriction (`dSheaf_add`, `dSheaf_mul`, `dSheaf_baseHom`,
   `dSheaf_map`).
+- **`Ω_{X/S}`** (`StacksOmega.lean`). `stacksOmega f` is the sheaf of relative differentials of
+  Stacks Tag 01UM: the sheafification of `U ↦ Ω[Γ(X, U)/(f⁻¹𝒪_S)(U)]` for
+  `invImageHom f : f⁻¹𝒪_S ⟶ 𝒪_X`, the map adjoint to `f^♯` (`f⁻¹𝒪_S` is `invImageRing f`, and
+  `constToInvImage_comp` factors `baseHom f` through it).
+  `omegaCompare f : relOmega f ⟶ stacksOmega f` is an isomorphism in `X.Modules`
+  (`isIso_omegaCompare`, `relOmegaIsoStacksOmega`) and sends `dSheaf f U b` to the Stacks
+  differential `dStacks f U b` (`omegaCompare_dSheaf`). `stalkStacksOmegaEquiv f x` is the
+  additive stalk formula `(Ω_{X/S})_x ≃ Ω[𝒪_{X,x}/𝒪_{S,f(x)}]`.
 - **Stalks.** `stalkOmegaEquiv f x : stalkOmega f x ≃ₗ[𝒪_{X,x}] Ω[𝒪_{X,x}/R]` sends the germ of
   `dSheaf f U b` to `D (germ b)` (`stalkOmegaEquiv_germ_dSheaf`, `StalkOmega.lean`). For any scheme
   `S`, morphism `e : S ⟶ X` and `M : X.Modules`, `stalkPullbackEquiv e M s` is an
@@ -100,6 +109,7 @@ at `x : X`, not the tree's `HeightModelM3.stalkOmega`.
 | `Defs.lean` | `PullbackStalk` | `baseHom`, `preOmega`, `relOmega`, `pullOmega`, `globalPullOmega`, `stalkOmega`, `dSheaf` and its lemmas, `moduleStalkOmega` |
 | `StalkOmega.lean` | `Defs` | `stalkUnitEquiv` (sheafification), `S1.stalkPreEquiv` (presheaf), `stalkOmegaEquiv`, `stalkOmegaFormulaCanonical` |
 | `BaseStalk.lean` | `StalkOmega` | `BS.kaehlerLocalizationEquiv`, `BS.stalkOmegaBaseEquiv`, `BS.stalkOmegaBaseFormula` |
+| `StacksOmega.lean` | `BaseStalk` | `invImageRing`, `invImageHom`, `stacksOmega`, `dStacks`, `omegaCompare` (an isomorphism, `isIso_omegaCompare`), `relOmegaIsoStacksOmega`, `stalkStacksOmegaEquiv` |
 | `IrreducibleSections.lean` | none (Mathlib only) | `germ_injective_of_specializes`, `range_germ_eq_iInter_specializes`, the `Scheme.Modules` forms, `spec_modules_sections_generic` |
 | `GenericGerm.lean` | `StalkOmega`, `IrreducibleSections` | `GG.pullStalkEquiv`, `GG.stalkToGeneric`, `GG.phi_modSpec`, `GG.genericGerm` with its injectivity and range |
 | `GlobalOmega.lean` | `HeightModelM3.StalkInjective`, `GenericGerm` | `GlobalPullOmega`, `genericGermPullOmega` (injective, range `globalOmega`), `printedOmega_eq_sheaf` |
@@ -118,6 +128,7 @@ at `x : X`, not the tree's `HeightModelM3.stalkOmega`.
 | `CheckAll.lean` | `Defs`, `StalkOmega`, `PullbackStalk`, `IrreducibleSections`, `ExteriorSheaf`, `GenericGerm`, `GenericGermTop` | `#print axioms`; the instance check |
 | `CheckSheafRows.lean` | `GlobalOmega`, `DetLattice`, `SheafRows` | `#print axioms` |
 | `CheckCompletion.lean` | `PullbackWedge`, `BaseStalk`, `SheafRows2` | `#print axioms` |
+| `CheckStacksOmega.lean` | `StacksOmega` | `#print axioms` |
 
 The Check files run `#print axioms` on declarations of the files they import; `CheckAll.lean` also
 checks that `moduleStalkOmega f x` is `stalkModule (relOmega f) x` at instance transparency. The
@@ -125,12 +136,14 @@ directory's sources contain no `sorry` and declare no `axiom`.
 
 ## Not proved here
 
-That the sheaves built here are GR1's `e*Ω¹` and `ε*Ω^g` is a reading of their construction.
-`relOmega f` is relative to the constant presheaf `R`, not to `f⁻¹𝒪_S`, and `⋀^n` of a sheaf of
-modules is this directory's `schemeWedge`. Mathlib has neither a sheaf of relative differentials
-nor exterior powers of sheaves of modules to compare them with. The Lean computes their stalks
-(`BS.stalkOmegaBaseEquiv` gives `Ω[𝒪_{X,x}/𝒪_{S,f(x)}]`, `schemeWedgeStalkEquiv` gives `⋀^n` of
-the stalk) and proves the statements above. The rows restated over the sheaf are
+That `ε*Ω^g` built here is GR1's is a reading of its construction: `⋀^n` of a sheaf of modules is
+this directory's `schemeWedge`, the sheafification of `U ↦ ⋀^n_{Γ(X, U)} M(U)`, and Mathlib has no
+exterior powers of sheaves of modules to compare it with. The Lean computes its stalks
+(`schemeWedgeStalkEquiv` gives `⋀^n` of the stalk) and proves the statements above. For `e*Ω¹`
+the comparison is a Lean theorem: `relOmega f`, defined relative to the constant presheaf `R`, is
+isomorphic to the textbook `Ω_{X/S}` of Stacks Tag 01UM (`relOmegaIsoStacksOmega`), which
+`StacksOmega.lean` builds because Mathlib has no sheaf of relative differentials. The rows restated
+over the sheaf are
 `GaudronRemondThm14GR1` and `GaudronRemondSec9LowerGR1Weak`, with the height formula of
 `IsGR1StableHeightOriginal`. Nothing under `ZInQKernel/OneProof/` imports this directory, directly
 or through other modules (`ZInQKernel/Contrib/AllContrib.lean` does), and the bundle's fields
