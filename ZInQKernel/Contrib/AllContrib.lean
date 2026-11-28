@@ -3759,3 +3759,5 @@ import ZInQKernel.Contrib.OneProof.HeightModelM5.BaseStalk
 import ZInQKernel.Contrib.OneProof.HeightModelM5.CheckCompletion
 import ZInQKernel.Contrib.OneProof.HeightModelM5.PullbackWedge
 import ZInQKernel.Contrib.OneProof.HeightModelM5.SheafRows2
+import ZInQKernel.Contrib.OneProof.HeightModelM5.CheckStacksOmega
+import ZInQKernel.Contrib.OneProof.HeightModelM5.StacksOmega
