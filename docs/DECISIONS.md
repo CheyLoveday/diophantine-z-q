@@ -23,6 +23,7 @@ that replaces an older one says so, and the older line stays.
 - 2026-11-28 (delegated): The strictest reading stays strict: `gaudronRemondThm14GR1` keeps its strictest flag until
   the sheaf-level comparison of the tree's sheaf of relative differentials with Ω_{X/S} (Stacks 01UM) is a Lean
   theorem; the stalk formulas of [#260](https://github.com/Deicyde/diophantine-z-q/pull/260) and [#264](https://github.com/Deicyde/diophantine-z-q/pull/264) do not clear it by themselves.
+  Met by [#270](https://github.com/Deicyde/diophantine-z-q/pull/270) (`isIso_omegaCompare`, an isomorphism in `X.Modules`); the flag is dropped.
 - 2026-11-28 (delegated): A Séminaire Bourbaki exposé published in the seminar's volumes counts as published for a
   statement whose proof the exposé contains, as the Clay volume and Astérisque 196–197 did (the maintainer,
   2026-11-28); a three-lens reading is still required. First considered for `milneShimuraFamilyPrint`: Deligne,
