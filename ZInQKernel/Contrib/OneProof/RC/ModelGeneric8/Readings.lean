@@ -2,6 +2,7 @@ import ZInQKernel.Contrib.OneProof.RC.ModelGeneric7.FormulaTransport
 import ZInQKernel.Contrib.OneProof.RC.ModelGeneric7.Interface
 import ZInQKernel.Contrib.OneProof.RC.ModelGeneric2.DetectorPair
 import ZInQKernel.Contrib.OneProof.RC.ModelGeneric5.ComplexPoints
+import ZInQKernel.Contrib.OneProof.RC.ModelGeneric7.Lift
 
 /-! **The level reading over a field of characteristic 0 is a rational reading**
 (rc-model-generic8, item 2 (d)).
@@ -17,7 +18,8 @@ Over an algebraically closed field `K` with the scalar tower `LocalIntegers ell 
 * `levelPointOfRat_atkin`: `levelPointOfRat x ∘ atkinLevelAlg = levelPointOfRat (x ∘ atkinRatAlg)`
   (`levelToRat_atkinLevel`).
 * `Y0LevelPoints_atkinLevel_formulaSeam` (**item 2 on the level reading**): for `#K = 𝔠` and
-  characteristic 0, a pair `(E, C)` representing `Y0LevelPoints y` and the R0 seam `g` at a generator
+  characteristic 0 (any `LocalIntegers ell`-algebra structure: it factors through `ℚ` by
+  generic7's `localIntegers_ringHom_ext`), a pair `(E, C)` representing `Y0LevelPoints y` and the R0 seam `g` at a generator
   `c` of `C_Q`, `Y0LevelPoints (y ∘ atkinLevelAlg)` is the class of
   `(E.cyclicQuotientCurve C_Q Q, g(E[Q] ⊔ C))`; generic7's `rationalPoints_atkinRat_formulaSeam`.
 
@@ -91,7 +93,7 @@ section CharZero
 variable {ell N : ℕ} [Fact ell.Prime] [NeZero N] (h₅ : 5 ≤ ell)
   (htame : ¬ ell ∣ N * N.totient) (h₂ : 2 ≤ N)
   {K : Type} [Field K] [DecidableEq K] [IsAlgClosed K] [CharZero K]
-  [Algebra (LocalIntegers ell) K] [IsScalarTower (LocalIntegers ell) ℚ K]
+  [Algebra (LocalIntegers ell) K]
 
 open ModelGeneric6 in
 /-- **Item 2 on the level reading** (characteristic 0, `#K = 𝔠`, R0 seams). -/
@@ -110,6 +112,9 @@ theorem Y0LevelPoints_atkinLevel_formulaSeam
     Pinned.Y0LevelPoints h₅ htame h₂ (y.comp (ModelGeneric7.atkinLevelAlg h₅ htame h₂ hQ)) =
       Quot.mk _ ⟨_, hE', atkinImage E hq he hQe (Nat.mul_div_cancel' hQ.dvd).symm hQ.coprime
         (Nat.cast_ne_zero.mpr (NeZero.ne N)) two_ne_zero C g hg⟩ := by
+  haveI : IsScalarTower (LocalIntegers ell) ℚ K := IsScalarTower.of_algebraMap_eq fun r =>
+    RingHom.congr_fun (ModelGeneric7.localIntegers_ringHom_ext ell (algebraMap (LocalIntegers ell) K)
+      ((algebraMap ℚ K).comp (algebraMap (LocalIntegers ell) ℚ))) r
   obtain ⟨x, rfl⟩ := levelPointOfRat_surjective h₅ htame h₂ y
   rw [levelPointOfRat_atkin, Y0LevelPoints_levelPointOfRat]
   rw [Y0LevelPoints_levelPointOfRat] at hEC

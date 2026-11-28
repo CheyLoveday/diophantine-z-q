@@ -4,8 +4,8 @@ import ZInQKernel.Contrib.OneProof.RC.ModelGeneric8.Readings
 /-! **The Atkin–Lehner class on the residue field of a valuation subring of `K'`**
 (rc-model-generic8, item 2 (e1), assembled from (d), (e3), (e1)(ii)-(iv)).
 
-Setting: `L` algebraically closed of characteristic 0 with `#L = 𝔠` and the scalar tower
-`LocalIntegers ell → ℚ → L`; `A` a valuation subring of `L` with algebraically closed residue field
+Setting: `L` algebraically closed of characteristic 0 with `#L = 𝔠` and a
+`LocalIntegers ell`-algebra structure; `A` a valuation subring of `L` with algebraically closed residue field
 and a `LocalIntegers ell`-algebra structure; `W` over `A` with good reduction; `P` a point of order
 `N = n + 2` of `W_L` with `N, 2, 3` nonzero in the residue field; `y` an `A`-point of the pinned
 level algebra with `Y0LevelPoints (y_L) = [(W_L, ⟨P⟩)]`.
@@ -41,7 +41,7 @@ open scoped TauCeti.ExactDivisor
 variable {ell : ℕ} [Fact ell.Prime] {n : ℕ} [NeZero (n + 2)] (h₅ : 5 ≤ ell)
   (htame : ¬ ell ∣ (n + 2) * (n + 2).totient) (h₂ : 2 ≤ n + 2)
   {L : Type} [Field L] [DecidableEq L] [IsAlgClosed L] [CharZero L]
-  [Algebra (LocalIntegers ell) L] [IsScalarTower (LocalIntegers ell) ℚ L]
+  [Algebra (LocalIntegers ell) L]
   (A : ValuationSubring L) [DecidableEq (ResidueField A)] [IsAlgClosed (ResidueField A)]
   [Algebra (LocalIntegers ell) A]
 

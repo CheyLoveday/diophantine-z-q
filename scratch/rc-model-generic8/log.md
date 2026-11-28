@@ -48,3 +48,8 @@ ModelGeneric6 docstring files.
   quot_mk_eq_of_ptRel, mem_map_iff_of_ptRel, atkinSum_le_torsion, map_atkinSum_reduceHom (P5). Builds.
 - ResidueAtkin.lean: Y0LevelPoints_residue_atkin — the Atkin class on ResidueField A for any R0 seam G of W_res
   at (N/Q) • reduce P: item 2 over L + R4 + descent + P5. Builds.
+- Readings/ResidueAtkin revised: no IsScalarTower hypothesis (LI → ℚ → K holds by localIntegers_ringHom_ext);
+  rebuilt. Reason: under `letI := wittLocalAlgebra`, instance search found AlgebraicClosure's SMul on K'
+  (a second structure, as the brief warned); the main proof now never makes wittLocalAlgebra an instance.
+- Special.lean: atkinSum_map_ringEquiv, pairClassesMap_atkinImage (ψ-transport of R0 Atkin classes),
+  atkinLevel_moduli_special_aux (the INTERFACE statement, proved). Builds; axioms propext/choice/Quot.sound.
