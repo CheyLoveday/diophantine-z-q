@@ -217,3 +217,55 @@ Every quote is the printed text. What the quotes do not settle, for the rater:
   whose proof is (11.3.13) and (11.3.14), completed by Err_IV 30.
 - **milneTorsionCount** reads Rem. 8.4 at the geometric fibre of an abelian scheme, which is an abelian
   variety by the definition on p. 42; that is a dictionary step, and the docstring states it.
+
+## Update at d415070d4 (2026-11-28)
+
+Base: fork main d415070d4, 33 open hypotheses: 30 in the H bundles (`OpenResearchLeaves87`,
+`OpenAddedLeaves31`) plus `hRC`, `hCT` and `hRank`. Kinds: 21 published, 9 consequences. Strict count 20/10
+(19/11 with the strictest flag on `gaudronRemondThm14GR1`).
+
+**Done since fbe27312a.**
+- `cmHeight62`: proved in Lean (`ZInQ.Contrib.CMHeight62Full.cmHeight62_unconditional`, #252); the field left.
+- `deligneCanonicalModelY3EveryPrint`: proved (#256) from Voight §43.6 (kept), Boutot–Carayol III 1.5 and
+  III 1.4, Milne Thm 14.8 as applied on p. 354 (`milneShimuraFamilyPrint`, a consequence) and Milne §14's PEL
+  paragraph (`milneCanonicalModelPrint`). `cornutVatsalCMReciprocityPrint` and `fineModuliCanonicalModelGlue`
+  left.
+- `cmjDegreePrint`: removed by a class-number bound for a sub-order and Fowler at n = 324 (#246).
+- `colmez1992DeRhamAbVar`: folded with Milne Thm 7.1 (ruling 3).
+
+**Next steps for the count (Lean; ranked routes from the prune scout at d415070d4, static reading, nothing
+compiled).**
+
+| rank | row | route | tier | count |
+|---|---|---|---|---|
+| 1 | egaIV1757SmoothNormal | prove `EGAIV17_5_7` from the ring theorem `Algebra.Smooth.isDomain_and_isIntegrallyClosed_of_isIntegrallyClosed_of_isLocalization_atPrime`, already compiled in Main's import closure (R2NOS); the new step is identifying the stalk as a localization of a smooth algebra over the base stalk | cheap to medium | -1 |
+| 2 | buzzardLemma22Full5 | derive from `buzzardXDV15Lit`, `milneProp207At5` and `milneTorsionCount` through the moduli uniqueness already on the Y3 chain; one ported lemma (IsGenAt at a field point gives IsGen). The manuscript (tex:444) cites Buzzard Thm 2.1 and Cor. 2.3, never Lemma 2.2 | cheap | -1 |
+| 3 | egaIV_9_7_7_OL | bypass at its only use (GR1Height.lean:57, openness of the identity-component set) by Zariski connectedness over a dense open; a hand skip-generation fold; waits on the GR1 rows in progress | medium | -1 |
+
+The lead ruled ranks 1 and 2 one lane (33 -> 31); with rank 3, 30; with the Milne discharge lane's planned
+four, 26 (25 if `milneThm125Pts` closes).
+
+**GLUE rows with no Lean route found:** `javanpeykarThm111An` (no Faltings-height bound for Jacobians),
+`pazukiCor13Upper` (open question: are Pazuki Def. 2.6's level-2 coordinates classical or second order? Second
+order would make the row stronger than print), `panThm104F` (JAMS text unread), `milneShimuraFamilyPrint` (its
+LEAF path is a Lean proof of the five derived steps listed in its docstring) and `modularHTCoeff`
+(`modularHTCoeff_of_kato` has a stronger premise, a same-count stronger swap, not allowed).
+
+**Unchanged from section 2:** the equivalent swaps for `hRank`, `silverbergZarhinThm34` and `afCharpolyDS965`
+have not landed; `bergerSurveyF`, `carayolThmAFrob` and `hCT` (holder consent) are where they were.
+
+**Ratings since this map (records commit 70ffbb9bd and #256).** Five rows moved to LEAF "at the maintainer's
+request" and three more on #256's readings. Against ruling 1 and the checks above:
+- `milneThm125Pts` stays a consequence (four derived steps); the lead agrees.
+- `milneProp207At3`, `milneProp207At5` and `milneZeroPreservingHomLN` meet ruling 1.
+- `milneTorsionCount` and `egaIV1757SmoothNormal` rest on dictionary steps; whether those count as "no
+  argument" is Jack's call (put to him by the lead). Rank 1 removes `egaIV1757SmoothNormal` either way.
+- `buzzardXDV15Lit` and `buzzardLemma22Full5`: read in the author's preprint, Duke text not compared (the
+  reason `panThm104F` stays GLUE). Rank 2 removes the second.
+- `raynaudLNM119Normal`: LEAF on p. 159's forward reference ("cf. XI 1.4 ci-dessous"); XI 1.4 itself unread.
+- `egaIV_9_7_7_OL`: LEAF in kinds.tsv while reviews.tsv says "pending the lead". Rank 3 removes it.
+- `milneCanonicalModelPrint`: the printed PEL paragraph is an outline ("The proof is similar to the Siegel
+  case"), and the Lean form needs stated identifications (quadruples, the model, special pairs).
+  `boutotCarayolRepresentabilityPrint` is read on families over curves. Neither has had a verbatim check here.
+- The "maintainer" attributions in these cells are unconfirmed by Jack. A real-text recheck of the 16
+  strictest LEAF rows is under way at his request; its outcome decides the strict count.
