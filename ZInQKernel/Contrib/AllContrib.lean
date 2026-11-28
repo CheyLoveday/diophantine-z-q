@@ -3761,3 +3761,5 @@ import ZInQKernel.Contrib.OneProof.HeightModelM5.PullbackWedge
 import ZInQKernel.Contrib.OneProof.HeightModelM5.SheafRows2
 import ZInQKernel.Contrib.OneProof.HeightModelM5.CheckStacksOmega
 import ZInQKernel.Contrib.OneProof.HeightModelM5.StacksOmega
+import ZInQKernel.Contrib.OneProof.VonKanelJ1.Check
+import ZInQKernel.Contrib.OneProof.VonKanelJ1.Print
