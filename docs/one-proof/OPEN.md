@@ -15,7 +15,7 @@ removes it. See
 
 **29 hypotheses of the H part** (in the bundles `OpenAddedLeaves31`, `OpenResearchLeaves89`), plus nine hypotheses outside the H part (`hRC`, `hCT`, `bcdtThmAPrinted`, `gzThm73NonTorsionAtLevel`, `ddtProp212a`, `serre1972Sec56a`, `ddtThm31ae`, `alThm3`, `tate1974Thm2`, from which Lean proves pole completeness, Theorem 5.2 of the 11/5 manuscript), listed at the end.
 
-* **Strict count: 23 published / 6 glue** (the strictest flagged reading; 26/3 without the three strictest-reading flags).
+* **Strict count: 22 published / 7 glue** (the strictest flagged reading; 25/4 without the three strictest-reading flags).
 * LEAF means a published, refereed theorem stated over genuine definitions in its printed form, or a direct
   instance of it (a special case that needs no argument). GLUE is everything else: a consequence of one theorem,
   a composite of several, project glue, or a leaf whose published form is still pending a reading (`kinds.tsv`,
@@ -126,6 +126,7 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 | [`modularHTCoeff`](#modularhtcoeff) | research | consequence | GLUE | note | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open (last released by the project: #191 landed as additive code without a fold. Its premise `NewformGeometricComparison` is stronger than `ModularHTCoeff` (it fixes one of the row's two normalizations and adds algebraic coefficients...) |
 | [`moduliMapHolomorphic`](#modulimapholomorphic) | research | consequence | GLUE | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`pazukiCor13Upper`](#pazukicor13upper) | research | consequence | GLUE | note | long-pole | T4 | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
+| [`raynaudLNM119Normal`](#raynaudlnm119normal) | research | published | GLUE | unread |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`vonKanelLemma41Print`](#vonkanellemma41print) | research | published | GLUE | note, strictest | long-pole | T4 | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
 | [`colmez1992DeRhamAbVarModel`](#colmez1992derhamabvarmodel) | added | published | LEAF | note | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
 | [`fontaine1982HTAbVar`](#fontaine1982htabvar) | added | published | LEAF | note | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
@@ -147,7 +148,6 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 | [`milneTorsionCount`](#milnetorsioncount) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`milneZeroPreservingHomLN`](#milnezeropreservinghomln) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`panThm104F`](#panthm104f) | research | published | LEAF | note | long-pole | T4 | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | open |
-| [`raynaudLNM119Normal`](#raynaudlnm119normal) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`silverbergZarhinThm34Printed`](#silverbergzarhinthm34printed) | research | published | LEAF | note | good-first |  | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
 | [`voightQMComplexModuliPrint`](#voightqmcomplexmoduliprint) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`hRC`](#hrc) | frozenTarget | manuscript hypothesis | GLUE | note |  |  | [Deicyde #83](https://github.com/Deicyde/diophantine-z-q/issues/83) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/83)) |
@@ -251,6 +251,30 @@ ZInQ.HeightSplit.PazukiCor13Upper
 ```
 
 > height-split, H-18: the upper half of Pazuki 2012 Cor. 1.3(2), replaces `r22`.
+
+### raynaudLNM119Normal
+
+* Bundle field `HDec.HSyn.OpenResearchLeaves89.raynaudLNM119Normal`; kind **published**, strict **GLUE**, strictest **GLUE**; flag: unread: no lawful copy of Raynaud, LNM 119 (1970), Ch. XI, Théorème 1.4, or of the pages read on 2026-11-27, was found: the publisher's preview read then (Ch. XI SHA-256 3263d919ad13c3a777a2b0ffeb8b73ceafdc2a4ae109339170afa564f0fd9960, Ch. XII 4d4926d534b86997d761054c0f7d03d9656fe7d63bb6aaa9f3f57b64f618423a) was fetched from a host whose robots rules disallow the AI agents and is withdrawn (source-access decision of 2026-11-29; LNM 119 is not openly licensed), and GDZ has no copy of the volume; refereed citations of XI 1.4 by number (Étesse, Ann. Sci. ENS 35 (2002), p. 599, proof of Theorem 7) apply it only over smooth bases of finite type over a field; Moret-Bailly, Astérisque 129, II.3.3 and VI.3.1 suggest a derivation over a normal noetherian base, not printed as such, and VI.3.1 itself cites Raynaud XI 1.13; FGA VI (Sém. Bourbaki exp. 236) and Moret-Bailly, Astérisque 129, were read for a lawful replacement: neither states projectivity over a normal or regular base; Moret-Bailly II.3.2.3(ii) (p. 51) extends cubical line bundles over a regular base, but every ampleness statement in the volume (VI.2.1, VI.3.1) rests on Raynaud's LNM 119 (VIII.2, XI 1.13); the withdrawn reading (docs/research/y3-adversarial-readings.md, section 11, unit U13: three lenses FAITHFUL WITH CAVEATS on the preview pages, the page of XI 1.4 itself not read) stays as a record only; LNM 119 ruled published by the maintainer on 2026-11-27.
+* Source: M. Raynaud, Faisceaux amples sur les schemas en groupes et les espaces homogenes, Lecture Notes in Mathematics 119, Springer (1970), Ch. XI, section 1, p. 159, and Ch. XII, p. 185 (not read in a lawful copy; the publisher's preview read on 2026-11-27 is withdrawn); EGA II, Publ. Math. IHES 8 (1961), (4.1.1), (5.1.1)-(5.1.2), (5.5.1)-(5.5.6), pp. 71, 94, 103-105; EGA IV2 (5.13.5), p. 133
+* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
+* Human readings recorded: none.
+* Status: open.
+
+```lean
+Y3Buzzard.SmoothNormal.RaynaudLNM119Normal
+```
+
+> y3-printed, Raynaud, Faisceaux amples sur les schemas en groupes et les espaces homogenes,
+> LNM 119 (Springer 1970), Ch. XI, p. 159 (Grothendieck's theorem, cf. XI 1.4): for every
+> noetherian ring R whose localizations at primes are integrally closed domains
+> (Y3Buzzard.SmoothNormal.IsNormalNoeth) and an FEC (Buzzard's false elliptic curve: an abelian
+> scheme of relative dimension 2 with a ring homomorphism iota : O -> End) over Spec R, there is
+> a closed immersion of A into some P^N_R over R (PNR). 'Projectif' read in EGA II's sense
+> ((5.5.1)-(5.5.2)), turned into P^N over the affine base by (5.1.2) c'), (5.5.4)(ii) and
+> (4.1.1); the alternative readings give the same through (5.5.3)(ii) or (5.5.4)(i). Gives
+> LocProjNormal (proved: Y3Buzzard.SmoothNormal.locProjNormal_of_raynaud), so
+> projectiveFalseEllipticCurve is no longer an input. One of the nine rows that replace
+> y3FullThreeRepZ30 (Y3Buzzard.SmoothNormal.y3FullThreeRepZ30_of_printed_raynaud).
 
 ### vonKanelLemma41Print
 
@@ -657,30 +681,6 @@ HDec.PkgI4.PanBergerRefereed.PanThm104F
 > equivalent form of 1.8.5). Same statement as the replaced panPrintedF, token for token; only the
 > source of the definitions changes from Brinon-Conrad's notes to Fontaine's exposés;
 > panPrintedF_of_thm104F.
-
-### raynaudLNM119Normal
-
-* Bundle field `HDec.HSyn.OpenResearchLeaves89.raynaudLNM119Normal`; kind **published**, strict **LEAF**, strictest **LEAF**; flag: adversarial AI reading 11-27 (docs/research/y3-adversarial-readings.md, section 11, unit U13; three independent lenses on three model families from the page images of the publisher's preview of LNM 119 (Ch. XI PDF SHA-256 3263d919ad13c3a777a2b0ffeb8b73ceafdc2a4ae109339170afa564f0fd9960, Ch. XII 4d4926d534b86997d761054c0f7d03d9656fe7d63bb6aaa9f3f57b64f618423a), every quote checked mechanically): fidelity and skeptic FAITHFUL WITH CAVEATS (MINOR), red team FAITHFUL WITH CAVEATS (MAJOR: docstring bridges for the readings of 'projectif' and for disconnected bases, fixed); no mismatch: direct instance over affine noetherian normal bases, after the stated identifications, of Raynaud, LNM 119 (1970), Ch. XI, p. 159, 'si G est un S-schema abelien, Grothendieck a montre que G etait projectif sur S (cf. XI 1.4 ci-dessous)', S normal, restated in Ch. XII, p. 185; the page of XI 1.4 itself was not read; LNM 119 ruled published by the maintainer on 2026-11-27; LEAF under the maintainer's general rule of 2026-11-26.
-* Source: M. Raynaud, Faisceaux amples sur les schemas en groupes et les espaces homogenes, Lecture Notes in Mathematics 119, Springer (1970), Ch. XI, section 1, p. 159, and Ch. XII, p. 185 (publisher's preview; the page numbers of these chapter-opening pages are read from the following pages); EGA II, Publ. Math. IHES 8 (1961), (4.1.1), (5.1.1)-(5.1.2), (5.5.1)-(5.5.6), pp. 71, 94, 103-105; EGA IV2 (5.13.5), p. 133
-* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
-* Human readings recorded: none.
-* Status: open.
-
-```lean
-Y3Buzzard.SmoothNormal.RaynaudLNM119Normal
-```
-
-> y3-printed, Raynaud, Faisceaux amples sur les schemas en groupes et les espaces homogenes,
-> LNM 119 (Springer 1970), Ch. XI, p. 159 (Grothendieck's theorem, cf. XI 1.4): for every
-> noetherian ring R whose localizations at primes are integrally closed domains
-> (Y3Buzzard.SmoothNormal.IsNormalNoeth) and an FEC (Buzzard's false elliptic curve: an abelian
-> scheme of relative dimension 2 with a ring homomorphism iota : O -> End) over Spec R, there is
-> a closed immersion of A into some P^N_R over R (PNR). 'Projectif' read in EGA II's sense
-> ((5.5.1)-(5.5.2)), turned into P^N over the affine base by (5.1.2) c'), (5.5.4)(ii) and
-> (4.1.1); the alternative readings give the same through (5.5.3)(ii) or (5.5.4)(i). Gives
-> LocProjNormal (proved: Y3Buzzard.SmoothNormal.locProjNormal_of_raynaud), so
-> projectiveFalseEllipticCurve is no longer an input. One of the nine rows that replace
-> y3FullThreeRepZ30 (Y3Buzzard.SmoothNormal.y3FullThreeRepZ30_of_printed_raynaud).
 
 ### silverbergZarhinThm34Printed
 
@@ -1170,4 +1170,4 @@ ZInQ.Manuscript.PoleS12.HRankTwist.Local.TateThm2
 | cmHeight62 | proof | Claude Code lanes, at Jack's request | yes | https://github.com/Deicyde/diophantine-z-q/pull/252 |
 
 
-<!-- render stamp: claims-free 4d1b2cc79fc44246, output 16f0fb1d911c5124 -->
+<!-- render stamp: claims-free c3ed92d195757bab, output 959ad3b2ae94fa07 -->
