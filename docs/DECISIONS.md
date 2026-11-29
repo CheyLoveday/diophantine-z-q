@@ -33,6 +33,9 @@ that replaces an older one says so, and the older line stays.
   contains; statements it only outlines or asserts are argument steps. First considered: Milne, Points on Shimura
   varieties mod p, Proc. Sympos. Pure Math. 33 (1979), which proves only the pointwise classification (Lemma 1.1,
   Thm 1.2) behind `moduliMapHolomorphic`, so that row stays GLUE.
+- 2026-11-29 (delegated): A step that a print's proof leaves implicit leaves a row's strictest residual once it is a Lean
+  theorem, or once a three-lens reading shows that the printed definitions agree (first: `vonKanelLemma41Print`, the J₀
+  arithmetic in Lean and the height normalization by reading).
 - 2026-11-28 (delegated): Journal text. An author-posted copy counts as the copy read when it is the version of record
   or the author's final version, posted at or after acceptance, and the statement's number in the journal version is
   confirmed by an independent record of that version (the publisher's page or preview, Crossref, zbMATH or

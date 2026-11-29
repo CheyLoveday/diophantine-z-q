@@ -78,10 +78,44 @@ All three lenses found the proof (pp. 8–9) to be an argument with precise cita
 - for J₀, [38, (5.1)] and ∏_{p|N}(1 + 1/p) ≤ 1 + log N, with the arithmetic not shown;
 - for J₁ and J, the index and cusp formulas of [16, §3.9, pp. 106–107], with the arithmetic printed.
 
-The paper does not check that the height in Javanpeykar's theorem has its own normalization. Its one printed conversion (p. 5) concerns Bost's bound. This is the strictest residual.
+The paper does not check that the height in Javanpeykar's theorem has its own normalization. Its one printed conversion (p. 5) concerns Bost's bound. This was half of the strictest residual; §6 records that the two normalizations are identical.
 
 ## 5. Relation to the replaced row
 
 The print derives Lemma 4.1 from Javanpeykar's Theorem 1.1.1 (Algebra Number Theory 8 (2014), p. 90), which is the replaced row (`javanpeykarThm111An`), together with Diamond–Shurman §3.9's index and genus formulas, through (4.2) on p. 8 and the proof on p. 9. Mathematically, the replaced row therefore implies the new one, so the reroute does not strengthen the hypotheses. That implication is not proved in Lean.
 
 The new row covers only the three modular families and does not imply the replaced row. The two are incomparable, so this is a reroute at the same count.
+
+## 6. Addendum (2026-11-29): the normalization of the cited bound
+
+**Result: identical, from all three lenses.** The bound that von Känel cites for (4.2) is Javanpeykar's Theorem 1.1.1 (Algebra Number Theory 8 (2014), p. 90), and he applies it to Jacobians. Javanpeykar's h_Fal(X), read as the stable Faltings height of Jac X through his identification on p. 98, is von Känel's h_F of §2.1, with no shift. Three independent lenses on three model families (Claude, GPT, Gemini) read the following page images:
+- Javanpeykar, the publisher's version of record (sha256 `ec890fb41c58dee038ee2e06b530954f3aab85035238cd54a4c0ef081fcb8ea0`);
+- Szpiro, *Degrés, intersections, hauteurs*, Astérisque 127 (1985), Exp. I, numdam (sha256 `09d594b5eade8b87cbf5c4c21b04c9932e93aecc3d0aec5a297dbf4f6e9e954f`);
+- von Känel's version of record.
+
+All three answered IDENTICAL; none found a printed shift.
+
+| Lens | Verdict |
+| --- | --- |
+| Fidelity (Claude) | IDENTICAL; no shift |
+| Skeptic (GPT) | IDENTICAL as positive Hermitian norms |
+| Red team (Gemini) | IDENTICAL |
+
+**The prints.**
+- **Javanpeykar, §2.1, p. 93.** H⁰(X, Ω¹_X) carries the inner product "(ω, η) ↦ (i/2) ∫_X ω ∧ η̄".
+- **Javanpeykar, p. 94.** "We normalise this metric so that the metric on λ(Ω¹_X) = det H⁰(X, Ω¹_X) is induced by the hermitian inner product". So ‖ω₁∧…∧ω_g‖² is the Gram determinant det((i/2)∫ω_j∧ω̄_k).
+- **Javanpeykar, §2.3, pp. 97–98.** For K with "a semistable minimal regular model", h_Fal(X) = deg det p_*ω / [K : Q], with the Arakelov degree summed over all embeddings. It "coincides with the stable Faltings height of the Jacobian", citing Szpiro, Exp. I, Lemme 3.2.1.
+- **Szpiro, Lemme 3.2.1, p. 26.** |det(∫_C ω_i ∧ ω̄_j)| = |∫_J ω₁∧…∧ω_g∧ω̄₁∧…∧ω̄_g|, with no constant; the proof is on p. 27. Multiplying by 2^{−g} gives Javanpeykar's norm (1/2)^g |∫_J α∧ᾱ|, which is von Känel's ‖α_σ‖² = (i/2)^g ∫ α∧ᾱ (p. 5).
+
+**A printed confirmation.** Both papers print the same offset to the same third height:
+- Javanpeykar, p. 101 (Lemma 2.4.4): "the Faltings height h(X) utilised by Bost, Gaudron and Rémond is bigger than hFal(X) due to a difference in normalisation. In fact, we have h(X) = hFal(X) + g log(√π)";
+- von Känel, p. 5: "h_F(A) = h_B(A) − (g/2) log π", against the same Gaudron–Rémond height.
+
+The lower bound −g log(2π) in Javanpeykar's Theorem 1.1.1 is a weaker constant; p. 101 prints the sharper −log(√2 π) g. Von Känel uses only the upper bound.
+
+**Notes, none introducing a constant.**
+1. **Szpiro's own height.** Szpiro's stable modular height uses |α|² = |∫ α∧ᾱ| (p. 25), so it equals h_F − (g/2) log 2. That shift is derived, not printed, and does not apply: Javanpeykar uses Szpiro only for the integral identity.
+2. **Finite places.** The identification at the finite places, det p_*ω ≅ e*Ω^g of the identity component of the Néron model of the Jacobian, is asserted on p. 98 (Raynaud, relative duality). The cited archimedean lemma does not prove it.
+3. **Sign.** Read literally, (i/2)^g ∫ α∧ᾱ carries a sign (−1)^{g(g−1)/2}. Both papers mean the positive norm.
+
+**Effect on the rating.** The normalization half of the strictest residual (§4) is cleared (ruling 2026-11-29, by the coordinating AI agent under the maintainer's delegation); notes 2 and 3 are recorded as non-blocking. The other half, that the J₀ step cites [38, (5.1)] with the arithmetic implicit, stands until it is closed.
