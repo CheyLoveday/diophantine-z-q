@@ -91,41 +91,56 @@ height-decomposition chapter is generated from the Lean and the ratings in `docs
 that the generated chapter is current (`--fix` regenerates it), and that every field of Theorem 5.3's remaining
 hypotheses it names exists.
 
-## Status (fork `main` at `29bfbc3f`, merged 2026-11-22)
+## Status (fork `main` at `b3d625f62`, 2026-11-29)
 
-- **One theorem, [`ZInQ.OneProof.frozenTarget`](ZInQKernel/OneProof/Main.lean), proves `ZInQ.FrozenTarget` from 24
+- **One theorem, [`ZInQ.OneProof.frozenTarget`](ZInQKernel/OneProof/Main.lean), proves `ZInQ.FrozenTarget` from 38
   open hypotheses, statements not yet proved in Lean.** Lean's kernel checks it with no `sorry` and only the standard
   axioms `propext`, `Classical.choice` and `Quot.sound`. Everything else, including every finite computation, is
-  proved in Lean. Since 2026-11-18 GitHub's hosted runners run this check too: the [main build
-  cache](.github/workflows/main-build-cache.yml) workflow builds the theorem after a push to `main` that changes Lean
-  and fails unless its axioms are among these three. Its [first passing
-  run](https://github.com/Deicyde/diophantine-z-q/actions/runs/44219370755) was at `be73b91c`. After its run at `3078ae6a` (2026-11-19)
-  its runs on `main` failed, each at the workflow's disk-space guard, or were cancelled by the next landing, until
-  [#171](https://github.com/Deicyde/diophantine-z-q/pull/171) made it delete Lake's per-module setup files (48 of the build's
-  53 GB). Every run a push started since has passed, except one that was cancelled; the [latest
-  passing run](https://github.com/Deicyde/diophantine-z-q/actions/runs/45030880796) is at `29bfbc3f`, with 24 open hypotheses,
-  and the [run list](https://github.com/Deicyde/diophantine-z-q/actions/workflows/main-build-cache.yml) shows the other
-  commits it has passed on ([#62](https://github.com/Deicyde/diophantine-z-q/issues/62)). The [build-cost
-  table](docs/one-proof/CONTRIBUTING.md#what-it-costs-to-build) has no build by anyone outside the project yet.
-- **The hypotheses are premises, not axioms:** Lean proves "if they all hold, then ℤ is Diophantine in ℚ". 21 belong
-  to the six-contact height estimate (the manuscript's Theorem 4.1). The other three supply pole completeness
-  (Theorem 5.2): the manuscript's Theorem 5.3, the Cassels–Tate pairing on its curves `E_ℓ` (from which Lean proves
-  Lemma 5.4), and Silverman's forward rank-one implication. Of the 21, 8 are classed as published theorems and
-  13 as consequences of a published theorem or of the manuscript's text. Under the strict
-  count (a refereed theorem as printed, checked against the page), 4 qualify; the other 17 still need an argument or a
-  reading. AI raters assigned these classes. The live list, with each statement's source, rating and holder, is
-  [`docs/one-proof/OPEN.md`](docs/one-proof/OPEN.md).
-- **Progress:** 65 open hypotheses on 2026-11-15, 30 on 2026-11-17, 33 on 2026-11-18, 31 on 2026-11-19, 25 on 2026-11-20, 24 now. The
-  count falls when a hypothesis is proved, can rise or fall when one is restated as printed statements, and changes when the proof
-  follows the manuscript more closely: the switch away from Route K removed five hypotheses and added pole
-  completeness, following the manuscript's complex-multiplication argument in Section 4 added four, and deriving pole
-  completeness from its Section 5 replaced one by four. So it does not measure proved content.
+  proved in Lean. Since 2026-11-18 GitHub's hosted runners run this check too: the
+  [main build cache](.github/workflows/main-build-cache.yml) workflow builds the theorem after a push to `main` that
+  changes Lean and fails unless its axioms are among these three. Its
+  [first passing run](https://github.com/Deicyde/diophantine-z-q/actions/runs/44219370755) was at `be73b91c`. After
+  its run at `3078ae6a` (2026-11-19) its runs on `main` failed, each at the workflow's disk-space guard, or were
+  cancelled by the next landing, until
+  [#171](https://github.com/Deicyde/diophantine-z-q/pull/171) made it delete Lake's per-module setup files (48 of the
+  build's 53 GB). Every run a push started since has passed or was cancelled by a later run; the
+  [latest passing run](https://github.com/Deicyde/diophantine-z-q/actions/runs/46298113100) is at `b3d625f6`
+  (2026-11-29), with 38 open hypotheses, and the
+  [run list](https://github.com/Deicyde/diophantine-z-q/actions/workflows/main-build-cache.yml) shows the other
+  commits it has passed on ([#62](https://github.com/Deicyde/diophantine-z-q/issues/62)). The
+  [build-cost table](docs/one-proof/CONTRIBUTING.md#what-it-costs-to-build) has no build by anyone outside the
+  project yet.
+- **The hypotheses are premises, not axioms:** Lean proves "if they all hold, then ℤ is Diophantine in ℚ". 29 belong to
+  the six-contact height estimate (the manuscript's Theorem 4.1). The other nine supply pole completeness (Theorem 5.2):
+  the manuscript's Theorem 5.3, Cassels's Theorem 1.1 of 1962 (from which Lean proves the Cassels–Tate pairing on the
+  curves `E_ℓ` and Lemma 5.4), and seven printed theorems that, with Carayol's theorem in the form of
+  Darmon–Diamond–Taylor (`carayolThmAFrob`, one of the 29), give a point of infinite order on each `E_ℓ` of analytic
+  rank one. On 2026-11-29 eight printed theorems replaced Silverman's forward rank-one implication, and Lean then proved
+  one of them from another. AI raters classed most of the 29 as published theorems and the rest as consequences of
+  published theorems; fewer qualify under the strict count (a refereed theorem as printed, checked against the page).
+  Many ratings, among them those of the eight published statements outside the height estimate, were made by the
+  coordinating AI agent under the maintainer's delegation, which he confirmed on 2026-11-29
+  ([`docs/DECISIONS.md`](docs/DECISIONS.md)). [`STATUS.md`](STATUS.md) gives the counts, and the live list, with each
+  statement's source, rating and holder, is [`docs/one-proof/OPEN.md`](docs/one-proof/OPEN.md).
+- **Progress:** 30 open hypotheses on 2026-11-17, 33 on 2026-11-18, 31 on 2026-11-19, 25 at the end of 2026-11-20,
+  24 from 2026-11-21 to 2026-11-25, 33 at the end of 2026-11-27, 32 at the end of 2026-11-28, and 38 now. The count
+  falls when a hypothesis is proved, and can rise when one is restated as the printed statements it rests on or when
+  the proof follows the manuscript more closely. The switch away from Route K (2026-11-17) replaced its
+  Tian–Yuan–Zhang and Gross–Zagier hypotheses by pole completeness; following the manuscript's complex-multiplication
+  argument in Section 4 then added four (2026-11-18), and deriving pole completeness from the manuscript's Section 5
+  replaced it by the inputs of that section. On 2026-11-27 the integral model and Deligne's canonical model of the
+  level-three Shimura curve were restated as printed statements, and on 2026-11-29 eight printed theorems replaced
+  Silverman's rank-one implication before Lean proved one of them from another. So the count does not measure proved
+  content.
 - **AI caveat.** The manuscript was written with AI models and audited by an AI model, and the project's Lean was
-  written by AI coding agents. Published hypotheses have been compared with their printed sources by AI readers, and
-  those flagged `unread` on OPEN.md have had no statement check against the page yet. Contributors have also posted
+  written by AI coding agents. AI readers have compared the open statements with named copies of their sources, and a
+  statement with no reading on record is flagged `unread` on OPEN.md; since 2026-11-26, with no human reader available,
+  an adversarial AI reading in three independent lenses stands in for a person's. Contributors have also posted
   statement checks on [#14](https://github.com/Deicyde/diophantine-z-q/issues/14), credited in
   `docs/one-proof/credits.tsv`; two of them (2026-11-18) were made by a person against the publisher's PDF, with AI
-  drafting the reports, and `docs/one-proof/reviews.tsv` records them as the first human readings.
+  drafting the reports, the first human readings recorded. `docs/one-proof/reviews.tsv` keeps the one on a statement
+  still open, and `docs/one-proof/reviews-retired.tsv` the other and the later human readings of fields since replaced
+  or removed.
 
 ## Upstream
 
