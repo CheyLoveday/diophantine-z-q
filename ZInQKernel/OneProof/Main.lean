@@ -382,8 +382,9 @@ The trace fold (r6s-1129; `Contrib/OneProof/SerreTate/TraceOfTate.lean`, fork PR
 23 (1974), Theorem 2), through the reduction of prime-to-`p` torsion at a place of `ℚ̄` above `p`, which is
 injective, bijective by counting and compatible with Frobenius (39 → 38 assumptions).
 
-The Cassels IV re-root (hct-1129; `Contrib/OneProof/CasselsIV/Row.lean`, `Contrib/OneProof/CasselsIV/RowsFold.lean`,
-fork PR #306) re-cites the root argument `hCT` from Poonen and Stoll's report of Cassels's theorem (Ann. of Math.
+The Cassels IV re-root (hct-1129; the row `Contrib/OneProof/CasselsIV/Row.lean`, on main since 2026-11-26, and
+`Contrib/OneProof/CasselsIV/RowsFold.lean`, fork PR #306) re-cites the root argument `hCT` from Poonen and Stoll's
+report of Cassels's theorem (Ann. of Math.
 150 (1999), Introduction), which states it without proof, to Cassels, J. reine angew. Math. 211 (1962), Theorem
 1.1, p. 95, as printed: an alternating biadditive form on Ш with values in ℚ/ℤ and the one-direction `m`-criterion,
 for every elliptic curve over ℚ (`ZInQ.Manuscript.SelmerTwoPower.CasselsIVThm11Elliptic`). The binder keeps its
