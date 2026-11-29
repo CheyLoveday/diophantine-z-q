@@ -15,7 +15,7 @@ removes it. See
 
 **29 hypotheses of the H part** (in the bundles `OpenAddedLeaves31`, `OpenResearchLeaves89`), plus nine hypotheses outside the H part (`hRC`, `hCT`, `bcdtThmAPrinted`, `gzThm73NonTorsionAtLevel`, `ddtProp212a`, `serre1972Sec56a`, `ddtThm31ae`, `alThm3`, `tate1974Thm2`, from which Lean proves pole completeness, Theorem 5.2 of the 11/5 manuscript), listed at the end.
 
-* **Strict count: 22 published / 7 glue** (the strictest flagged reading; 25/4 without the three strictest-reading flags).
+* **Strict count: 21 published / 8 glue** (the strictest flagged reading; 25/4 without the four strictest-reading flags).
 * LEAF means a published, refereed theorem stated over genuine definitions in its printed form, or a direct
   instance of it (a special case that needs no argument). GLUE is everything else: a consequence of one theorem,
   a composite of several, project glue, or a leaf whose published form is still pending a reading (`kinds.tsv`,
@@ -122,6 +122,7 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 | hypothesis | bundle | kind | strict | flag class | label | tier | area | human reads | status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [`afConradThm514`](#afconradthm514) | research | published | GLUE | note, strictest |  |  | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | open |
+| [`buzzardXDV15Lit`](#buzzardxdv15lit) | research | published | GLUE | note, strictest |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`carayolThmAFrob`](#carayolthmafrob) | research | published | GLUE | note, strictest | long-pole | T4 | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-6998146928)) |
 | [`modularHTCoeff`](#modularhtcoeff) | research | consequence | GLUE | note | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open (last released by the project: #191 landed as additive code without a fold. Its premise `NewformGeometricComparison` is stronger than `ModularHTCoeff` (it fixes one of the row's two normalizations and adds algebraic coefficients...) |
 | [`moduliMapHolomorphic`](#modulimapholomorphic) | research | consequence | GLUE | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
@@ -134,7 +135,6 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 | [`bergerSurveyF`](#bergersurveyf) | research | published | LEAF | note | long-pole | T4 | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/231)) |
 | [`boutotCarayolPolarizationPrint`](#boutotcarayolpolarizationprint) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`buzzardLemma22Full5`](#buzzardlemma22full5) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
-| [`buzzardXDV15Lit`](#buzzardxdv15lit) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`dsThm966Printed`](#dsthm966printed) | research | published | LEAF | note | good-first |  | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/48)) |
 | [`egaIV1757SmoothNormal`](#egaiv1757smoothnormal) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`egaIV_9_7_7_OL`](#egaiv_9_7_7_ol) | research | published | LEAF | note | long-pole | T4 | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
@@ -175,6 +175,34 @@ AfTateLam.Conrad.AfConradThm514
 ```
 
 > Conrad, The Shimura construction in weight 2, appendix to Ribet-Stein, Lectures on Serre's conjectures, IAS/Park City Math. Ser. 9 (2001), Theorem 5.14 (Shimura) without the clause dim A_f = [K_f:Q]: V_l(A_f) is free of rank 2 over Q_l ⊗ K_f, and Frobenius at p not dividing Nl has characteristic polynomial X^2 - (1 ⊗ a_p(f))X + 1 ⊗ p chi(p)
+
+### buzzardXDV15Lit
+
+* Bundle field `HDec.HSyn.OpenResearchLeaves89.buzzardXDV15Lit`; kind **published**, strict **LEAF**, strictest **GLUE**; flag: adversarial AI reading 11-27 (docs/research/y3-adversarial-readings.md, section 9, unit U11; three independent lenses on three model families from the page images of the author's copy (PDF SHA-256 4854cb4adc99fec7eac47596dea86832e2e468f3c80d78726afeb98d2404b915), every quote checked mechanically): fidelity FAITHFUL WITH CAVEATS (MINOR), skeptic and red team FAITHFUL WITH CAVEATS (MAJOR: unstated steps on the comparison maps and the empty base, now in the docstrings); no mismatch: direct instance after the stated identifications of Buzzard (1997) Thm 2.1 with Cor. 2.3 at U = V1(5), with his own level structures and morphisms, 'X^D(U) is an algebraic stack over Z[1/M_U d]. Moreover, the morphism X^D(U) -> Spec(Z[1/M_U d]) is proper and smooth of relative dimension 1', p. 5 of that copy; the Duke typeset text was not compared; LEAF at the maintainer's request (2026-11-27) on this reading; Thm 2.1 is proved in Buzzard by citation: 'Proof. This is proved in [B], section 14. The representability result is deduced from a theorem of M. Artin.' (p. 5 of that copy), with [B] = J. F. Boutot, 'Variétés de Shimura: Le problème de modules en inégale caractéristique', pp. 43-62 of [BrLa] (Buzzard's bibliography); Cor. 2.3 is proved in Buzzard (p. 7) from Thm 2.1, Lemma 2.2 and [Kn] II.7.6 and II.7.8; LEAF (strict) by the 2026-11-29 precise-citation rule (a section named) and the proceedings rule (the [BrLa] volume counts as published); GLUE (strictest) until a permitted copy of Boutot [B] section 14 is read (real-text quote check 2026-11-29, author's copy sha256 4854cb4adc99fec7eac47596dea86832e2e468f3c80d78726afeb98d2404b915 re-downloaded and matching; robots.txt answers 403 (unavailable, RFC 9309 §2.3.1.3)).
+* Source: K. Buzzard, Integral models of certain Shimura curves, Duke Math. J. 87 (1997), section 1 (Def. 1.1, Def. 1.2, the action, the sheafification), Thm 2.1, Lemma 2.2 and Cor. 2.3, read in the author's preprint (https://www.ma.imperial.ac.uk/~buzzard/maths/research/papers/shimura.pdf), pp. 2-7 of its pagination; Duke pages UNVERIFIED; identifications: EGA II (5.5.4)(ii), Publ. Math. IHES 8 (1961), p. 104; Milne 1986 Cor. 20.2(a), p. 43 of the author's retyped edition
+* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
+* Human readings recorded: none.
+* Status: open.
+
+```lean
+Y3Buzzard.XDV15.BuzzardXDV15Lit
+```
+
+> y3-printed, Buzzard, Duke Math. J. 87 (1997) Thm 2.1 and Cor. 2.3 at U = V1(5), where M_U d
+> = 30 (author's preprint: Thm 2.1 p. 5, Cor. 2.3 p. 7), with Buzzard's own definitions: full
+> level-5 structures as O-linear isomorphisms (O/5O)_T -> A[5]_T of T-schemes (Def. 1.1, p. 3),
+> the left action alpha -> alpha o r_delta, H = kappa^-1{(a b; 0 1)} in (O/5O)^x for a fixed
+> kappa (Y3Buzzard.XDV15.kappa5), level structures as sections over S of the etale
+> sheafification on S-schemes of T -> H\F_{A/S,5}(T) (p. 4, Def. 1.2), and the morphisms of
+> X^D(U) (p. 5): a proper smooth curve X over Z[1/30] with a closed immersion into some P^N over
+> Z[1/30], and an FEC (Buzzard's false elliptic curve: an abelian scheme of relative dimension 2
+> with a ring homomorphism iota : O -> End) over X with a level-V1(5) structure, universal over
+> every Z[1/30]-scheme S (exactly one g : S -> X admits a morphism, and that morphism is
+> unique). 'Algebraic stack' and 'regular' dropped; projective over the affine base as the
+> closed immersion (EGA II (5.5.4)(ii)); comparison maps are homomorphisms by Milne 1986 Cor.
+> 20.2(a). Gives buzzardThm21Cor23V15 (proved: Y3Buzzard.b1Prime_of_literal, with
+> milneProp207At5 and Y3Buzzard.geomCard5_of_rem84). One of the eight rows that replace
+> y3FullThreeRepZ30 (Y3Buzzard.y3FullThreeRepZ30_of_printed_xdv15).
 
 ### carayolThmAFrob
 
@@ -391,34 +419,6 @@ Y3Buzzard.BuzzardLemma22Full5
 > every kappa. With milneThm125Pts and the 3-adic argument it proves the fibre rigidity at level
 > 3 (Y3Buzzard.serreRigidityFibreZ30_of_leaves), so serreRigidityLevel3 and Buzzard's
 > polarization (README B-2, B-3) are no longer inputs. One of the eight rows that replace
-> y3FullThreeRepZ30 (Y3Buzzard.y3FullThreeRepZ30_of_printed_xdv15).
-
-### buzzardXDV15Lit
-
-* Bundle field `HDec.HSyn.OpenResearchLeaves89.buzzardXDV15Lit`; kind **published**, strict **LEAF**, strictest **LEAF**; flag: adversarial AI reading 11-27 (docs/research/y3-adversarial-readings.md, section 9, unit U11; three independent lenses on three model families from the page images of the author's copy (PDF SHA-256 4854cb4adc99fec7eac47596dea86832e2e468f3c80d78726afeb98d2404b915), every quote checked mechanically): fidelity FAITHFUL WITH CAVEATS (MINOR), skeptic and red team FAITHFUL WITH CAVEATS (MAJOR: unstated steps on the comparison maps and the empty base, now in the docstrings); no mismatch: direct instance after the stated identifications of Buzzard (1997) Thm 2.1 with Cor. 2.3 at U = V1(5), with his own level structures and morphisms, 'X^D(U) is an algebraic stack over Z[1/M_U d]. Moreover, the morphism X^D(U) -> Spec(Z[1/M_U d]) is proper and smooth of relative dimension 1', p. 5 of that copy; the Duke typeset text was not compared; LEAF at the maintainer's request (2026-11-27) on this reading.
-* Source: K. Buzzard, Integral models of certain Shimura curves, Duke Math. J. 87 (1997), section 1 (Def. 1.1, Def. 1.2, the action, the sheafification), Thm 2.1, Lemma 2.2 and Cor. 2.3, read in the author's preprint (https://www.ma.imperial.ac.uk/~buzzard/maths/research/papers/shimura.pdf), pp. 2-7 of its pagination; Duke pages UNVERIFIED; identifications: EGA II (5.5.4)(ii), Publ. Math. IHES 8 (1961), p. 104; Milne 1986 Cor. 20.2(a), p. 43 of the author's retyped edition
-* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
-* Human readings recorded: none.
-* Status: open.
-
-```lean
-Y3Buzzard.XDV15.BuzzardXDV15Lit
-```
-
-> y3-printed, Buzzard, Duke Math. J. 87 (1997) Thm 2.1 and Cor. 2.3 at U = V1(5), where M_U d
-> = 30 (author's preprint: Thm 2.1 p. 5, Cor. 2.3 p. 7), with Buzzard's own definitions: full
-> level-5 structures as O-linear isomorphisms (O/5O)_T -> A[5]_T of T-schemes (Def. 1.1, p. 3),
-> the left action alpha -> alpha o r_delta, H = kappa^-1{(a b; 0 1)} in (O/5O)^x for a fixed
-> kappa (Y3Buzzard.XDV15.kappa5), level structures as sections over S of the etale
-> sheafification on S-schemes of T -> H\F_{A/S,5}(T) (p. 4, Def. 1.2), and the morphisms of
-> X^D(U) (p. 5): a proper smooth curve X over Z[1/30] with a closed immersion into some P^N over
-> Z[1/30], and an FEC (Buzzard's false elliptic curve: an abelian scheme of relative dimension 2
-> with a ring homomorphism iota : O -> End) over X with a level-V1(5) structure, universal over
-> every Z[1/30]-scheme S (exactly one g : S -> X admits a morphism, and that morphism is
-> unique). 'Algebraic stack' and 'regular' dropped; projective over the affine base as the
-> closed immersion (EGA II (5.5.4)(ii)); comparison maps are homomorphisms by Milne 1986 Cor.
-> 20.2(a). Gives buzzardThm21Cor23V15 (proved: Y3Buzzard.b1Prime_of_literal, with
-> milneProp207At5 and Y3Buzzard.geomCard5_of_rem84). One of the eight rows that replace
 > y3FullThreeRepZ30 (Y3Buzzard.y3FullThreeRepZ30_of_printed_xdv15).
 
 ### dsThm966Printed
@@ -1170,4 +1170,4 @@ ZInQ.Manuscript.PoleS12.HRankTwist.Local.TateThm2
 | cmHeight62 | proof | Claude Code lanes, at Jack's request | yes | https://github.com/Deicyde/diophantine-z-q/pull/252 |
 
 
-<!-- render stamp: claims-free 9a77126e9a187c9d, output cd792f05d04bebc3 -->
+<!-- render stamp: claims-free 538d2be4288c85ed, output 63ac35af57ab6535 -->
