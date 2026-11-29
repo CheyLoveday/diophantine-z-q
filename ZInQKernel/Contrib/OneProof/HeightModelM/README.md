@@ -6,6 +6,8 @@ Item M of the Gaudron–Rémond statement checks. An adversarial reading of the 
 one point: there was no Lean identification between the height computed on the full semistable
 Néron model (`ZInQ.SemistabAssembly.IsAnStableHeightSS`) and the height GR1 §2.3 defines on a
 semi-abelian model. This directory supplies it, from one printed leaf, EGA IV₃ (9.7.7).
+`DJSBost.lean` adds the arithmetic of a printed chain for the bound of the row
+`gaudronRemondDuke163Bost`.
 
 ## What is proved
 
@@ -30,9 +32,25 @@ semi-abelian model. This directory supplies it, from one printed leaf, EGA IV₃
 * **Direction.** The new rows imply the old fields (proved). The converse, from the GR1 height to
   the Néron-model height (a semi-abelian model's height is computed on some semistable Néron
   model), is not proved in the tree, so the GR1 rows are not shown equivalent to the old fields.
+* `djsBostLower` (`DJSBost.lean`) is the arithmetic of a printed chain for the bound
+  `h_F(A) ≥ -(3/2) g` of the row `ZInQ.GRDuke163.GaudronRemondDuke163Bost`, with every height a
+  real variable. Its hypotheses: Bost's shift `h = h_F + (g/2) log π` for `A` and for
+  `Z(A) = A⁴ × Â⁴` (`hBA`, `hBZ`); Bost's `h(A) = (1/8) h(Z(A))` (`hBost`; Séminaire Bourbaki,
+  exposé 795, p. 155); `κ₀ = log(π √2)` (`hκ₀`); a correction term `L ≥ 0` (`hL`);
+  de Jong–Shokrieh (1.7) for `Z(A)`, `-(8 g κ₀) + L ≤ h_F(Z(A))` (`hdJS`); and
+  `(1/2) log(2π²) < 3/2` (`hnum`). Its conclusion is `-(3/2) g ≤ h_F(A)`. The steps are
+  `zarhinHeight_of_bost` (`h_F(Z(A)) = 8 h_F(A)`) and `djsBostLowerFaltings`
+  (`-(g/2) log(2π²) ≤ h_F(A)`, without `hnum`). The printed chain is read in
+  `docs/research/djs-bost-raynaud-lower-bound-1129.md`.
 
-Axioms of every theorem: `propext`, `Classical.choice`, `Quot.sound` (`Check.lean`). No `sorry`,
-no `axiom`, no build-time code.
+  `TailZ117.lean` removes `gaudronRemondSec9LowerGR1Weak` and fills it by
+  `ZInQ.GRDuke163.gaudronRemondSec9LowerGR1Weak_of_duke163` from the leaf
+  `gaudronRemondDuke163Bost`, which it adds. At 37abc100c that leaf is a field of
+  `OpenResearchLeaves89` (`TailZ118.lean`), so a hypothesis of `ZInQ.OneProof.frozenTarget`, and
+  no module of the chain imports `DJSBost.lean`.
+
+Axioms of every theorem that `Check.lean` prints (it does not import `DJSBost.lean`): `propext`,
+`Classical.choice`, `Quot.sound`. No `sorry`, no `axiom`, no build-time code.
 
 ## Files
 
@@ -55,9 +73,12 @@ no `axiom`, no build-time code.
   identification.
 * `Rows.lean`: the printed rows `GaudronRemondSec9LowerGR1` (and its weak form) and
   `GaudronRemondThm14GR1`, and their implications to the old rows.
+* `DJSBost.lean`: `zarhinHeight_of_bost`, `djsBostLowerFaltings` and `djsBostLower`, for the row
+  `gaudronRemondDuke163Bost`. Imports Mathlib only; `ZInQKernel/Contrib/AllContrib.lean` is its
+  only importer.
 * `FoldCheck.lean`: `OpenResearchLeaves79M`, `openResearchLeaves79_of_M`, `frozenTargetM`. It
   imports `TailZ107` (the chain top when it was written) and the headline modules, not `Main`.
-* `Check.lean`: `#print axioms` for the theorems above.
+* `Check.lean`: `#print axioms` for the theorems above, except those of `DJSBost.lean`.
 
 ## Reading notes
 

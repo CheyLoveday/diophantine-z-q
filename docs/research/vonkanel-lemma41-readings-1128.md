@@ -139,3 +139,14 @@ The lower bound −g log(2π) in Javanpeykar's Theorem 1.1.1 is a weaker constan
 No independent record names "Lemma 4.1": arXiv 2109.07917 and arXiv 2411.17930 cite the article without lemma numbers.
 
 **Effect on the rating** (ruling 2026-11-29, by the coordinating AI agent under the maintainer's delegation). The strict LEAF stands, on the text of the version of record, which its licence permits us to use. Under the strictest reading the row is GLUE again: neither the numbering nor the published text is confirmed from a lawful copy (R1), so the strictest LEAF recorded after §6 and #284 is reverted. §6's normalization comparison also holds against arXiv v2's §2.1, and #284 still checks the J₀ arithmetic from (4.1), (4.2) and the Diamond–Shurman formulas; the p. 9 sentence that #284 closes is attested only in the version of record.
+
+**Second custody search (2026-11-29, 16:53-17:00 UTC).** robots.txt was read first on every host and no request went to
+cambridge.org (link and pdf_url entries pointing there were not followed). Crossref records the licence CC BY 4.0 from
+2021-05-19. Unpaywall lists one open-access location, the publisher's; OpenAlex the publisher's and a DOAJ metadata
+record (no repository full text); OpenAIRE four instances, all the DOI or the publisher; DOAJ's full-text link goes to
+the publisher; zbMATH (Zbl 1473.11128) gives the DOI only; MPG.PuRe has no record. arXiv 1310.7263 has only v1 (27
+October 2013) and v2 (23 March 2014), and none of the author's arXiv preprints is a later version of the article; the
+author's site repository carries only template files. Not reachable from our network that day, so not searched: HAL and
+fatcat (proxy errors), Zenodo (HTTP 403, a network block) and Internet Archive Scholar (a rate-limit page in place of
+robots.txt); the ETH Research Collection's robots.txt bars its search interface. No lawful copy of the version of record
+was found, and the residual stands.

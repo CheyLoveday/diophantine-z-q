@@ -3,6 +3,9 @@
 One line per decision: date, what was decided, and where (issue, pull request or comment). Newest first. A decision
 that replaces an older one says so, and the older line stays.
 
+- 2026-11-29: The maintainer, asked by the lead whether he had delegated rulings to the agents: "Yes I delegate
+  ruling to the agents." The lines marked "delegated" stand under this delegation; a later decision by the maintainer
+  replaces any of them.
 - 2026-11-28: The maintainer delegated the open rulings of this date to the AI agent that coordinates the project's
   lanes: "I don't have any clarity on those decisions, do whatever you think is best for the project." The lines
   marked "delegated" were decided under that delegation. Every earlier decision stands, including the rule that a
@@ -62,6 +65,65 @@ that replaces an older one says so, and the older line stays.
   its authors' final version posted at or after acceptance (the journal-text rule applied to the citing paper), its
   version of record is confirmed by Crossref with the cited work among its deposited references, and it shares no
   author with the cited paper (first: `bcdtThmAPrinted`).
+- 2026-11-29: `hCT` is re-cited from Poonen–Stoll's report of Cassels's theorem (Ann. of Math. (2) 150 (1999),
+  Introduction), which states it without proof (the maintainer, 2026-11-21,
+  [#125](https://github.com/Deicyde/diophantine-z-q/issues/125)), to Cassels, Arithmetic on curves of genus 1. IV,
+  J. reine angew. Math. 211 (1962), Theorem 1.1, p. 95, as printed: an alternating biadditive form on Ш with values in
+  Q/Z and the one-direction m-criterion, at k = ℚ for every elliptic curve over ℚ
+  (`SelmerTwoPower.CasselsIVThm11Elliptic`, `ZInQKernel/Contrib/OneProof/CasselsIV/Row.lean`, on main since
+  2026-11-26). The maintainer cleared the fold over the claim on `hCT` of 2026-11-20; the re-root and its rating are
+  delegated. The two statements are incomparable, so this is a re-root at the same count, not a swap to a stronger
+  statement (2026-11-24, 2026-11-26): the binder keeps its name, its type changes, and pole completeness comes from
+  `HRankV1.poleCompleteness_of_rows_casselsIV` ([#306](https://github.com/Deicyde/diophantine-z-q/pull/306)), which
+  reads the row through the form printed by Poonen–Stoll (`CasselsIV/Glue.lean`). Strict LEAF on a three-lens reading
+  of the GDZ scan, made on a draft with the same clauses and checked on the row as stated by a delta note, with every
+  quote checked by a fourth model family; strictest GLUE: Paper III and Lang–Tate not read, class field theory cited as
+  well known, the step from a prime q to every m implicit
+  ([docs/research/hct-cassels-iv-readings-1129.md](research/hct-cassels-iv-readings-1129.md)).
+- 2026-11-29 (delegated): Books. A book counts as a printed source for the results it proves when it was published
+  with an ISBN by a publisher or in an edited series, including an edition its author republished (Milne, Arithmetic
+  Duality Theorems, 2nd ed., BookSurge 2006; Roquette, Hamburger Math. Einzelschriften N.F. 1, 1970). It is read in a
+  lawful copy that identifies that edition (title page, ISBN, pagination), with any differences from the printed text
+  recorded, and citations inside it follow the precise-citation line above.
+- 2026-11-29 (delegated): Constructions in one print. A statement that posits objects satisfying several numbered
+  theorems of the one print that constructs them counts as a published statement, read as a direct instance, when
+  three lenses find each conjunct a direct instance or a weakening of its theorem, every conjunct about the same
+  constructed objects with the print's own normalizations (an identification between sections only where the print
+  states it), and nothing added beyond the print; the steps from it to the statement it replaces are proved in Lean.
+  A conjunct that needs another source's objects or a reader's normalization is a consequence step.
+- 2026-11-29 (delegated): Prerequisites inside a printed proof. A proof printed in the source meets the proof
+  condition of the strict count when every load-bearing citation in it is precise (a numbered result, a section or a
+  page of a printed source, books included under the Books line); a standard named theorem used as a tool without a
+  locator, and a precisely cited source that was not read, are strictest residuals, not strict failures.
+- 2026-11-29 (delegated): Proof and outline. Readers classify each load-bearing step of a printed proof as argued,
+  precisely cited, routine (with the reason), a standard named tool, or announced only. A proof whose load-bearing
+  steps are all of the first four kinds meets the strict proof condition, its omissions being strictest residuals; one
+  announced-only load-bearing step makes it an outline, an argument step that needs Lean or the maintainer. A deferral
+  to another work's arguments counts as precisely cited only when the print itself fixes which argument is meant (a
+  reader's choice of locator does not), and carrying that argument over is left to the reader, a strictest residual.
+  When readers disagree, the stricter reading holds.
+- 2026-11-29 (delegated): Constructions in one print, scope. A numbered theorem of the print includes the assertion of
+  a numbered section and a numbered display, read with the definitions in force there; an unnumbered remark without
+  proof is not one.
+- 2026-11-29 (delegated): Source access, archives and J-STAGE. J-STAGE's robots rules disallow the AI agents on its
+  PDF URLs, and copies fetched there are withdrawn, as with cambridge.org. An archived copy counts only when the
+  article's own licence allows redistribution, the archive's robots rules allow the fetch, and the file is the version
+  of record or the accepted manuscript with its provenance recorded; an archive capture of a host whose robots rules
+  disallow the agents does not count.
+- 2026-11-29 (delegated): Books, scope. The ISBN in the Books line is illustrative: a book published by a publisher
+  or in an edited series before ISBNs existed counts the same way (Serre, Abelian l-adic representations and elliptic
+  curves, W. A. Benjamin, 1968). A precise citation of a paper in a published proceedings volume, of any date, meets
+  the proof condition of the strict count; the strictest count needs that paper read in a lawful copy and the
+  statement proved there.
+- 2026-11-29 (delegated): Source access, agents and re-fetches. The AI agents fetch with their tools' own user agent,
+  never a browser's; a page served only to browsers, or a challenge page, is a refusal. A copy first fetched against
+  these rules stays citable when a fetch that follows them reproduces its bytes exactly, with that fetch as its
+  provenance; otherwise it is withdrawn.
+- 2026-11-29 (delegated, the lead): Source access, unreadable robots.txt. When a host answers a request for its
+  robots.txt with a 4xx status (403 or 404 alike), there is no rule to honour: RFC 9309 §2.3.1.3 calls the file
+  unavailable, and the host's pages may be fetched (first: www.ma.imperial.ac.uk, 403, for the author's copy of Buzzard
+  1997). A 5xx status or no answer makes the file unreachable, and nothing on the host is fetched until it can be read
+  (RFC 9309 §2.3.1.4).
 - 2026-11-28 (delegated): Journal text. An author-posted copy counts as the copy read when it is the version of record
   or the author's final version, posted at or after acceptance, and the statement's number in the journal version is
   confirmed by an independent record of that version (the publisher's page or preview, Crossref, zbMATH or

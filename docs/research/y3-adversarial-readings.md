@@ -516,6 +516,14 @@ Effect, if folded: `projectiveFalseEllipticCurve` (consequence) leaves; `egaIV17
 `Y3Buzzard.SmoothNormal.y3FullThreeRepZ30_of_printed_raynaud` of nine rows, each a printed statement or
 a direct instance of one.
 
+**Later (2026-11-29): the copy is withdrawn.** The preview pages read above (Ch. XI, SHA-256 3263d919…; Ch. XII,
+SHA-256 4d4926d5…) were fetched from a host whose robots rules disallow the AI agents. Under the source-access
+decision of 2026-11-29 they are no longer cited, and since LNM 119 is not openly licensed the row's rating reverts to
+GLUE in both counts until a lawful copy is read. A custody search found none: GDZ has no copy of the volume;
+Étesse, Ann. Sci. ENS 35 (2002), p. 599, cites XI 1.4 by number but applies it only over smooth bases of finite type
+over a field; Moret-Bailly, Astérisque 129 (numdam), II.3.3 and VI.3.1 suggest a derivation over a normal noetherian
+base that is not printed as such, and VI.3.1 itself cites Raynaud XI 1.13. The readings above stay as records.
+
 ## 12. Addendum: the Deligne row, units U14-U18
 
 The open row `Y3Hodge.DeligneCanonicalModelY3EveryPrint` (Shimura's Main Theorem I for Y₃, stated for every witness of
@@ -538,14 +546,33 @@ The row is proved in Lean from T2a, T2b and W-a; the moduli clauses from T2a, T2
 
 Sources read: Voight, the author's corrected edition v1.0.7u (SHA-256
 a9316b834dbd500c52cd3a981c3205c9f4145b217042b213d23f696aee84b0f0), pp. 796-811, which states that it differs from the
-printed edition (errata fixed, addenda, pages and numbering slightly different); the statements' quotations were taken
-from the Springer print (SHA-256 f6c56f6ca7b4bee139b88865a3cf045f899da59d0217618c4dc81daf19ef1ad4, read by the literature
-lane) and match this edition word for word for 43.6.12, 43.6.14, 43.6.27 and 43.6.28; in Ch. 43 the print's pages run
-about 14 higher;
+printed edition (errata fixed, addenda, pages and numbering slightly different), compared with the version of record
+(open access, CC BY-NC 4.0; SHA-256 f6c56f6ca7b4bee139b88865a3cf045f899da59d0217618c4dc81daf19ef1ad4), fetched on
+2026-11-29 from archive.org (item quaternion-algebras, uploaded by a private account, byte-identical to the publisher's
+file; archive.org's robots.txt allows the fetch); in Ch. 43 the print's pages run about 14 higher;
 Cornut-Vatsal, the EMS Press open-access copy (47ff862cffc6980c79a63ef041762397dcdf5b71155ce4d7d09d65e16507b109),
 pp. 263, 291-302; Boutot-Carayol, numdam's scan of the volume (2a9aa0b0a046cb37e4d6b6ccc06dfaa00f10d90223ac9d2cb94918d069295119),
 pp. 1-2, 45, 125-132. Lean read with kernel printouts of every constant used (`#print` with docstrings on the built
 world; SHA-256 b74221a0…586e and 42511a3e…5cc2) and a printout fixing the Artin map's normalization (913b1b0b…77ca).
+
+Comparison of the version of record with the author's edition (2026-11-29): every item below carries the same number
+and the same statement in both copies, typography aside. The version of record's series and copyright pages identify
+Graduate Texts in Mathematics 288 (Springer, 2021), ISBN 978-3-030-56692-0 (eBook ISBN 978-3-030-56694-4),
+DOI 10.1007/978-3-030-56694-4, open access under CC BY-NC 4.0.
+
+| Item | Version of record, page | Author's edition, page |
+| --- | --- | --- |
+| Theorem 43.4.6 | 810 | 796 |
+| 43.6.12 | 819 | 805 |
+| Main Theorem 43.6.14 | 819 | 805 |
+| Lemma 43.6.16 | 819 | 806 |
+| Remark 43.6.27 | 821 | 808 |
+| Proposition 43.6.28 | 822 | 808 |
+
+The one difference found lies outside the statements: the proof of Proposition 43.6.28 cites Exercise 7.6 in the version
+of record and Exercise 7.3 in the author's edition. The version-of-record locators of the T2a docstring
+(`DelignePrintShaped/Prints.lean`) match: the setting of §43.6 on p. 817, 43.6.12 and 43.6.14 on p. 819, the proof on
+pp. 819-823 with the injectivity argument on p. 823, Remark 43.6.27 on p. 821, Proposition 43.6.28 on p. 822.
 
 | Unit | Statement | Fidelity | Skeptic | Red team |
 | --- | --- | --- | --- | --- |
@@ -816,6 +843,33 @@ Lemma 4.11 rested on copies of the same kind and are withdrawn; Gee and Kisin, F
 in arXiv:1208.3179v5, cite "Lemma 4.11 of [DDT97]" (p. 12), with [DDT97] the 1997 reprint (p. 41). The number
 of Theorem 3.1 now rests on Wake and Wang-Erickson.
 
+Scout note (2026-11-29, one reader). The standard steps implicit in DDT's proof of (d) close at every prime p ≠ ℓ
+where π_{f,p} is principal series or supercuspidal, from printed statements: Carayol, Ann. Sci. ÉNS 19 (1986), 0.5, p.
+410 (σ(π_p) determined by the L- and ε-factors of all twists, citing Kutzko); Tunnell, Invent. Math. 46 (1978),
+(3.2.1), p. 185 ("if π = π(σ) we have cond(π) = a(σ)"); DDT p. 54 (the exponents m_p); Casselman, Math. Ann. 201
+(1973), Thm 1, p. 302 (any central character), the Remark on pp. 306–307 (the conductor as the ε-factor exponent), (M
+2), p. 309, and Thm 4, p. 313. At the special π_p (N ≠ 0), the λ-adic realization of the Weil–Deligne representation
+with its conductor, and the Weil–Deligne ε-factor/conductor identity, are in Tate, Number theoretic background (Proc.
+Sympos. Pure Math. 33, part 2, §§4.1–4.2), whose only copy is on a host whose robots rules disallow our agent; the
+residual stands. Copies read: Carayol, numdam, sha256 d4a5fb6b… (printed = PDF + 407); Tunnell, GDZ
+PPN356556735_0046/LOG_0017, sha256 9f3e9485… (printed = PDF + 177); Casselman, GDZ PPN235181684_0201/LOG_0060, sha256
+a4980e5b… (printed = PDF + 299); DDT, authors' 2007 revision, sha256 254f6e29….
+
+Residual (2026-11-29, one reader). Two parts are added to the strictest residual from the same reader's page images of
+Carayol's print. First, the identification of ρ_f with Carayol's σ^λ(π_p) (the a_p ↔ π_{f,p} dictionary) is implicit
+in DDT's proof (p. 87). Second, as a named part, Deligne's letter: for F = ℚ, Carayol's proof of Théorème (A) (§12.3,
+pp. 458–459) takes Théorème (B′) from Deligne [D.2], "Lettre à Piatetskii-Shapiro, 1973" (bibliography, p. 467), an
+unpublished letter: "Dans le cas où F est le corps ℚ, la preuve du théorème (B′) est due à Deligne [D.2] à la suite
+d'un travail de Langlands [L.1]" (p. 412), with [L.1] Langlands, Modular forms and l-adic representations, Antwerp II,
+Lecture Notes in Math. 349 (1973), 361–500 (p. 468); Carayol's §§1–11 assume F ≠ ℚ ("Le corps F est supposé distinct
+de ℚ", p. 413). The rating does not change: LEAF in the strict count, GLUE in the strictest.
+
+Outline at F = ℚ (2026-11-29, three lenses). Read with the outline test of the same day, Carayol's proof of
+Corollaire 0.8 and of Théorème (A) at F = ℚ is an outline: it rests on Deligne's unpublished letter [D.2] and on
+modifications of its own arguments that it calls "faciles et toujours contenues dans [L.1]" (p. 419), with no
+locator in [L.1] beyond "à la fin de l'article" for the proposition of 11.4 (p. 451). The row's print is DDT, whose
+proof of (d) cites Théorème (A) precisely, so the strict rating stands; the outline belongs to the strictest residual.
+
 ### 14.4 Unit U29 (2026-11-29): the definition re-sourced
 
 The definition of "absolutely irreducible" in 14.2(B) was first read in Detinko-Flannery, *Computing in nilpotent matrix
@@ -950,3 +1004,69 @@ mod-p theorem of §§5-6 of this paper, not the §§1-2 read here.
 
 Ratings: M1, (b) and (c) are not LEAFs through Milne 1979; M1 stays a consequence until the merge, and
 `moduliMapHolomorphic` enters as a consequence (GLUE), strict and strictest, with the named steps above.
+
+## 16. Addendum (2026-11-29): the moduli-map row against Milne's Handbook chapter, unit U30
+
+The row `moduliMapHolomorphic` (section 15: a consequence, GLUE) was read for a LEAF route or a re-root against
+J. S. Milne, *Shimura varieties and moduli*, in *Handbook of Moduli*, Vol. II (G. Farkas, I. Morrison, eds.), Adv.
+Lect. Math. 25, International Press (2013), 467-548 (zbMATH Zbl 1322.14012): the publisher-typeset PDF on the
+author's site, which the author's page describes as the published version (SHA-256
+7237c2a4dda0727923d4ec3d9c6ca8aac6e618ed90be3fa3c6ba34f79b94aaaa; printed page = PDF page + 466), pp. 467, 473-475,
+487-489, 504-506, 508-509, 523, 536 and 541-543. Also read: Milne, *Introduction to Shimura varieties*, Clay Math.
+Proc. 4 (2005), pp. 285-286 and 291-293 (SHA-256 f5727871…4e54); Serre, *Géométrie algébrique et géométrie
+analytique*, Ann. Inst. Fourier 6 (1956), pp. 13 and 29-30 (numdam); Deligne, *Théorie de Hodge II*, Publ. Math.
+IHÉS 40 (1971), pp. 50-51 (numdam). Under the decision of 2026-11-28 on proceedings volumes (delegated;
+docs/DECISIONS.md), applied on 2026-11-29 to this collection volume, the chapter counts as published for the
+statements it proves. The folios 473-543 and the contents fit the published pagination; p. 467 carries no publisher
+line, and p. 548 was not read.
+
+| Unit | Row | Fidelity | Skeptic | Red team |
+| --- | --- | --- | --- | --- |
+| U30 | `ModuliMapHolomorphic` against Thm 11.18(a), and a re-root at the row's datum | NOT FAITHFUL, BLOCKING | FWC, MAJOR | NOT FAITHFUL, BLOCKING |
+
+### 16.1 What the chapter proves, and what it does not
+
+Theorem 11.18 (pp. 542-543), for a Shimura datum of abelian type: "(a) for any smooth algebraic variety S over C,
+and ξ ∈ F(S), the map s ↦ α(ξ_s): S(C) → Sh_K(C) is regular". The row's datum (`G = B^×`, `X = ℍ^±`, `K = K₃`) is of
+abelian type (`G^der = SL₁(B)`, simply connected of type A₁; Thm 10.21(a), p. 536), and the proof of (a) does not use
+the clause "Z(ℚ) is discrete in Z(ℝ)", which fails for the centre `𝔾_m`; the fine-moduli clause and part (b) are
+therefore not available here. The three readers found:
+
+- The proof of (a) is three sentences, each resting on citations outside the chapter: p. 523 (a family of abelian
+  motives defines a polarizable variation of Hodge structure: "When M can be represented in the form (A, p, m) on S,
+  this is obvious", the general case cited to [54], [9], [26] and [38], 2.40); Thm 7.8 (p. 506: "Same as that of
+  Theorem 7.3", which cites [23], 4.3.3); and Borel's theorem, Thm 4.3 (p. 487, citing Borel 1972, with Baily-Borel
+  1966 for the algebraic structure of `Sh_K`). The map α rests on Lemma 11.17 ("The proof involves only routine
+  checking") and on an asserted bijection `F_K(ℂ) → H_K(ℂ)/≈`. For the compact curve here, Serre's Prop. 15 (GAGA,
+  p. 29, read) can stand in for Borel's extension step; the algebraic structure of `Sh_{K₃}` still rests on the unread
+  Baily-Borel.
+- The standing hypothesis "t₀ is a polarization of (V, ρ_R ∘ h) for all h ∈ X" (p. 541) fails literally for
+  `X = ℍ^±`: one pairing polarizes one half-plane. The theorem has to be read on `X⁺`, as the `G(ℚ)₊` of Lemma 11.17
+  suggests. The torsion freeness that Thm 4.2-4.3 need is not a hypothesis of 11.18; at `K₃` it is proved in Lean
+  (`DelignePSMilne.Freeness.stabilizer_trivial`).
+- The theorem concerns Milne's functor `F_K` (families of abelian motives with tensors, a polarization among them,
+  and an adelic `K`-orbit of markings satisfying condition (**)), not the row's polarization-free families.
+
+### 16.2 From Theorem 11.18(a) to the row
+
+A re-root would state 11.18(a) at the row's datum and derive the row from it. The derived steps:
+
+| Step | Status |
+| --- | --- |
+| (i) the row's family (`R1famAbPropsP`) as an element of `F_{K₃}(Y_ℂ)` | neither printed nor in Lean: the row's family carries no polarization (Lean has a principal Riemann form only fibrewise) |
+| (ii) Milne's `α(ξ_s)` against the row's `[z, g]` and `IsLevelPoint` | neither (the base point, homology against cohomology, the inverse in the level, `G(ℚ)₊` against `B^×`) |
+| (iii) a bijective regular map of smooth proper curves over ℂ is an isomorphism | asserted in Milne (p. 475; Clay Cor. 3.16, citing AG 8.19); Serre's Prop. 15 with a standard argument covers it; not in Lean |
+| (iv) the inversion of p. 475 | printed for elliptic modular curves only (Prop. 1.2 and Thm 1.4) |
+| (v) from `Π⁻¹ ∘ (ℍ → Sh_{K₃}(ℂ))` to `IsHolFamily` | ingredients printed (Clay Prop. 3.1; GAGA p. 13) and the composition step in Lean (`isHolFamily_comp`); the identification of `Sh_{K₃}^an` with `⊔ Γ\ℍ` rests on the unread Baily-Borel |
+
+A re-root would also need Lean vocabulary the tree does not have: abelian motives or polarized QM families with
+tensors, adelic level orbits, `Sh_K` as a variety, and α. Decision of 2026-11-29 (delegated): no re-root; the row stays
+GLUE, parked with `modularHTCoeff`, with its recorded LEAF path (Lean proofs of the named steps).
+
+### 16.3 What the chapter adds
+
+Two of the row's named steps (section 15) are now printed in a read, published source. Step (1), algebraization:
+Thm 7.13 (pp. 508-509) proves that over a smooth complex `S`, families of abelian varieties are equivalent to
+polarizable integral variations of Hodge structure of type {(−1,0),(0,−1)}. Step (3), holomorphy and then regularity
+of the classifying map: Thm 11.18(a), modulo the unread Borel 1972. Neither suffices to flip the row: steps (2), (4),
+(5) and the convention bridge remain, and 11.18(a) reaches the row only through (i)-(v) above.

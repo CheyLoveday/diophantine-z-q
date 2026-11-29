@@ -4,12 +4,13 @@ declaration: theorem
 origin: cited
 statement: formalized
 proof: formalized
-lean: ZInQ.Manuscript.PoleS12.lemma54At_of_casselsTatePairing, ZInQ.Manuscript.PoleRC.Lemma54At
+lean: ZInQ.Manuscript.PoleS12.lemma54At_of_casselsTatePairingPS, ZInQ.Manuscript.PoleRC.Lemma54At
 ---
 
 # Lemma 5.4 from the Cassels–Tate pairing
 
-Assume the Cassels–Tate pairing on the curves $E_\ell:y^2=x(x-\ell)(x+3\ell)$. Let $\ell$ be a positive
+Assume the Cassels–Tate pairing on the curves $E_\ell:y^2=x(x-\ell)(x+3\ell)$, in the form Poonen and Stoll
+print. Let $\ell$ be a positive
 squarefree integer with $\ell\equiv11\pmod{12}$. If the explicit 2-Selmer system of $E_\ell$ has eight
 elements, that is dimension $3$, then $\operatorname{corank}_{\mathbb Z_2}\mathrm{Sel}_{2^\infty}(E_\ell/\mathbb Q)=1$.
 
@@ -28,7 +29,7 @@ $\dim F[2]=0$ and $r+s=1$.
 
 ## Depends on
 
-- [The cited inputs: the Cassels–Tate pairing and Silverman's rank-one implication](cited-inputs.md)
+- [The Cassels–Tate pairing in Poonen and Stoll's form, from Cassels' Theorem 1.1](pairing-ps-form.md)
 
 ## Sources
 

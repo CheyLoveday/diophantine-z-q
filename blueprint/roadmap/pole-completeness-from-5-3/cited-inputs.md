@@ -3,29 +3,30 @@ article_id: af_da5f38b69bfe3d6aee9db599
 declaration: def
 origin: cited
 statement: formalized
-lean: ZInQ.Manuscript.PoleS12.CasselsTatePairingCurves, ZInQ.Manuscript.PoleS12.SilvermanRank.SilvermanAEC_C_16_5_5_RankOne
+lean: ZInQ.Manuscript.SelmerTwoPower.CasselsIVThm11Elliptic, ZInQ.Manuscript.SelmerTwoPower.CasselsIVThm11
 ---
 
-# The cited inputs: the Cassels–Tate pairing and Silverman's rank-one implication
+# The cited input: Cassels' Theorem 1.1
 
-Write $E_\ell:y^2=x(x-\ell)(x+3\ell)$. The derivation of Theorem 5.2 from Theorem 5.3 uses two cited
-statements besides Theorem 5.3.
+Write $E_\ell:y^2=x(x-\ell)(x+3\ell)$. Besides Theorem 5.3 and a point of infinite order on each curve, the
+derivation of Theorem 5.2 from Theorem 5.3 uses one cited statement.
 
-- **The Cassels–Tate pairing on the curves $E_\ell$.** For every positive squarefree $\ell\equiv11\pmod{12}$
-  there is a biadditive pairing $Ш(E_\ell/\mathbb Q)\times Ш(E_\ell/\mathbb Q)\to\mathbb Q/\mathbb Z$ that is
-  alternating and whose kernel is the maximal divisible subgroup of $Ш(E_\ell/\mathbb Q)$. This is Cassels'
-  theorem as Poonen and Stoll restate it in their introduction; the manuscript cites it in the proof of
-  Lemma 5.4. Because that sentence reports the theorem rather than proving it, the project counts this
-  statement as glue until it is re-cited to a source that proves it and that page is read.
-- **Silverman's rank-one implication.** For every elliptic curve $E$ over $\mathbb Q$ and every entire
-  continuation $F$ of $L(E,s)$ from $\operatorname{Re}s>3/2$, if $F(1)=0$ and $F'(1)\ne0$ then $E(\mathbb Q)$
-  has rank $1$. This is the rank-one line of the display in Silverman, *The Arithmetic of Elliptic Curves*,
-  2nd ed., Appendix C, Evidence 16.5.5, p. 453, which records the work of Gross, Zagier and Kolyvagin
-  and, by the text after it, needs no modularity assumption. It is the rank half of the manuscript's
-  Lemma 5.5, the only half the Lean proof uses (`ZInQ.Manuscript.PoleS12.SilvermanRank.rankOne_of_aec`).
+**Cassels' Theorem 1.1.** For every elliptic curve $E$ over $\mathbb Q$ there is a biadditive form
+$l:Ш(E/\mathbb Q)\times Ш(E/\mathbb Q)\to\mathbb Q/\mathbb Z$ with $l(\xi,\xi)=0$ for every $\xi$, such that
+for every integer $m\ge1$ and every $\eta\inШ(E/\mathbb Q)$: if $l(\xi,\eta)=0$ for every $\xi$ with
+$m\xi=0$, then $\eta=mH$ for some $H\inШ(E/\mathbb Q)$.
 
-Neither is proved here. `ZInQ.OneProof.frozenTarget` takes Theorem 5.3, the pairing and Silverman's
-implication as its hypotheses `hRC`, `hCT` and `hRank`.
+This is Cassels, *Arithmetic on curves of genus 1. IV*, J. reine angew. Math. 211 (1962), Theorem 1.1,
+p. 95, over the number field $\mathbb Q$. The print's form is naturally defined; the statement here only
+says that such a form exists. The manuscript cites the pairing in the proof of Lemma 5.4 through Poonen
+and Stoll's restatement, and [the form Poonen and Stoll print](pairing-ps-form.md) is proved from this
+theorem.
+
+`ZInQ.OneProof.frozenTarget` takes this theorem as its hypothesis `hCT`, beside Theorem 5.3 (`hRC`);
+`docs/one-proof/OPEN.md` gives its reading steps and rating. The other cited input of the manuscript's
+Section 5.1, the rank half of Lemma 5.5, enters only as
+[a point of infinite order](point-of-infinite-order.md) on the curves $E_\ell$, proved from
+[seven printed inputs](printed-rank-inputs.md).
 
 ## Depends on
 
