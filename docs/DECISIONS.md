@@ -129,6 +129,21 @@ that replaces an older one says so, and the older line stays.
   unavailable, and the host's pages may be fetched (first: www.ma.imperial.ac.uk, 403, for the author's copy of Buzzard
   1997). A 5xx status or no answer makes the file unreachable, and nothing on the host is fetched until it can be read
   (RFC 9309 §2.3.1.4).
+- 2026-11-29 (delegated): Identifications made by the print. A print's own identification of a term it uses with a
+  named construction of a cited work (Serre–Tate, Ann. of Math. 88 (1968), p. 494: "the Néron minimum model", with
+  "(cf. [14, Ch. II])"; Milne, Arithmetic Duality Theorems, 2nd ed., p. 319: "The fundamental theorem of Néron (1964)
+  on the existence of canonical models can be stated as follows") fixes what the term denotes. It is a reading step,
+  not a citation offered as a proof, so the precise-citation line's rule on whole chapters does not apply, provided it
+  points to one construction. For the strictest count it is closed by the prints' own cross-references at the level
+  they assert it, as for `R3`'s identification of Néron's, Serre–Tate's and Oort's identity components; a comparison
+  the prints do not assert (for instance a general one between Néron's p-varieties and schemes) is a strictest
+  residual.
+- 2026-11-29 (delegated): Statement modules. A row's statement may be moved, with the same fully qualified name and an
+  identical body, into a module of its own that imports only what the statement needs, so that work kept to a
+  smaller import closure can use the row's own constant; the move is checked by the type and value hashes of every
+  moved constant before and after, the hash guard on `frozenTarget`, and the new module's import closure. A
+  restatement under a new name, tied to the row by an equivalence proved in a module outside that closure, is not
+  used. First applied to `carayolThmAFrob` ([#333](https://github.com/Deicyde/diophantine-z-q/pull/333)).
 - 2026-11-28 (delegated): Journal text. An author-posted copy counts as the copy read when it is the version of record
   or the author's final version, posted at or after acceptance, and the statement's number in the journal version is
   confirmed by an independent record of that version (the publisher's page or preview, Crossref, zbMATH or
