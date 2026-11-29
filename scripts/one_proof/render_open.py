@@ -31,8 +31,13 @@ flag without a class, a strictest-reading flag that does not match the strict co
 vocabularies, an unheld hypothesis without an area issue, a held claim without a link), or if a generated,
 contributor-facing or table file contains text that must not be public (session or worker labels, host names,
 HTML markers, local paths).
+One lag is tolerated: the claims sync is the only writer of claims.tsv and never re-renders, so after a sync OPEN.md
+and pages-wanted.md show the holders of the last fold. OPEN.md ends with a render stamp (a digest of what the render
+gives with no claims rows, and a digest of the two files as written); when they differ from a fresh render only
+because claims.tsv changed (the files still match their stamp, and the claims-free render is unchanged), --check
+prints a note instead of a problem. Any other difference fails.
 """
-import csv, json, os, re, sys
+import csv, hashlib, json, os, re, sys
 from collections import Counter
 
 D = 'docs/one-proof/'
@@ -79,6 +84,24 @@ NUMBER = {1: 'one', 2: 'two', 3: 'three', 4: 'four', 5: 'five', 6: 'six', 7: 'se
 VERDICTS = {'YES', 'CONSEQUENCE', 'NO-statement', 'NO-locator', 'UNVERIFIED'}
 COPIES = {'library-print', 'author-copy', 'scan'}
 EVIDENCE = {'HUMAN-READ', 'AI-READ'}
+# AI-READ rows recorded before the real-text rule of 2026-11-26 (field, first word of commit): they get a note
+# instead of a failure. Every other AI-READ row names the file it read (sha256 in edition) and quotes it.
+# ('hRank', 'a6d49800b') read no copy: it carries the 014ea897b row's quote over the proved Lean equivalence
+# millerRankOneOnMinimalQ_iff, so it is legacy with that row.
+LEGACY_AI_READS = {('pazukiCor13Upper', 'e1b31749'), ('hRC', '181efe5b'), ('hCT', '181efe5b'),
+                   ('hRank', '119a412d'), ('hRank', 'fa21b107'), ('hRank', '014ea897b'), ('hRank', 'a6d49800b'),
+                   ('silverbergZarhinThm34', 'a728cb72'),
+                   ('gaudronRemondSec9LowerAnSS', '55cc29bd4')}
+SHA256_COPY = re.compile(r'sha256 [0-9a-f]{6,}')
+
+
+def real_text_missing(r):
+    """What an AI-READ row lacks under the real-text rule (2026-11-26), or None."""
+    if r['evidence'] != 'AI-READ':
+        return None
+    gaps = [w for w, ok in (('a sha256 of the copy read in edition', SHA256_COPY.search(r['edition'])),
+                            ('a verbatim quote', r['quote'].strip())) if not ok]
+    return ' and '.join(gaps) or None
 CREDIT_KINDS = {'proof', 'reduction', 'statement-check', 'statement-fix', 'review', 'referee', 'setup'}
 ISSUE_REF = re.compile(r'[\w.-]+/[\w.-]+#\d+')
 # text that must not appear in generated, contributor-facing or table files. Site-specific patterns
@@ -249,6 +272,9 @@ def validate(m):
             problems.append(f"reviews.tsv: {f}: known_reader is empty or yes")
         if not r['ai_use']:
             problems.append(f'reviews.tsv: {f}: ai_use must be stated (none, or what a tool did)')
+        gap = real_text_missing(r)
+        if gap and (f, r['commit'].split(' ')[0]) not in LEGACY_AI_READS:
+            problems.append(f'reviews.tsv: {f}: an AI-READ row needs {gap} (real-text rule, 2026-11-26)')
     for r in m['credits']:
         if r['kind'] not in CREDIT_KINDS:
             problems.append(f"credits.tsv: {r['item']}: unknown kind {r['kind']!r}")
@@ -390,10 +416,12 @@ def render(m):
     w("  extending the action on the positive ring by `DeRhamPrint.BdRT.awayTAct_comp` and matching the kernel's `bdrAct`")
     w('  by `DeRhamPrint.BdRT.bdREquivAwayT_intertwines`. A print defining B_dR as B_dR^+[1/t] is now matched by proved')
     w('  lemmas (TDict.bdREquivAwayT, BdRT.fontaineT_reading), so reading a statement through that definition no longer')
-    w('  makes it GLUE. The row whose statement reaches `B_dR` is `scholzeH1AbVar` (`DeRhamScholze.HTMerge.ScholzeH1AbVar`,')
-    w('  over `DeRhamScholze.ddrFam`, `D_dR = (B_dR ⊗ W)^{G_F}`, and `DeRhamScholze.filD`, `Fil^j D_dR = D_dR ∩ (t^j B_dR^+')
-    w('  ⊗ W)`); its rating is unchanged. `deRhamVpAbVarDirect` is no longer a row: it is derived from `scholzeH1AbVar` and')
-    w("  `t10TateDuality` (`DeRhamScholze.HTMerge.deRhamVpAbVarDirect_of_scholzeH1Milne`, fork PR #106). Fontaine,")
+    w('  makes it GLUE. The rows whose statements use `B_dR` are `colmez1992DeRhamAbVar` (the period pairing takes values')
+    w('  in `B_dR^+`), `bergerSurveyF` (its de Rham condition, and potential semistability over `BstFOf` inside `B_dR`) and')
+    w('  `panThm104F` (potential semistability over `BstFOf`). `deRhamVpAbVarDirect` is not a row: it is derived from')
+    w("  `vpDual` (`DeRhamScholze.HTMerge.deRhamVpAbVarDirect_of_vpDual`), which")
+    w("  `DeRhamScholze.TatePrints.vpDual_of_colmezFontaine` derives from `colmez1992DeRhamAbVar` and `fontaine1982HTAbVar`")
+    w("  (tate-prints fold). Fontaine,")
     w("  *Astérisque* 223, Exp. II is outside the manuscript's bibliography and unread. Berger 2002 §1.2 is UNVERIFIED as a")
     w('  locator for this definition.')
     w('')
@@ -576,10 +604,44 @@ def splice(text, begin, end, body):
     return text[:i] + body + text[j + len(end):]
 
 
+STAMP = re.compile(r'<!-- render stamp: claims-free ([0-9a-f]{16}), output ([0-9a-f]{16}) -->\n\Z')
+
+
+def digest(*texts):
+    return hashlib.sha256('\0'.join(texts).encode()).hexdigest()[:16]
+
+
+def claims_free(m):
+    """Digest of OPEN.md and pages-wanted.md as rendered with no claims rows: it changes with every input but
+    claims.tsv."""
+    open_md, pages, _ = render(dict(m, claims_rows=[]))
+    return digest(open_md + '\n', pages + '\n')
+
+
+def generated(m):
+    """OPEN.md (ending with its render stamp), pages-wanted.md and the STATUS.md count block."""
+    open_md, pages, status_block = render(m)
+    open_md, pages = open_md + '\n', pages + '\n'
+    stamp = f'<!-- render stamp: claims-free {claims_free(m)}, output {digest(open_md, pages)} -->\n'
+    return open_md + '\n' + stamp, pages, status_block
+
+
+def claims_lag_only(m, open_text, pages_text):
+    """True if OPEN.md and pages-wanted.md as written are an unedited render whose inputs differed from m's only
+    in claims.tsv: the files match their stamp, and the claims-free render is unchanged."""
+    s = STAMP.search(open_text)
+    if not s:
+        return False
+    body = open_text[:s.start()]
+    if not body.endswith('\n\n'):
+        return False
+    return s.group(1) == claims_free(m) and s.group(2) == digest(body[:-1], pages_text)
+
+
 def outputs(m):
     """(path -> intended content of every generated file or block, problems with the marker blocks)."""
-    open_md, pages, status_block = render(m)
-    res = {D + 'OPEN.md': open_md + '\n', D + 'pages-wanted.md': pages + '\n'}
+    open_md, pages, status_block = generated(m)
+    res = {D + 'OPEN.md': open_md, D + 'pages-wanted.md': pages}
     problems = []
     text = open(CONTRIBUTING).read() if os.path.exists(CONTRIBUTING) else ''
     if EX_BEGIN in text:
@@ -629,11 +691,21 @@ def main():
     if gone:
         print(f"note: claims.tsv names rows that are no longer open (skipped; the claims sync removes them): "
               f"{', '.join(gone)}")
+    for r in m['reviews']:
+        gap = real_text_missing(r)
+        if gap and (r['field'], r['commit'].split(' ')[0]) in LEGACY_AI_READS:
+            print(f"note: reviews.tsv: {r['field']} ({r['commit'].split(' ')[0]}) is an AI-READ row from before the "
+                  f'real-text rule and lacks {gap}')
     if '--check' in sys.argv:
         problems += marker_problems
-        for p, content in res.items():
-            if not os.path.exists(p) or open(p).read() != content:
-                problems.append(f'{p} is out of date: run python3 scripts/one_proof/render_open.py')
+        differ = [p for p, content in res.items() if not os.path.exists(p) or open(p).read() != content]
+        lag = {D + 'OPEN.md', D + 'pages-wanted.md'}
+        if differ and set(differ) <= lag and all(os.path.exists(p) for p in lag) and claims_lag_only(
+                m, open(D + 'OPEN.md').read(), open(D + 'pages-wanted.md').read()):
+            print("note: claims.tsv is newer than OPEN.md's holder column; the next fold re-renders")
+            differ = []
+        for p in differ:
+            problems.append(f'{p} is out of date: run python3 scripts/one_proof/render_open.py')
         problems += hygiene(list(res) + PUBLIC_DOCS + TABLES)
         if os.path.exists(EXAMPLE_OUT):
             got = re.search(r'#discharges: (\d+) open hypotheses', open(EXAMPLE_OUT).read())

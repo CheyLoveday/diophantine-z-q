@@ -13,14 +13,14 @@ Each hypothesis is a Lean `Prop`; proving one in Lean, or reducing it to stateme
 removes it. See
 [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute and check a proof.
 
-**19 hypotheses of the H part** (in the bundles `OpenAddedLeaves30`, `OpenResearchLeaves78`), plus three hypotheses outside the H part (`hRC`, `hCT`, `hRank`, from which Lean proves pole completeness, Theorem 5.2 of the 11/5 manuscript), listed at the end.
+**30 hypotheses of the H part** (in the bundles `OpenAddedLeaves31`, `OpenResearchLeaves88`), plus three hypotheses outside the H part (`hRC`, `hCT`, `hRank`, from which Lean proves pole completeness, Theorem 5.2 of the 11/5 manuscript), listed at the end.
 
-* **Strict count: 8 published / 11 glue** (the strictest flagged reading; no hypothesis carries a strictest-reading flag).
+* **Strict count: 22 published / 8 glue** (the strictest flagged reading; 25/5 without the three strictest-reading flags).
 * LEAF means a published, refereed theorem stated over genuine definitions in its printed form, or a direct
   instance of it (a special case that needs no argument). GLUE is everything else: a consequence of one theorem,
   a composite of several, project glue, or a leaf whose published form is still pending a reading (`kinds.tsv`,
   column `flag`).
-* By kind: consequence 10, published 9.
+* By kind: consequence 5, published 25.
 
 ## Kernel-wide readings
 
@@ -46,10 +46,12 @@ Readings that apply to every statement built on a shared kernel definition.
   extending the action on the positive ring by `DeRhamPrint.BdRT.awayTAct_comp` and matching the kernel's `bdrAct`
   by `DeRhamPrint.BdRT.bdREquivAwayT_intertwines`. A print defining B_dR as B_dR^+[1/t] is now matched by proved
   lemmas (TDict.bdREquivAwayT, BdRT.fontaineT_reading), so reading a statement through that definition no longer
-  makes it GLUE. The row whose statement reaches `B_dR` is `scholzeH1AbVar` (`DeRhamScholze.HTMerge.ScholzeH1AbVar`,
-  over `DeRhamScholze.ddrFam`, `D_dR = (B_dR ⊗ W)^{G_F}`, and `DeRhamScholze.filD`, `Fil^j D_dR = D_dR ∩ (t^j B_dR^+
-  ⊗ W)`); its rating is unchanged. `deRhamVpAbVarDirect` is no longer a row: it is derived from `scholzeH1AbVar` and
-  `t10TateDuality` (`DeRhamScholze.HTMerge.deRhamVpAbVarDirect_of_scholzeH1Milne`, fork PR #106). Fontaine,
+  makes it GLUE. The rows whose statements use `B_dR` are `colmez1992DeRhamAbVar` (the period pairing takes values
+  in `B_dR^+`), `bergerSurveyF` (its de Rham condition, and potential semistability over `BstFOf` inside `B_dR`) and
+  `panThm104F` (potential semistability over `BstFOf`). `deRhamVpAbVarDirect` is not a row: it is derived from
+  `vpDual` (`DeRhamScholze.HTMerge.deRhamVpAbVarDirect_of_vpDual`), which
+  `DeRhamScholze.TatePrints.vpDual_of_colmezFontaine` derives from `colmez1992DeRhamAbVar` and `fontaine1982HTAbVar`
+  (tate-prints fold). Fontaine,
   *Astérisque* 223, Exp. II is outside the manuscript's bibliography and unread. Berger 2002 §1.2 is UNVERIFIED as a
   locator for this definition.
 
@@ -66,7 +68,7 @@ Readings that apply to every statement built on a shared kernel definition.
 
 ## Good first targets
 
-* [`silverbergZarhinThm34`](#silverbergzarhinthm34): a good first target; published, [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85).
+* [`silverbergZarhinThm34Printed`](#silverbergzarhinthm34printed): a good first target; published, [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85).
 
 ## Held
 
@@ -77,10 +79,8 @@ ping, and is released if there is no reply within 7 days of the ping.
 | hypothesis | holder | since |
 | --- | --- | --- |
 | [`dsThm966Printed`](#dsthm966printed) | the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/48)) | 2026-11-17 |
-| [`y3FullThreeRepZ30`](#y3fullthreerepz30) | the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/211)) | 2026-11-26 |
 | [`carayolThmAFrob`](#carayolthmafrob) | the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-6998146928)) | 2026-11-19 |
-| [`shimuraThm1Af`](#shimurathm1af) | the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-6997431192)) | 2026-11-19 |
-| [`cmHeight62`](#cmheight62) | the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-7005825482)) | 2026-11-19 |
+| [`bergerSurveyF`](#bergersurveyf) | the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/231)) | 2026-11-27 |
 | [`hRC`](#hrc) | the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/83)) | 2026-11-17 |
 | [`hCT`](#hct) | @mccorvie ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-7031756860)) | 2026-11-20 |
 | [`hRank`](#hrank) | the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/198)) | 2026-11-25 |
@@ -94,75 +94,109 @@ A packet is a set of statements decided by reading one block of the literature. 
 
 Reduction block: SGA 7 I Exp. IX, BLR 1.2 Prop. 4, Serre-Tate 1968. Claim it on [Deicyde #14](https://github.com/Deicyde/diophantine-z-q/issues/14).
 
-* [`silverbergZarhinThm34`](#silverbergzarhinthm34) (LEAF): Silverberg-Zarhin, Ann. Inst. Fourier 45 (1995), Theorem 3.4, pp. 405-406 (proof: SGA 7 I, Exp. IX, Th. 3.6, p. 351); Grothendieck's semistable reduction theorem; replaces silverbergZarhinThm35 (Raynaud's criterion) through SZRaynaud.silverbergZarhinThm35_of_sz34
+* [`silverbergZarhinThm34Printed`](#silverbergzarhinthm34printed) (LEAF): SGA 7 I, Exposé IX (Grothendieck, Modèles de Néron et monodromie), Théorème 3.6, p. 351, with Définition 3.4, p. 349, Proposition 3.2(i), p. 347, 3.2.1, p. 348, and 3.4.0, p. 349 (Springer LNM 288, 1972), at S = Spec O with the Néron model given; restated as Silverberg-Zarhin, Ann. Inst. Fourier 45 (1995), Theorem 3.4, pp. 405-406 (cited there as Proposition 3.6 of SGA 7)
 
 ### Packet R5
 
 Heights. Claim it on [Deicyde #14](https://github.com/Deicyde/diophantine-z-q/issues/14).
 
 * [`pazukiCor13Upper`](#pazukicor13upper) (GLUE): Pazuki, Bull. SMF 140 (2012) Cor. 1.3(2), upper half (read by the audit; RISK: Pazuki's level-2 coordinates, height-split §8)
-* [`gaudronRemondSec9LowerAnSS`](#gaudronremondsec9loweranss) (GLUE): Gaudron-Remond (GR1), Theoreme des periodes et degres minimaux d'isogenies, Comment. Math. Helv. 89 (2014), 343-403, Cor. 8.4, p. 400 (h(A) >= -(1/2)(dim A) log(2 pi), proved there; attribution: Bost), with the normalization h_F(A) = h(A) - (g/2) log pi on p. 352 (section 2.3); Duke 163 p. 2098: citation only (Gaudron-Remond, Polarisations et isogenies, Duke Math. J. 163 (2014), 2057-2108, section 9, proof of Lemme 9.1, cites GR1 Cor. 8.4; locators.md R21); cited by diophantine_zq.tex L894-895 (step E4); over the stable height with the metric on A_tau(C)^an (r3-residual), semistability as printed (IsAnStableHeightSS; semistab-assembly); replaces Bost, Sem. Bourbaki 795, which does not print this display (its Thm 2.1 i, p. 119, prints only h >= C_0(g))
-* [`gaudronRemondThm14AnSS`](#gaudronremondthm14anss) (GLUE; pending-review): Gaudron-Remond, Duke Math. J. 163 (2014) Thm 1.4, over the stable height with the metric on A_tau(C)^an (r3-residual), semistability as printed (geometric and k(s) readings; semistab-assembly)
 * [`javanpeykarThm111An`](#javanpeykarthm111an) (GLUE): Javanpeykar, Polynomial bounds for Arakelov invariants of Belyi curves, Algebra Number Theory 8 (2014), Thm 1.1.1, p. 90 (arXiv:1403.6404v1 Thm 1.1.1, p. 1) and section 2.3, p. 98 (arXiv p. 9); locators recorded by the locator audit (docs/research/locators.md row R18); cited at diophantine_zq.tex L870; over the stable height with the metric on A_tau(C)^an (r3-residual), semistability of the Jacobian's Neron model (semistab-assembly; not the print's Def. 2.2.1)
+* [`gaudronRemondThm14GR1`](#gaudronremondthm14gr1) (LEAF): Gaudron-Rémond, Polarisations et isogénies, Duke Math. J. 163 (2014), 2057-2108 (version of record, DOI 10.1215/00127094-2782528), Thm 1.4, p. 2060 (g >= 1 and κ(A), p. 2058; couples of isogenies, p. 2059; isogenies 'surjectif de noyau fini' and their degree, p. 2062), over the GR1 height h_F of a semi-abelian model (GR1 section 2.3, as Duke p. 2058 refers); specialization K = k; the couple split into two isogenies
+* [`egaIV_9_7_7_OL`](#egaiv_9_7_7_ol) (LEAF): EGA IV₃ (Grothendieck-Dieudonné), Publ. Math. IHÉS 28 (1966), Théorème (9.7.7)(ii), p. 79, with EGA IV₁, Publ. Math. IHÉS 20 (1964), (1.6.1), p. 234; EGA IV₂, Publ. Math. IHÉS 24 (1965), (4.5.1)-(4.5.2), p. 61; EGA 0_III, Publ. Math. IHÉS 11 (1961), (9.1.1), (9.1.2), (9.1.11), pp. 12-14; at S = Spec O_L, L a number field, for smooth, quasi-compact, quasi-separated morphisms
+* [`gaudronRemondDuke163Bost`](#gaudronremondduke163bost) (GLUE; strictest): Gaudron-Rémond, Polarisations et isogénies, Duke Math. J. 163 (2014), 2057-2108 (version of record, DOI 10.1215/00127094-2782528), p. 2101 (also pp. 2098, 2102), setting and height p. 2058; the attributed bound is proved in Gaudron-Rémond (GR1), Théorème des périodes et degrés minimaux d'isogénies, Comment. Math. Helv. 89 (2014), Cor. 8.4, p. 400 (attribution: Bost), with the height of section 2.3, p. 351, and the normalization and weakening on p. 352; g = 0 proved in Lean; over the GR1 height (IsGR1StableHeightOriginal)
 
 ### Packet R7
 
 p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14](https://github.com/Deicyde/diophantine-z-q/issues/14).
 
 * [`dsThm966Printed`](#dsthm966printed) (LEAF): Deligne-Serre, Thm 4.1 with (4.1.1), pp. 513-514: f != 0 of type (1, eps), eigenvector of T_p (p not dividing N) with eigenvalues a_p => rho : G_Q -> GL_2(C), unramified outside N, Tr rho(Frob_p) = a_p, det rho(Frob_p) = eps(p)
-* [`modularHTCoeff`](#modularhtcoeff) (GLUE; pending-review): Content: Deligne, Sem. Bourbaki 355 (1969/1971); Faltings, Math. Ann. 278 (1987); Saito, Invent. Math. 129 (1997); Kato, Asterisque 295 (2004) sections 9.2-9.4, (9.2.2), pp. 187-188 (V_{F_lambda}(f) over F_lambda; read by the locator audit, row R13) and 11.3 (UNVERIFIED). Existence form printed in Taylor, Galois representations, Ann. Fac. Sci. Toulouse Math. (6) 13 (2004); Gee, Modularity lifting theorems, Essent. Number Theory 1 (2022), Fact 4.20 in section 4.19, p. 28 of arXiv:2202.05818v2 (AI-read; a survey Fact with no citation, proof only sketched in Remark 4.22, so a report; journal numbering UNVERIFIED)
-* [`colmezThm01`](#colmezthm01) (LEAF): Colmez, Espaces vectoriels de dimension finie et représentations de de Rham, Astérisque 319 (2008), 117-186, Théorème 0.1 p. 118, definitions §0.2 p. 118 (Fontaine's rings, Astérisque 223 (1994) Exp. II), B_st^+ = B_cris^+[u] p. 120; ColmezThm01 in Contrib/OneProof/PanBergerRefereed.lean (= PanDict.BergerSurveyFBasis)
-* [`panThm104F`](#panthm104f) (LEAF): Pan, The Fontaine-Mazur conjecture in the residually reducible case, J. Amer. Math. Soc. 35 (2022), 1031-1169, Thm 1.0.4 with Conj. 1.0.1 (arXiv:1901.07166v2 pp. 5 and 2, the version the manuscript cites); Fontaine, Astérisque 223 (1994), Exp. II §3.1 p. 81 and §4.2 p. 86, Exp. III 1.8.5 pp. 134-135 and 5.6.1 p. 166; PanThm104F in Contrib/OneProof/PanBergerRefereed.lean (= PanDict.PanPrintedF)
-* [`colmez1992DeRhamAbVar`](#colmez1992derhamabvar) (LEAF): Colmez, Périodes p-adiques des variétés abéliennes, Math. Ann. 292 (1992), 629-644, Théorème 5.2 (i)-(ii), p. 639 (standing hypotheses pp. 629, 638-639; B_dR §2, p. 632; proof pp. 639-641); Colmez1992DeRhamAbVar in Contrib/OneProof/TatePrints/Rows.lean
+* [`modularHTCoeff`](#modularhtcoeff) (GLUE): Hodge-Tate clause: G. Faltings, Hodge-Tate structures and modular forms, Math. Ann. 278 (1987), 133-149, Theorem 7, p. 149, with V_k and the semistable models of section 4 b), p. 144, Theorem 6, pp. 146-147, and section 4 e), pp. 148-149 (every level, weight >= 2); trace clause: A. J. Scholl, Motives for modular forms, Invent. Math. 100 (1990), 419-430, Theorem 1.2.4(i), p. 421, proof 4.2.0-4.2.2, pp. 428-429 (weight >= 3, every level), from P. Deligne, Formes modulaires et representations l-adiques, Sem. Bourbaki 355 (1969), Lect. Notes in Math. 179 (1971), 139-172, Theoreme 4.9, p. 167; all clauses for V_{F_lambda}(f), not all proved: K. Kato, Asterisque 295 (2004), 117-290, 8.3 (pp. 181-182), (9.2.2) and 9.4 (pp. 187-188), 11.3 (pp. 204-205), (13.13.1) (p. 233), 14.10 (p. 240); reports: R. Taylor, Galois representations, Ann. Fac. Sci. Toulouse Math. (6) 13 (2004), 73-119, Theorem 3.6, p. 101; Gee, Essent. Number Theory 1 (2022), Fact 4.20 (arXiv:2202.05818v2, p. 28); not read: T. Saito, Invent. Math. 129 (1997), 607-620 (no lawful open copy)
+* [`bergerSurveyF`](#bergersurveyf) (GLUE; pending-reading): Berger, Représentations p-adiques et équations différentielles, Invent. Math. 148 (2002), 219-284 (bibitem berger2002; theorem number UNVERIFIED, 0.6 or 0.7); definitions: Fontaine, Astérisque 223 (1994), Exp. III 1.8.5 pp. 134-135 and 5.6.1 p. 166, Exp. II 4.2.4-4.2.5 p. 86; corroborating: Colmez, Espaces vectoriels de dimension finie et représentations de de Rham, Astérisque 319 (2008), 117-186, Théorème 0.1 p. 118 (ColmezThm01 in Contrib/OneProof/PanBergerRefereed.lean, basis form); IsPstF (dimension form, BergerBst.IsAdmissible) over BstFOf in Contrib/OneProof/PanBergerFontaine.lean
+* [`panThm104F`](#panthm104f) (LEAF): Pan, The Fontaine-Mazur conjecture in the residually reducible case, arXiv:1901.07166v2 (the version the manuscript cites; the version read), Thm 1.0.4 with Conj. 1.0.1, pp. 5 and 2; published J. Amer. Math. Soc. 35 (2022), 1031-1169 (DOI 10.1090/jams/991), where it is Theorem 1.0.4 (zbMATH Open, Zbl 1502.11062; journal pages not compared); Fontaine, Astérisque 223 (1994), Exp. II §3.1 p. 81 and §4.2 p. 86, Exp. III 1.8.5 pp. 134-135 and 5.6.1 p. 166; PanThm104F in Contrib/OneProof/PanBergerRefereed.lean (= PanDict.PanPrintedF)
 * [`fontaine1982HTAbVar`](#fontaine1982htabvar) (LEAF): Fontaine, Formes différentielles et modules de Tate des variétés abéliennes sur les corps locaux, Invent. Math. 65 (1982), 379-409, Théorème 2 (Tate, Raynaud) and its proof, p. 388 (standing hypotheses 0.1 p. 379, §1.1 p. 381, §3 p. 387; T_p(X), 3.1 p. 388); Fontaine1982HTAbVar in Contrib/OneProof/TatePrints/Rows.lean
+* [`milneThm71Projective`](#milnethm71projective) (LEAF): J. S. Milne, Abelian varieties, in G. Cornell, J. H. Silverman (eds.), Arithmetic Geometry (Storrs 1984), Springer 1986, 103-150, section 7, Theorem 7.1 (author's retyped edition, p. 10; definitions p. 2-3); EGA II, Publ. Math. IHES 8 (1961), (4.1.1), (4.1.3.1), pp. 71-72
+* [`colmez1992DeRhamAbVarModel`](#colmez1992derhamabvarmodel) (LEAF): P. Colmez, Périodes p-adiques des variétés abéliennes, Math. Ann. 292 (1992), 629-644, Théorème 5.2 (i)-(ii), p. 639 (setting p. 638; B+_DR p. 632; proof pp. 639-641)
 
 ## Index
 
 | hypothesis | bundle | kind | strict | flag class | label | tier | area | human reads | status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [`afCharpolyDS965`](#afcharpolyds965) | research | consequence | GLUE | note |  |  | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 1 | open (last released by [@zachbaugher](https://github.com/zachbaugher): released) |
-| [`carayolThmAFrob`](#carayolthmafrob) | research | consequence | GLUE | unread | long-pole | T4 | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-6998146928)) |
-| [`cmHeight62`](#cmheight62) | research | consequence | GLUE | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-7005825482)) |
-| [`deligneCanonicalModelY3EveryPrint`](#delignecanonicalmodely3everyprint) | research | consequence | GLUE | pending-review |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
-| [`gaudronRemondSec9LowerAnSS`](#gaudronremondsec9loweranss) | research | consequence | GLUE | note | long-pole | T4 | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
-| [`gaudronRemondThm14AnSS`](#gaudronremondthm14anss) | research | published | GLUE | pending-review | long-pole | T4 | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
+| [`afConradThm514`](#afconradthm514) | research | published | GLUE | note, strictest |  |  | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | open |
+| [`bergerSurveyF`](#bergersurveyf) | research | consequence | GLUE | pending-reading | long-pole | T4 | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/231)) |
+| [`carayolThmAFrob`](#carayolthmafrob) | research | published | GLUE | note, strictest | long-pole | T4 | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-6998146928)) |
+| [`gaudronRemondDuke163Bost`](#gaudronremondduke163bost) | research | published | GLUE | note, strictest | long-pole | T4 | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
 | [`javanpeykarThm111An`](#javanpeykarthm111an) | research | consequence | GLUE | note | long-pole | T4 | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
-| [`modularHTCoeff`](#modularhtcoeff) | research | consequence | GLUE | pending-review | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open (last released by the project: #191 landed as additive code without a fold. Its premise `NewformGeometricComparison` is stronger than `ModularHTCoeff` (it fixes one of the row's two normalizations and adds algebraic coefficients...) |
+| [`milneShimuraFamilyPrint`](#milneshimurafamilyprint) | research | consequence | GLUE | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
+| [`modularHTCoeff`](#modularhtcoeff) | research | consequence | GLUE | note | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open (last released by the project: #191 landed as additive code without a fold. Its premise `NewformGeometricComparison` is stronger than `ModularHTCoeff` (it fixes one of the row's two normalizations and adds algebraic coefficients...) |
 | [`pazukiCor13Upper`](#pazukicor13upper) | research | consequence | GLUE | note | long-pole | T4 | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
-| [`shimuraThm1Af`](#shimurathm1af) | research | consequence | GLUE | pending-review |  |  | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-6997431192)) |
-| [`y3FullThreeRepZ30`](#y3fullthreerepz30) | research | consequence | GLUE | unverified-locator |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/211)) |
-| [`colmez1992DeRhamAbVar`](#colmez1992derhamabvar) | added | published | LEAF | note | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
+| [`colmez1992DeRhamAbVarModel`](#colmez1992derhamabvarmodel) | added | published | LEAF | note | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
 | [`fontaine1982HTAbVar`](#fontaine1982htabvar) | added | published | LEAF | note | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
-| [`cmjDegreePrint`](#cmjdegreeprint) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 1 | open |
-| [`colmezThm01`](#colmezthm01) | research | published | LEAF | note | long-pole | T4 | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | open |
+| [`milneThm71Projective`](#milnethm71projective) | added | published | LEAF | note | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
+| [`boutotCarayolPolarizationPrint`](#boutotcarayolpolarizationprint) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
+| [`boutotCarayolRepresentabilityPrint`](#boutotcarayolrepresentabilityprint) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
+| [`buzzardLemma22Full5`](#buzzardlemma22full5) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
+| [`buzzardXDV15Lit`](#buzzardxdv15lit) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`dsThm966Printed`](#dsthm966printed) | research | published | LEAF | note | good-first |  | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/48)) |
+| [`egaIV1757SmoothNormal`](#egaiv1757smoothnormal) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
+| [`egaIV_9_7_7_OL`](#egaiv_9_7_7_ol) | research | published | LEAF | note | long-pole | T4 | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
 | [`fowlerProp27PrintCanonical`](#fowlerprop27printcanonical) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 1 | open (last released by the project: no fold. Oesterlé's Théorème 1 implies Fowler's Proposition 2·7, so putting it in place of the Fowler row at the same count would make `frozenTarget`'s hypothesis stronger (review on #184). #184 st...) |
+| [`gaudronRemondThm14GR1`](#gaudronremondthm14gr1) | research | published | LEAF | note | long-pole | T4 | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
+| [`milneCanonicalModelPrint`](#milnecanonicalmodelprint) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
+| [`milneProp207At3`](#milneprop207at3) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
+| [`milneProp207At5`](#milneprop207at5) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
+| [`milneThm125Pts`](#milnethm125pts) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
+| [`milneTorsionCount`](#milnetorsioncount) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
+| [`milneZeroPreservingHomLN`](#milnezeropreservinghomln) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`panThm104F`](#panthm104f) | research | published | LEAF | note | long-pole | T4 | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | open |
-| [`silverbergZarhinThm34`](#silverbergzarhinthm34) | research | published | LEAF | note | good-first |  | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
+| [`raynaudLNM119Normal`](#raynaudlnm119normal) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
+| [`silverbergZarhinThm34Printed`](#silverbergzarhinthm34printed) | research | published | LEAF | note | good-first |  | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
+| [`voightQMComplexModuliPrint`](#voightqmcomplexmoduliprint) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`hRC`](#hrc) | frozenTarget | manuscript hypothesis | GLUE | note |  |  | [Deicyde #83](https://github.com/Deicyde/diophantine-z-q/issues/83) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/83)) |
 | [`hCT`](#hct) | frozenTarget | published | GLUE | note |  |  | [Deicyde #83](https://github.com/Deicyde/diophantine-z-q/issues/83) | 0 | held by [@mccorvie](https://github.com/mccorvie) ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-7031756860)) |
 | [`hRank`](#hrank) | frozenTarget | consequence | GLUE | note |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/198)) |
 
 ## The hypotheses
 
-### afCharpolyDS965
+### afConradThm514
 
-* Bundle field `HDec.HSyn.OpenResearchLeaves78.afCharpolyDS965`; kind **consequence**, strict **GLUE**; flag: human statement check (HUMAN-READ, zachbaugher, Deicyde/diophantine-z-q#14 comment 7121091136; Thm 9.6.5 at k = 2 and the p. 404 paragraph after it, Section 9.5 pp. 395-402, (9.10) p. 382): consequence, GLUE/GLUE (ruling: CONSEQUENCE; GLUE); DS print the k = 2 characteristic equation without proof or citation, Section 9.5 proves only that rho_{f,lambda}(Frob_p) satisfies the quadratic, and the step from DS's transported Galois action to the algebraic A_f is a dictionary not in the print; earlier: reviewer verdict queue11 (11-17; notes crowd-kit/ckpt/leaf-review/queue11-verdict.md): consequence, GLUE/GLUE; earlier: pending review (inbox 10a: new printed leaf, GLUE until a reviewer rates it); unread: new printed leaf (Diamond-Shurman Thm 9.6.5, 'the characteristic equation of rho_{f,lambda}(Frob_p) is x^2 - a_p x + chi(p) p^{k-1} = 0', at k = 2, with DS's identification on the same page that for k = 2 the representation is the Section 9.5 construction, whose characteristic equation Section 9.5 had not proved; p. 404 of the corrected fourth printing (2016), checked by a human reader for the earlier dsThm965Printed row (Deicyde/diophantine-z-q#14 comment 7000317188); no human reading of this row until the statement check above).
-* Source: Diamond-Shurman, A First Course in Modular Forms, GTM 228, corrected fourth printing (2016), Theorem 9.6.5 and the paragraph after it, p. 404; rho_{f,lambda} and V_l(A_f) as in Lemma 9.5.3, Theorem 9.5.4, Exercise 9.5.2(a) (Section 9.5, pp. 397-402); placements read by a human reader (HUMAN-READ, zachbaugher, Deicyde/diophantine-z-q#14 comment 7121091136)
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.afConradThm514`; kind **published**, strict **GLUE**; flag: strictest reading: journal numbering confirmed only by the authors' own 2003 and 2010 versions (ruling 2026-11-28 on author copies: an author copy counts once an independent record confirms the numbering; zbMATH 1160.11327 records the volume and pages only); adversarial AI reading 11-28 (docs/research/sga7-conrad-duke-readings-1128.md section 3; three independent lenses on three model families from the authors' revised version, sha256 e1bf2b5cd14de064…): fidelity EXACT MATCH, skeptic EXACT MATCH, red team MATCHES AFTER STATED WEAKENINGS, no blocking item; a fourth reading of the final text (instance binders, esPoly): EQUIVALENT AND EXACT; weakenings: the clause dim A_f = [K_f:Q] is dropped, and X_1(N), J, (T_p)_*, <d>_*, A_f and theta are characterized inputs; conventions checked: the pushforward Hecke action of Def. 5.6, the diamond through the lower-right entry, arithmetic Frobenius, the factor order Q_l ⊗ K_f; N >= 2 against Conrad's N >= 5 adds no cases (S_2(Gamma_1(N)) = 0 for N < 5, p. 63); equivalent to the replaced field in Lean (afCharpolyDS965_iff_conrad), whose human reading (HUMAN-READ, zachbaugher, #14 comment 7121091136) rated Diamond-Shurman's print a consequence.
+* Source: B. Conrad, The Shimura construction in weight 2, appendix to K. A. Ribet and W. A. Stein, Lectures on Serre's conjectures, in Arithmetic Algebraic Geometry (Park City, 1999), IAS/Park City Math. Ser. 9, AMS (2001), 143-232, Theorem 5.14, with Definition 5.13, Definition 5.6 and N >= 5 (p. 63), read in the authors' revised version (2010; p. 73 of the appendix) and checked against their version of 15 April 2003, which agree on the theorem's text and number; the manuscript cites Diamond-Shurman, GTM 228, Theorem 9.6.5, p. 404
 * discussion: [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37).
-* Human readings recorded: 1.
-* Status: open (last released by [@zachbaugher](https://github.com/zachbaugher): released).
+* Human readings recorded: none.
+* Status: open.
 
 ```lean
-AfTateLam.AfCharpolyDS965
+AfTateLam.Conrad.AfConradThm514
 ```
 
-> r16-det: Diamond-Shurman Thm 9.6.5 at k = 2 for the Section 9.5 realization on A_f, over K_{f,lambda}, universal over A_f. For every (A, pi, theta) that is DS's A_f (afShimura's characterization, for any X, generators, P0, Jacobian and Hecke operators as in heckeJ1DS), every prime l and every place lambda | l of K_f: for p not dividing N l every arithmetic Frobenius sigma at p acting on V_lambda = K_lambda (x)_{Q_l (x) K_f} V_l(A) (rho_{f,lambda}, DS Exercise 9.5.2(a)) has characteristic polynomial X^2 - a_p X + chi(p) p over K_lambda. Statement = aftate-fix2's AfTateLam.AfTateDSLambda verbatim (AfTateLam.afCharpolyDS965_iff, Iff.rfl); it implies r16-close's glue AfDetLambda (AfTateLam.afDetLambda_of_ds965).
+> Conrad, The Shimura construction in weight 2, appendix to Ribet-Stein, Lectures on Serre's conjectures, IAS/Park City Math. Ser. 9 (2001), Theorem 5.14 (Shimura) without the clause dim A_f = [K_f:Q]: V_l(A_f) is free of rank 2 over Q_l ⊗ K_f, and Frobenius at p not dividing Nl has characteristic polynomial X^2 - (1 ⊗ a_p(f))X + 1 ⊗ p chi(p)
+
+### bergerSurveyF
+
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.bergerSurveyF`; kind **consequence**, strict **GLUE**; flag: pending reading: Berger, Invent. Math. 148 (2002), the p-adic monodromy theorem (de Rham implies potentially semistable), the manuscript's citation (tex 739-741, bibitem berger2002); theorem number UNVERIFIED until a page read (earlier row: Theoreme 0.6 = Theoreme 5.19 of arXiv:math/0102179v3; pb-refereed-fold report: Theoreme 0.7); Berger states it for B_st = B_max[log [pi]] and asserts (§1.2) that his D_st is Fontaine's, so the Lean conclusion IsPstF (dimension form over BstFOf) is reached through Fontaine's definitions, Asterisque 223 (1994), Exp. III 1.8.5 pp. 134-135 (potentially B-admissible = B-admissible over a finite L, dimension form) and 5.6.1 p. 166, with B_st identified with its image in B_dR (Exp. II 4.2.4-4.2.5 p. 86; #194 range_bstEmb); corroborated by Colmez, Asterisque 319 (2008), Thm 0.1 p. 118, which prints the basis form and passed an adversarial AI reading 11-26 (docs/research/pb-adversarial-readings.md, three lenses, rated LEAF while it was the field) (Lean ColmezThm01 implies this field by bergerSurveyF_of_colmez; the converse needs the G_K-regularity of B_st, not proved in the tree); a swap to ColmezThm01 at the same count is declined (strictly stronger; fold rule, ruling 2026-11-26); Berger 2002 replaces the Brinon-Conrad notes (Thm 9.3.5 p. 148, unrefereed) as the source; the A_cris and B_st identification steps are proved in Lean by #194.
+* Source: Berger, Représentations p-adiques et équations différentielles, Invent. Math. 148 (2002), 219-284 (bibitem berger2002; theorem number UNVERIFIED, 0.6 or 0.7); definitions: Fontaine, Astérisque 223 (1994), Exp. III 1.8.5 pp. 134-135 and 5.6.1 p. 166, Exp. II 4.2.4-4.2.5 p. 86; corroborating: Colmez, Espaces vectoriels de dimension finie et représentations de de Rham, Astérisque 319 (2008), 117-186, Théorème 0.1 p. 118 (ColmezThm01 in Contrib/OneProof/PanBergerRefereed.lean, basis form); IsPstF (dimension form, BergerBst.IsAdmissible) over BstFOf in Contrib/OneProof/PanBergerFontaine.lean
+* packet [R7](#packet-r7); label long-pole (statement checks first; Lean only at Mathlib scale); tier T4 (model triage, unreviewed); discussion: [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37).
+* Human readings recorded: none.
+* Status: held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/231)).
+
+```lean
+HDec.PkgI4.PanDict.BergerSurveyF
+```
+
+> Berger's p-adic monodromy theorem, Invent. Math. 148 (2002), 219-284, as cited by the
+> manuscript (bibitem berger2002; Théorème 0.7 = Corollaire 5.22 in the author copy, Théorème 0.6 =
+> Théorème 5.19 of arXiv:math/0102179v3; journal locator UNVERIFIED): every de Rham representation
+> of G_{Q_p} is potentially semistable, here in Fontaine's dimension form over BstFOf (Astérisque
+> 223 (1994), Exp. III, 1.8.5 and 5.6.1; Exp. II, 4.2.4-4.2.5). Colmez, Astérisque 319 (2008),
+> Théorème 0.1, prints the basis form, which implies this field
+> (PanBergerRefereed.bergerSurveyF_of_colmez); the converse needs the G_K-regularity of B_st, which
+> is not proved, so ColmezThm01 is not a replacement at the same count.
 
 ### carayolThmAFrob
 
-* Bundle field `HDec.HSyn.OpenResearchLeaves78.carayolThmAFrob`; kind **consequence**, strict **GLUE**; flag: unread: new printed leaf (packaged form; consequence of DDT 1997 Thm 3.1 (a)-(d) via CarayolRefold.frob_of_DDT31 (statement check on Deicyde/diophantine-z-q#14, 2026-11-19, AI-read: verdict CONSEQUENCE; DDT's proof of 3.1 (d) cites Carayol's Theoreme (A), p. 87 of the author-hosted 2007 revision), of which every clause was found printed by reviewer verdict queue10 carIrr and AI audit #65); statement check: (i) irreducible over K_{f,lambda} (Ribet LNM 601 Thm 2.3 or DDT 3.1(c) 'absolutely irreducible'); (ii) arithmetic Frobenius polynomial X^2 - a_p X + p psi(p) (manuscript L9794 from Carayol's normalization; DDT 3.1 trace a_p and det = psi chi_l); (iii) the conductor clause is a consequence of Carayol 1986 Theoreme (A) with the conductor compatibility of local Langlands and Casselman 1973 Thm 1, printed as one statement only in DDT 3.1 ('N(rho) is the prime-to-l part of N', AI reading); Carayol's form of Theorem A is not expressible in Lean (report section 2); locators UNVERIFIED.
-* Source: Darmon-Diamond-Taylor, Fermat's Last Theorem, Current Developments in Mathematics 1995 (1997), Thm 3.1 (a)-(d) and section 2 (conductor); Carayol, Ann. Sci. ENS (4) 19 (1986) 409-468, sections 0.3-0.7 and Theoreme (A), pp. 409-411 (the manuscript's locator, L9778; normalization L9784-9796); Casselman, Math. Ann. 201 (1973) Thm 1, pp. 302-306 (manuscript L9802-9806); Ribet, LNM 601 (1977) Thm 2.3; Shimura 1971 Thm 7.14; locators UNVERIFIED
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.carayolThmAFrob`; kind **published**, strict **GLUE**; flag: adversarial AI readings 11-28 (docs/research/y3-adversarial-readings.md, section 14, units U26 and U27; three independent lenses on three model families from page images of the authors' 2007 revision of Darmon-Diamond-Taylor (PDF SHA-256 254f6e29957f95219eff046c29478f5ee584615bee12c8aa8357f499c8cbe8b3; the printed volumes' pages not compared), with kernel printouts): U26 all three FAITHFUL WITH CAVEATS, nothing stronger than the print and no convention error (arithmetic Frobenius, p. 50; psi_f = f.chi through the lower-right-entry diamond operator, p. 27; every lambda | l with K = Q_l, p. 85; inertiaSet and upperAbs are I_p and I_p^u for u > 0, p. 51; the Bochner integral is integrable since rho(P_p) is finite, p. 54); U27 (with a follow-up printout of the helper bodies; all three FAITHFUL WITH CAVEATS, MINOR): TauCeti.cuspFormsNew is DDT's Petersson new subspace (Def. 1.21, p. 31), a Newform N 2 is a DDT newform of level N by Thm 1.22 (p. 31), and Detinko-Flannery, LMS J. Comput. Math. 9 (2006) p. 106 (publisher's PDF SHA-256 6762520dd6f032f882a7d67b509c360619c6c2111142d44c27e43097d4fcf421) defines G absolutely irreducible if 'G is irreducible as a subgroup of GL(n, E) for every extension field E of F'; direct instance with weakenings of DDT Thm 3.1 (a), (c), (d) (pp. 85-86) with the section 3.1 set-up and section 2's conductor (p. 54): (c) read under that definition, so irreducibility over K_{f,lambda} is the case E = F (decision of 2026-11-28; under the equivalent definition 'irreducible over the algebraic closure', same page, the step is the proved CarayolDDT.irreducible_of_absIrreducible); (a) exactly, the determinant guarded by b = p psi(u) in K_f (psi_f valued in K_f^x, p. 84); (d) with m_p unfolded; dropped: (b), (e)-(g) and integrality; DDT proves (a) and (b) by argument, (c) by precise citation (section 2 of [R3]) and (d) by precise citation of Carayol [Ca1], Thm. (A), with the local Langlands characterization (p. 87) (decision R6 and the decision of 2026-11-28); strictest-reading residuals: Thm 3.1's number is not independently confirmed for the printed volumes (zbMATH 0877.11035 gives no theorem numbers; Barnet-Lamb, Gee and Geraghty cite Theorem 2.47(b) of [DDT97], matching the revision); the standard steps implicit in DDT's proof of (d) (conductor compatibility of the local Langlands correspondence; Casselman's a(pi_p) = v_p(N), not in DDT's bibliography; the Galois conductor against the Weil-Deligne conductor); earlier: statement check on Deicyde/diophantine-z-q#14, 2026-11-19 (AI-read: verdict CONSEQUENCE).
+* Source: Darmon-Diamond-Taylor, Fermat's Last Theorem, Current Developments in Mathematics 1 (1995) 1-157, reprinted in Elliptic curves, modular forms & Fermat's last theorem (Hong Kong, 1993), International Press (1997) 2-140, read in the authors' 2007 revision: Thm 3.1 (a), (c), (d), pp. 85-86, with section 2.1 (pp. 50-54; conductor p. 54), section 3.1 (pp. 84-85), Def. 1.21 and Thm 1.22 (p. 31), diamond operators (pp. 26-27), proof p. 87 (Carayol, Ann. Sci. ENS (4) 19 (1986) 409-468, Thm (A); Ribet, LNM 601, section 2); definition of absolutely irreducible: Detinko-Flannery, LMS J. Comput. Math. 9 (2006) 104-134, p. 106
 * label long-pole (statement checks first; Lean only at Mathlib scale); tier T4 (model triage, unreviewed); discussion: [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37).
 * Human readings recorded: none.
 * Status: held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-6998146928)).
@@ -171,80 +205,36 @@ AfTateLam.AfCharpolyDS965
 CarayolRefold.CarayolThmAFrob
 ```
 
-> carirr-refold, consequence of Darmon-Diamond-Taylor 1997 Thm 3.1 (proved: CarayolRefold.frob_of_DDT31 from carirr-odd's transcription CarayolDDT.CarayolDDT31), with the Frobenius clause in the normalization the manuscript reads off Carayol 1986 Theoreme (A) (diophantine_zq.tex L9784-9796): for a printed newform f (Tau Ceti Newform N 2, psi = f.chi) with number field K_f and a place lambda | l, a continuous rho : G_Q -> GL_2(K_{f,lambda}) that is irreducible (Ribet 1977), unramified at p not dividing N l with arithmetic Frobenius of trace a_p and determinant p psi(p) (polynomial X^2 - a_p X + p psi(p)), and with codim V^{I_p} + integral_0^infty codim V^{G_p^u} du = v_p(N) at every p != l (Carayol Thm A + conductor of local Langlands + Casselman 1973 Thm 1; packaged in DDT 3.1). Oddness is proved from the Frobenius determinant (CarayolRefold.odd_of_frobDet, one Chebotarev element). Carayol's own form (sigma_lambda(pi)|G_{Q_p} <-> pi_p under local Langlands) has no Lean form (no pi_{f,p}, Weil-Deligne representations or local Langlands in Lean). Replaces carayolThmAIrr.
+> carirr-refold, consequence of Darmon-Diamond-Taylor 1997 Thm 3.1 (proved:
+> CarayolRefold.frob_of_DDT31 from carirr-odd's transcription CarayolDDT.CarayolDDT31), with the
+> Frobenius clause in the normalization the manuscript reads off Carayol 1986 Theoreme (A)
+> (diophantine_zq.tex L9784-9796): for a printed newform f (Tau Ceti Newform N 2, psi = f.chi) with
+> number field K_f and a place lambda | l, a continuous rho : G_Q -> GL_2(K_{f,lambda}) that is
+> irreducible (Ribet 1977), unramified at p not dividing N l with arithmetic Frobenius of trace a_p
+> and determinant p psi(p) (polynomial X^2 - a_p X + p psi(p)), and with codim V^{I_p} +
+> integral_0^infty codim V^{G_p^u} du = v_p(N) at every p != l (Carayol Thm A + conductor of local
+> Langlands + Casselman 1973 Thm 1; packaged in DDT 3.1). Oddness is proved from the Frobenius
+> determinant (CarayolRefold.odd_of_frobDet, one Chebotarev element). Carayol's own form
+> (sigma_lambda(pi)|G_{Q_p} <-> pi_p under local Langlands) has no Lean form (no pi_{f,p},
+> Weil-Deligne representations or local Langlands in Lean). Replaces carayolThmAIrr.
 
-### cmHeight62
+### gaudronRemondDuke163Bost
 
-* Bundle field `HDec.HSyn.OpenResearchLeaves78.cmHeight62`; kind **consequence**, strict **GLUE**; flag: REFUTED 11-17 (two-lens skeptic pass: the stableFaltingsHeight bridge rests on H5, AnalyticUniformizationExists and HodgeLatticeTheorem, unproved; the vanishing of the finite term is an argument, not a print); reported formula: RNT p. 14 quotes (6.2) inside the proof of Prop. 6.1 as Silverman's (Heights and elliptic curves, Arithmetic Geometry, Springer 1986, Prop. 1.1; two-lens AI read 11-23); Silverman's Prop. 1.1, the re-cite target, is unread, including whether it is general or CM only; CITED-consequence (manuscript \cite[Eq. (6.2)]{cmheight}, diophantine_zq.tex L605): good-reduction case, <= half; the stable height over L1 bounds the height of E (L596-598).
-* Source: Barquero-Sanchez, Cadwallader, Cannon, Genao, Masri, Faltings heights of CM elliptic curves and special Gamma values, Res. Number Theory 3 (2017) art. 13, section 6, Eq. (6.2), pp. 13-14 (read by the upstream audit); manuscript \cite[Eq. (6.2)]{cmheight}, diophantine_zq.tex L605 (normalization L598-605)
-* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
-* Human readings recorded: none.
-* Status: held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-7005825482)).
-
-```lean
-HDec.CMBranch.CMHeight62
-```
-
-> cm-branch (leaf, consequence form; GLUE: rating refuted 11-17, reported formula):
-> Barquero-Sanchez et al., Res. Number Theory 3 (2017), Eq. (6.2) (L600-605).
-
-### deligneCanonicalModelY3EveryPrint
-
-* Bundle field `HDec.HSyn.OpenResearchLeaves78.deligneCanonicalModelY3EveryPrint`; kind **consequence**, strict **GLUE**; flag: pending review (new leaf, GLUE until a reviewer rates it; source: cited print (Deligne, Sem. Bourbaki 389 / Shimura 1967 as printed); y3-hodge;) pending review (new leaf, GLUE until a reviewer rates it): y3-hodge restatement of deligneCanonicalModelY3EveryH as its print (queue11 items: genuine H_1(A(C), Z) via pi_1^ab and exp_A, proved equivalent to IsHodgeH1; Lemma P on the genuine H_1, proved (lemmaP_H1); H^pm with B^x versus H with B^x_+, proved; sign of h fixed by holomorphy of F^0, proved); locators UNVERIFIED; reading risk (locators.md R1): the print is the polarized PEL problem over E(G,X) = Q; Milne, Introduction to Shimura varieties (2005) sections 5-8, 12-14, is background only, not a source (lecture notes; it carries no rating).
-* Source: Shimura, Ann. of Math. 85 (1967), Main Theorem I; Deligne, Travaux de Shimura, Sem. Bourbaki 389 (1971) sections 4-5 (Cor. 5.7, Ex. 5.8; a seminar report under Jack 11-23 (D2): a source only if it proves the statement, not checked); at B = (2,-3|Q), level K3, as a consequence; locators UNVERIFIED
-* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
-* Human readings recorded: none.
-* Status: open.
-
-```lean
-Y3Hodge.DeligneCanonicalModelY3EveryPrint
-```
-
-> Shimura 1967 Main Theorem I in Deligne's form (Sem. Bourbaki 389, sections 4-5, a seminar report: under Jack's 11-23 ruling (D2) it is a source only if it proves the statement, which is not checked; background reading only, not a source: Milne, Introduction to Shimura varieties (2005), sections 5-8 and 12-14) for Y3 = Sh_K3(B^x, H^pm), B = (2,-3|Q) (locators unverified; composite (GLUE)), for every witness (Y, Phi) of the printed fine-moduli clause list Y3Fix.R1fpPropsAbP: Psi : H^pm x (B (x) A_f)^x -> Y(C) onto with fibres exactly the print's double cosets B^x \ (H^pm x G(A_f) / K3) (DCRelPM); holomorphic in tau in H for every g; at [tau, u], u in O-hat^x (L_u = O), the abelian surface A with (H_1(A, Z), iota_*, h_A) = (O, left multiplication, h_tau) in genuine form (IsHodgeH1Print: H_1 = pi_1(A(C), 0)^ab for the classical topology, O acting by functoriality, the complex structure of Lie A through a holomorphic homomorphism e = exp_A o L, right multiplication by J_tau); Shimura's reciprocity law at CM points of H (conventions existential). Equivalent to the old field deligneCanonicalModelY3EveryH (Y3Hodge.print_iff_deligneH, both directions proved: restriction to H by exists_upper and dcRelPM_iff, retraction H^pm -> H by mu = 1+i, H_1 dictionary print_iff_hodge). Consequence form: bijective and holomorphic in place of the biholomorphism, moduli clause at O-hat^x without polarization (exists and is unique: Y3Hodge.lemmaP_H1, Lemma P on the genuine H_1) and level structure, reciprocity at CM points of H
-
-### gaudronRemondSec9LowerAnSS
-
-* Bundle field `HDec.HSyn.OpenResearchLeaves78.gaudronRemondSec9LowerAnSS`; kind **consequence**, strict **GLUE**; flag: Cor. 8.4 as printed passed a two-lens (2026-11-24); a swap to it at the same count is declined (Jack 11-24); R3' closed by r3prime-etale + r3prime-bc (ZInQ.R3Etale.isHolChart_iff_isSerreChart', ZInQ.R3BC.isHolChart_iff_isBCSerreChart, isSerreMetricSq_iff: the IsHolChart atlas is the atlas of Serre's complex space of A_tau = G x_{O_L,tau} C, from T35; fold-b112); semistability as printed (IsAnStableHeightSS, fold-b112, as semistab-assembly): both readings are hypotheses, so no SGA 7 IX 2.1.5 step; the field's -(3/2) g is weaker than Cor. 8.4 read in h_F (p. 352 prints h_F = h - (g/2) log pi, so h_F >= -(g/2) log(2 pi^2)) and follows from it by the proved BostGR9.gaudronRemondSec9LowerAnSS_of_bostLowerBoundAnSS; provenance cited (the manuscript cites Duke 163 section 9, which cites GR1 Cor. 8.4).
-* Source: Gaudron-Remond (GR1), Theoreme des periodes et degres minimaux d'isogenies, Comment. Math. Helv. 89 (2014), 343-403, Cor. 8.4, p. 400 (h(A) >= -(1/2)(dim A) log(2 pi), proved there; attribution: Bost), with the normalization h_F(A) = h(A) - (g/2) log pi on p. 352 (section 2.3); Duke 163 p. 2098: citation only (Gaudron-Remond, Polarisations et isogenies, Duke Math. J. 163 (2014), 2057-2108, section 9, proof of Lemme 9.1, cites GR1 Cor. 8.4; locators.md R21); cited by diophantine_zq.tex L894-895 (step E4); over the stable height with the metric on A_tau(C)^an (r3-residual), semistability as printed (IsAnStableHeightSS; semistab-assembly); replaces Bost, Sem. Bourbaki 795, which does not print this display (its Thm 2.1 i, p. 119, prints only h >= C_0(g))
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.gaudronRemondDuke163Bost`; kind **published**, strict **GLUE**; flag: strictest reading: attributed sentence; the proof is in the cited GR1 Cor. 8.4 with a numerical weakening (ruling 2026-11-28); adversarial AI reading 11-27 (docs/research/sga7-conrad-duke-readings-1128.md section 4; three independent lenses on three model families from page images of Duke's version of record, sha256 6d62ddb8a0aa8f8b…, and the EMS journal file of GR1): fidelity DIRECT INSTANCE, skeptic DIRECT INSTANCE as an attributed statement, red team MATCHES AFTER STATED WEAKENINGS if attributed statements count (granted by the ruling), otherwise DOES NOT MATCH as a proved theorem; a second three-lens reading 11-28 found that GR1 p. 352 does not print the bound for an abelian variety (the 3/2 occurs only inside the subvariety bound), and all three lenses read Duke p. 2101 as printing h_F(A) >= -3g/2 for g >= 1 in the setting of p. 2058; g = 0 proved in Lean (isGR1StableHeightOriginal_eq_zero_of_dim_zero), so the leaf is equivalent to the replaced field (gaudronRemondDuke163Bost_iff); height reading steps as for gaudronRemondThm14GR1: commutativity and the global-sections lattice proved (#234, #237, #240), and the definitional reading closed in Lean (the sheaf of relative differentials, its pullback and top exterior power, #260, #264; the sheaf-level comparison with Ω_{X/S} of Stacks 01UM, HeightModelM5.isIso_omegaCompare, #270).
+* Source: Gaudron-Rémond, Polarisations et isogénies, Duke Math. J. 163 (2014), 2057-2108 (version of record, DOI 10.1215/00127094-2782528), p. 2101 (also pp. 2098, 2102), setting and height p. 2058; the attributed bound is proved in Gaudron-Rémond (GR1), Théorème des périodes et degrés minimaux d'isogénies, Comment. Math. Helv. 89 (2014), Cor. 8.4, p. 400 (attribution: Bost), with the height of section 2.3, p. 351, and the normalization and weakening on p. 352; g = 0 proved in Lean; over the GR1 height (IsGR1StableHeightOriginal)
 * packet [R5](#packet-r5); label long-pole (statement checks first; Lean only at Mathlib scale); tier T4 (model triage, unreviewed); discussion: [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85).
 * Human readings recorded: none.
 * Status: open.
 
 ```lean
-ZInQ.BostGR9.GaudronRemondSec9LowerAnSS
+ZInQ.GRDuke163.GaudronRemondDuke163Bost
 ```
 
-> bost-gr9 (fold-b112), over the printed semistability: the weaker form of Gaudron-Remond,
-> Theoreme des periodes et degres minimaux d'isogenies, Comment. Math. Helv. 89 (2014), Cor. 8.4,
-> p. 400 (GR1; attribution: Bost), h(A) >= -(g/2) log(2 pi), with the normalization
-> h_F(A) = h(A) - (g/2) log pi on p. 352 (two-lens statement check 2026-11-24). Duke 163 p. 2098:
-> citation only (Gaudron-Remond, Polarisations et isogenies, Duke Math. J. 163 (2014), section 9,
-> proof of Lemme 9.1, citing GR1 Cor. 8.4; cited by the manuscript at diophantine_zq.tex L894-895,
-> step E4): h_F(A) >= -(3/2) dim A for every abelian variety over a number field, Faltings'
-> original normalization, over ZInQ.SemistabAssembly.IsAnStableHeightSS (semistable reduction as
-> printed, as gaudronRemondThm14AnSS). Replaces bostLowerBoundAnSS (strictly stronger:
-> -(g/2) log(2 pi^2), BostGR9.sec9_bound_lt_bost; it implies the leaf,
-> BostGR9.gaudronRemondSec9LowerAnSS_of_bostLowerBoundAnSS); consumed through
-> BostGR9.gaudronRemondSec9LowerAn_of_ss, BostGR9.sec9Printed_of_an,
-> BostGR9.grBostBound_of_sec9Printed and BostGR9.r21_of_grBost' (R21).
-
-### gaudronRemondThm14AnSS
-
-* Bundle field `HDec.HSyn.OpenResearchLeaves78.gaudronRemondThm14AnSS`; kind **published**, strict **GLUE**; flag: pending review: semistability clause now printed form under the geometric and k(s) readings (semistab-assembly, proved); SGA 7 IX 2.1.5 reading (no G_a): task ga-rigidity proves semi-abelian => no G_a in Lean (GaRigidity.noGaSubgroup_of_semiAbelian, wired into the two SGA 7 rows); it is not composed with this row in the tree, ga-rigidity does not prove the converse (no G_a => semi-abelian), and the 2.1.5 dictionary waits for a re-check before any upgrade; R3' closed by r3prime-etale + r3prime-bc (ZInQ.R3Etale.isHolChart_iff_isSerreChart', ZInQ.R3BC.isHolChart_iff_isBCSerreChart, isSerreMetricSq_iff: the IsHolChart atlas is the atlas of Serre's complex space of A_tau = G x_{O_L,tau} C, from T35; fold-b112); locator read by the audit.
-* Source: Gaudron-Remond, Duke Math. J. 163 (2014) Thm 1.4, over the stable height with the metric on A_tau(C)^an (r3-residual), semistability as printed (geometric and k(s) readings; semistab-assembly)
-* packet [R5](#packet-r5); label long-pole (statement checks first; Lean only at Mathlib scale); tier T4 (model triage, unreviewed); discussion: [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85).
-* Human readings recorded: none.
-* Status: open.
-
-```lean
-ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
-```
-
-> Gaudron-Remond, Duke Math. J. 163 (2014) Thm 1.4 (p. 2060; kappa p. 2058; read by the audit), over the stable height with the metric on A_tau(C)^an (r3-residual) and semistable reduction as printed (identity component of the special fibre semi-abelian over k(p) and over k(p)bar; semistab-assembly). GaudronRemondThm14An verbatim with IsSemistableRes replaced by IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss).
+> Gaudron-Rémond, Polarisations et isogénies, Duke Math. J. 163 (2014), p. 2101 (setting p. 2058: g >= 1, the stable h_F of GR1 section 2.3 in Faltings' original normalization): h_F(A) >= -3g/2 (minoration de Bost), attributed to Bost; proof: GR1, Comment. Math. Helv. 89 (2014), Cor. 8.4, p. 400, cited on p. 2098
 
 ### javanpeykarThm111An
 
-* Bundle field `HDec.HSyn.OpenResearchLeaves78.javanpeykarThm111An`; kind **consequence**, strict **GLUE**; flag: R3' closed by r3prime-etale + r3prime-bc (ZInQ.R3Etale.isHolChart_iff_isSerreChart', ZInQ.R3BC.isHolChart_iff_isBCSerreChart, isSerreMetricSq_iff: the IsHolChart atlas is the atlas of Serre's complex space of A_tau = G x_{O_L,tau} C, from T35; fold-b112); the leaf is the composite of Thm 1.1.1 with the Section 2.3 identification h_Fal(X) = h_Fal(Jac X), stated with the Jacobian's height since h_Fal(X) of a curve is not defined in Lean (composite ruled 11-17: GLUE, a chain of two prints; the LEAF path is a Lean proof of the Section 2.3 comparison); semistability clause: semi-abelian reduction of the Jacobian's Neron model (IsSemistablePrinted, equivalent to IsSemistableRes, jp-an-retype), not the print's curve-model semistability (Def. 2.2.1, which the row does not use); step outside the print: the Faltings height of a model with semi-abelian reduction everywhere does not depend on the number field or the model (Faltings 1983 section 1, Deligne Sem. Bourbaki 616 section 1; locators UNVERIFIED), so x is the stable height of W = Jac X, which Section 2.3 identifies with h_Fal(X); curve-to-Jacobian semistability enters only inside the print's Section 2.3 citation (Szpiro (ed.), Asterisque 127, Chap. I, Lemme 3.2.1); locators page-checked 11-17: arXiv v1 p. 1 (Thm 1.1.1), p. 9 (§2.3); ANT p. 90; ANT p. 98 not reachable, arXiv v1 is the cited print.
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.javanpeykarThm111An`; kind **consequence**, strict **GLUE**; flag: R3' closed by r3prime-etale + r3prime-bc (ZInQ.R3Etale.isHolChart_iff_isSerreChart', ZInQ.R3BC.isHolChart_iff_isBCSerreChart, isSerreMetricSq_iff: the IsHolChart atlas is the atlas of Serre's complex space of A_tau = G x_{O_L,tau} C, from T35; fold-b112); the leaf is the composite of Thm 1.1.1 with the Section 2.3 identification h_Fal(X) = h_Fal(Jac X), stated with the Jacobian's height since h_Fal(X) of a curve is not defined in Lean (composite ruled 11-17: GLUE, a chain of two prints; the LEAF path is a Lean proof of the Section 2.3 comparison); semistability clause: semi-abelian reduction of the Jacobian's Neron model (IsSemistablePrinted, equivalent to IsSemistableRes, jp-an-retype), not the print's curve-model semistability (Def. 2.2.1, which the row does not use); step outside the print: the Faltings height of a model with semi-abelian reduction everywhere does not depend on the number field or the model (Faltings 1983 section 1, Deligne Sem. Bourbaki 616 section 1; locators UNVERIFIED), so x is the stable height of W = Jac X, which Section 2.3 identifies with h_Fal(X); curve-to-Jacobian semistability enters only inside the print's Section 2.3 citation (Szpiro (ed.), Asterisque 127, Chap. I, Lemme 3.2.1); locators page-checked 11-17 against arXiv v1 (p. 1, Thm 1.1.1; p. 9, §2.3) and 11-28 against the journal version, free to read from the publisher under its six-year rule (Algebra Number Theory 8 (2014), no. 1, pp. 89-140, DOI 10.2140/ant.2014.8.89; publisher PDF sha256 ec890fb41c58dee0…): Thm 1.1.1 on ANT p. 90; §2.3 on ANT p. 98 (h_Fal(X) coincides with the stable Faltings height of the Jacobian, citing Szpiro Lemme 3.2.1); Lemma 2.4.2 on ANT p. 100 (its proof uses that the Faltings height of X equals that of its Jacobian); the Belyi degree of X_1(n) is at most [SL_2(Z) : Gamma_1(n)] <= n^2 on ANT p. 124 (proof of Thm 5.0.1); ANT p. 98 is now reachable, and the journal version is the cited print.
 * Source: Javanpeykar, Polynomial bounds for Arakelov invariants of Belyi curves, Algebra Number Theory 8 (2014), Thm 1.1.1, p. 90 (arXiv:1403.6404v1 Thm 1.1.1, p. 1) and section 2.3, p. 98 (arXiv p. 9); locators recorded by the locator audit (docs/research/locators.md row R18); cited at diophantine_zq.tex L870; over the stable height with the metric on A_tau(C)^an (r3-residual), semistability of the Jacobian's Neron model (semistab-assembly; not the print's Def. 2.2.1)
 * packet [R5](#packet-r5); label long-pole (statement checks first; Lean only at Mathlib scale); tier T4 (model triage, unreviewed); discussion: [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85).
 * Human readings recorded: none.
@@ -254,12 +244,37 @@ ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
 JavanpeykarAnRetype.JavanpeykarThm111An
 ```
 
-> jp-an-retype: Javanpeykar, Algebra Number Theory 8 (2014), Thm 1.1.1 (h_Fal(X) <= 13*10^6 * g * deg_B(X)^5 for a smooth projective connected curve X/Qbar of genus g >= 1) composed with Section 2.3 (h_Fal(X) = stable Faltings height of Jac X), as the manuscript cites it at diophantine_zq.tex L870 (applied to J = J_1(N)). JavanpeykarDirect.JavanpeykarThm111 verbatim with IsStableHeightBar replaced by IsStableHeightBarAn: the stable height of a model over a number field L of the Jacobian W, read as IsAnStableHeightSS (archimedean metric (i/2)^g int eta~ wedge eta~-bar on the complex manifold A_tau(C)^an, densities in every holomorphic chart, r3-residual; semistability: semi-abelian reduction of the Jacobian's Neron model, IsSemistablePrinted, semistab-assembly; not the print's curve-model semistability, Def. 2.2.1). Replaces javanpeykarThm111 (JavanpeykarAnRetype.javanpeykarThm111_of_an, with mumfordTorsionAlgClosed and uniformizationLeafAll_proof for T35); the converse javanpeykarThm111An_of_thm111 holds given T35, so the leaf is not stronger than the row it replaces.
+> jp-an-retype: Javanpeykar, Algebra Number Theory 8 (2014), Thm 1.1.1 (h_Fal(X) <= 13*10^6 *
+> g * deg_B(X)^5 for a smooth projective connected curve X/Qbar of genus g >= 1) composed with
+> Section 2.3 (h_Fal(X) = stable Faltings height of Jac X), as the manuscript cites it at
+> diophantine_zq.tex L870 (applied to J = J_1(N)). JavanpeykarDirect.JavanpeykarThm111 verbatim with
+> IsStableHeightBar replaced by IsStableHeightBarAn: the stable height of a model over a number
+> field L of the Jacobian W, read as IsAnStableHeightSS (archimedean metric (i/2)^g int eta~ wedge
+> eta~-bar on the complex manifold A_tau(C)^an, densities in every holomorphic chart, r3-residual;
+> semistability: semi-abelian reduction of the Jacobian's Neron model, IsSemistablePrinted,
+> semistab-assembly; not the print's curve-model semistability, Def. 2.2.1). Replaces
+> javanpeykarThm111 (JavanpeykarAnRetype.javanpeykarThm111_of_an, with mumfordTorsionAlgClosed and
+> uniformizationLeafAll_proof for T35); the converse javanpeykarThm111An_of_thm111 holds given T35,
+> so the leaf is not stronger than the row it replaces.
+
+### milneShimuraFamilyPrint
+
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.milneShimuraFamilyPrint`; kind **consequence**, strict **GLUE**; flag: consequence, GLUE (adversarial AI reading 11-28, docs/research/y3-adversarial-readings.md, section 13, unit U22; three independent lenses on three model families from the page images of the Clay volume as published (PDF SHA-256 f57278711bf829491bae0e2fa510ecf0185d378fe8acc6105a7ac73878154e54) and the numdam scan of Hodge II (SHA-256 748edefb44fded8af67869abfed87062d66977d25b5d12f7d014f1810a063c3f), with kernel printouts): fidelity FAITHFUL WITH CAVEATS (MINOR), skeptic FAITHFUL WITH CAVEATS (MAJOR), red team NOT FAITHFUL (MAJOR, against the first docstring's 'the print or weaker'); all three: a consequence of Milne Thm 14.8 ('There is an equivalence (A, f) ↦ (R¹f_*Z)^∨ from the category of families of abelian varieties over V', p. 352) applied as on p. 354, Deligne Hodge II Rappel (4.4.3), p. 51, and Baily-Borel 3.12, with derived steps, each checked true (background): compactness of Γε\H (B division) and finiteness of π0; Γε torsion free at K3 (proved in Lean: DelignePSMilne.Freeness.stabilizer_trivial); the PEL case from the Siegel outline; the O-action by full faithfulness; algebraic level-3 sections (Chow 3.11 on the finite étale A[3]) and the printed level condition at every geometric point; the reduction of every (z, g) to (τ, u) with u a unit is the Lean theorem DelignePS.exists_unit_rep; LEAF path: Lean proofs of the derived steps.
+* Source: J. S. Milne, Introduction to Shimura varieties, in Harmonic Analysis, the Trace Formula, and Shimura Varieties, Clay Math. Proc. 4 (2005), 265-378, Thm 14.8 (p. 352) and its use on p. 354, Thm 3.12 (pp. 291-292), Prop. 3.8 (p. 290), Thm 6.8 (p. 319); P. Deligne, Theorie de Hodge II, Publ. Math. IHES 40 (1971), Rappel (4.4.3), p. 51
+* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
+* Human readings recorded: none.
+* Status: open.
+
+```lean
+DelignePSMilne.MilneShimuraFamilyPrint
+```
+
+> y3-glue (consequence): a proper smooth curve T over C with a family of QM abelian surfaces with full level-3 structure and a uniformization psi of T(C) by H^pm x (B (x) A_f)^x, onto and holomorphic in tau, whose fibre at psi(z, g) is the level object of [z, g]; from Milne, Clay Math. Proc. 4 (2005), Thm 14.8 (Deligne, Hodge II, 4.4.3) applied as on p. 354, with Baily-Borel, and derived steps. One of the five inputs of DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_milne.
 
 ### modularHTCoeff
 
-* Bundle field `HDec.HSyn.OpenResearchLeaves78.modularHTCoeff`; kind **consequence**, strict **GLUE**; flag: pending review (new leaf, GLUE until a reviewer rates it; source: cited print (modular HT existence form, Gee 2022 Fact 4.20); inbox 33a;) unread: new printed leaf (existence form over the print's coefficient field K_{f,lambda} / F_lambda, Hodge-Tate weights 0, k-1 in the print's tensor-product definition, every level; the four normalization/sign-convention readings reduce to the two disjuncts in Lean; trace clause only); Gee's statement is Fact 4.20 in section 4.19, p. 28 (arXiv v2, AI-read; section 2 has nothing on modular forms); Taylor 2004 and Kato section 11.3 locators UNVERIFIED.
-* Source: Content: Deligne, Sem. Bourbaki 355 (1969/1971); Faltings, Math. Ann. 278 (1987); Saito, Invent. Math. 129 (1997); Kato, Asterisque 295 (2004) sections 9.2-9.4, (9.2.2), pp. 187-188 (V_{F_lambda}(f) over F_lambda; read by the locator audit, row R13) and 11.3 (UNVERIFIED). Existence form printed in Taylor, Galois representations, Ann. Fac. Sci. Toulouse Math. (6) 13 (2004); Gee, Modularity lifting theorems, Essent. Number Theory 1 (2022), Fact 4.20 in section 4.19, p. 28 of arXiv:2202.05818v2 (AI-read; a survey Fact with no citation, proof only sketched in Remark 4.22, so a report; journal numbering UNVERIFIED)
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.modularHTCoeff`; kind **consequence**, strict **GLUE**; flag: consequence, GLUE (adversarial AI reading 11-28, docs/research/modularhtcoeff-adversarial-readings.md; three independent lenses on three model families from the page images of the GDZ scans of Faltings, Math. Ann. 278 (1987) (SHA-256 104e477581001563e14d7dd193d13085f705b6aebba89f70e98e3ec399581769) and Scholl, Invent. Math. 100 (1990) (SHA-256 aede90adbfad5cf1fe00f20af01169a20308ef854ec2e391adce47845aca6068) and the numdam scans of Kato, Asterisque 295 (2004) (SHA-256 3c6e14b11fa60262db8aff782ce3cf4d83e9100c0be83621a7e4ce502cec605d), Deligne, Sem. Bourbaki 355 and Taylor 2004): fidelity (two readers of one model family; the first hit an image limit): Faltings Thm 7 alone MISMATCH as a citation (no trace or unramified clause printed), with Scholl Thm 1.2.4(i) CONSEQUENCE for weights >= 3 and MISMATCH at weight 2, Kato alone CONSEQUENCE; skeptic: MISMATCH, MISMATCH (CONSEQUENCE if k >= 3), CONSEQUENCE (MAJOR: no trace in Faltings; the (k+1) twist gives arithmetic trace eps(p)^-1 a_p on U; the identification of the realizations unprinted; Kato proves no target clause); red team: CONSEQUENCE in all three readings, no false clause, no split; all three: no refereed print that contains its proof states the row, and no split into printed leaves exists; the Hodge-Tate clause is Faltings 1987 Thm 7, p. 149 (U (x)_L Qbar_p = Qbar_p^ + Qbar_p^(k+1) for 'the associated Galois-representation ... (compare [D])' of an eigenform in S_{k+2}(Gamma_0(N), eps), weight k+2 >= 2, every level: semistable models over a large V, p. 144), which prints no Frobenius trace and is stated for V_k = S^k(R^1 phi_* Z_p)(k+1) (p. 144), so the Frobenius normalization of U is inferred; the trace clause is Deligne's congruence relation (Sem. Bourbaki 355, Thm 4.9, p. 167, on the whole parabolic cohomology), printed per newform with proof in Scholl 1990 Thm 1.2.4(i), p. 421 (weight >= 3 only, 1.0.0 p. 419; every level); the two meet only through the f-part of the etale cohomology of modular curves with coefficients, which Mathlib cannot define, so the row is their composite; Kato 2004 states every clause for V_{F_lambda}(f) but recalls the trace clause ((14.10.3) p. 240, 'The following are known (see [Ca, Sa1, Sa2])') and the Hodge-Tate decomposition ((13.13.1) p. 233, cited to Faltings 1987) and proves only the de Rham filtration (9.4 p. 188 from Tsuji, 11.3 pp. 204-205); the surveys Taylor 2004 Thm 3.6 (p. 101) and Gee 2022 Fact 4.20 are reports (ruling 2026-11-27); Saito 1997 not read (no lawful open copy); the route uses the row only at l = 5, every level, k >= 3 (G0Galois.g12Weight_of).
+* Source: Hodge-Tate clause: G. Faltings, Hodge-Tate structures and modular forms, Math. Ann. 278 (1987), 133-149, Theorem 7, p. 149, with V_k and the semistable models of section 4 b), p. 144, Theorem 6, pp. 146-147, and section 4 e), pp. 148-149 (every level, weight >= 2); trace clause: A. J. Scholl, Motives for modular forms, Invent. Math. 100 (1990), 419-430, Theorem 1.2.4(i), p. 421, proof 4.2.0-4.2.2, pp. 428-429 (weight >= 3, every level), from P. Deligne, Formes modulaires et representations l-adiques, Sem. Bourbaki 355 (1969), Lect. Notes in Math. 179 (1971), 139-172, Theoreme 4.9, p. 167; all clauses for V_{F_lambda}(f), not all proved: K. Kato, Asterisque 295 (2004), 117-290, 8.3 (pp. 181-182), (9.2.2) and 9.4 (pp. 187-188), 11.3 (pp. 204-205), (13.13.1) (p. 233), 14.10 (p. 240); reports: R. Taylor, Galois representations, Ann. Fac. Sci. Toulouse Math. (6) 13 (2004), 73-119, Theorem 3.6, p. 101; Gee, Essent. Number Theory 1 (2022), Fact 4.20 (arXiv:2202.05818v2, p. 28); not read: T. Saito, Invent. Math. 129 (1997), 607-620 (no lawful open copy)
 * packet [R7](#packet-r7); label long-pole (statement checks first; Lean only at Mathlib scale); tier T4 (model triage, unreviewed); discussion: [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84).
 * Human readings recorded: none.
 * Status: open (last released by the project: #191 landed as additive code without a fold. Its premise `NewformGeometricComparison` is stronger than `ModularHTCoeff` (it fixes one of the row's two normalizations and adds algebraic coefficients...).
@@ -268,11 +283,20 @@ JavanpeykarAnRetype.JavanpeykarThm111An
 HTNewAssembly.ModularHTCoeff
 ```
 
-> R13, printed existence form over a finite coefficient field (htnew-assembly): for a prime l, embeddings iota_C, iota_L and a Tau Ceti newform f of weight k >= 2 and level N (every level, l | N included), there are a finite extension E of Q_l inside Qbar_l (the print's K_{f,lambda} / Kato's F_lambda, embedded) and a continuous rho : G_Q -> GL_2(E), unramified outside N l, with either (arithmetic Frobenius trace a_p and Hodge-Tate weights {0, k-1}, cyclotomic weight +1) or (geometric Frobenius trace a_p and Hodge-Tate weights {0, k-1}, cyclotomic weight -1), the multiplicity of w being dim_E (V tensor_{Q_l} C_l(-+w))^{G_{Q_l}} (Mathlib tensor product, the print's definition). Replaces modularHTPrinted: the assembly lemma dim_E (V tensor C_l(w))^G = htMult(rho dual, -w) (trace-form isomorphism V tensor C_l = Hom(E^n, C_l)), HTDual and the coefficient extension E in Qbar_l are proved in Lean (ModularHTCoeff.lean).
+> R13, printed existence form over a finite coefficient field (htnew-assembly): for a prime l,
+> embeddings iota_C, iota_L and a Tau Ceti newform f of weight k >= 2 and level N (every level, l |
+> N included), there are a finite extension E of Q_l inside Qbar_l (the print's K_{f,lambda} /
+> Kato's F_lambda, embedded) and a continuous rho : G_Q -> GL_2(E), unramified outside N l, with
+> either (arithmetic Frobenius trace a_p and Hodge-Tate weights {0, k-1}, cyclotomic weight +1) or
+> (geometric Frobenius trace a_p and Hodge-Tate weights {0, k-1}, cyclotomic weight -1), the
+> multiplicity of w being dim_E (V tensor_{Q_l} C_l(-+w))^{G_{Q_l}} (Mathlib tensor product, the
+> print's definition). Replaces modularHTPrinted: the assembly lemma dim_E (V tensor C_l(w))^G =
+> htMult(rho dual, -w) (trace-form isomorphism V tensor C_l = Hom(E^n, C_l)), HTDual and the
+> coefficient extension E in Qbar_l are proved in Lean (ModularHTCoeff.lean).
 
 ### pazukiCor13Upper
 
-* Bundle field `HDec.HSyn.OpenResearchLeaves78.pazukiCor13Upper`; kind **consequence**, strict **GLUE**; flag: re-rated 11-16 under the dictionary ruling (dictionary pass, rater and skeptic): analytic principal polarizations of C^2/Lambda read as algebraic (A, L) through Appell-Humbert/Lefschetz with GAGA and NS(A_Qbar) = NS(A_C); the weak IsUniformization hypothesis needs clauses => biholomorphic (lead ruling (c)).
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.pazukiCor13Upper`; kind **consequence**, strict **GLUE**; flag: re-rated 11-16 under the dictionary ruling (dictionary pass, rater and skeptic): analytic principal polarizations of C^2/Lambda read as algebraic (A, L) through Appell-Humbert/Lefschetz with GAGA and NS(A_Qbar) = NS(A_C); the weak IsUniformization hypothesis needs clauses => biholomorphic (lead ruling (c)).
 * Source: Pazuki, Bull. SMF 140 (2012) Cor. 1.3(2), upper half (read by the audit; RISK: Pazuki's level-2 coordinates, height-split §8)
 * packet [R5](#packet-r5); label long-pole (statement checks first; Lean only at Mathlib scale); tier T4 (model triage, unreviewed); discussion: [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85).
 * Human readings recorded: none.
@@ -284,55 +308,23 @@ ZInQ.HeightSplit.PazukiCor13Upper
 
 > height-split, H-18: the upper half of Pazuki 2012 Cor. 1.3(2), replaces `r22`.
 
-### shimuraThm1Af
+### colmez1992DeRhamAbVarModel
 
-* Bundle field `HDec.HSyn.OpenResearchLeaves78.shimuraThm1Af`; kind **consequence**, strict **GLUE**; flag: pending review: Shimura 1973 Thm 1 as printed (AI page read: Ker nu p. 525, uniqueness up to isomorphisms over Q p. 526, tangent space and m = 1 from q-expansions p. 527, C from the ideal intersected with End(J) p. 526); on-the-spot steps: C = I_f J (the ideal is ker rho, saturation, Hecke relations in both directions), (ii) for all n from p and p^2 via xi_{p^2} = T_p^2 - p<p> (theorem step), nu-compatible isomorphisms; misprint in the f_sigma sentence before (iv) on p. 526 ('f_sigma | T_n = a_n^sigma f' for 'a_n^sigma f_sigma') recorded in docs/research/r16-thm1b.md.
-* Source: Shimura, On the factors of the jacobian variety of a modular function field, J. Math. Soc. Japan 25 (1973), 523-544, Theorem 1 and its construction (pp. 525-527; AI page read); cited by diophantine_zq.tex (shimura-factors)
-* discussion: [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37).
-* Human readings recorded: none.
-* Status: held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-6997431192)).
-
-```lean
-R16Thm1b.ShimuraThm1Af
-```
-
-> r16-thm1b: Shimura 1973 Thm 1 in consequence form (GLUE, pending review), one row. For a newform f in S_2(Gamma_1(N)) with nebentypus chi, the kernel's model X of X_1(N), Jacobian J, Hecke operators T_p = xi_p, <d>: K_f finite over Q, and there is a triple (A, nu, theta) with Shimura's clauses (i) nu surjective with connected kernel, (ii) nu o xi_n = theta(a_n) o nu at n = p and n = p^2 (xi_{p^2} = T_p^2 - p<p>), (iii) dim A = [K_f : Q], and IsAfQuotient (ker nu = I_f J: nu kills I_f J and is universal for that), unique up to a nu-compatible isomorphism over Q among triples with (i)-(iii). Printed (AI page read): C = Ker(nu) (p. 525), C from the ideal annihilating f intersected with End(J) (p. 526), uniqueness up to isomorphisms over Q (p. 526), dimension and tangent space from m = 1 via q-expansions (p. 527). ON THE SPOT steps: C = I_f J (the ideal is ker rho, saturation, Hecke relations in both directions); (ii) for all n from p and p^2 via xi_{p^2} = T_p^2 - p<p> (a theorem step, the Hecke relation); nu-compatible isomorphisms. Euler clause and (iv) not in this row.
-
-### y3FullThreeRepZ30
-
-* Bundle field `HDec.HSyn.OpenResearchLeaves78.y3FullThreeRepZ30`; kind **consequence**, strict **GLUE**; flag: ELLIOT: the manuscript's own claim (diophantine_zq.tex L473-477), derived there from Buzzard 1997 Thm 2.1 / Cor. 2.3 at V1(5) plus the Isom sheaf, the free G5 = (O/5O)^x quotient and descent (L443-477); not a print at level 3 (Buzzard excludes level at 3 | disc 6); polarization-free form equivalent to the manuscript's polarized problem through the canonical principal polarization (relative Lemma P), ON THE SPOT, not proved in the tree; Buzzard locators read 11-17 in the author's copy, preprint pagination: Thm 2.1 p. 5 (standing hypotheses (i)-(iii) on U, p. 5), Lemma 2.2 p. 6, Cor. 2.3 p. 7; Duke page numbers UNVERIFIED.
-* Source: diophantine_zq.tex L443-477 (Glazer, 11/5 manuscript): Buzzard, Integral models of certain Shimura curves, Duke Math. J. 87 (1997) Thm 2.1 and Cor. 2.3 at V1(5) over Z[1/30], full five-marking, Isom_O(O/3O, A[3]), free quotient by (O/5O)^x, etale descent; Buzzard Thm 2.1 p. 5 and Cor. 2.3 p. 7 in the author's preprint (https://www.ma.imperial.ac.uk/~buzzard/maths/research/papers/shimura.pdf), Duke pages UNVERIFIED
-* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
-* Human readings recorded: none.
-* Status: held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/211)).
-
-```lean
-Y3RouteA.Y3FullThreeRepZ30
-```
-
-> y3-route-a, the manuscript's own conclusion (diophantine_zq.tex L473-477; one object: the integral model X35/G5 of Y3 with its universal family): the moduli problem of abelian surfaces with an action of the maximal order O of B = (2,-3|Q) and full O-linear level-3 structure (QMAbSchemeP: at every geometric point eta : O/3O = A_s[3], i.e. a section of Isom_O(O/3O, A[3])) is represented on locally noetherian Z[1/30]-schemes by a proper smooth curve over Z[1/30] with a universal QMAbSchemeP; its generic fibre is Y3 (proved: Y3RouteA.y3RepresentableQ_of_z30 gives Y3Audit.Y3RepresentableQ). Manuscript derivation: Buzzard, Duke Math. J. 87 (1997) Thm 2.1 and Cor. 2.3 at V1(5) over Z[1/30] (L443-446); full five-marking (L447-449); the finite etale sheaf Isom_O(O/3O, A[3]), nonempty on geometric fibres since the Tate lattice is free of rank one over O_3 (L449-462); free action of G5 = (O/5O)^x by torsion-freeness of 1 + 3M4(Z3) (L465-472); quotient X35/G5 and descent of the universal abelian scheme with polarization, O-action and three-marking (L472-477). Weaker than the manuscript: proper for projective, locally noetherian universe-0 bases, no polarization (equivalent through the canonical principal polarization, relative Lemma P: ON THE SPOT, not proved in the tree). Implies Y3Fix.Y3FineModuliAbP (Y3RouteA.y3FineModuliAbP_of_z30).
-
-### colmez1992DeRhamAbVar
-
-* Bundle field `HDec.HSyn.OpenAddedLeaves30.colmez1992DeRhamAbVar`; kind **published**, strict **LEAF**; flag: adversarial AI reading 11-26 (docs/research/tate-prints-adversarial-readings.md; three independent lenses on three model families from the page images: fidelity PASS, skeptic PASS, red team PASS, no blocking item): direct instance of Colmez, Math. Ann. 292 (1992), Thm 5.2 (i)-(ii) p. 639 at the print's generality (every prime p, every finite K/Q_p, every abelian variety, no reduction hypothesis; standing hypotheses pp. 629, 632, 638-639), with weakenings only: H^1_dR(X) an existential type; kept: values in B_dR^+ (filB p 0), Galois compatibility ('g(∫_u ω) = ∫_{g(u)} ω si g ∈ Gal(K̄/K)'), non-degeneracy on the T_p side after extending scalars to B_dR ('non-dégénérée quand on étend les scalaires à B_DR'); G_F acts through gfToGqp (embF_gfToGqp, embF_bijective, range_gfToGqp_eq); recorded non-blocking points: (1) T_p from the Fbar-points of A versus Colmez's u_n in X(C_p) (pp. 638-639), isomorphic on torsion (X[p^n] is finite over F, so its C_p-points lie in Fbar); the tree proves the torsion count (ZInQ.Contrib.CloudB3W16Torsion.card_torsion), the isomorphism itself is a reading step; (2) Z_p-linearity in u, needed for the Q_p-linear extension to V_p, read from 'bilinéaire' and from the bound in the proof on p. 640; (3) dropped clauses: bilinearity in ω, the Fil^1 clause, (iii); B_dR is Mathlib's BDeRham (Colmez §2, p. 632); the maintainer 11-26: with no human reader available the adversarial AI reading stands in for the human reading (evidence AI-READ); with fontaine1982HTAbVar it gives VpDualDeRhamAbVar (vpDual_of_colmezFontaine, #213); replaces scholzeH1AbVar and t10TateDuality.
-* Source: Colmez, Périodes p-adiques des variétés abéliennes, Math. Ann. 292 (1992), 629-644, Théorème 5.2 (i)-(ii), p. 639 (standing hypotheses pp. 629, 638-639; B_dR §2, p. 632; proof pp. 639-641); Colmez1992DeRhamAbVar in Contrib/OneProof/TatePrints/Rows.lean
+* Bundle field `HDec.HSyn.OpenAddedLeaves31.colmez1992DeRhamAbVarModel`; kind **published**, strict **LEAF**; flag: adversarial AI readings 11-26 (docs/research/tate-prints-adversarial-readings.md, section 2) and 11-27 (section 6, units U19 and U21; three independent lenses on three model families from the page images of the publisher PDF on the author's page (PDF SHA-256 8e6bbf9904f4afb21ab5b7ba28f7a914362c491a0984f389802798532e33f2e3), with kernel printouts; quotes checked by hand on the page images, the scan's text layer failing): U19 and U21 fidelity and red team FAITHFUL WITH CAVEATS (MINOR), skeptic FAITHFUL WITH CAVEATS (MAJOR: U19 an omitted step of the printed proof; U21 the Lean's models need not be flat, bridged by the schematic closure of the generic fibre); no mismatch: direct instance with weakenings of Colmez (1992) Théorème 5.2 (i)-(ii), p. 639, '(ii) L'application périodes p-adique (ω,u) → ∫_u ω de H¹_DR(X) × T_p(X) dans B⁺_DR ainsi définie est bilinéaire, commute à l'action de Galois', in the setting of p. 638, 'Dans la suite de cette section, X sera une variété abélienne, 𝒳 un modèle propre de X sur 𝒪_K'; with milneThm71Projective it gives the row colmez1992DeRhamAbVar (ColmezProperModel.colmez1992DeRhamAbVar_of_model_milne); LEAF by the maintainer's ruling of 2026-11-27 (LEAF for the row's new shape) on these readings.
+* Source: P. Colmez, Périodes p-adiques des variétés abéliennes, Math. Ann. 292 (1992), 629-644, Théorème 5.2 (i)-(ii), p. 639 (setting p. 638; B+_DR p. 632; proof pp. 639-641)
 * packet [R7](#packet-r7); label long-pole (statement checks first; Lean only at Mathlib scale); tier T4 (model triage, unreviewed); discussion: [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84).
 * Human readings recorded: none.
 * Status: open.
 
 ```lean
-DeRhamScholze.TatePrints.Colmez1992DeRhamAbVar
+ZInQ.Contrib.ColmezProperModel.Colmez1992DeRhamAbVarModel
 ```
 
-> Colmez, Périodes p-adiques des variétés abéliennes, Math. Ann. 292 (1992), 629-644, Théorème 5.2 (i)-(ii),
-> p. 639: for an abelian variety A over a finite extension F of ℚ_p, the p-adic period pairing (ω, u) ↦ ∫_u ω
-> takes values in B_dR⁺, commutes with the action of G_F, and is non-degenerate on the side of
-> V_p(A) = ℚ_p ⊗ T_p(A) after extending scalars to B_dR. H¹_dR(A) is weakened to an existential type;
-> bilinearity in ω, the Fil¹ clause and (iii) are dropped.
+> y3-printed, Colmez, Math. Ann. 292 (1992), Theoreme 5.2 (i)-(ii), p. 639, in the setting of p. 638: for every proper model of an abelian variety A over the integers of a finite extension F of Q_p, the p-adic period pairing exists on the Tate module of the model's O_{C_p}-points, with values in Colmez's B+_DR (as built on p. 632), compatible with Galois and non-degenerate on the T_p side after extending scalars to B_DR. Given a proper model for every A it is equivalent to the row as stated (ZInQ.Contrib.ColmezProperModel.colmez1992DeRhamAbVar_iff_model). One of the two rows that replace colmez1992DeRhamAbVar.
 
 ### fontaine1982HTAbVar
 
-* Bundle field `HDec.HSyn.OpenAddedLeaves30.fontaine1982HTAbVar`; kind **published**, strict **LEAF**; flag: adversarial AI reading 11-26 (docs/research/tate-prints-adversarial-readings.md; three independent lenses on three model families from the page images: fidelity PASS, skeptic PASS, red team PASS, no blocking item): direct instance (K a finite extension of Q_p) of Fontaine, Invent. Math. 65 (1982), Thm 2 (Tate, Raynaud) p. 388, whose K is complete, discretely valued, of characteristic 0, with perfect residue field of characteristic p (§1.1 p. 381, §3 p. 387; no reduction hypothesis), in dimension form: dim_K Hom_{Z_p[G]}(T_p(X), C(i)) = d for i = 1, 0, with T_p(X) = Hom_Z(Q_p/Z_p, X(K̄)) (3.1 p. 388, the K̄-points as in the row) and M(i) = M ⊗ T^{⊗i} (0.1 p. 379); read as htF (A.galRep p) i over F' = fieldF p F (a Z_p[G]-map from T_p to the Q_p-space C(i) is a G_F-map from V_p; C(1) is C with σ acting by χ(σ)σ, the sign checked against §1.7 p. 383); recorded non-blocking points: (1) '= g' is printed in the proof on p. 388 ('chacune de ces dimensions est égale à d', the deduction of Thm 2 from Thm 2'), not in the boxed statement, from which it also follows with dim H^0(X, Ω) = dim H^1(X, O_X) = d; (2) the maps ρ^1_X, ρ^0_X, their canonicity and functoriality are dropped; (3) the Fontaine locator is p. 388 (Thm 2 and its proof); the maintainer 11-26: with no human reader available the adversarial AI reading stands in for the human reading (evidence AI-READ); with colmez1992DeRhamAbVar it gives VpDualDeRhamAbVar (vpDual_of_colmezFontaine, #213); replaces scholzeH1AbVar and t10TateDuality.
+* Bundle field `HDec.HSyn.OpenAddedLeaves31.fontaine1982HTAbVar`; kind **published**, strict **LEAF**; flag: adversarial AI reading 11-26 (docs/research/tate-prints-adversarial-readings.md; three independent lenses on three model families from the page images: fidelity PASS, skeptic PASS, red team PASS, no blocking item): Fontaine, Invent. Math. 65 (1982), Théorème 2 (Tate, Raynaud), with the dimension count printed in its proof, p. 388, at K a finite extension of Q_p; whose K is complete, discretely valued, of characteristic 0, with perfect residue field of characteristic p (§1.1 p. 381, §3 p. 387; no reduction hypothesis), in dimension form: dim_K Hom_{Z_p[G]}(T_p(X), C(i)) = d for i = 1, 0, with T_p(X) = Hom_Z(Q_p/Z_p, X(K̄)) (3.1 p. 388, the K̄-points as in the row) and M(i) = M ⊗ T^{⊗i} (0.1 p. 379); read as htF (A.galRep p) i over F' = fieldF p F (a Z_p[G]-map from T_p to the Q_p-space C(i) is a G_F-map from V_p; C(1) is C with σ acting by χ(σ)σ, the sign checked against §1.7 p. 383); recorded non-blocking points: (1) '= g' is printed in the proof on p. 388 ('chacune de ces dimensions est égale à d', the deduction of Thm 2 from Thm 2'), not in the boxed statement, from which it also follows with dim H^0(X, Ω) = dim H^1(X, O_X) = d; (2) the maps ρ^1_X, ρ^0_X, their canonicity and functoriality are dropped; (3) the Fontaine locator is p. 388 (Thm 2 and its proof); general rule (the maintainer 11-26): with no human reader available an adversarial AI reading may stand in for the human reading (evidence AI-READ); LEAF on the lead's row ruling 2026-11-26 (cmjDegreePrint precedent: a sentence printed in a refereed paper counts), quote check passed 2026-11-26 against the hashed copy (page render); with colmez1992DeRhamAbVar it gives VpDualDeRhamAbVar (vpDual_of_colmezFontaine, #213); replaces scholzeH1AbVar and t10TateDuality.
 * Source: Fontaine, Formes différentielles et modules de Tate des variétés abéliennes sur les corps locaux, Invent. Math. 65 (1982), 379-409, Théorème 2 (Tate, Raynaud) and its proof, p. 388 (standing hypotheses 0.1 p. 379, §1.1 p. 381, §3 p. 387; T_p(X), 3.1 p. 388); Fontaine1982HTAbVar in Contrib/OneProof/TatePrints/Rows.lean
 * packet [R7](#packet-r7); label long-pole (statement checks first; Lean only at Mathlib scale); tier T4 (model triage, unreviewed); discussion: [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84).
 * Human readings recorded: none.
@@ -348,37 +340,101 @@ DeRhamScholze.TatePrints.Fontaine1982HTAbVar
 > Hom_{G_F}(V_p(A), ℂ_p) both have dimension g over F (`htF (A.galRep p) i`, i = 1, 0). The equality with g is
 > printed in the proof on p. 388 ("chacune de ces dimensions est égale à d"); the maps ρ¹_X, ρ⁰_X are dropped.
 
-### cmjDegreePrint
+### milneThm71Projective
 
-* Bundle field `HDec.HSyn.OpenResearchLeaves78.cmjDegreePrint`; kind **published**, strict **LEAF**; flag: p. 613: "[Q(x_i) : Q] = [Q(sqrt(Delta), x_i) : Q(sqrt(Delta))] = h(Delta), where h(Delta) denotes the class number of the imaginary quadratic order of discriminant Delta." Lean uses the equality over Q; Delta is the primitive-equation discriminant of p. 612; the order and its proper class number are determined by Delta (orders_ringEquiv_of_discr_eq, properClassNumber_ringEquiv)..
-* Source: Fowler, Some uniform effective results on André–Oort for sums of powers in ℂⁿ, Math. Proc. Cambridge Philos. Soc. 180 (2026) 607–641, section 2·1, pp. 612–613; manuscript L584–587.
-* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
-* Human readings recorded: 1.
-* Status: open.
-
-```lean
-HDec.CMBranch.CMjBridges.CMjDegreePrint
-```
-
-> Fowler (2026), section 2·1, p. 613: a singular modulus of primitive equation discriminant Δ has degree h(Δ) over ℚ, with h(Δ) the proper ideal class number.
-
-### colmezThm01
-
-* Bundle field `HDec.HSyn.OpenResearchLeaves78.colmezThm01`; kind **published**, strict **LEAF**; flag: adversarial AI reading 11-26 (docs/research/pb-adversarial-readings.md; three independent lenses from the page images: fidelity FAITHFUL, skeptic no defect, red team one-to-one): direct instance at K = Q_p of Colmez, Asterisque 319 (2008), Thm 0.1 p. 118 ('Toute representation de de Rham de G_K est potentiellement semi-stable'), with the definitions of §0.2 p. 118 (de Rham in the printed equivalent form dim_K D_dR(V) = d; semi-stable = B_st^+[1/t] ⊗ V isomorphic to (B_st^+[1/t])^d as G_L-module, Lean IsAdmissibleT; pst = semi-stable over a finite L) and B_st^+ = B_cris^+[u] p. 120 (u = log[p~], log p = 0, Prop. 5.15(iv) p. 159); B_st^+[1/t] = BstFOf by the proved images of Fontaine's rings (#194); Asterisque refereed by SMF policy, a referee thanked in the same volume (Berger p. 15); the maintainer 11-26: with no human reader available the adversarial AI reading stands in for the human reading (evidence AI-READ); replaces bergerSurveyF (Brinon-Conrad, unrefereed).
-* Source: Colmez, Espaces vectoriels de dimension finie et représentations de de Rham, Astérisque 319 (2008), 117-186, Théorème 0.1 p. 118, definitions §0.2 p. 118 (Fontaine's rings, Astérisque 223 (1994) Exp. II), B_st^+ = B_cris^+[u] p. 120; ColmezThm01 in Contrib/OneProof/PanBergerRefereed.lean (= PanDict.BergerSurveyFBasis)
-* packet [R7](#packet-r7); label long-pole (statement checks first; Lean only at Mathlib scale); tier T4 (model triage, unreviewed); discussion: [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37).
+* Bundle field `HDec.HSyn.OpenAddedLeaves31.milneThm71Projective`; kind **published**, strict **LEAF**; flag: adversarial AI reading 11-27 (docs/research/tate-prints-adversarial-readings.md, section 6, unit U20; three independent lenses on three model families from the page images of the author's retyped edition (2022, numbering unchanged; PDF SHA-256 bffdf81c57c77420b5454b31270007989d12f332abea62424be15c424079fc7c) and of the EGA II scan, with kernel printouts, every quote checked mechanically): fidelity and red team FAITHFUL WITH CAVEATS (MINOR), skeptic FAITHFUL WITH CAVEATS (MAJOR: the finite-type bridge, fixed in the docstring); no mismatch: direct instance on fields in universe 0 of Milne (1986) Thm 7.1, 'Every abelian variety is projective', p. 10 of that edition, with 'projective' a very ample linear system (Hartshorne II 7.8.2) and P^N_K the base change of P^N_Z (EGA II (4.1.1), (4.1.3.1)); the pages of the 1986 printing were not compared; LEAF by the maintainer's ruling of 2026-11-27 (Milne's Storrs article published) on this reading.
+* Source: J. S. Milne, Abelian varieties, in G. Cornell, J. H. Silverman (eds.), Arithmetic Geometry (Storrs 1984), Springer 1986, 103-150, section 7, Theorem 7.1 (author's retyped edition, p. 10; definitions p. 2-3); EGA II, Publ. Math. IHES 8 (1961), (4.1.1), (4.1.3.1), pp. 71-72
+* packet [R7](#packet-r7); label long-pole (statement checks first; Lean only at Mathlib scale); tier T4 (model triage, unreviewed); discussion: [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84).
 * Human readings recorded: none.
 * Status: open.
 
 ```lean
-HDec.PkgI4.PanBergerRefereed.ColmezThm01
+ZInQ.Contrib.ColmezProperModel.MilneThm71Projective
 ```
 
-> Colmez, Astérisque 319 (2008), Théorème 0.1, p. 118, in its printed form: every de Rham representation of G_{Q_p} is potentially semistable, with the definitions of §0.2, p. 118 (semi-stable = B_st^+[1/t] ⊗ V ≅ (B_st^+[1/t])^d as G_L-module, Fontaine's rings). Replaces bergerSurveyF, whose source (Brinon-Conrad Thm 9.3.5) is unrefereed; bergerSurveyF_of_colmez.
+> y3-printed, Milne, Abelian varieties, in Arithmetic Geometry (Storrs 1984), Springer 1986, Thm 7.1 (p. 10 of the author's retyped edition): every abelian variety over a field K has a closed immersion over K into P^N_Z x_{Spec Z} Spec K for some N. With the scheme-theoretic closure in P^N over O_F it gives a proper model of every abelian variety over a finite extension of Q_p (ZInQ.Contrib.ColmezProperModel.properModelExists_of_milne). One of the two rows that replace colmez1992DeRhamAbVar (ZInQ.Contrib.ColmezProperModel.colmez1992DeRhamAbVar_of_model_milne).
+
+### boutotCarayolPolarizationPrint
+
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.boutotCarayolPolarizationPrint`; kind **published**, strict **LEAF**; flag: adversarial AI reading 11-27 (docs/research/y3-adversarial-readings.md, section 12, unit U18; three independent lenses on three model families from the page images of numdam's scan of the volume (PDF SHA-256 2a9aa0b0a046cb37e4d6b6ccc06dfaa00f10d90223ac9d2cb94918d069295119), with kernel printouts): fidelity and red team FAITHFUL WITH CAVEATS (MINOR), skeptic FAITHFUL WITH CAVEATS (MAJOR: wording, fixed); no mismatch: direct instance at S = Spec C, U = U(3), t = mu of Boutot-Carayol, Proposition (1.5), 'Alors il existe sur A une *-polarisation principale. Une telle polarisation est unique.', p. 129, a polarization read as a principal Riemann form (Appell-Humbert, background); existence up to Q^x cited in the article, principality proved in sketch; Asterisque 196-197 ruled published by the maintainer on 2026-11-28; LEAF by the maintainer's ruling on this reading.
+* Source: J.-F. Boutot, H. Carayol, Uniformisation p-adique des courbes de Shimura, Asterisque 196-197 (1991), 45-158, Ch. III, 0.5 (p. 127), 1.5 and Proposition (1.5) (p. 129), Lemme 1.6 and Sous-lemme 1.7 (p. 130)
+* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
+* Human readings recorded: none.
+* Status: open.
+
+```lean
+DelignePS.BoutotCarayolPolarizationPrint
+```
+
+> y3-printed, Boutot-Carayol, Asterisque 196-197 (1991), III, Proposition (1.5), p. 129, over C at U = U(3): every complex QM abelian surface with full level-3 structure has a principal *-polarization (t = mu = 2j + ij), read as a principal Riemann form of type mu (DelignePS.HasPrincipalRiemannMu). One of the five inputs of DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_milne.
+
+### boutotCarayolRepresentabilityPrint
+
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.boutotCarayolRepresentabilityPrint`; kind **published**, strict **LEAF**; flag: adversarial AI reading 11-28 (docs/research/y3-adversarial-readings.md, section 13, unit U24; three independent lenses on three model families from the page images of numdam's scan of the volume (PDF SHA-256 2a9aa0b0a046cb37e4d6b6ccc06dfaa00f10d90223ac9d2cb94918d069295119), with kernel printouts): skeptic and red team FAITHFUL WITH CAVEATS (MINOR), fidelity FAITHFUL WITH CAVEATS (MAJOR: source status, since ruled); no mismatch: direct instance at U = U(3), with weakenings, of Boutot-Carayol 1.4, 'Le problème de modules que nous venons de décrire est en fait défini et représentable sur le corps Q', p. 129, properness and smoothness from its second sentence (the proper smooth curve over Z[1/δN], δ = 6, cited to [Mi], [Bo]); U(3) small enough by 1.3; Asterisque 196-197 ruled published by the maintainer on 2026-11-28; LEAF by the maintainer's ruling on this reading.
+* Source: J.-F. Boutot, H. Carayol, Uniformisation p-adique des courbes de Shimura, Asterisque 196-197 (1991), 45-158, Ch. III, Theoreme (1.1) and 1.2 (p. 128), 1.3 and 1.4 (p. 129)
+* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
+* Human readings recorded: none.
+* Status: open.
+
+```lean
+DelignePSMilne.BoutotCarayolRepresentabilityPrint
+```
+
+> y3-printed, Boutot-Carayol, Asterisque 196-197 (1991), III 1.4, p. 129, at U(3) = K3: the moduli problem of QM abelian surfaces with full level-3 structure is representable over Q by a proper smooth curve (the generic fibre of 1.4's curve over Z[1/6N]), read on field points (Y3Fix.R1fpPropsAbP) and on families over proper smooth complex curves (classifying maps). One of the five inputs of DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_milne.
+
+### buzzardLemma22Full5
+
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.buzzardLemma22Full5`; kind **published**, strict **LEAF**; flag: adversarial AI reading 11-26 (docs/research/y3-adversarial-readings.md, section 8, unit U9; three independent lenses on three model families from the page images of the author's copy (PDF SHA-256 4854cb4adc99fec7eac47596dea86832e2e468f3c80d78726afeb98d2404b915), every quote checked mechanically): fidelity FAITHFUL WITH CAVEATS (MINOR), skeptic and red team FAITHFUL WITH CAVEATS (MAJOR: docstring bridges, now added); no mismatch: direct instance at N = 5, after the stated identifications, of Buzzard (1997) Lemma 2.2, 'Let N >= 4 be an integer prime to d, and let k be an algebraically closed field of either characteristic 0 or of characteristic p prime to Nd. ... Then the only automorphism of (A/k, i) which fixes alpha is the identity', p. 6 of that copy; the Duke typeset text was not compared; LEAF at the maintainer's request (2026-11-27) on this reading.
+* Source: K. Buzzard, Integral models of certain Shimura curves, Duke Math. J. 87 (1997), Def. 1.1 and Lemma 2.2, read in the author's preprint (https://www.ma.imperial.ac.uk/~buzzard/maths/research/papers/shimura.pdf), pp. 3 and 6 of its pagination; Duke pages UNVERIFIED; identifications: Milne 1986 Prop. 20.7 (p. 44 of the author's retyped edition); Voight, Quaternion Algebras, GTM 288, Thm 15.5.5
+* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
+* Human readings recorded: none.
+* Status: open.
+
+```lean
+Y3Buzzard.BuzzardLemma22Full5
+```
+
+> y3-printed, Buzzard, Duke Math. J. 87 (1997) Lemma 2.2 at N = 5 (author's preprint p. 6):
+> over an algebraically closed field k with (30 : k) != 0, an automorphism of an FEC over Spec k
+> with iota injective, commuting with iota(O), that fixes a point P with a |-> iota(a)P a
+> bijection O/5O -> A[5](k), is the identity. P gives a full level-5 structure (Def. 1.1; A[5]
+> finite etale by Milne 1986 Prop. 20.7, hence constant) whose H-orbit is a V1(5)-structure for
+> every kappa. With milneThm125Pts and the 3-adic argument it proves the fibre rigidity at level
+> 3 (Y3Buzzard.serreRigidityFibreZ30_of_leaves), so serreRigidityLevel3 and Buzzard's
+> polarization (README B-2, B-3) are no longer inputs. One of the eight rows that replace
+> y3FullThreeRepZ30 (Y3Buzzard.y3FullThreeRepZ30_of_printed_xdv15).
+
+### buzzardXDV15Lit
+
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.buzzardXDV15Lit`; kind **published**, strict **LEAF**; flag: adversarial AI reading 11-27 (docs/research/y3-adversarial-readings.md, section 9, unit U11; three independent lenses on three model families from the page images of the author's copy (PDF SHA-256 4854cb4adc99fec7eac47596dea86832e2e468f3c80d78726afeb98d2404b915), every quote checked mechanically): fidelity FAITHFUL WITH CAVEATS (MINOR), skeptic and red team FAITHFUL WITH CAVEATS (MAJOR: unstated steps on the comparison maps and the empty base, now in the docstrings); no mismatch: direct instance after the stated identifications of Buzzard (1997) Thm 2.1 with Cor. 2.3 at U = V1(5), with his own level structures and morphisms, 'X^D(U) is an algebraic stack over Z[1/M_U d]. Moreover, the morphism X^D(U) -> Spec(Z[1/M_U d]) is proper and smooth of relative dimension 1', p. 5 of that copy; the Duke typeset text was not compared; LEAF at the maintainer's request (2026-11-27) on this reading.
+* Source: K. Buzzard, Integral models of certain Shimura curves, Duke Math. J. 87 (1997), section 1 (Def. 1.1, Def. 1.2, the action, the sheafification), Thm 2.1, Lemma 2.2 and Cor. 2.3, read in the author's preprint (https://www.ma.imperial.ac.uk/~buzzard/maths/research/papers/shimura.pdf), pp. 2-7 of its pagination; Duke pages UNVERIFIED; identifications: EGA II (5.5.4)(ii), Publ. Math. IHES 8 (1961), p. 104; Milne 1986 Cor. 20.2(a), p. 43 of the author's retyped edition
+* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
+* Human readings recorded: none.
+* Status: open.
+
+```lean
+Y3Buzzard.XDV15.BuzzardXDV15Lit
+```
+
+> y3-printed, Buzzard, Duke Math. J. 87 (1997) Thm 2.1 and Cor. 2.3 at U = V1(5), where M_U d
+> = 30 (author's preprint: Thm 2.1 p. 5, Cor. 2.3 p. 7), with Buzzard's own definitions: full
+> level-5 structures as O-linear isomorphisms (O/5O)_T -> A[5]_T of T-schemes (Def. 1.1, p. 3),
+> the left action alpha -> alpha o r_delta, H = kappa^-1{(a b; 0 1)} in (O/5O)^x for a fixed
+> kappa (Y3Buzzard.XDV15.kappa5), level structures as sections over S of the etale
+> sheafification on S-schemes of T -> H\F_{A/S,5}(T) (p. 4, Def. 1.2), and the morphisms of
+> X^D(U) (p. 5): a proper smooth curve X over Z[1/30] with a closed immersion into some P^N over
+> Z[1/30], and an FEC (Buzzard's false elliptic curve: an abelian scheme of relative dimension 2
+> with a ring homomorphism iota : O -> End) over X with a level-V1(5) structure, universal over
+> every Z[1/30]-scheme S (exactly one g : S -> X admits a morphism, and that morphism is
+> unique). 'Algebraic stack' and 'regular' dropped; projective over the affine base as the
+> closed immersion (EGA II (5.5.4)(ii)); comparison maps are homomorphisms by Milne 1986 Cor.
+> 20.2(a). Gives buzzardThm21Cor23V15 (proved: Y3Buzzard.b1Prime_of_literal, with
+> milneProp207At5 and Y3Buzzard.geomCard5_of_rem84). One of the eight rows that replace
+> y3FullThreeRepZ30 (Y3Buzzard.y3FullThreeRepZ30_of_printed_xdv15).
 
 ### dsThm966Printed
 
-* Bundle field `HDec.HSyn.OpenResearchLeaves78.dsThm966Printed`; kind **published**, strict **LEAF**; flag: AI-read only (statement check, issue #14 comment 6912455099; re-compared with DSThm966EV.DSThm966Printed 2026-11-24) (print not in the manuscript's bibliography).
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.dsThm966Printed`; kind **published**, strict **LEAF**; flag: AI-read only (statement check, issue #14 comment 6912455099; re-compared with DSThm966EV.DSThm966Printed 2026-11-24) (print not in the manuscript's bibliography).
 * Source: Deligne-Serre, Thm 4.1 with (4.1.1), pp. 513-514: f != 0 of type (1, eps), eigenvector of T_p (p not dividing N) with eigenvalues a_p => rho : G_Q -> GL_2(C), unramified outside N, Tr rho(Frob_p) = a_p, det rho(Frob_p) = eps(p)
 * packet [R7](#packet-r7); label good-first (a good first target); discussion: [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84).
 * Human readings recorded: none.
@@ -388,11 +444,62 @@ HDec.PkgI4.PanBergerRefereed.ColmezThm01
 DSThm966EV.DSThm966Printed
 ```
 
-> Deligne-Serre, Formes modulaires de poids 1, Ann. Sci. ENS (4) 7 (1974), Thm 4.1 with (4.1.1), pp. 513-514, as printed: for f != 0 a (cusp) form of type (1, eps) with eps(-1) = -1 that is an eigenvector of the T_p, p not dividing N, with eigenvalues a_p (Tau Ceti EigenformAwayFromLevel N 1, no normalization a_1 = 1), a continuous rho : G_Q -> GL_2(C) with finite image, unramified outside N, with tr rho(Frob_p) = a_p (the T_p-eigenvalue F.eigenvalue p) and det rho(Frob_p) = eps(p). The coefficient form a_p = coeff g p (from a_1 = 1) and eps(-1) = -1 (parity lemma, TauCeti Parity.lean:113) are glue in DSThm966EV.dsThm966_of_printed (coeff-fix).
+> Deligne-Serre, Formes modulaires de poids 1, Ann. Sci. ENS (4) 7 (1974), Thm 4.1 with (4.1.1),
+> pp. 513-514, as printed: for f != 0 a (cusp) form of type (1, eps) with eps(-1) = -1 that is an
+> eigenvector of the T_p, p not dividing N, with eigenvalues a_p (Tau Ceti EigenformAwayFromLevel N
+> 1, no normalization a_1 = 1), a continuous rho : G_Q -> GL_2(C) with finite image, unramified
+> outside N, with tr rho(Frob_p) = a_p (the T_p-eigenvalue F.eigenvalue p) and det rho(Frob_p) =
+> eps(p). The coefficient form a_p = coeff g p (from a_1 = 1) and eps(-1) = -1 (parity lemma,
+> TauCeti Parity.lean:113) are glue in DSThm966EV.dsThm966_of_printed (coeff-fix).
+
+### egaIV1757SmoothNormal
+
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.egaIV1757SmoothNormal`; kind **published**, strict **LEAF**; flag: adversarial AI reading 11-27 (docs/research/y3-adversarial-readings.md, section 10, unit U12; three independent lenses on three model families from the page images of the numdam scans of EGA IV4 (Publ. Math. IHÉS 32, 1967; PDF SHA-256 b4277fb99c6edf8feec5b01f54368e4b8521bcd52871316c0edf6ff4ae69389e) with kernel printouts of Mathlib's Smooth and IsIntegrallyClosed, every quote checked mechanically): fidelity and red team FAITHFUL WITH CAVEATS (MINOR: docstring quotation and the formal-smoothness step, fixed), skeptic FAITHFUL; no mismatch: direct instance of EGA IV4 (17.5.7), 'pour que l'anneau O_{X,x} soit reduit (resp. integralement clos, resp. geometriquement unibranche), il faut et il suffit que O_{Y,y} le soit', p. 70, integrally closed case, base to source, for a smooth morphism; journal text read; LEAF under the maintainer's general rule of 2026-11-26.
+* Source: A. Grothendieck, Elements de geometrie algebrique IV (quatrieme partie), Publ. Math. IHES 32 (1967), Prop. (17.5.7), p. 70, with (17.1.1), (17.1.2), (17.1.6), (17.3.1), (17.3.7), pp. 56-62 (numdam scan); EGA I, Publ. Math. IHES 4 (1960), (4.1.4), p. 37; EGA IV2, Publ. Math. IHES 24 (1965), (5.8.6), (5.13.5), pp. 108, 133
+* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
+* Human readings recorded: none.
+* Status: open.
+
+```lean
+Y3Buzzard.SmoothNormal.EGAIV17_5_7
+```
+
+> y3-printed, EGA IV4, Publ. Math. IHES 32 (1967), Prop. (17.5.7), p. 70, the 'integralement
+> clos' case, in the direction from the base to the source, for a morphism smooth at every
+> point: if the local ring of Y at f(x) is an integrally closed domain, so is the local ring of
+> X at x. Mathlib's Smooth gives EGA's hypotheses (locally of finite presentation; formally
+> smooth through the lifting criterion, EGA IV4 (17.1.1), (17.1.2)(i), (17.1.6), (17.3.1),
+> (17.3.7)); 'integralement clos' for a local ring includes 'integre' in EGA's usage (EGA 0_I
+> (4.1.4), IV2 (5.8.6), (5.13.5)). With the regularity-free smoothness of the level-V1(5) moduli
+> curve over Z[1/30], it gives that the rings of its affine opens are noetherian and normal
+> (Y3Buzzard.SmoothNormal.isNormalNoeth_of_B1). One of the nine rows that replace
+> y3FullThreeRepZ30 (Y3Buzzard.SmoothNormal.y3FullThreeRepZ30_of_printed_raynaud).
+
+### egaIV_9_7_7_OL
+
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.egaIV_9_7_7_OL`; kind **published**, strict **LEAF**; flag: adversarial AI reading 11-27 (docs/research/item-m-adversarial-readings.md; three independent lenses on three model families from page images of the numdam journal scans: fidelity PASS, skeptic PASS, red team PASS, no blocking item): direct instance of EGA IV₃, Publ. Math. IHÉS 28 (1966), Thm (9.7.7)(ii), p. 79, at S = Spec O_L for a number field L, for a smooth, quasi-compact, quasi-separated morphism (finite presentation in the sense of EGA IV₁ (1.6.1), p. 234; Mathlib gives locally of finite presentation from smooth); local constructibility as in EGA 0_III (9.1.1), (9.1.2), (9.1.11), pp. 12-14; empty fibres lie in the locus on both sides; reading step: EGA's geometric connectedness (n' <= 1 over an algebraic closure) is matched with preconnectedness of every base change of the fibre to a field through the printed equivalence (4.5.1)-(4.5.2) c), EGA IV₂ p. 61, not through a Lean theorem; a strict reading of the 11-26 ruling (a reading step is not a direct instance) might ask for a Lean theorem for the printed equivalence (4.5.1), which would make the row GLUE; the lead to confirm; used only through GR1Height.isGR1StableHeightOriginal_of_isAnStableHeightSS: with it the GR1 rows gaudronRemondSec9LowerGR1Weak and gaudronRemondThm14GR1 imply the fields they replace, gaudronRemondSec9LowerAnSS and gaudronRemondThm14Printed (proved: gaudronRemondSec9LowerAnSS_of_GR1Weak, gaudronRemondThm14Printed_of_GR1); the converse (GR1 height => Néron-model height, so the old field => the new row) is not proved in the tree.
+* Source: EGA IV₃ (Grothendieck-Dieudonné), Publ. Math. IHÉS 28 (1966), Théorème (9.7.7)(ii), p. 79, with EGA IV₁, Publ. Math. IHÉS 20 (1964), (1.6.1), p. 234; EGA IV₂, Publ. Math. IHÉS 24 (1965), (4.5.1)-(4.5.2), p. 61; EGA 0_III, Publ. Math. IHÉS 11 (1961), (9.1.1), (9.1.2), (9.1.11), pp. 12-14; at S = Spec O_L, L a number field, for smooth, quasi-compact, quasi-separated morphisms
+* packet [R5](#packet-r5); label long-pole (statement checks first; Lean only at Mathlib scale); tier T4 (model triage, unreviewed); discussion: [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85).
+* Human readings recorded: none.
+* Status: open.
+
+```lean
+ZInQ.HeightModelM.EGAIV_9_7_7_OL
+```
+
+> item-m-fold: EGA IV₃, Publ. Math. IHÉS 28 (1966), Théorème (9.7.7)(ii), p. 79: for a morphism
+> X → S of finite presentation, the set of points of S over which the fibre is geometrically
+> connected is locally constructible in S. Here S = Spec 𝓞_L for a number field L and the morphism
+> is smooth, quasi-compact and quasi-separated (finite presentation in the sense of EGA IV₁ (1.6.1),
+> p. 234); geometric connectedness is preconnectedness of every base change of the fibre to a field
+> (EGA IV₂ (4.5.1)-(4.5.2), p. 61, empty fibres included), and local constructibility is that of EGA
+> 0_III (9.1.1), (9.1.2) and (9.1.11), pp. 12-14. The proof uses it only through
+> ZInQ.HeightModelM.isGR1StableHeightOriginal_of_isAnStableHeightSS: a height of a semistable Néron
+> model is a GR1 height.
 
 ### fowlerProp27PrintCanonical
 
-* Bundle field `HDec.HSyn.OpenResearchLeaves78.fowlerProp27PrintCanonical`; kind **published**, strict **LEAF**; flag: p. 615: "Proposition 2·7. Let Δ < 0 be such that Δ ≡ 0, 1 mod 4 and let k ∈ Z>0. If h(Δ) ≤ k, then |Δ|^{1/2} ≤ 2k²e^{21000k²}." p. 613: "where cl(Δ) denotes the class group of the unique imaginary quadratic order of discriminant Δ" and "where h(Δ) denotes the class number of the imaginary quadratic order of discriminant Δ." Lean proves the order and its proper class number are determined by Δ (orders_ringEquiv_of_discr_eq, properClassNumber_ringEquiv, hDelta_eq_properClassNumber).
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.fowlerProp27PrintCanonical`; kind **published**, strict **LEAF**; flag: p. 615: "Proposition 2·7. Let Δ < 0 be such that Δ ≡ 0, 1 mod 4 and let k ∈ Z>0. If h(Δ) ≤ k, then |Δ|^{1/2} ≤ 2k²e^{21000k²}." p. 613: "where cl(Δ) denotes the class group of the unique imaginary quadratic order of discriminant Δ" and "where h(Δ) denotes the class number of the imaginary quadratic order of discriminant Δ." Lean proves the order and its proper class number are determined by Δ (orders_ringEquiv_of_discr_eq, properClassNumber_ringEquiv, hDelta_eq_properClassNumber).
 * Source: Fowler, Some uniform effective results on André–Oort for sums of powers in ℂⁿ, Math. Proc. Cambridge Philos. Soc. 180 (2026), Proposition 2·7, p. 615; definition p. 613; manuscript L588–593.
 * discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
 * Human readings recorded: 1.
@@ -402,12 +509,160 @@ DSThm966EV.DSThm966Printed
 HDec.CMBranch.FowlerBridges.FowlerProp27PrintCanonical
 ```
 
-> Fowler, Proposition 2·7: for an imaginary quadratic order discriminant Δ < 0 congruent to 0 or 1 modulo 4 and positive n, h(Δ) ≤ n implies √|Δ| ≤ 2n² exp(21000n²), with h(Δ) the proper ideal class number of the unique order of discriminant Δ.
+> Fowler, Proposition 2·7: for an imaginary quadratic order discriminant Δ < 0 congruent to 0 or
+> 1 modulo 4 and positive n, h(Δ) ≤ n implies √|Δ| ≤ 2n² exp(21000n²), with h(Δ) the proper ideal
+> class number of the unique order of discriminant Δ.
+
+### gaudronRemondThm14GR1
+
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.gaudronRemondThm14GR1`; kind **published**, strict **LEAF**; flag: adversarial AI reading 11-27 (docs/research/item-m-adversarial-readings.md; three independent lenses on three model families from page images): fidelity PASS, skeptic PASS, red team PASS, no blocking item; journal-text check satisfied by the version of record: the copy read (sha256 6d62ddb8a0aa8f8b…, 52 pages, posted on the first author's institutional page) is Duke's typeset version of record, its p. 2057 footer printing 'DUKE MATHEMATICAL JOURNAL Vol. 163, No. 11, © 2014 DOI 10.1215/00127094-2782528', and its pages 2057-2108 matching Crossref's record for that DOI (Duke Math. J. 163(11), pp. 2057-2108, 2014-08-15) (docs/research/duke163-version-of-record.md); the argument steps the earlier flag named are Lean theorems: commutativity of semi-abelian models (HeightModelM2.groupModel_isCommMonObj, isSemiAbelianModel_iff_and_comm) and the stalk lattice equal to the global-sections lattice (globalDetLattice_eq), #234; θ bijective, stalks of e*Ω¹ injecting into the generic fibre, and the spans (HeightModelM3), #237; the one-factor wedge identity in the Hodge line (that the wedge with one factor multiplied by a lift of c is c|_η · (v₁ ∧ ⋯ ∧ v_g)) is proved, #240 (HeightModelM4: etaFieldEquiv_smul_wedge, hodgeAction_smul_wedge, globalDetLatticeSubmodule, for g ≥ 1; at g = 0 the lattice is 𝓞_L·(1⊗1), which is already correct); the definitional reading that remained (HeightModelM4/README.md: the stalk formula and globalOmega standing in for e*Ω¹ and Γ(S, e*Ω¹), Mathlib having no sheaf of relative differentials) is closed in Lean: the sheaf of relative differentials, its pullback and its top exterior power are built from Mathlib parts, with the height lattice Γ(S, ε*(⋀^g Ω¹)) (#260, #264), and the tree's sheaf of relative differentials is isomorphic in X.Modules to the sheaf Ω_{X/S} = Ω_{𝒪_X/f⁻¹𝒪_S} of Stacks Tag 01UM (HeightModelM5.isIso_omegaCompare, relOmegaIsoStacksOmega; #270); rated published, LEAF (strict) under the maintainer's general rule of 2026-11-26 (adversarial AI reading against real text, docs/DECISIONS.md), the lead's confirmation superseded by the decision of 2026-11-28; a strict reading of the 11-26 ruling (a reading step is not a direct instance; colmez1992DeRhamAbVar) asked for a Lean theorem for the one-factor wedge identity, now given (#240); the strictest flag is dropped under the decision of 2026-11-28 (delegated; docs/DECISIONS.md): the sheaf-level comparison with Ω_{X/S} (Stacks 01UM) is a Lean theorem (isIso_omegaCompare, #270), so the row is LEAF under both readings; direct instance of Thm 1.4, p. 2060, at K = k (g >= 1 and κ(A), p. 2058; couple of isogenies, p. 2059; isogenies 'surjectif de noyau fini' with degree the order of the kernel, p. 2062, characteristic 0), the couple split into two isogenies of degree at most κ (equivalent: deg = max); the height is GR1's h_F of a semi-abelian model (Duke p. 2058 refers to GR1 section 2.3, read in the EMS journal file); it depends on egaIV_9_7_7_OL (EGA IV₃ (9.7.7)): with it, it implies the replaced field gaudronRemondThm14Printed (proved: gaudronRemondThm14Printed_of_GR1); the converse (GR1 height => Néron-model height, so the old field => the new row) is not proved in the tree; reading note (non-blocking): GR1 prints no formula for the normalized Arakelov degree (Def. 2.1, p. 351), so the standard one is used (log #(ω/O_K' η) minus the sum of the log norms, over [K':Q]).
+* Source: Gaudron-Rémond, Polarisations et isogénies, Duke Math. J. 163 (2014), 2057-2108 (version of record, DOI 10.1215/00127094-2782528), Thm 1.4, p. 2060 (g >= 1 and κ(A), p. 2058; couples of isogenies, p. 2059; isogenies 'surjectif de noyau fini' and their degree, p. 2062), over the GR1 height h_F of a semi-abelian model (GR1 section 2.3, as Duke p. 2058 refers); specialization K = k; the couple split into two isogenies
+* packet [R5](#packet-r5); label long-pole (statement checks first; Lean only at Mathlib scale); tier T4 (model triage, unreviewed); discussion: [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85).
+* Human readings recorded: none.
+* Status: open.
+
+```lean
+ZInQ.HeightModelM.GaudronRemondThm14GR1
+```
+
+> item-m-fold: Gaudron-Rémond, Polarisations et isogénies, Duke Math. J. 163 (2014), 2057-2108,
+> Thm 1.4, p. 2060, with g >= 1 and κ(A) as on p. 2058 and isogenies "surjectif de noyau fini", the
+> degree being the order of the kernel (p. 2062); read in Duke's version of record (the footer of
+> p. 2057 gives Vol. 163, No. 11, DOI 10.1215/00127094-2782528, and the pages run 2057-2108; see
+> docs/research/duke163-version-of-record.md). The height is the h_F
+> of a semi-abelian model of GR1 section 2.3, to which Duke p. 2058 refers
+> (ZInQ.HeightModelM.IsGR1StableHeightOriginal). As in the replaced field, one number field K
+> carries A, B and the isogenies (K = k), and the printed couple is split into two isogenies of
+> degree at most κ. Replaces gaudronRemondThm14Printed, which
+> ZInQ.HeightModelM.gaudronRemondThm14Printed_of_GR1 proves from it and egaIV_9_7_7_OL; the converse
+> (from the GR1 height to the Néron-model height) is not proved in the tree.
+
+### milneCanonicalModelPrint
+
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.milneCanonicalModelPrint`; kind **published**, strict **LEAF**; flag: adversarial AI reading 11-28 (docs/research/y3-adversarial-readings.md, section 13, unit U23; three independent lenses on three model families from the page images of the Clay volume as published (PDF SHA-256 f57278711bf829491bae0e2fa510ecf0185d378fe8acc6105a7ac73878154e54), with kernel printouts): fidelity and red team FAITHFUL WITH CAVEATS (MINOR), skeptic FAITHFUL WITH CAVEATS (MAJOR: the dictionary steps, now stated); no mismatch: direct instance after the stated identifications of Milne's PEL criterion, '... if ShK(G, X) has a model MK over E(G, X) for which the action of Aut(C/E(G, X)) on MK(C) = ShK(G, X)(C) agrees with its action on the quadruples, then it is canonical', pp. 354-355, with Def. 12.8 / (54), p. 346; sign (ε, δ) = (−1, true) checked by two readers (art = rec⁻¹, (51), p. 341); an outline in a survey, stated with attribution; the Clay volume ruled published by the maintainer on 2026-11-28; LEAF by the maintainer's ruling on this reading.
+* Source: J. S. Milne, Introduction to Shimura varieties, Clay Math. Proc. 4 (2005), §14, pp. 353-355 (the PEL case), Definition 12.8 and (54) (p. 346), (52) (p. 345), (51) and the reciprocity map (pp. 340-341), Models of varieties (p. 343)
+* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
+* Human readings recorded: none.
+* Status: open.
+
+```lean
+DelignePSMilne.MilneCanonicalModelPrint
+```
+
+> y3-printed, Milne, Clay Math. Proc. 4 (2005), §14, the PEL paragraph (pp. 354-355), with Def. 12.8 and (54) (p. 346), at the datum of Y3 (type C, reflex field Q) and level K3: a proper smooth curve over Q uniformized by B^x \ (H^pm x (B (x) A_f)^x / K3), on which Aut(C) acts as on the level objects, satisfies the reciprocity law at CM points (DelignePS.CVReciprocityAt, sign existential). One of the five inputs of DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_milne.
+
+### milneProp207At3
+
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.milneProp207At3`; kind **published**, strict **LEAF**; flag: adversarial AI reading 11-26 (docs/research/y3-adversarial-readings.md, unit U3; three independent lenses on three model families from the page images of the author's retyped edition (2022, numbering unchanged; PDF SHA-256 bffdf81c57c77420b5454b31270007989d12f332abea62424be15c424079fc7c), every quote checked mechanically against the text layers and the Lean files): fidelity, skeptic and red team each FAITHFUL WITH CAVEATS, highest severity MINOR, no mismatch: direct instance at g = 2, n = 3 of Milne 1986 Prop. 20.7 (p. 44 of that edition), 'Moreover n_A (and therefore its kernel) is étale if and only if n is not divisible by any of the characteristics of the residue fields of S'; no residue characteristic of a Z[1/30]-scheme divides 3; Z30Base = Spec Z[1/30] (kernel query: Y3RouteA.Z30 = Localization.Away 30); the pages of the 1986 printing were not compared; LEAF by the maintainer's row ruling of 2026-11-27 on this reading.
+* Source: J. S. Milne, Abelian varieties, in G. Cornell and J. H. Silverman (eds.), Arithmetic Geometry, Springer (1986), section 20, Prop. 20.7, read in the author's retyped edition (https://www.jmilne.org/math/xnotes/AVs.pdf), p. 44; abelian schemes defined p. 42; 1986 pages UNVERIFIED
+* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
+* Human readings recorded: none.
+* Status: open.
+
+```lean
+Y3Buzzard.MilneProp207 3
+```
+
+> y3-printed, Milne, Abelian varieties, in Cornell-Silverman (eds.), Arithmetic Geometry
+> (Springer 1986), Prop. 20.7 at g = 2, n = 3 (p. 44 of the author's retyped edition): for an
+> FEC (Buzzard's false elliptic curve: an abelian scheme of relative dimension 2 with a ring
+> homomorphism iota : O -> End; injectivity of iota is automatic over a nonempty base, README
+> B-1) over a Z[1/30]-scheme S, iota(3), which is multiplication by 3 (proved: iotaHom_natCast),
+> is finite and etale. On a Z[1/30]-scheme no residue characteristic divides 3. One of the seven
+> rows that replace y3FullThreeRepZ30 (Y3Buzzard.y3FullThreeRepZ30_of_printed_rem84); prints
+> quoted and unprinted steps written out in
+> ZInQKernel/Contrib/OneProof/Y3FullThreeRepZ30/README.md.
+
+### milneProp207At5
+
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.milneProp207At5`; kind **published**, strict **LEAF**; flag: adversarial AI reading 11-26 (docs/research/y3-adversarial-readings.md, unit U3; three independent lenses on three model families from the page images of the author's retyped edition (2022, numbering unchanged; PDF SHA-256 bffdf81c57c77420b5454b31270007989d12f332abea62424be15c424079fc7c), every quote checked mechanically against the text layers and the Lean files): fidelity, skeptic and red team each FAITHFUL WITH CAVEATS, highest severity MINOR, no mismatch: direct instance at g = 2, n = 5 of Milne 1986 Prop. 20.7 (p. 44 of that edition), 'Moreover n_A (and therefore its kernel) is étale if and only if n is not divisible by any of the characteristics of the residue fields of S'; no residue characteristic of a Z[1/30]-scheme divides 5; Z30Base = Spec Z[1/30] (kernel query: Y3RouteA.Z30 = Localization.Away 30); the pages of the 1986 printing were not compared; LEAF by the maintainer's row ruling of 2026-11-27 on this reading.
+* Source: J. S. Milne, Abelian varieties, in G. Cornell and J. H. Silverman (eds.), Arithmetic Geometry, Springer (1986), section 20, Prop. 20.7, read in the author's retyped edition (https://www.jmilne.org/math/xnotes/AVs.pdf), p. 44; abelian schemes defined p. 42; 1986 pages UNVERIFIED
+* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
+* Human readings recorded: none.
+* Status: open.
+
+```lean
+Y3Buzzard.MilneProp207 5
+```
+
+> y3-printed, Milne, Abelian varieties, in Cornell-Silverman (eds.), Arithmetic Geometry
+> (Springer 1986), Prop. 20.7 at g = 2, n = 5 (p. 44 of the author's retyped edition): for an
+> FEC (Buzzard's false elliptic curve: an abelian scheme of relative dimension 2 with a ring
+> homomorphism iota : O -> End; injectivity of iota is automatic over a nonempty base, README
+> B-1) over a Z[1/30]-scheme S, iota(5), which is multiplication by 5 (proved: iotaHom_natCast),
+> is finite and etale. On a Z[1/30]-scheme no residue characteristic divides 5. One of the seven
+> rows that replace y3FullThreeRepZ30 (Y3Buzzard.y3FullThreeRepZ30_of_printed_rem84); prints
+> quoted and unprinted steps written out in
+> ZInQKernel/Contrib/OneProof/Y3FullThreeRepZ30/README.md.
+
+### milneThm125Pts
+
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.milneThm125Pts`; kind **published**, strict **LEAF**; flag: adversarial AI reading 11-26 (docs/research/y3-adversarial-readings.md, section 8, unit U10; three independent lenses on three model families from the page images of the author's retyped edition (2022, numbering unchanged; PDF SHA-256 bffdf81c57c77420b5454b31270007989d12f332abea62424be15c424079fc7c), every quote checked mechanically): fidelity FAITHFUL (MINOR), skeptic FAITHFUL WITH CAVEATS (MINOR: citations, now added), red team FAITHFUL; no mismatch: direct instance after the stated identification of Milne (1986) Thm 12.5, 'For all abelian varieties A and B, Hom(A,B) is a free Z-module of finite rank <= 4 dim A dim B; for each prime l != char(k), the natural map Z_l (x) Hom(A,B) -> Hom(T_l A, T_l B) is injective with torsion-free cokernel', p. 21 of that edition; the pages of the 1986 printing were not compared; LEAF at the maintainer's request (2026-11-27) on this reading.
+* Source: J. S. Milne, Abelian varieties, in G. Cornell and J. H. Silverman (eds.), Arithmetic Geometry, Springer (1986), Cor. 2.4, Rem. 8.4 and Thm 12.5, read in the author's retyped edition (https://www.jmilne.org/math/xnotes/AVs.pdf), pp. 3, 14 and 21; 1986 pages UNVERIFIED
+* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
+* Human readings recorded: none.
+* Status: open.
+
+```lean
+Y3Buzzard.MilneThm125Pts
+```
+
+> y3-printed, Milne, Abelian varieties, in Cornell-Silverman (eds.), Arithmetic Geometry
+> (Springer 1986), Thm 12.5 (p. 21 of the author's retyped edition), with Rem. 8.4 (p. 14) and
+> Cor. 2.4 (p. 3): over an algebraically closed field k, two endomorphisms of an FEC over Spec k
+> that agree on every point of l-power order, l a prime with (l : k) != 0, are equal. Uses only
+> the printed injectivity of Z_l (x) End(A) -> End(T_l A) and the freeness of End(A). With
+> buzzardLemma22Full5 it proves the fibre rigidity at level 3
+> (Y3Buzzard.serreRigidityFibreZ30_of_leaves). One of the eight rows that replace
+> y3FullThreeRepZ30 (Y3Buzzard.y3FullThreeRepZ30_of_printed_xdv15).
+
+### milneTorsionCount
+
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.milneTorsionCount`; kind **published**, strict **LEAF**; flag: adversarial AI reading 11-26 (docs/research/y3-adversarial-readings.md, section 7, unit U8; three independent lenses on three model families from the page images of the author's retyped edition (2022, numbering unchanged; PDF SHA-256 bffdf81c57c77420b5454b31270007989d12f332abea62424be15c424079fc7c), every quote checked mechanically against the text layers and the Lean files): fidelity and red team FAITHFUL WITH CAVEATS (MINOR: docstring citations, fixed), skeptic FAITHFUL, no mismatch: direct instance at g = 2, for every n not divisible by the characteristic, of Milne 1986 Rem. 8.4 with Thm 8.2 (pp. 13-14 of that edition), 'If k is separably algebraically closed and n is not divisible by its characteristic, then the theorem says that the kernel A_n(k) of n : A(k) -> A(k) has n^{2g} elements', on the geometric fibre (an abelian surface by section 20, p. 42, and the relative dimension in FEC); the same statement is Rem. 7.3 of Milne's course notes v2.0 (2008); the pages of the 1986 printing were not compared; LEAF by the maintainer's row ruling of 2026-11-27 on this reading.
+* Source: J. S. Milne, Abelian varieties, in G. Cornell and J. H. Silverman (eds.), Arithmetic Geometry, Springer (1986), Thm 8.2, Rem. 8.4 and section 20, read in the author's retyped edition (https://www.jmilne.org/math/xnotes/AVs.pdf), pp. 13, 14 and 42; same statement: Milne, Abelian varieties, course notes v2.0 (2008), Rem. 7.3; 1986 pages UNVERIFIED
+* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
+* Human readings recorded: none.
+* Status: open.
+
+```lean
+Y3Buzzard.MilneRem84
+```
+
+> y3-printed, Milne, Abelian varieties, in Cornell-Silverman (eds.), Arithmetic Geometry
+> (Springer 1986), Rem. 8.4 at g = 2 (p. 14 of the author's retyped edition), with Thm 8.2 (p.
+> 13) and section 20 (p. 42): for an FEC (an abelian scheme of relative dimension 2 with a ring
+> homomorphism iota : O -> End) over a Z[1/30]-scheme S, a geometric point s : Spec k -> S and
+> every n with (n : k) != 0, exactly n^4 points of A_s(k) are killed by n. Gives GeomCard3 (n =
+> 3; proved: Y3Buzzard.geomCard3_of_rem84) and, with MilneProp207 5, BuzzardFrameRepTorsor 5
+> (proved: Y3Buzzard.buzzardFrameRepTorsor5_of_milne with Y3Buzzard.geomCard5_of_rem84), so
+> Buzzard's representability sentence, printed without proof, is not an input. One of the seven
+> rows that replace y3FullThreeRepZ30 (Y3Buzzard.y3FullThreeRepZ30_of_printed_rem84).
+
+### milneZeroPreservingHomLN
+
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.milneZeroPreservingHomLN`; kind **published**, strict **LEAF**; flag: adversarial AI reading 11-26 (docs/research/y3-adversarial-readings.md, unit U5; three independent lenses on three model families from the page images of the author's retyped edition (2022, numbering unchanged; PDF SHA-256 bffdf81c57c77420b5454b31270007989d12f332abea62424be15c424079fc7c), every quote checked mechanically against the text layers and the Lean files): fidelity and red team FAITHFUL WITH CAVEATS (MINOR), skeptic FAITHFUL WITH CAVEATS (MAJOR: Milne's printed proof applies Prop. 20.1, stated for a connected base, while the statement has no connectedness hypothesis), no mismatch: special case, over locally noetherian bases and in relative dimension 2, of Milne 1986 Cor. 20.2(a) (p. 43 of that edition), 'Every morphism of abelian schemes carrying the zero section into the zero section is a homomorphism'; the same statement over a base scheme is Cor. 1.3.1.6 of K.-W. Lan's Harvard thesis (2008; 2021 revision, separated target), corroboration only; the pages of the 1986 printing were not compared; LEAF by the maintainer's row ruling of 2026-11-27 on this reading, which takes Milne's statement as printed.
+* Source: J. S. Milne, Abelian varieties, in G. Cornell and J. H. Silverman (eds.), Arithmetic Geometry, Springer (1986), Cor. 20.2(a), read in the author's retyped edition (https://www.jmilne.org/math/xnotes/AVs.pdf), p. 43; 1986 pages UNVERIFIED; same statement, unrefereed: K.-W. Lan, Arithmetic compactifications of PEL-type Shimura varieties, Harvard thesis (2008), Cor. 1.3.1.6
+* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
+* Human readings recorded: none.
+* Status: open.
+
+```lean
+Y3Buzzard.ZeroPreservingIsHomLN
+```
+
+> y3-printed, Milne, Abelian varieties (1986) Cor. 20.2(a) (p. 43 of the author's retyped
+> edition), restricted to locally noetherian bases: a morphism over S of FECs (abelian schemes
+> of relative dimension 2 with a ring homomorphism from O) carrying the unit section to the unit
+> section is a homomorphism. The printed proof applies Prop. 20.1, stated for a connected base;
+> Lan, Harvard thesis (2008) Cor. 1.3.1.6 states it over any base, citing GIT Cor. 6.4. One of
+> the seven rows that replace y3FullThreeRepZ30 (Y3Buzzard.y3FullThreeRepZ30_of_printed_rem84);
+> prints quoted and unprinted steps written out in
+> ZInQKernel/Contrib/OneProof/Y3FullThreeRepZ30/README.md.
 
 ### panThm104F
 
-* Bundle field `HDec.HSyn.OpenResearchLeaves78.panThm104F`; kind **published**, strict **LEAF**; flag: adversarial AI reading 11-26 (docs/research/pb-adversarial-readings.md; three independent lenses from the page images and the v2 LaTeX source: fidelity FAITHFUL, skeptic no mismatch for p >= 5, red team every deviation a weakening implied by the print): direct instance at p >= 5 of Pan, J. Amer. Math. Soc. 35 (2022), Thm 1.0.4 with Conj. 1.0.1, read in arXiv:1901.07166v2 pp. 2, 5, 6-7 (continuous irreducible rho, finitely ramified, odd, distinct Hodge-Tate weights with HT(eps) = -1, geometric Frobenius, iota_p; conclusion read as an eigenform away from the level, attached by traces at almost all primes, up to a continuous twist, weaker in form and equal in content); 'potentially semi-stable in the sense of Fontaine' = Fontaine, Asterisque 223 (1994), Exp. III 5.6.1 p. 166 in the printed equivalent form of 1.8.5 pp. 134-135, B_st identified with its image BstFOf (Exp. II 4.2.4-4.2.5 p. 86; #194); the journal text is not yet compared (the row keeps its rating meanwhile, STATEMENT-CHECKS.md); the maintainer 11-26: with no human reader available the adversarial AI reading stands in for the human reading (evidence AI-READ).
-* Source: Pan, The Fontaine-Mazur conjecture in the residually reducible case, J. Amer. Math. Soc. 35 (2022), 1031-1169, Thm 1.0.4 with Conj. 1.0.1 (arXiv:1901.07166v2 pp. 5 and 2, the version the manuscript cites); Fontaine, Astérisque 223 (1994), Exp. II §3.1 p. 81 and §4.2 p. 86, Exp. III 1.8.5 pp. 134-135 and 5.6.1 p. 166; PanThm104F in Contrib/OneProof/PanBergerRefereed.lean (= PanDict.PanPrintedF)
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.panThm104F`; kind **published**, strict **LEAF**; flag: journal-text check under the decision of 2026-11-28 (delegated; docs/DECISIONS.md, #269): the copy read, arXiv:1901.07166v2, is the last version, submitted 2021-09-03 02:11 UTC, after Crossref registered the journal DOI 10.1090/jams/991 (created 2021-09-01 09:26 UTC; published online 2021-11-15), so it is the author's final version, posted after acceptance (acceptance inferred from the DOI registration; the AMS page serves a bot check); zbMATH Open, Zbl 1502.11062 (J. Am. Math. Soc. 35, No. 4, 1031-1169 (2022)), names the theorem as Theorem 1.0.4 ('the author can prove the Fontaine-Mazur conjecture completely in the regular case when p >= 5 (Theorem 1.0.4)'; Conjecture 1.0.1's number is not independently confirmed, and its content enters through Theorem 1.0.4's statement, which takes rho 'as in conjecture 1.0.1'); the journal pages were not compared; LEAF under that decision. Reading: adversarial AI reading 11-26 (docs/research/pb-adversarial-readings.md; three independent lenses from the page images and the v2 LaTeX source: fidelity FAITHFUL, skeptic no mismatch for p >= 5, red team every deviation a weakening implied by the print): direct instance at p >= 5 of Pan, J. Amer. Math. Soc. 35 (2022), Thm 1.0.4 with Conj. 1.0.1, read in arXiv:1901.07166v2 pp. 2, 5, 6-7 (continuous irreducible rho, finitely ramified, odd, distinct Hodge-Tate weights with HT(eps) = -1, geometric Frobenius, iota_p; conclusion read as an eigenform away from the level, attached by traces at almost all primes, up to a continuous twist, weaker in form and equal in content); 'potentially semi-stable in the sense of Fontaine' = Fontaine, Asterisque 223 (1994), Exp. III 5.6.1 p. 166 in the printed equivalent form of 1.8.5 pp. 134-135, B_st identified with its image BstFOf (Exp. II 4.2.4-4.2.5 p. 86; #194); the maintainer 11-26: with no human reader available the adversarial AI reading stands in for the human reading (evidence AI-READ).
+* Source: Pan, The Fontaine-Mazur conjecture in the residually reducible case, arXiv:1901.07166v2 (the version the manuscript cites; the version read), Thm 1.0.4 with Conj. 1.0.1, pp. 5 and 2; published J. Amer. Math. Soc. 35 (2022), 1031-1169 (DOI 10.1090/jams/991), where it is Theorem 1.0.4 (zbMATH Open, Zbl 1502.11062; journal pages not compared); Fontaine, Astérisque 223 (1994), Exp. II §3.1 p. 81 and §4.2 p. 86, Exp. III 1.8.5 pp. 134-135 and 5.6.1 p. 166; PanThm104F in Contrib/OneProof/PanBergerRefereed.lean (= PanDict.PanPrintedF)
 * packet [R7](#packet-r7); label long-pole (statement checks first; Lean only at Mathlib scale); tier T4 (model triage, unreviewed); discussion: [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37).
 * Human readings recorded: none.
 * Status: open.
@@ -416,21 +671,65 @@ HDec.CMBranch.FowlerBridges.FowlerProp27PrintCanonical
 HDec.PkgI4.PanBergerRefereed.PanThm104F
 ```
 
-> Pan, J. Amer. Math. Soc. 35 (2022), Theorem 1.0.4 with Conjecture 1.0.1 (arXiv:1901.07166v2 pp. 5 and 2), p >= 5, with potential semistability in Fontaine's sense (Astérisque 223 (1994), Exp. III, 5.6.1, in the equivalent form of 1.8.5). Same statement as the replaced panPrintedF; only the source of the definitions changes from Brinon-Conrad's notes to Fontaine's exposés; panPrintedF_of_thm104F.
+> Pan, The Fontaine-Mazur conjecture in the residually reducible case, Theorem 1.0.4 with
+> Conjecture 1.0.1, read in arXiv:1901.07166v2 (pp. 5 and 2), the version the manuscript cites;
+> published in J. Amer. Math. Soc. 35 (2022), whose numbering is unchecked. Here p >= 5, with
+> potential semistability in Fontaine's sense (Astérisque 223 (1994), Exp. III, 5.6.1, in the
+> equivalent form of 1.8.5). Same statement as the replaced panPrintedF, token for token; only the
+> source of the definitions changes from Brinon-Conrad's notes to Fontaine's exposés;
+> panPrintedF_of_thm104F.
 
-### silverbergZarhinThm34
+### raynaudLNM119Normal
 
-* Bundle field `HDec.HSyn.OpenResearchLeaves78.silverbergZarhinThm34`; kind **published**, strict **LEAF**; flag: reading 11-21 (two-lens skeptic pass, docs desk: statement vs print FAITHFUL, soundness SOUND): SZ Thm 3.4, pp. 405-406, proved there by SGA 7 IX Th. 3.6, p. 351 (Def. 3.4 p. 349; the Neron model localizes, 3.2.1 p. 348); glue: the prolongations of O to E are the localizations of its normalization in E and are discrete valuation rings (standard, not printed; proved here as FiniteSeparableDVR).
-* Source: Silverberg-Zarhin, Ann. Inst. Fourier 45 (1995), Theorem 3.4, pp. 405-406 (proof: SGA 7 I, Exp. IX, Th. 3.6, p. 351); Grothendieck's semistable reduction theorem; replaces silverbergZarhinThm35 (Raynaud's criterion) through SZRaynaud.silverbergZarhinThm35_of_sz34
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.raynaudLNM119Normal`; kind **published**, strict **LEAF**; flag: adversarial AI reading 11-27 (docs/research/y3-adversarial-readings.md, section 11, unit U13; three independent lenses on three model families from the page images of the publisher's preview of LNM 119 (Ch. XI PDF SHA-256 3263d919ad13c3a777a2b0ffeb8b73ceafdc2a4ae109339170afa564f0fd9960, Ch. XII 4d4926d534b86997d761054c0f7d03d9656fe7d63bb6aaa9f3f57b64f618423a), every quote checked mechanically): fidelity and skeptic FAITHFUL WITH CAVEATS (MINOR), red team FAITHFUL WITH CAVEATS (MAJOR: docstring bridges for the readings of 'projectif' and for disconnected bases, fixed); no mismatch: direct instance over affine noetherian normal bases, after the stated identifications, of Raynaud, LNM 119 (1970), Ch. XI, p. 159, 'si G est un S-schema abelien, Grothendieck a montre que G etait projectif sur S (cf. XI 1.4 ci-dessous)', S normal, restated in Ch. XII, p. 185; the page of XI 1.4 itself was not read; LNM 119 ruled published by the maintainer on 2026-11-27; LEAF under the maintainer's general rule of 2026-11-26.
+* Source: M. Raynaud, Faisceaux amples sur les schemas en groupes et les espaces homogenes, Lecture Notes in Mathematics 119, Springer (1970), Ch. XI, section 1, p. 159, and Ch. XII, p. 185 (publisher's preview; the page numbers of these chapter-opening pages are read from the following pages); EGA II, Publ. Math. IHES 8 (1961), (4.1.1), (5.1.1)-(5.1.2), (5.5.1)-(5.5.6), pp. 71, 94, 103-105; EGA IV2 (5.13.5), p. 133
+* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
+* Human readings recorded: none.
+* Status: open.
+
+```lean
+Y3Buzzard.SmoothNormal.RaynaudLNM119Normal
+```
+
+> y3-printed, Raynaud, Faisceaux amples sur les schemas en groupes et les espaces homogenes,
+> LNM 119 (Springer 1970), Ch. XI, p. 159 (Grothendieck's theorem, cf. XI 1.4): for every
+> noetherian ring R whose localizations at primes are integrally closed domains
+> (Y3Buzzard.SmoothNormal.IsNormalNoeth) and an FEC (Buzzard's false elliptic curve: an abelian
+> scheme of relative dimension 2 with a ring homomorphism iota : O -> End) over Spec R, there is
+> a closed immersion of A into some P^N_R over R (PNR). 'Projectif' read in EGA II's sense
+> ((5.5.1)-(5.5.2)), turned into P^N over the affine base by (5.1.2) c'), (5.5.4)(ii) and
+> (4.1.1); the alternative readings give the same through (5.5.3)(ii) or (5.5.4)(i). Gives
+> LocProjNormal (proved: Y3Buzzard.SmoothNormal.locProjNormal_of_raynaud), so
+> projectiveFalseEllipticCurve is no longer an input. One of the nine rows that replace
+> y3FullThreeRepZ30 (Y3Buzzard.SmoothNormal.y3FullThreeRepZ30_of_printed_raynaud).
+
+### silverbergZarhinThm34Printed
+
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.silverbergZarhinThm34Printed`; kind **published**, strict **LEAF**; flag: adversarial AI reading 11-28 (docs/research/sga7-conrad-duke-readings-1128.md section 2; three independent lenses on three model families from page images of the SGA 7 I scans attached to Deicyde/diophantine-z-q#14 comment 7200201479, sha256 f27cc3d827fb9bcc…): fidelity DIRECT INSTANCE, skeptic DIRECT INSTANCE, red team MATCHES AFTER STATED READING STEPS, no blocking item; reading steps: S specialized to the trait Spec O; E chosen in the fixed algebraic closure; the closed points of the normalization S' read as the valuation rings V of E over O (each a discrete valuation ring, proved), with Prop. 3.2(i) read on the Néron model over Spec V (3.2.1, 3.4.0); 'the Néron model' read as every Néron model, unique up to unique isomorphism (proved: isIso_neronModelComparison_of_neron); the generic point imposes nothing; SGA 7 I 1.1 (the definition of the Néron model) was not scanned, and IsNeronModel was compared against Silverberg-Zarhin's definition, p. 405; human reading of the same pages (HUMAN-READ, CheyLoveday, #14 comment 7200201479): the earlier row was a consequence only because it asserted the Néron model, which this leaf takes as given; equivalent to the replaced field in Lean (silverbergZarhinThm34_iff_printed).
+* Source: SGA 7 I, Exposé IX (Grothendieck, Modèles de Néron et monodromie), Théorème 3.6, p. 351, with Définition 3.4, p. 349, Proposition 3.2(i), p. 347, 3.2.1, p. 348, and 3.4.0, p. 349 (Springer LNM 288, 1972), at S = Spec O with the Néron model given; restated as Silverberg-Zarhin, Ann. Inst. Fourier 45 (1995), Theorem 3.4, pp. 405-406 (cited there as Proposition 3.6 of SGA 7)
 * packet [R1](#packet-r1); label good-first (a good first target); discussion: [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85).
 * Human readings recorded: none.
 * Status: open.
 
 ```lean
-SZRaynaud.SilverbergZarhinThm34
+ZInQ.OneProof.SZ34Printed.SilverbergZarhinThm34Printed
 ```
 
-> Grothendieck's semistable reduction theorem as stated in Silverberg-Zarhin, Ann. Inst. Fourier 45 (1995), Theorem 3.4, pp. 405-406 (proof: SGA 7 I, Exp. IX, Th. 3.6, p. 351): for an abelian variety A over a field K with a discrete valuation ring O, one finite Galois extension E of K inside an algebraic closure such that A_E has semistable reduction (HasSemistableReductionSZ, which also asserts a Neron model) at every prolongation of O to E. Replaces silverbergZarhinThm35 (Raynaud's criterion), which SZRaynaud.silverbergZarhinThm35_of_sz34 proves from it with the proved Theorem 3.3.
+> Grothendieck, SGA 7 I (LNM 288, 1972), Exp. IX, Théorème 3.6, p. 351 (semistable reduction theorem), with Déf. 3.4 (p. 349), Prop. 3.2(i) (p. 347), 3.2.1 (p. 348) and 3.4.0 (p. 349), at S = Spec O, the Néron model taken as given; restated in Silverberg-Zarhin, Ann. Inst. Fourier 45 (1995), Thm 3.4, pp. 405-406
+
+### voightQMComplexModuliPrint
+
+* Bundle field `HDec.HSyn.OpenResearchLeaves88.voightQMComplexModuliPrint`; kind **published**, strict **LEAF**; flag: adversarial AI readings 11-27 (docs/research/y3-adversarial-readings.md, section 12, units U14 and U17; three independent lenses on three model families from the page images of the author's corrected edition v1.0.7u (PDF SHA-256 a9316b834dbd500c52cd3a981c3205c9f4145b217042b213d23f696aee84b0f0), whose quotations of these items match the Springer print, every quote checked mechanically): U14 (first edition of the statement) FAITHFUL WITH CAVEATS, MAJOR on clause (ii) in all three lenses, fixed in code by Prop. 43.6.28's polarization hypothesis; U17 fidelity and red team FAITHFUL WITH CAVEATS (MINOR), skeptic FAITHFUL WITH CAVEATS (MAJOR: a slip in Voight's proof of 43.6.28, the statement unaffected); no mismatch: direct instance of Voight, Quaternion Algebras, 43.6.12, Main Theorem 43.6.14 and Prop. 43.6.28, 'Every principally polarized complex abelian surface with QM by (O, μ) is isomorphic as such to one of the form (A_τ, ι_τ) for some τ ∈ H²', after the stated identifications (Riemann's theorem 43.4.6, GAGA); the Springer print's pages were not compared; LEAF by the maintainer's ruling of 2026-11-27 (Voight's GTM published) on these readings.
+* Source: J. Voight, Quaternion Algebras, Graduate Texts in Mathematics 288, Springer (2021), section 43.6: 43.6.12 and Main Theorem 43.6.14 (Springer p. 819), Proposition 43.6.28 (p. 822), with 43.4.6 and Definitions 43.4.9, 43.4.14, 43.4.16, 43.6.9 (author's corrected edition pp. 796-808)
+* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
+* Human readings recorded: none.
+* Status: open.
+
+```lean
+DelignePS.VoightQMComplexModuliPrint
+```
+
+> y3-printed, Voight, Quaternion Algebras, GTM 288 (Springer 2021), section 43.6: 43.6.12, Main Theorem 43.6.14 and Proposition 43.6.28, for B = (2,-3 | Q) and its maximal order O, at level 1, in lattice form: (i) every tau in the upper half-plane is the period of a complex abelian surface with an O-action ((A, iota) = (C^2/Lambda_tau, iota_tau)); (ii) every complex abelian surface with an O-action and a principal polarization compatible with mu (DelignePS.HasPrincipalRiemannMu) has such a period; (iii) two periods of one surface differ by an element of O of norm 1. One of the three rows that replace deligneCanonicalModelY3EveryPrint (DelignePS.deligneCanonicalModelY3EveryPrint_of_prints).
 
 ## Hypotheses outside the H part
 
@@ -479,7 +778,7 @@ ZInQ.Manuscript.PoleS12.CasselsTatePairingCurves
 
 ### hRank
 
-* Argument `hRank` of `frozenTarget`; kind **consequence**, strict **GLUE**; flag: glue (rated): a weakening of Miller Thm 4.4 (p. 336, journal version) as printed: ForwardRankAtMostOne takes two of the printed conclusions and adds no hypothesis, and ForwardRankLiterature.silvermanRankOne_of_miller takes its r = 1 rank slice. A two-lens on Thm 4.4 (2026-11-24) found the statement FAITHFUL modulo standard dictionary items (D1 model invariance, D2 Mathlib LSeries = Hasse-Weil L on Re s > 3/2, D3 sha = Ш), nothing stronger than print, and the proof PROVED_WITH_GAP (the printed proof, pp. 336-337, stops at Ш(K,E) finite; Ш(ℚ,E) finite is one line from Cor. 4.3, p. 336; ε is not defined in the paper). A swap to ForwardRankAtMostOne at the same count is declined (Jack 11-24), so GLUE. Records note: the pole proof uses only a point of infinite order on each E_l; frozenTarget (Main.lean) passes hRank through rankOne_of_aec to PoleRC.crm_of_restrictedConverse_M (MordellWeilM.lean), which reads rank 1 only through PoleRC.exists_not_isOfFinAddOrder_of_rank.
+* Argument `hRank` of `frozenTarget`; kind **consequence**, strict **GLUE**; flag: glue (rated): a weakening of Miller Thm 4.4 (p. 336, journal version) as printed: ForwardRankAtMostOne takes two of the printed conclusions and adds no hypothesis, and ForwardRankLiterature.silvermanRankOne_of_miller takes its r = 1 rank slice. A two-lens on Thm 4.4 (2026-11-24) found the statement FAITHFUL modulo standard dictionary items (D1 model invariance, D2 Mathlib LSeries = Hasse-Weil L on Re s > 3/2, D3 sha = Ш), nothing stronger than print, and the proof PROVED_WITH_GAP (the printed proof, pp. 336-337, stops at Ш(K,E) finite; Ш(ℚ,E) finite is one line from Cor. 4.3, p. 336; ε is not defined in the paper). A swap to ForwardRankAtMostOne at the same count is declined (Jack 11-24), so GLUE. #198 (merged additively, a6d49800b) proves in Lean that hRank is equivalent to the r_an = 1 slice of Miller Thm 4.4 on global minimal equations (HRankFromMillerRankOne.millerRankOneOnMinimalQ_iff, both directions; the converse uses the proved existence of global minimal models, globalMinimalModelsQ): D1 is now proved in Lean, D3 does not arise, D2 remains; a swap to MillerRankOneOnMinimalQ at the same count is declined (count-neutral; fold rule), so GLUE. Records note: the pole proof uses only a point of infinite order on each E_l; frozenTarget (Main.lean) passes hRank through rankOne_of_aec to PoleRC.crm_of_restrictedConverse_M (MordellWeilM.lean), which reads rank 1 only through PoleRC.exists_not_isOfFinAddOrder_of_rank.
 * Source: Miller, LMS J. Comput. Math. 14 (2011), Thm 4.4, pp. 336-337, via ForwardRankLiterature.silvermanRankOne_of_miller (MillerForwardRank.lean); Silverman AEC App. C 16.5.5 reports it
 * discussion: [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127).
 * Human readings recorded: none.
@@ -520,7 +819,7 @@ ZInQ.Manuscript.PoleS12.SilvermanRank.SilvermanAEC_C_16_5_5_RankOne
 | frozenTarget | statement-check | carlostoledo1891 | yes | https://github.com/Deicyde/diophantine-z-q/pull/151 |
 | dsThm965Printed | statement-check | zachbaugher | yes | https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-7000317188 |
 | afCharpolyDS965 | statement-check | zachbaugher | yes | https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-7121091136 |
-| bergerSurveyF | reduction | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/201 |
+| #201 refereed restatements (ColmezThm01, PanThm104F, bridge bergerSurveyF_of_colmez), additive record; the bergerSurveyF swap was declined 2026-11-26 (fold rule) | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/201 |
 | panPrintedF | reduction | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/201 |
 | LogPTildeTranscendental | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/194 |
 | FontaineCrystallineImage | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/194 |
@@ -528,4 +827,16 @@ ZInQ.Manuscript.PoleS12.SilvermanRank.SilvermanAEC_C_16_5_5_RankOne
 | panThm104F | statement-check | project | yes |  |
 | colmez1992DeRhamAbVar | statement-check | project | yes |  |
 | fontaine1982HTAbVar | statement-check | project | yes |  |
+| silverbergZarhinThm34 | statement-check | CheyLoveday | partly | https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-7200201479 |
+| conradAppB | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/commit/7131c56721138b59b1ea67ba18b25adddfaf34b1 |
+| dsThm965AtPrimes | reduction | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/197 |
+| gaudronRemondThm14AnSS | reduction | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/209 |
+| afShimura supplied by AfTateLam.afShimura_proof; shimuraThm1Af no longer needed | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/commit/484c399c1b9158cbe6c38c21515622d81ab43d78 |
+| gaudronRemondSec9LowerAnSS, gaudronRemondThm14Printed | reduction | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/219 |
+| egaIV_9_7_7_OL | statement-check | project | yes |  |
+| gaudronRemondSec9LowerGR1Weak | statement-check | project | yes |  |
+| gaudronRemondThm14GR1 | statement-check | project | yes |  |
+| cmHeight62 | proof | Claude Code lanes, at Jack's request | yes | https://github.com/Deicyde/diophantine-z-q/pull/252 |
 
+
+<!-- render stamp: claims-free 7555be013d1f177e, output f07aab26051036c8 -->

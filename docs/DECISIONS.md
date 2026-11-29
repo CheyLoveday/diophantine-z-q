@@ -3,6 +3,74 @@
 One line per decision: date, what was decided, and where (issue, pull request or comment). Newest first. A decision
 that replaces an older one says so, and the older line stays.
 
+- 2026-11-28: The maintainer delegated the open rulings of this date to the AI agent that coordinates the project's
+  lanes: "I don't have any clarity on those decisions, do whatever you think is best for the project." The lines
+  marked "delegated" were decided under that delegation. Every earlier decision stands, including the rule that a
+  same-count swap to a stronger statement is declined (2026-11-24, 2026-11-26), and a later decision by the
+  maintainer replaces any of them. ([#269](https://github.com/Deicyde/diophantine-z-q/pull/269))
+- 2026-11-28 (delegated): When an author copy meets the version condition of the journal-text line below but no
+  independent record confirms the statement's number, the row is LEAF in the strict count and GLUE in the strictest,
+  with that residual in its flag (first: `afConradThm514`).
+- 2026-11-28 (delegated): A sentence printed in a refereed paper and attributed to a refereed theorem that implies it
+  and has passed a reading counts as printed in the strict count, not in the strictest; the row records the
+  attribution as its strictest residual (first: `gaudronRemondDuke163Bost`, Duke 163 p. 2101 with GR1 Cor. 8.4).
+- 2026-11-28 (delegated): A copy of the version of record counts as the journal text when the publisher makes that
+  version free, whether fetched from the publisher's file store or from an established institutional repository,
+  once its typeset pages match Crossref's record; the reviews row records the copy's sha256 and where it came from
+  (Hoffstein–Luo, Math. Res. Lett. 4; Weil, Acta Math. 52).
+- 2026-11-28 (delegated): A term that a print uses without defining it may be read under a standard definition printed
+  in a refereed source that was itself read, with its locator and sha256 in the flag; a row that is then the print's
+  statement specialized is a direct instance (first: `carayolThmAFrob`, "absolutely irreducible" under the definition
+  of Detinko–Flannery, LMS J. Comput. Math. 9 (2006), p. 106).
+- 2026-11-28 (delegated): A proof by precise citation of its main input meets the proof condition of the
+  Darmon–Diamond–Taylor line in the strict count; standard steps it leaves implicit are recorded as the row's
+  strictest residual (first: `carayolThmAFrob`, Darmon–Diamond–Taylor 3.1(d) from Carayol's Théorème (A)).
+- 2026-11-28 (delegated): Scans served by GDZ and numdam are the publishers' authorized digitizations and count as lawful
+  copies (copy: scan), as for Fontaine 1982; a third-party scan that neither the author nor the publisher hosts does
+  not (`modularHTCoeff`; the Bloch–Kato citations behind Appendix E).
+- 2026-11-28 (delegated): Journal text. An author-posted copy counts as the copy read when it is the version of record
+  or the author's final version, posted at or after acceptance, and the statement's number in the journal version is
+  confirmed by an independent record of that version (the publisher's page or preview, Crossref, zbMATH or
+  MathSciNet), with its page where such a record gives it. The flag names the copy and says that the journal pages
+  were not compared, as for Milne's retyped Storrs edition (2026-11-27). A preprint posted before acceptance does not
+  count by itself: the latest post-acceptance version is read if there is one, and otherwise the row stays GLUE until
+  the journal text is read. First applied to `panThm104F` ([#269](https://github.com/Deicyde/diophantine-z-q/pull/269)).
+  ([#224](https://github.com/Deicyde/diophantine-z-q/pull/224), [#231](https://github.com/Deicyde/diophantine-z-q/pull/231))
+- 2026-11-28 (delegated): A sentence printed in a refereed source that weakens a theorem proved there can be read as a
+  row's printed form (the `cmjDegreePrint` precedent, 2026-11-26): `gaudronRemondSec9LowerGR1Weak` is rated on a
+  three-lens reading of the weakening on GR1 p. 352 if that page prints it in the row's setting, and otherwise stays
+  GLUE. The swap to GR1 Cor. 8.4 stays declined as stronger. ([#232](https://github.com/Deicyde/diophantine-z-q/pull/232))
+- 2026-11-28 (delegated): The strictest reading stays strict: `gaudronRemondThm14GR1` keeps its strictest flag until
+  the sheaf-level comparison of the tree's sheaf of relative differentials with Ω_{X/S} (Stacks 01UM) is a Lean
+  theorem; the stalk formulas of [#260](https://github.com/Deicyde/diophantine-z-q/pull/260) and [#264](https://github.com/Deicyde/diophantine-z-q/pull/264) do not clear it by themselves.
+  Met by [#270](https://github.com/Deicyde/diophantine-z-q/pull/270) (`isIso_omegaCompare`, an isomorphism in `X.Modules`); the flag is dropped.
+- 2026-11-28 (delegated): A Séminaire Bourbaki exposé published in the seminar's volumes counts as published for a
+  statement whose proof the exposé contains, as the Clay volume and Astérisque 196–197 did (the maintainer,
+  2026-11-28); a three-lens reading is still required. First considered for `milneShimuraFamilyPrint`: Deligne,
+  Travaux de Shimura, Sém. Bourbaki 389, asserts the analytic comparison without proof (1.12, p. 131; 4.15 and 4.17,
+  p. 150), so it does not qualify there and the row stays GLUE.
+- 2026-11-28 (delegated): Darmon–Diamond–Taylor, Fermat's Last Theorem (Current Developments in Mathematics 1995,
+  International Press 1997) counts as published, like the Clay volume, and may be read in the authors' 2007 revision
+  under the journal-text line above. The reading checks that the article proves the statement used, by argument or
+  by precise citation; a statement reported without proof does not count (as for Gee's Fact 4.20 and
+  `modularHTCoeff`). (`carayolThmAFrob`)
+- 2026-11-28 (delegated): The adversarial-reading rule of 2026-11-26 covers every cited statement, those behind `hRC`
+  included: a three-lens reading that meets the real-text rule stands in for a human reading.
+  ([#83](https://github.com/Deicyde/diophantine-z-q/issues/83))
+- 2026-11-28 (delegated): Work from private trees (`hRC`, Appendix E) enters main like any contribution: public
+  add-only pull requests under `ZInQKernel/Contrib/` with no private identifiers, the CI discharge check, a review by
+  a reviewer who did not write the work, and a fold with the hash guard and the push gate. Cited statements enter as
+  GLUE rows until a reading rates them. A fold that raises the count lands only if the strict GLUE count does not
+  rise, or if every GLUE row it adds is a published statement still waiting for a reading of a lawful copy rather
+  than an argument of the project (steps found only in the manuscript are proved in Lean, not added as rows); any
+  other count rise waits for the maintainer. ([#83](https://github.com/Deicyde/diophantine-z-q/issues/83))
+- 2026-11-26: The adversarial AI reading counts only against real text: each lens works from a named copy of the
+  source, whose sha256 is recorded in the reviews.tsv row, and every quote is checked against that file's text, not
+  recall (the maintainer, 2026-11-26: "I just want to make sure the AI is actually comparing against REAL TEXT not
+  just what is in their memory", confirming the line below). For AI-READ rows that meet it, this rule and the line
+  below supersede the older text that an AI reading clears only the `unread` flag and never stands in for a human
+  reading ([STATEMENT-CHECKS.md](one-proof/STATEMENT-CHECKS.md), [CONTRIBUTING.md](../CONTRIBUTING.md)).
+  `render_open.py` fails an AI-READ row without a sha256 and a quote; rows recorded before the rule are noted.
 - 2026-11-26: With no human reader available, an adversarial AI reading stands in for the human reading of a
   printed source: three independent AI lenses (fidelity, skeptic, red team) read the page images, and a row is
   rated on it only if no lens finds a mismatch beyond a direct instance. The evidence stays AI-READ. First applied
