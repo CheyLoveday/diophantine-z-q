@@ -95,7 +95,7 @@ theorem localPolynomial_coeff_eq_zero (W : WeierstrassCurve K) {n : ℕ} (hn : 3
     Polynomial.coeff_C_mul, Polynomial.coeff_X, Polynomial.coeff_X_pow] <;> simp [h0, h1, h2]
 
 open Classical in
-/-- The quadratic coefficient of the local polynomial is `#κ` at good reduction of the chosen
+/-- The quadratic coefficient of the local polynomial is `|κ|` at good reduction of the chosen
 minimal model, and `0` otherwise. No hypothesis. -/
 theorem localPolynomial_coeff_two (W : WeierstrassCurve K) :
     (W.localPolynomial R).coeff 2 = if (W.minimal R).HasGoodReduction R then

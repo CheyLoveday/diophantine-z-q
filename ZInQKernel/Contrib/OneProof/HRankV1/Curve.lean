@@ -27,7 +27,7 @@ exactly the hypotheses it uses.
 * `curve_facts`: all of the above in the package's bundled form (the statement text of the
   package interface `CurveLFacts`).
 * `g1LocalGood_holds` (the package's `G1LocalGood`): for `E/ℚ` with integral coefficients and
-  good reduction at `p` over `ℤ_[p]`, `E.LFunction p = p + 1 - #Ẽ_p(𝔽_p)`, with `Ẽ_p` the curve
+  good reduction at `p` over `ℤ_[p]`, `E.LFunction p = p + 1 - |Ẽ_p(𝔽_p)|`, with `Ẽ_p` the curve
   over `ZMod p` with the coefficients reduced mod `p`.
 
 The local predicates are Mathlib's `IsMinimal`, `HasGoodReduction`, `HasMultiplicativeReduction`
@@ -895,7 +895,7 @@ theorem minimal_eq_smul (W : WeierstrassCurve K) :
     W.minimal R = (W.exists_isMinimal R).choose • W := rfl
 
 /-- If `W` is minimal, the chosen minimal model has good reduction exactly when `W` has.
-Hypotheses: `W` minimal, `Δ(W) ≠ 0`. -/
+Hypothesis: `W` minimal. -/
 theorem hasGoodReduction_minimal_iff (W : WeierstrassCurve K) [W.IsMinimal R] :
     (W.minimal R).HasGoodReduction R ↔ W.HasGoodReduction R := by
   set C := (W.exists_isMinimal R).choose
@@ -943,7 +943,7 @@ theorem hasSplitMultiplicativeReduction_minimal_iff (W : WeierstrassCurve K) [W.
 
 open Polynomial in
 /-- The local polynomial of a minimal model with good reduction:
-`1 - a T + q T²`, `q = #κ`, `a = q + 1 - #(reduction of the chosen minimal model)`.
+`1 - a T + q T²`, `q = |κ|`, `a = q + 1 - |reduction of the chosen minimal model|`.
 Hypotheses: `W` minimal with good reduction. -/
 theorem localPolynomial_of_hasGoodReduction (W : WeierstrassCurve K) [W.IsMinimal R]
     (h : W.HasGoodReduction R) :
@@ -1175,7 +1175,7 @@ theorem card_reduction_minimal {R : Type*} [CommRing R] [IsDomain R] [IsDiscrete
 
 /-- **G1**, `G1LocalGood` in the package interface (identical statement text): for `E/ℚ` with
 integral coefficients `a₁, …, a₆` and good reduction at `p` over `ℤ_[p]`,
-`E.LFunction p = p + 1 - #Ẽ_p(𝔽_p)`, where `Ẽ_p` is the curve over `ZMod p` with coefficients
+`E.LFunction p = p + 1 - |Ẽ_p(𝔽_p)|`, where `Ẽ_p` is the curve over `ZMod p` with coefficients
 `aᵢ mod p`. Hypotheses: as in the statement. -/
 theorem g1LocalGood_holds :
   ∀ (E : WeierstrassCurve ℚ) [E.IsElliptic] (a₁ a₂ a₃ a₄ a₆ : ℤ),
