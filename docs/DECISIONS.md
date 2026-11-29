@@ -36,6 +36,9 @@ that replaces an older one says so, and the older line stays.
 - 2026-11-29 (delegated): A step that a print's proof leaves implicit leaves a row's strictest residual once it is a Lean
   theorem, or once a three-lens reading shows that the printed definitions agree (first: `vonKanelLemma41Print`, the J₀
   arithmetic in Lean and the height normalization by reading).
+- 2026-11-29 (delegated): An error that a reader finds in a printed proof, and repairs, stays in the row's strictest
+  residual until the repair is printed or proved in Lean (first: `gaudronRemondDuke163Bost`, the choice of theta
+  coordinates on p. 397 of the proof of Gaudron-Rémond's Corollaire 8.4).
 - 2026-11-28 (delegated): Journal text. An author-posted copy counts as the copy read when it is the version of record
   or the author's final version, posted at or after acceptance, and the statement's number in the journal version is
   confirmed by an independent record of that version (the publisher's page or preview, Crossref, zbMATH or

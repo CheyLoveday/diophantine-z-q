@@ -424,8 +424,11 @@ $g\ge1$ over a number field (p. 2058), and attribute it to Bost; they use it aga
 and on p. 2098 they cite for it Corollaire 8.4 of their *Théorème des périodes et degrés minimaux
 d'isogénies*. That corollary states $h(A)\ge-\frac g2\log(2\pi)$ for their height $h=h_F+\frac g2\log\pi$
 of a semi-abelian model, that is $h_F(A)\ge-\frac g2\log(2\pi^2)$, and $\frac12\log(2\pi^2)<\frac32$, a
-weakening they make on p. 352. The statement is thus printed, and its proof is in the cited corollary;
-the strictest count does not count an attributed sentence as published. The case $g=0$, which the
+weakening they make on p. 352. The statement is thus printed, and its proof is in the cited corollary, which Gaudron and Rémond
+prove in the appendix of that paper from their Théorème 8.1, Bost's theorem, of which they give the
+first published proof. Its proof states one choice of theta coordinates too strongly; the repair, by
+a two-torsion translation, is a reader's and is not printed, so the strictest count does not count
+the statement as published. The case $g=0$, which the
 print leaves out, is proved here (the height is then $0$), so the statement is equivalent to the bound
 for every $g$, the form the proof uses.
 They print no formula for the normalized Arakelov degree, and the standard one is used here. The
@@ -442,8 +445,9 @@ record; the proof: É. Gaudron and G. Rémond, *Théorème des périodes et degr
 Comment. Math. Helv. 89 (2014), 343–403, Corollaire 8.4, p. 400, attributed there to Bost, with the
 height of §2.3, p. 351, and the normalization and the weakening on p. 352. The manuscript cites the
 Duke paper, §9, proof of Lemme 9.1, p. 2098. AI-read: three-lens adversarial readings of page images,
-2026-11-27 and 2026-11-28 (docs/research/sga7-conrad-duke-readings-1128.md and
-docs/research/item-m-adversarial-readings.md); no person has read these pages.
+2026-11-27, 2026-11-28 and 2026-11-29, the last of the proof of Corollaire 8.4
+(docs/research/sga7-conrad-duke-readings-1128.md, docs/research/item-m-adversarial-readings.md and
+docs/research/gr1-cor84-proof-1129.md); no person has read these pages.
 """,
     ),
     'gaudronRemondThm14GR1': dict(
