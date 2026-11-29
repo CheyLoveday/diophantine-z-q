@@ -13,7 +13,7 @@ Each hypothesis is a Lean `Prop`; proving one in Lean, or reducing it to stateme
 removes it. See
 [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute and check a proof.
 
-**29 hypotheses of the H part** (in the bundles `OpenAddedLeaves31`, `OpenResearchLeaves89`), plus 10 hypotheses outside the H part (`hRC`, `hCT`, `bcdtThmAPrinted`, `gzThm73NonTorsionAtLevel`, `ddtProp212a`, `serre1972Sec56a`, `ddtThm31ae`, `alThm3`, `serre1972Sec41Rem2Trace`, `tate1974Thm2`, from which Lean proves pole completeness, Theorem 5.2 of the 11/5 manuscript), listed at the end.
+**29 hypotheses of the H part** (in the bundles `OpenAddedLeaves31`, `OpenResearchLeaves89`), plus nine hypotheses outside the H part (`hRC`, `hCT`, `bcdtThmAPrinted`, `gzThm73NonTorsionAtLevel`, `ddtProp212a`, `serre1972Sec56a`, `ddtThm31ae`, `alThm3`, `tate1974Thm2`, from which Lean proves pole completeness, Theorem 5.2 of the 11/5 manuscript), listed at the end.
 
 * **Strict count: 23 published / 6 glue** (the strictest flagged reading; 26/3 without the three strictest-reading flags).
 * LEAF means a published, refereed theorem stated over genuine definitions in its printed form, or a direct
@@ -158,7 +158,6 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 | [`serre1972Sec56a`](#serre1972sec56a) | frozenTarget | published | LEAF | note |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | open |
 | [`ddtThm31ae`](#ddtthm31ae) | frozenTarget | published | LEAF | note |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | open |
 | [`alThm3`](#althm3) | frozenTarget | published | LEAF | note |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | open |
-| [`serre1972Sec41Rem2Trace`](#serre1972sec41rem2trace) | frozenTarget | published | GLUE | note, strictest |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | open |
 | [`tate1974Thm2`](#tate1974thm2) | frozenTarget | published | LEAF | note |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | open |
 
 ## The hypotheses
@@ -1086,99 +1085,6 @@ ZInQ.Manuscript.PoleS12.HRankTwist.Local.ALThm3
 > when `p ∤ n` (A–L's convention, p. 141: "With `a(α) = 0` when `α` is non-integral"); (v) `α =
 > v_q(m)`.
 
-### serre1972Sec41Rem2Trace
-
-* Argument `serre1972Sec41Rem2Trace` of `frozenTarget`; kind **published**, strict **GLUE**; flag: strictest reading: the print states the remark with citations, not a proof ('On sait (MG, p. I−11, IV−5)', '(cf. [30], ainsi que MG, p. IV−5)'), and defines the Frobenius element by citation (MG, p. I−7); the cited material of Serre's Abelian l-adic representations and elliptic curves (MG, 1968) was not read, MG p. I−7 included, and no lawful copy of MG was found; the arithmetic sign of the Frobenius is fixed by the printed pages (pp. 263, 290-291, 293, 294, 300) (rating 2026-11-29); Serre–Tate [30] read 2026-11-29 (a scan of the printed journal on Serre's page at the Collège de France, sha256 93a2f4e0cd8d9e49…; three independent lenses on three model families from page images): the exceptional-set citation is [30] §1, Theorem 1, (a)⇔(c), p. 493, proved on pp. 494–496, of which the row uses (a)⇒(c); [30] prints neither the polynomial nor its determinant; the passage from the given equation (unit Δ at p) to good reduction in [30]'s sense, which (a)⇒(c) needs, is closed: unit Δ gives nonsingular reduction by the Lean theorem ZInQ.SerreTate.weierstrass_isUnit_Δ_iff_reduction_nonsingular (#311 landed in b95e5907), so the equation is in Néron's case a) and is its own Néron model (A. Néron, Publ. Math. IHÉS 21 (1964), Prop. 3 a), p. 93, and p. 101), whose identity component is an elliptic curve by the reading step that Néron's 𝒢_p0 is Serre–Tate's Ã° and Oort's A°₀, closed by printed cross-references ([30] p. 494, cf. [14, Ch. II]; Oort p. 176, denoted by Ã in [17]; Oort p. 180, Néron's table on pages 124/125 for g = 1), and [30] Lemmas 1 and 2, pp. 494–495, with Theorem 1 (b)⇒(a), give good reduction in [30]'s sense (three lenses on the copies of Néron, Oort and [30]); adversarial AI reading 11-29 (docs/research/hrank-twist-readings-1129.md, row R6S′; three independent lenses on three model families from page images of the scan of the printed journal, sha256 cfa08081727dfdeb…, with a definitional check against Tate, Invent. Math. 23 (1974) and Invent. Math. 2 (1966)): fidelity, skeptic and red team MATCHES AFTER STATED READING STEPS (MINOR only), nothing stronger than the print; the statement at K = Q: for an integral equation minimal at every prime, a prime p of good reduction and ℓ ≠ p, inertia above p acts trivially on T_ℓ and det(1 − Tρ_ℓ(σ)) = 1 − Tr(σ_p | T_ℓ(Ẽ_p))·T + p·T² at every arithmetic Frobenius σ above p; reading steps: Nv = p and k_v = F_p (pp. 284-285); P_{v,ρ_l}(t) = det(1 − t F_{w,ρ_l}) (pp. 290-291) in any basis; F_{w,ρ_l} the arithmetic Frobenius on the homological T_l (p. 293), the sign fixed by the coefficient Nv (p. 294), det ∘ ρ_l = χ_l (p. 300, §4.4) and the identification of the roots of unity of order prime to p with those of the residue field (p. 263); the reduction of the given equation isomorphic to that of Serre's standard model (pp. 273, 303); D1, a reading step: Serre's 'endomorphisme de Frobenius' F_v of Ẽ_v is Tate's Frobenius endomorphism relative to k_v, with q = Nv (Tate 1974, p. 187); D2, a reading step: its 'trace' is the trace of the induced endomorphism of the Tate module (Tate 1974, p. 186); D3: that endomorphism acts as the arithmetic Frobenius (Tate 1966, p. 138; printed also in Serre–Tate [30], p. 499, with Lemma 2, p. 495), the accepted step of row tate1974Thm2; not stated: the point count (row tate1974Thm2), rationality, strict compatibility, the exceptional set being exactly S_E.
-* Source: J.-P. Serre, Propriétés galoisiennes des points d'ordre fini des courbes elliptiques, Invent. Math. 15 (1972), 259-331, §4.1, Remarques 2), p. 294, with §3.6, pp. 290-291 (the Frobenius element and P_{v,ρ}), §4.1, p. 293 (the setting), §4.4, p. 300, §1.3, p. 263, and p. 273; at K = Q, the trace clause, the point count being row tate1974Thm2; with Tate, Invent. Math. 23 (1974), pp. 186-187, and Invent. Math. 2 (1966), p. 138, for the Frobenius endomorphism and its trace; with Serre–Tate [30], Ann. of Math. 88 (1968), §1, Theorem 1, p. 493 (proof pp. 494-496), Lemmas 1 and 2, pp. 494-495, and p. 499, for the exceptional set and D3; and A. Néron, Publ. Math. IHÉS 21 (1964), Proposition 3 a), p. 93, and p. 101, for the equation with unit Δ
-* discussion: [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127).
-* Human readings recorded: none.
-* Status: open.
-
-```lean
-ZInQ.Manuscript.PoleS12.HRankTwist.Local.Serre1972Sec41Rem2
-```
-
-> **PRINT (R6S′)**, Serre, *Propriétés galoisiennes des points d'ordre fini des courbes
-> elliptiques*, Invent. Math. 15 (1972), 259–331, §4.1, Remarques 2), p. 294, with the notation of
-> §4.1, p. 293, the definition of `P_{v,ρ_l}` in §3.6, pp. 290–291, and the restatement over `ℚ` in
-> §5.1, p. 303 (printed page = PDF page + 257; page images read). Together with R6a, R6S′ replaces
-> R6b (`TateThm4`) as the trace dictionary at good primes: R6S′ gives the characteristic
-> polynomial of Frobenius, R6a (`TateThm2`) the point count. This is a proposition; nothing here
-> asserts it.
-> 
-> Verbatim printed text. §4.1, p. 293: "Dans ce §, `K` est un corps de nombres algébriques, et `E`
-> une courbe elliptique sur `K`, munie d'un point rationnel, pris comme origine; […] Pour tout ce
-> qui est relatif à `K` (resp. à `E`), on conserve les notations du § 3 (resp. celles de
-> l'*Introduction*). En particulier, si `n` est un entier `≥ 1`, `E_n` désigne le noyau de la
-> multiplication par `n` dans `E(K̄)`, et on note `φ_n : G → Aut(E_n)` l'homomorphisme qui donne
-> l'action de `G = Gal(K̄/K)` sur `E_n`. […] `T_l = lim.← E_{l^n}` et
-> `V_l = T_l[1/l] = T_l ⊗_{Z_l} Q_l` […] Les `φ_{l^n}` définissent un homomorphisme continu
-> `ρ_l : G → GL(T_l) ⊂ GL(V_l)`." §4.1, Remarques 2), p. 294: "On sait (MG, p. I−11, IV−5) que les
-> représentations `l`-adiques `ρ_l` sont *rationnelles* et forment un système *strictement
-> compatible*; l'ensemble exceptionnel correspondant est l'ensemble `S_E` des places de `K` où `E`
-> a *mauvaise réduction* (cf. [30], ainsi que MG, p. IV−5). Plus précisément, si `v ∈ Σ − S_E`, et
-> si `l ≠ p_v`, la représentation `ρ_l` est non ramifiée en `v`, et le polynôme `P_{v,ρ_l}(T)`
-> correspondant est donné par `P_{v,ρ_l}(T) = 1 − Tr(F_v) T + Nv T²`; dans cette formule, `F_v`
-> désigne *l'endomorphisme de Frobenius* de la courbe elliptique `Ẽ_v` déduite de `E` par
-> réduction en `v`, et `Tr(F_v)` est la *trace* de `F_v`. Le nombre de points de `Ẽ_v` sur le corps
-> fini `k_v` est lié à `Tr(F_v)` par la formule: `Card Ẽ_v(k_v) = 1 + Nv − Tr(F_v)`." §3.6,
-> pp. 290–291: "On peut alors parler de *l'élément de Frobenius* `F_{w,ρ_l}` de `Im(ρ_l)` attaché
-> à un prolongement `w` de `v` à `K̄` (MG, p. I−7). Sa classe de conjugaison ne dépend que de `v`;
-> en particulier, si `t` est une indéterminée, le polynôme `P_{v,ρ_l}(t) = det(1 − t F_{w,ρ_l})` ne
-> dépend que de `v` et `l`." §5.1, p. 303 (over `ℚ`): "Si `p ∉ S_E`, on note `Ẽ(p)` la réduction de
-> `E (mod. p)`, et `t_p` la trace de son endomorphisme de Frobenius. On a `t_p = 1 + p − A_p`, où
-> `A_p` est le nombre de points de `Ẽ(p)` sur `𝔽_p`."
-> 
-> Formalized, at `K = ℚ`: for `E/ℚ` with integral coefficients `a₁, …, a₆` (`E.aᵢ = aᵢ`), a
-> minimal equation at every prime, a prime `p` of good reduction, `Ẽ_p = ⟨a₁, …, a₆⟩` over `ZMod p`
-> (elliptic, an instance binder) and a prime `ℓ ≠ p`: (i) `ρ_ℓ` is unramified at `p`: for every
-> place `v` of `ℚ̄` above `p`, Mathlib's inertia subgroup at `v` acts trivially on Tau Ceti's
-> `T_ℓ`; (ii) for every such `v`, every arithmetic Frobenius `σ` at `v`, every Frobenius
-> automorphism `σ_p` of `𝔽̄_p` (`σ_p x = x^p`) and all `ℤ_ℓ`-bases `b` of `T_ℓ(E)` and `b′` of
-> `T_ℓ(Ẽ_p)`: `det(1 − T·ρ_ℓ(σ))` in `b` (Mathlib's `charpolyRev`) equals
-> `1 − Tr(σ_p | T_ℓ(Ẽ_p))·T + p·T²` with the trace taken in `b′`, which is the printed
-> `P_{v,ρ_l}(T) = 1 − Tr(F_v) T + Nv T²`.
-> 
-> Not stated: the point count `Card Ẽ_v(k_v) = 1 + Nv − Tr(F_v)` (p. 294; `t_p = 1 + p − A_p`,
-> p. 303), stated in `TateThm2` instead; rationality; strict compatibility; `S_E` being exactly the
-> exceptional set.
-> 
-> Reading steps: (a) `K = ℚ`, `Σ` its finite places, `S_E` the primes of bad reduction, `p_v = p`,
-> `Nv = p`, `k_v = 𝔽_p`; the given equation is integral and minimal at every prime, as Serre's
-> standard model over `ℚ` (p. 303: "l'équation (∗) est choisie de manière à donner un *modèle
-> standard* de `E`, au sens de Néron [16]. En particulier, les coefficients `a₁, …, c₆` sont
-> *entiers*."); `v ∉ S_E` is good reduction of the given minimal equation at `p` (Mathlib's
-> `HasGoodReduction` over `ℤ_[p]` after base change to `ℚ_[p]`); (b) **Frobenius
-> convention**: `F_{w,ρ_l}` (§3.6) is read as the arithmetic Frobenius (`PkgI4.IsArithFrob`)
-> acting on the homological `T_l`. The sign is fixed by Serre's printed pages: p. 300 (§4.4,
-> heading on p. 299), "le composé
-> des applications `ρ_l : G → GL(T_l)` et `det : GL(T_l) → Z_l^*` est le caractère `l`-adique
-> `χ_l : G → Z_l^*` qui donne l'action de `G` sur les racines `l^n`-ièmes de l'unité (MG, p. I−3 et
-> I−4)"; p. 263 (§1.3), `μ_d` "s'identifie (par réduction modulo l'idéal maximal) au groupe des
-> racines `d`-ièmes de l'unité dans `k_s`"; p. 291, `P_{v,ρ_l}(t) = det(1 − t F_{w,ρ_l})`; p. 293,
-> `T_l = lim.← E_{l^n}` (homological); p. 294, the coefficient `Nv` of `T²`. Together they give
-> `det F_{w,ρ_l} = det ρ_l(σ_w) = χ_l(σ_w) = Nv` for `σ_w` a Frobenius element at `w` with
-> `F_{w,ρ_l} = ρ_l(σ_w)`, true for the arithmetic Frobenius (acting on roots of unity as
-> `ζ ↦ ζ^{Nv}`) and false for the geometric one (`Nv⁻¹`). The literal definition of
-> `F_{w,ρ_l}` is MG, p. I−7, not read here, and neither is the cited Serre–Tate material;
-> (c) **`Tr(F_v)`**, in three steps. D1: p. 294's `F_v`, the Frobenius endomorphism of `Ẽ_v`, is
-> Tate's `π_{Ẽ_v/k_v}`, the Frobenius endomorphism relative to `k_v`, `q = Nv = p` (Tate 1974, p.
-> 187); Serre keeps it apart from the Frobenius element `π_w` of `φ_l(G)` (p. 296: "Rappelons que
-> `F_v` désigne l'endomorphisme de Frobenius de `Ẽ_v` sur le corps fini `k_v`"). D2: Serre's "trace de
-> `F_v`" is the trace of `φ_l` on `T_l(Ẽ_v)` for `φ = F_v` (Tate 1974, p. 186, the definition of `Tr`
-> via `φ_l`, as in `TateThm2`). D3: `π_l` acts on `T_l(Ẽ_v)` as the arithmetic Frobenius automorphism
-> `σ_q`, here `σ_p` (Tate 1966, p. 138), as in `TateThm2` reading step (i), through Tau Ceti's
-> `tateModuleGaloisRepresentation` over `AlgebraicClosure (ZMod p)`; (d) `Ẽ_v` is `⟨a₁, …, a₆⟩` over
-> `ZMod p`, the reduction of an integral equation with `Δ` a unit (p. 273: "Si `ã_i` désigne l'image
-> de `a_i` dans `k`, l'équation […] définit une courbe elliptique `Ẽ` sur `k`, appelée la *réduction
-> de `E`* mod. `𝔪`"); as the equation is minimal at `p`, its reduction is isomorphic to Serre's model
-> `Ẽ(p)` of §5.1 (the reduction of a minimal equation does not depend on the choice of minimal
-> equation, up to isomorphism: Tate 1974, p. 188); its ellipticity is an instance binder, which
-> follows from good reduction; (e) "non ramifiée en `v`" is triviality of every inertia subgroup at a
-> place above `p` on `T_ℓ` (as in `TateThm4` (c)); (f) `P_{v,ρ_l}(T) = det(1 − T·F_{w,ρ_l})` is
-> `charpolyRev` of the matrix in any `ℤ_ℓ`-basis (independent of the basis and of the place `w` above
-> `v`).
-
 ### tate1974Thm2
 
 * Argument `tate1974Thm2` of `frozenTarget`; kind **published**, strict **LEAF**; flag: adversarial AI reading 11-29 (docs/research/hrank-twist-readings-1129.md, row R6a; three independent lenses on three model families from page images of the scans of the printed journals, sha256 982250c8b3e2b5d6… (1974) and 8c8b61872f6a4bad… (1966)): fidelity and skeptic MATCHES AFTER STATED READING STEPS (MINOR), red team MATCHES AFTER STATED READING STEPS (MAJOR: display (28) lies outside Theorem 2 and is kept under the declared locator Thm 2 and display (28); the library's Tate-module action), nothing stronger than the print; a definitional check by three further lenses found Serre's Tr(F_v) (row serre1972Sec41Rem2Trace) and Tate's Tr π the same notion after the named steps, so the two rows compose; both clauses of Theorem 2 ((26) read in Z_l, the bound in R) and the identity det(1 − πX) = 1 − (Tr π)X + qX² of (28), justified on pp. 186-187 (det φ_l = deg φ, f_l(X) = X² − (Tr φ)X + deg φ, deg π = q); reading steps: T_l over the algebraic closure, l ≠ char k; trace and det(1 − πX) in any Z_l-basis (p. 186); D3, accepted: π_l acts on T_l as the arithmetic Frobenius x ↦ x^q (π defined by the coordinate q-power map, p. 187; Tate 1966, p. 138: 'The effect of π on A(k̄), and therefore on V_l(A), is the same as that of the Frobenius automorphism of k̄/k'); not stated: the factorization (1 − πX)(1 − π̄X); the proof is a survey sketch (p. 187), with the rules of p. 185 granted; LEAF in both readings (rating 2026-11-29).
@@ -1264,4 +1170,4 @@ ZInQ.Manuscript.PoleS12.HRankTwist.Local.TateThm2
 | cmHeight62 | proof | Claude Code lanes, at Jack's request | yes | https://github.com/Deicyde/diophantine-z-q/pull/252 |
 
 
-<!-- render stamp: claims-free f9df9eae414bf129, output bfe9b0200c064eae -->
+<!-- render stamp: claims-free ccb0aee10ff6d6a5, output d2cb2d335344049c -->

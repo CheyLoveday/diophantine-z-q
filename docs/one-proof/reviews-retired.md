@@ -137,3 +137,13 @@ Math. 23 (1974), Thm 2, p. 187). The four readings of hRank were of the old stat
 do not rate the new rows and are kept here as a record; hRank's rating in kinds.tsv (GLUE: a weakening of Miller's
 Thm 4.4, the same-count swaps to ForwardRankAtMostOne and MillerRankOneOnMinimalQ declined) is retired with the
 field. The readings of the new rows are in docs/research/hrank-twist-readings-1129.md.
+
+Later (trace fold, 2026-11-29): the rows of serre1972Sec41Rem2Trace moved here. The row stated the trace clause of
+Serre, Invent. Math. 15 (1972), §4.1, Remarques 2), p. 294, at K = Q: for an integral equation minimal at every
+prime, a prime p of good reduction and l ≠ p, inertia above p acts trivially on T_l and the reversed characteristic
+polynomial of an arithmetic Frobenius is 1 − Tr(σ_p | T_l(Ẽ_p))·T + p·T². It is now a Lean theorem from the row
+tate1974Thm2 (Tate, Invent. Math. 23 (1974), Theorem 2): ZInQ.SerreTate.TraceB.traceB_serre1972Sec41Rem2_of_tateThm2
+(ZInQKernel/Contrib/OneProof/SerreTate/TraceOfTate.lean, #320), through the reduction of prime-to-p torsion at a
+place of Qbar above p (injective, bijective by counting, compatible with the Frobenius), so frozenTarget no longer
+takes it (39 → 38 open). The readings of the row (docs/research/hrank-twist-readings-1129.md, row R6S′) stand as
+records; its strictest residual, Serre's Abelian l-adic representations not read, no longer matters.

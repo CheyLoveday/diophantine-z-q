@@ -769,6 +769,17 @@ GLUE: the cited material of MG was not read, and no lawful copy of MG was found,
 element (MG, p. I−7) included. [30] is now read, the passage from unit Δ to its good reduction is closed
 (#311), and the arithmetic sign itself is fixed by the printed pages above.
 
+**Later (2026-11-29): proved in Lean.** The row is no longer an assumption.
+`ZInQ.SerreTate.TraceB.traceB_serre1972Sec41Rem2_of_tateThm2` (`ZInQKernel/Contrib/OneProof/SerreTate/TraceOfTate.lean`,
+#320) proves it from R6a (`tate1974Thm2`, §10). Torsion of order prime to p is integral at any place v of ℚ̄ above p
+and reduces injectively (Tau Ceti's reduction lemmas), bijectively by counting, and compatibly with the Galois
+action. The residue field at v is an algebraic closure of 𝔽_p, on which an arithmetic Frobenius acts as σ_p.
+Intertwined maps have the same reversed characteristic polynomial, and R6a's display (28) at k = 𝔽_p gives that
+polynomial. Inertia above p acts trivially by the same reduction. The trace fold removes the binder from
+`frozenTarget` (39 → 38 open), and the readings above stand as records. Three lenses had also read, the same day, a
+reading argument from printed statements that avoids MG (Serre–Tate Theorem 1 and Lemma 2, [T74], Néron): two
+concurred and one narrowed it to the steps this proof supplies. The Lean proof supersedes it.
+
 ## 10. R6a · `tate1974Thm2` ([T74] Thm 2 and display (28))
 
 **Print, p. 187.**
