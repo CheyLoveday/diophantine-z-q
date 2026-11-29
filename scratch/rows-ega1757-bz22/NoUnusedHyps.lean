@@ -7,10 +7,7 @@ open scoped CategoryTheory.Obj
 namespace Y3Buzzard.RowsCheck
 open Y3Buzzard
 attribute [local instance] FEC.grp
-/-- Buzzard's Lemma 2.2 at `N = 5` (the row `BuzzardLemma22Full5`), derived from the rows of
-Buzzard's Thm 2.1 and Cor. 2.3 at `V₁(5)` (`XDV15.BuzzardXDV15Lit`), Milne's Prop. 20.7 at `n = 5`
-and Milne's Remark 8.4. The hypotheses `IsAlgClosed k`, `Function.Injective A.iota` and
-`IsMonHom θ.hom` of the row are not used. -/
+/-- Check: the proof of `Y3Buzzard.buzzardLemma22Full5_of_xdv15` also proves the row's statement with `[IsAlgClosed k]`, `Function.Injective A.iota` and `IsMonHom θ.hom` deleted. -/
 theorem checkNoAlgClosed (hL : XDV15.BuzzardXDV15Lit) (hM5 : MilneProp207 5)
     (hR : MilneRem84) : ∀ (k : Type) [Field k], (30 : k) ≠ 0 →
     ∀ (A : FEC (Spec (CommRingCat.of k))),

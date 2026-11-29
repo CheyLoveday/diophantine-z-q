@@ -33,7 +33,7 @@ scratch/contrib-kit/DischargesTest-output.txt: #discharges: 39 open hypotheses, 
 closure check (ring theorem module in Main's import closure): True 25
 ```
 
-Remaining bundle-path links (traced from the brief, unchanged at this base since TailZ118/Chain1/Chain7 equal the pin): Chain1.lean:570 -> :531 (copies) -> :303 -> :264 (copies) -> Chain7.lean:1808 -> :1776, y3FullThreeRepZ30 filler at :1784-1787 uses both fields.
+Remaining bundle-path links (from the brief, checked at the base): ZInQKernel/Contrib/OneProof/ModuliHolReroute/Chain1.lean:570 -> :531 (copies at :549 and :552) -> :303 -> :264 (copies at :286 and :289) -> ZInQKernel/Contrib/OneProof/VonKanelReroute/Chain7.lean:1808 -> :1776, whose y3FullThreeRepZ30 filler at :1784-1787 uses both fields (:1785, :1786).
 
 ## Item 1
 
@@ -46,7 +46,7 @@ Remaining bundle-path links (traced from the brief, unchanged at this base since
 
 - Y3Buzzard.RowsEga1757Bz22.isGen_of_isGenAt (M : ℕ) [NeZero M] {S : Scheme.{0}} (A : FEC S) (het : Etale (A.iota (M : O))) (hF : LevelM.GeomFreeAtM M A) {k : Type} [Field k] (s : Spec (CommRingCat.of k) ⟶ S) (Q : Over.mk s ⟶ A.F) (hQ : IsGenAt M A s Q) : IsGen M A Q.left — port of the proof block of LevelM.surjM (FrameRepM.lean:481-512 at the base), provenance comment above it.
 - Y3Buzzard.buzzardLemma22Full5_of_xdv15 (hL : XDV15.BuzzardXDV15Lit) (hM5 : MilneProp207 5) (hR : MilneRem84) : BuzzardLemma22Full5 (ZInQKernel/Contrib/OneProof/RowsEga1757Bz22/BuzzardLemma22.lean). Built first try (lake build, Build completed successfully).
-- axioms: both depend on [propext, Classical.choice, Quot.sound].
+- axioms (from the run's output): 'Y3Buzzard.buzzardLemma22Full5_of_xdv15' depends on axioms: [propext, Classical.choice, Quot.sound]; 'Y3Buzzard.RowsEga1757Bz22.isGen_of_isGenAt' depends on axioms: [propext, Classical.choice, Quot.sound]
 - scratch/rows-ega1757-bz22/NoUnusedHyps.lean: the same proof for the statement without [IsAlgClosed k], Function.Injective A.iota and IsMonHom θ.hom compiles (no output): none of the three is used.
 
 ## Checks
@@ -54,3 +54,4 @@ Remaining bundle-path links (traced from the brief, unchanged at this base since
 - Discharge check (scratch/rows-ega1757-bz22/Discharges.lean, one run): DISCHARGES [OpenResearchLeaves89.egaIV1757SmoothNormal] by Y3Buzzard.SmoothNormal.egaIV17_5_7_proof (still assumes: []); DISCHARGES [OpenResearchLeaves89.buzzardLemma22Full5] by Y3Buzzard.buzzardLemma22Full5_of_xdv15 (still assumes: [Y3Buzzard.XDV15.BuzzardXDV15Lit, Y3Buzzard.MilneProp207 5, Y3Buzzard.MilneRem84]); summary "#discharges: 39 open hypotheses, 26543 theorems checked, 691 discharge one" (baseline 689 = recorded).
 - autofold dry run (scratch/rows-ega1757-bz22/autofold.json): strict count: 26/3 on 29 -> 24/3 on 27; strictest 23/6 -> 21/6 (new bundle OpenResearchLeaves90).
 - scan_contrib.py on both Lean files: 0 likely, 0 possible hits.
+- build of Main, Discharges and the two modules (from the run's output): Build completed successfully, 20197 jobs.
