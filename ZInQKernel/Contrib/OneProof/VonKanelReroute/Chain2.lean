@@ -3,17 +3,19 @@ import ZInQKernel.Contrib.OneProof.DS965Reroute.Chain1
 
 /-! # The live chain with von Känel's Lemma 4.1 (part 2 of 9)
 
-Copies of the declarations of the live chain under `HDec.HSyn.sixContactMin_of_open110` that carry the
-Javanpeykar row, each with the suffix `_vk` (bundles and theorems), in the original namespaces. The row is
-the field `vonKanelLemma41Print` (von Känel, Lemma 4.1) in place of `javanpeykarThm111An` and
-`javanpeykarBound`. At the gen-8 hand-off (`researchLeaves7_of_open8_hf_eb_sf_u_y3c_nos_ds_vk`) it gives
-the field `j1 : G0Split.JavanpeykarJ1` through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`, in place
-of `r18`, and the non-CM branch reads `r.j1` where it applied `javanpeykarJ1_of_le`. Each copied block
-keeps the scope and options of its source block (named in its `-- copied from` line); the originals are
-unchanged.
+Copies of the declarations of the live chain under `HDec.HSyn.sixContactMin_of_open110` that
+carry the Javanpeykar row, each with the suffix `_vk` (bundles and theorems), in the original
+namespaces. The row is the field `vonKanelLemma41Print` (von Känel, Lemma 4.1) in place of
+`javanpeykarThm111An` and `javanpeykarBound`. At the gen-8 hand-off
+(`researchLeaves7_of_open8_hf_eb_sf_u_y3c_nos_ds_vk`) it gives the field
+`j1 : G0Split.JavanpeykarJ1` through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`, in place of
+`r18`, and the non-CM branch reads `r.j1` where it applied `javanpeykarJ1_of_le`. Each copied
+block keeps the scope and options of its source block (named in its `-- copied from` line); the
+originals are unchanged.
 -/
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:123 (HDec.HSyn.OpenResearchLeaves2EBU_y3cNOSDS)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:123
+--   (HDec.HSyn.OpenResearchLeaves2EBU_y3cNOSDS)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -89,7 +91,7 @@ open _root_.ZInQ.Contrib.AbVarBC.MulRigidity (CotangentMulN KerUnitOpen KerUnitO
 open _root_.ZInQ.Contrib.AbVarBC.G0FibreSimple (MulIsogeny) -- op-dedupe
 open CategoryTheory AlgebraicGeometry G0Split
 /-- **The research-level leaves still open** (leaf-fold2).
-  `_root_.HDec.HSyn.ResearchLeaves3EBU_y3cNOS_vk` (g0-assemble2: no
+  `_root_.HDec.HSyn.ResearchLeaves3EBU_y3cNOS` (g0-assemble2: no
 `opaque` placeholder) with four fields in their published, corrected or concrete form:
 * `r1b`: R1(b) concretely, in family form (fibre-qm-period's `R1bFamily`; was
 `GluePieces3.r1bFamily`
@@ -131,7 +133,9 @@ structure _root_.HDec.HSyn.OpenResearchLeaves2EBU_y3cNOSDS_vk : Prop where
   r16 : LeafModCurves.R16_EichlerShimuraJ1'
   /-- R17, concrete (Carayol 1986, Thm (A)). -/
   r17 : LadicCond.CarayolR17'
-  /-- The bound the non-CM branch reads, `G0Split.JavanpeykarJ1` (stable Faltings height of `J₁(N)` at most `13·10⁶·N¹²`), from von Känel's Lemma 4.1 by `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`; replaces `r18`. -/
+  /-- The bound the non-CM branch reads, `G0Split.JavanpeykarJ1` (stable Faltings height of `J₁(N)`
+    at most `13·10⁶·N¹²`), from von Känel's Lemma 4.1 by
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`; replaces `r18`. -/
   j1 : _root_.HDec.HSyn.G0Split.JavanpeykarJ1
   r19 : ZInQ.DefFaltings.R19_GaudronRemond
   r21 : ZInQ.DefFaltings.R21_Bost
@@ -142,7 +146,8 @@ end HDec.HSyn
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:254 (HDec.HSyn.researchLeaves3_of_open2_eb_u_y3c_nos_ds)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:254
+--   (HDec.HSyn.researchLeaves3_of_open2_eb_u_y3c_nos_ds)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -218,7 +223,8 @@ open _root_.ZInQ.Contrib.AbVarBC.MulRigidity (CotangentMulN KerUnitOpen KerUnitO
 open _root_.ZInQ.Contrib.AbVarBC.G0FibreSimple (MulIsogeny) -- op-dedupe
 open CategoryTheory AlgebraicGeometry G0Split
 theorem _root_.HDec.HSyn.researchLeaves3_of_open2_eb_u_y3c_nos_ds_vk (r :
-    _root_.HDec.HSyn.OpenResearchLeaves2EBU_y3cNOSDS_vk) : _root_.HDec.HSyn.ResearchLeaves3EBU_y3cNOS_vk
+    _root_.HDec.HSyn.OpenResearchLeaves2EBU_y3cNOSDS_vk) :
+        _root_.HDec.HSyn.ResearchLeaves3EBU_y3cNOS_vk
     where
   r1r2 := r.r1r2
   r1rec := r.r1rec
@@ -243,7 +249,8 @@ end HDec.HSyn
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:288 (HDec.HSyn.OpenResearchLeaves5EBU_y3cNOSDS)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:288
+--   (HDec.HSyn.OpenResearchLeaves5EBU_y3cNOSDS)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -253,7 +260,7 @@ set_option linter.unusedVariables false
 set_option linter.style.haveILetI false
 open CategoryTheory AlgebraicGeometry
 /-- **The research leaves still open** (leaf-fold5): leaf-fold2's
-  `_root_.HDec.HSyn.OpenResearchLeaves2EBU_y3cNOSDS_vk` with nine fields
+  `_root_.HDec.HSyn.OpenResearchLeaves2EBU_y3cNOSDS` with nine fields
 restated over the kernel's own Props (`ZInQKernel/HDecomp/Objects.lean`; the chain's are copies;
 part e40 derives
 the chain's from the kernel's): `r3` (LeafPush2), `r6`, `r7a`, `r7b`, `r8` (PkgI2), `r9a`, `r9b`
@@ -290,7 +297,9 @@ structure _root_.HDec.HSyn.OpenResearchLeaves5EBU_y3cNOSDS_vk : Prop where
   r16 : _root_.LeafModCurves.R16_EichlerShimuraJ1'
   /-- R17, concrete (Carayol 1986, Thm (A)). -/
   r17 : _root_.LadicCond.CarayolR17'
-  /-- The bound the non-CM branch reads, `G0Split.JavanpeykarJ1` (stable Faltings height of `J₁(N)` at most `13·10⁶·N¹²`), from von Känel's Lemma 4.1 by `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`; replaces `r18`. -/
+  /-- The bound the non-CM branch reads, `G0Split.JavanpeykarJ1` (stable Faltings height of `J₁(N)`
+    at most `13·10⁶·N¹²`), from von Känel's Lemma 4.1 by
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`; replaces `r18`. -/
   j1 : _root_.HDec.HSyn.G0Split.JavanpeykarJ1
   r19 : ZInQ.DefFaltings.R19_GaudronRemond
   r21 : ZInQ.DefFaltings.R21_Bost
@@ -301,7 +310,8 @@ end HDec.HSyn
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:344 (HDec.HSyn.researchLeaves2_of_open5_eb_u_y3c_nos_ds)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:344
+--   (HDec.HSyn.researchLeaves2_of_open5_eb_u_y3c_nos_ds)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -339,7 +349,8 @@ end HDec.HSyn
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:381 (HDec.HSyn.OpenResearchLeaves7EBU_y3cNOSDS)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:381
+--   (HDec.HSyn.OpenResearchLeaves7EBU_y3cNOSDS)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -349,7 +360,7 @@ set_option linter.unusedVariables false
 set_option linter.style.haveILetI false
 open CategoryTheory AlgebraicGeometry Limits MonoidalCategory CartesianMonoidalCategory MonObj
 /-- **The research leaves still open** (leaf-fold7): leaf-fold5's
-  `_root_.HDec.HSyn.OpenResearchLeaves5EBU_y3cNOSDS_vk` with `r4` replaced by
+  `_root_.HDec.HSyn.OpenResearchLeaves5EBU_y3cNOSDS` with `r4` replaced by
 Igusa's two modularity statements, `r1b` by `ShimuraFamily` (qm-split) and `r14` by
 Diamond–Shurman's two theorems
 (hodge-split), and `r10` by the Hodge–Tate decomposition and the de Rham property of `H¹_ét`
@@ -399,7 +410,9 @@ structure _root_.HDec.HSyn.OpenResearchLeaves7EBU_y3cNOSDS_vk : Prop where
   r15 : DeligneSerreConseq
   r16 : _root_.LeafModCurves.R16_EichlerShimuraJ1'
   r17 : _root_.LadicCond.CarayolR17'
-  /-- The bound the non-CM branch reads, `G0Split.JavanpeykarJ1` (stable Faltings height of `J₁(N)` at most `13·10⁶·N¹²`), from von Känel's Lemma 4.1 by `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`; replaces `r18`. -/
+  /-- The bound the non-CM branch reads, `G0Split.JavanpeykarJ1` (stable Faltings height of `J₁(N)`
+    at most `13·10⁶·N¹²`), from von Känel's Lemma 4.1 by
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`; replaces `r18`. -/
   j1 : _root_.HDec.HSyn.G0Split.JavanpeykarJ1
   r19 : ZInQ.DefFaltings.R19_GaudronRemond
   r21 : ZInQ.DefFaltings.R21_Bost
@@ -409,7 +422,8 @@ end HDec.HSyn
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:453 (HDec.HSyn.GR9.OpenResearchLeaves34EBCFSFU_y3cNOSDS)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:453
+--   (HDec.HSyn.GR9.OpenResearchLeaves34EBCFSFU_y3cNOSDS)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -434,7 +448,10 @@ structure _root_.HDec.HSyn.GR9.OpenResearchLeaves34EBCFSFU_y3cNOSDS_vk : Prop wh
   /-- height-split, H-17: Bost's lower bound `h_D(A) ≥ −(g/2) log 2π` (Sém. Bourbaki 795),
     replaces `r21`. -/
   bostLowerBound : _root_.ZInQ.HeightSplit.GRBostBound
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- height-split, H-18: the upper half of Pazuki 2012 Cor. 1.3(2), replaces `r22`. -/
   pazukiCor13Upper : _root_.ZInQ.HeightSplit.PazukiCor13Upper
@@ -528,7 +545,8 @@ end HDec.HSyn.GR9
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:573 (HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOSDS)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:573
+--   (HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOSDS)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -554,7 +572,10 @@ structure _root_.HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOSDS_vk : Prop wh
   /-- height-split, H-17: Bost's lower bound `h_D(A) ≥ −(g/2) log 2π` (Sém. Bourbaki 795),
     replaces `r21`. -/
   bostLowerBound : _root_.ZInQ.HeightSplit.GRBostBound
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- height-split, H-18: the upper half of Pazuki 2012 Cor. 1.3(2), replaces `r22`. -/
   pazukiCor13Upper : _root_.ZInQ.HeightSplit.PazukiCor13Upper
@@ -640,7 +661,8 @@ end HDec.HSyn.GR9
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:686 (HDec.HSyn.GR9.openResearchLeaves33_of_OpenResearchLeaves34_eb_cf_sf_u_y3c_nos_ds)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:686
+--   (HDec.HSyn.GR9.openResearchLeaves33_of_OpenResearchLeaves34_eb_cf_sf_u_y3c_nos_ds)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -655,7 +677,8 @@ open NumberField
 open PkgI2 (IsAbelianVariety IsInertia HasGoodReduction)
 /-- `openResearchLeaves33_of_OpenResearchLeaves34_eb`, copied from `EichlerBoundCopy` with the
   coeff-field-tc edits. -/
-theorem _root_.HDec.HSyn.GR9.openResearchLeaves33_of_OpenResearchLeaves34_eb_cf_sf_u_y3c_nos_ds_vk (n
+theorem _root_.HDec.HSyn.GR9.openResearchLeaves33_of_OpenResearchLeaves34_eb_cf_sf_u_y3c_nos_ds_vk
+    (n
     : _root_.HDec.HSyn.GR9.OpenResearchLeaves34EBCFSFU_y3cNOSDS_vk) (t : OpenTextbookLeaves16) :
     _root_.HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOSDS_vk where
   r9a := n.r9a
@@ -685,7 +708,8 @@ end HDec.HSyn.GR9
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:730 (HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOSDS)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:730
+--   (HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOSDS)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -712,7 +736,10 @@ structure _root_.HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOSDS_vk : Prop wh
   /-- height-split, H-17: Bost's lower bound `h_D(A) ≥ −(g/2) log 2π` (Sém. Bourbaki 795),
     replaces `r21`. -/
   bostLowerBound : _root_.ZInQ.HeightSplit.GRBostBound
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- height-split, H-18: the upper half of Pazuki 2012 Cor. 1.3(2), replaces `r22`. -/
   pazukiCor13Upper : _root_.ZInQ.HeightSplit.PazukiCor13Upper
@@ -789,7 +816,8 @@ end HDec.HSyn.GR9
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:835 (HDec.HSyn.GR9.openResearchLeaves32_of_OpenResearchLeaves33_eb_cf_sf_u_y3c_nos_ds)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:835
+--   (HDec.HSyn.GR9.openResearchLeaves32_of_OpenResearchLeaves33_eb_cf_sf_u_y3c_nos_ds)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -804,7 +832,8 @@ open NumberField
 open PkgI2 (IsAbelianVariety IsInertia HasGoodReduction)
 /-- `openResearchLeaves32_of_OpenResearchLeaves33_eb`, copied from `EichlerBoundCopy` with the
   coeff-field-tc edits. -/
-theorem _root_.HDec.HSyn.GR9.openResearchLeaves32_of_OpenResearchLeaves33_eb_cf_sf_u_y3c_nos_ds_vk (n
+theorem _root_.HDec.HSyn.GR9.openResearchLeaves32_of_OpenResearchLeaves33_eb_cf_sf_u_y3c_nos_ds_vk
+    (n
     : _root_.HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOSDS_vk) :
     _root_.HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOSDS_vk where
   r9a := n.r9a
@@ -834,7 +863,8 @@ end HDec.HSyn.GR9
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:879 (HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOSDS)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:879
+--   (HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOSDS)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -861,7 +891,10 @@ structure _root_.HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOSDS_vk : Prop wher
   /-- height-split, H-17: Bost's lower bound `h_D(A) ≥ −(g/2) log 2π` (Sém. Bourbaki 795),
     replaces `r21`. -/
   bostLowerBound : _root_.ZInQ.HeightSplit.GRBostBound
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- height-split, H-18: the upper half of Pazuki 2012 Cor. 1.3(2), replaces `r22`. -/
   pazukiCor13Upper : _root_.ZInQ.HeightSplit.PazukiCor13Upper
@@ -943,7 +976,8 @@ end HDec.HSyn.GR9
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:989 (HDec.HSyn.GR9.openResearchLeaves31_of_OpenResearchLeaves32_eb_cf_sf_u_y3c_nos_ds)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:989
+--   (HDec.HSyn.GR9.openResearchLeaves31_of_OpenResearchLeaves32_eb_cf_sf_u_y3c_nos_ds)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -958,7 +992,8 @@ open NumberField
 open PkgI2 (IsAbelianVariety IsInertia HasGoodReduction)
 /-- `openResearchLeaves31_of_OpenResearchLeaves32_eb`, copied from `EichlerBoundCopy` with the
   coeff-field-tc edits. -/
-theorem _root_.HDec.HSyn.GR9.openResearchLeaves31_of_OpenResearchLeaves32_eb_cf_sf_u_y3c_nos_ds_vk (n
+theorem _root_.HDec.HSyn.GR9.openResearchLeaves31_of_OpenResearchLeaves32_eb_cf_sf_u_y3c_nos_ds_vk
+    (n
     : _root_.HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOSDS_vk) :
     _root_.HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOSDS_vk where
   r9a := n.r9a
@@ -988,7 +1023,8 @@ end HDec.HSyn.GR9
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1033 (HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOSDS)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1033
+--   (HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOSDS)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -1001,7 +1037,7 @@ set_option linter.unusedVariables false
 open CategoryTheory AlgebraicGeometry Limits MonoidalCategory CartesianMonoidalCategory MonObj
 open NumberField
 open PkgI2 (IsAbelianVariety IsInertia HasGoodReduction)
-/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS_vk` without `blr_7_2_1` (leaf-fold33).
+/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS` without `blr_7_2_1` (leaf-fold33).
   -/
 structure _root_.HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOSDS_vk : Prop where
   r9a : _root_.PkgI3.FaltingsSemisimple
@@ -1014,7 +1050,10 @@ structure _root_.HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOSDS_vk : Prop wh
   /-- height-split, H-17: Bost's lower bound `h_D(A) ≥ −(g/2) log 2π` (Sém. Bourbaki 795),
     replaces `r21`. -/
   bostLowerBound : _root_.ZInQ.HeightSplit.GRBostBound
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- height-split, H-18: the upper half of Pazuki 2012 Cor. 1.3(2), replaces `r22`. -/
   pazukiCor13Upper : _root_.ZInQ.HeightSplit.PazukiCor13Upper
@@ -1098,7 +1137,8 @@ end HDec.HSyn.GR9
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1144 (HDec.HSyn.GR9.openResearchLeaves29GM_of_OpenResearchLeaves31_eb_sf_u_y3c_nos_ds)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1144
+--   (HDec.HSyn.GR9.openResearchLeaves29GM_of_OpenResearchLeaves31_eb_sf_u_y3c_nos_ds)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -1111,9 +1151,9 @@ set_option linter.unusedVariables false
 open CategoryTheory AlgebraicGeometry Limits MonoidalCategory CartesianMonoidalCategory MonObj
 open NumberField
 open PkgI2 (IsAbelianVariety IsInertia HasGoodReduction)
-/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOSDS_vk` (fold33-copy's copy of
+/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOSDS` (fold33-copy's copy of
   `OpenResearchLeaves29` with both folds) from
-`_root_.HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOSDS_vk`, field by field. -/
+`_root_.HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOSDS`, field by field. -/
 theorem _root_.HDec.HSyn.GR9.openResearchLeaves29GM_of_OpenResearchLeaves31_eb_sf_u_y3c_nos_ds_vk (n
     : _root_.HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOSDS_vk) :
     _root_.HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOSDS_vk where
@@ -1144,7 +1184,8 @@ end HDec.HSyn.GR9
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1189 (HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1189
+--   (HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -1157,7 +1198,7 @@ set_option linter.unusedVariables false
 open CategoryTheory AlgebraicGeometry Limits MonoidalCategory CartesianMonoidalCategory MonObj
 open NumberField
 open PkgI2 (IsAbelianVariety IsInertia HasGoodReduction)
-/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves27GMEBSFU_y3cNOSDS_vk` without `sga7_IX_3_3_SH`,
+/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves27GMEBSFU_y3cNOSDS` without `sga7_IX_3_3_SH`,
   `raynaudSemistableSH`, `mumfordGroupLaw`, `neronBaseChangeStrictHenselization`, `r7a`,
   `dsThm965Weak`, `dsThm966`, with the leaves `sga7_IX_3_3_SHpre`, `raynaudSemistableSHOr`,
   `mumfordGroupLawConn`, `blr_7_2_1`, `neronOggShafarevichSep`, `dsThm965Printed`,
@@ -1173,7 +1214,10 @@ structure _root_.HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS_vk : Prop wh
   /-- height-split, H-17: Bost's lower bound `h_D(A) ≥ −(g/2) log 2π` (Sém. Bourbaki 795),
     replaces `r21`. -/
   bostLowerBound : _root_.ZInQ.HeightSplit.GRBostBound
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- height-split, H-18: the upper half of Pazuki 2012 Cor. 1.3(2), replaces `r22`. -/
   pazukiCor13Upper : _root_.ZInQ.HeightSplit.PazukiCor13Upper
@@ -1264,7 +1308,8 @@ end HDec.HSyn.GR9
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1310 (HDec.HSyn.GR9.openResearchLeaves28_of_OpenResearchLeaves29_gm_eb_sf_u_y3c_nos_ds)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1310
+--   (HDec.HSyn.GR9.openResearchLeaves28_of_OpenResearchLeaves29_gm_eb_sf_u_y3c_nos_ds)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -1277,9 +1322,10 @@ set_option linter.unusedVariables false
 open CategoryTheory AlgebraicGeometry Limits MonoidalCategory CartesianMonoidalCategory MonObj
 open NumberField
 open PkgI2 (IsAbelianVariety IsInertia HasGoodReduction)
-/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS_vk` from
-  `_root_.HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOSDS_vk`: `blr_7_2_1` by the contributions. -/
-theorem _root_.HDec.HSyn.GR9.openResearchLeaves28_of_OpenResearchLeaves29_gm_eb_sf_u_y3c_nos_ds_vk (n
+/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS` from
+  `_root_.HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOSDS`: `blr_7_2_1` by the contributions. -/
+theorem _root_.HDec.HSyn.GR9.openResearchLeaves28_of_OpenResearchLeaves29_gm_eb_sf_u_y3c_nos_ds_vk
+    (n
     : _root_.HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOSDS_vk) :
     _root_.HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS_vk where
   r9a := n.r9a
@@ -1310,7 +1356,8 @@ end HDec.HSyn.GR9
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1355 (HDec.HSyn.GR9.OpenResearchLeaves27GMEBSFU_y3cNOSDS)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1355
+--   (HDec.HSyn.GR9.OpenResearchLeaves27GMEBSFU_y3cNOSDS)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -1323,7 +1370,7 @@ set_option linter.unusedVariables false
 open CategoryTheory AlgebraicGeometry Limits MonoidalCategory CartesianMonoidalCategory MonObj
 open NumberField
 open PkgI2 (IsAbelianVariety IsInertia HasGoodReduction)
-/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves26GMEBSFU_y3cNOSDS_vk` without `sga3_VIB_3_10`, with the
+/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves26GMEBSFU_y3cNOSDS` without `sga3_VIB_3_10`, with the
   leaves `sga3_VIB_3_10_Nbhd` (leaf-fold32). -/
 structure _root_.HDec.HSyn.GR9.OpenResearchLeaves27GMEBSFU_y3cNOSDS_vk : Prop where
   r9a : _root_.PkgI3.FaltingsSemisimple
@@ -1337,7 +1384,10 @@ structure _root_.HDec.HSyn.GR9.OpenResearchLeaves27GMEBSFU_y3cNOSDS_vk : Prop wh
   /-- height-split, H-17: Bost's lower bound `h_D(A) ≥ −(g/2) log 2π` (Sém. Bourbaki 795),
     replaces `r21`. -/
   bostLowerBound : _root_.ZInQ.HeightSplit.GRBostBound
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- height-split, H-18: the upper half of Pazuki 2012 Cor. 1.3(2), replaces `r22`. -/
   pazukiCor13Upper : _root_.ZInQ.HeightSplit.PazukiCor13Upper
@@ -1422,7 +1472,8 @@ end HDec.HSyn.GR9
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1468 (HDec.HSyn.GR9.openResearchLeaves27_of_OpenResearchLeaves28_gm_eb_sf_u_y3c_nos_ds)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1468
+--   (HDec.HSyn.GR9.openResearchLeaves27_of_OpenResearchLeaves28_gm_eb_sf_u_y3c_nos_ds)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -1435,11 +1486,12 @@ set_option linter.unusedVariables false
 open CategoryTheory AlgebraicGeometry Limits MonoidalCategory CartesianMonoidalCategory MonObj
 open NumberField
 open PkgI2 (IsAbelianVariety IsInertia HasGoodReduction)
-/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves27GMEBSFU_y3cNOSDS_vk` from
-  `_root_.HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS_vk`: `sga7_IX_3_3_SH`,
+/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves27GMEBSFU_y3cNOSDS` from
+  `_root_.HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS`: `sga7_IX_3_3_SH`,
   `raynaudSemistableSH`, `mumfordGroupLaw`, `neronBaseChangeStrictHenselization`, `r7a`,
   `dsThm965Weak`, `dsThm966` by the contributions. -/
-theorem _root_.HDec.HSyn.GR9.openResearchLeaves27_of_OpenResearchLeaves28_gm_eb_sf_u_y3c_nos_ds_vk (n
+theorem _root_.HDec.HSyn.GR9.openResearchLeaves27_of_OpenResearchLeaves28_gm_eb_sf_u_y3c_nos_ds_vk
+    (n
     : _root_.HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS_vk) :
     _root_.HDec.HSyn.GR9.OpenResearchLeaves27GMEBSFU_y3cNOSDS_vk where
   r9a := n.r9a
@@ -1472,7 +1524,8 @@ end HDec.HSyn.GR9
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1517 (HDec.HSyn.GR9.OpenResearchLeaves26GMEBSFU_y3cNOSDS)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1517
+--   (HDec.HSyn.GR9.OpenResearchLeaves26GMEBSFU_y3cNOSDS)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -1485,7 +1538,7 @@ set_option linter.unusedVariables false
 open CategoryTheory AlgebraicGeometry Limits MonoidalCategory CartesianMonoidalCategory MonObj
 open NumberField
 open PkgI2 (IsAbelianVariety IsInertia HasGoodReduction)
-/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves25GMEBSFU_y3cNOSDS_vk` without `semistablePersistsSHcp`
+/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves25GMEBSFU_y3cNOSDS` without `semistablePersistsSHcp`
   (persists-dvr). -/
 structure _root_.HDec.HSyn.GR9.OpenResearchLeaves26GMEBSFU_y3cNOSDS_vk : Prop where
   r9a : _root_.PkgI3.FaltingsSemisimple
@@ -1499,7 +1552,10 @@ structure _root_.HDec.HSyn.GR9.OpenResearchLeaves26GMEBSFU_y3cNOSDS_vk : Prop wh
   /-- height-split, H-17: Bost's lower bound `h_D(A) ≥ −(g/2) log 2π` (Sém. Bourbaki 795),
     replaces `r21`. -/
   bostLowerBound : _root_.ZInQ.HeightSplit.GRBostBound
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- height-split, H-18: the upper half of Pazuki 2012 Cor. 1.3(2), replaces `r22`. -/
   pazukiCor13Upper : _root_.ZInQ.HeightSplit.PazukiCor13Upper
@@ -1586,7 +1642,8 @@ end HDec.HSyn.GR9
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1632 (HDec.HSyn.GR9.openResearchLeaves26_of_OpenResearchLeaves27_gm_eb_sf_u_y3c_nos_ds)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1632
+--   (HDec.HSyn.GR9.openResearchLeaves26_of_OpenResearchLeaves27_gm_eb_sf_u_y3c_nos_ds)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -1599,10 +1656,11 @@ set_option linter.unusedVariables false
 open CategoryTheory AlgebraicGeometry Limits MonoidalCategory CartesianMonoidalCategory MonObj
 open NumberField
 open PkgI2 (IsAbelianVariety IsInertia HasGoodReduction)
-/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves26GMEBSFU_y3cNOSDS_vk` from
-  `_root_.HDec.HSyn.GR9.OpenResearchLeaves27GMEBSFU_y3cNOSDS_vk`: `sga3_VIB_3_10` by the
+/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves26GMEBSFU_y3cNOSDS` from
+  `_root_.HDec.HSyn.GR9.OpenResearchLeaves27GMEBSFU_y3cNOSDS`: `sga3_VIB_3_10` by the
   contributions. -/
-theorem _root_.HDec.HSyn.GR9.openResearchLeaves26_of_OpenResearchLeaves27_gm_eb_sf_u_y3c_nos_ds_vk (n
+theorem _root_.HDec.HSyn.GR9.openResearchLeaves26_of_OpenResearchLeaves27_gm_eb_sf_u_y3c_nos_ds_vk
+    (n
     : _root_.HDec.HSyn.GR9.OpenResearchLeaves27GMEBSFU_y3cNOSDS_vk) :
     _root_.HDec.HSyn.GR9.OpenResearchLeaves26GMEBSFU_y3cNOSDS_vk where
   r9a := n.r9a
@@ -1632,7 +1690,8 @@ end HDec.HSyn.GR9
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1677 (HDec.HSyn.GR9.OpenResearchLeaves25GMEBSFU_y3cNOSDS)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1677
+--   (HDec.HSyn.GR9.OpenResearchLeaves25GMEBSFU_y3cNOSDS)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -1645,7 +1704,7 @@ set_option linter.unusedVariables false
 open CategoryTheory AlgebraicGeometry Limits MonoidalCategory CartesianMonoidalCategory MonObj
 open NumberField
 open PkgI2 (IsAbelianVariety IsInertia HasGoodReduction)
-/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves24GMEBSFU_y3cNOSDS_vk` without `dsThm965`, with the
+/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves24GMEBSFU_y3cNOSDS` without `dsThm965`, with the
   leaves `dsThm965Weak` (ds965-weak). -/
 structure _root_.HDec.HSyn.GR9.OpenResearchLeaves25GMEBSFU_y3cNOSDS_vk : Prop where
   r9a : _root_.PkgI3.FaltingsSemisimple
@@ -1659,7 +1718,10 @@ structure _root_.HDec.HSyn.GR9.OpenResearchLeaves25GMEBSFU_y3cNOSDS_vk : Prop wh
   /-- height-split, H-17: Bost's lower bound `h_D(A) ≥ −(g/2) log 2π` (Sém. Bourbaki 795),
     replaces `r21`. -/
   bostLowerBound : _root_.ZInQ.HeightSplit.GRBostBound
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- height-split, H-18: the upper half of Pazuki 2012 Cor. 1.3(2), replaces `r22`. -/
   pazukiCor13Upper : _root_.ZInQ.HeightSplit.PazukiCor13Upper
@@ -1746,7 +1808,8 @@ end HDec.HSyn.GR9
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1792 (HDec.HSyn.GR9.openResearchLeaves25_of_OpenResearchLeaves26_hf_gm_eb_sf_u_y3c_nos_ds)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1792
+--   (HDec.HSyn.GR9.openResearchLeaves25_of_OpenResearchLeaves26_hf_gm_eb_sf_u_y3c_nos_ds)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -1759,11 +1822,12 @@ set_option linter.unusedVariables false
 open CategoryTheory AlgebraicGeometry Limits MonoidalCategory CartesianMonoidalCategory MonObj
 open NumberField
 open PkgI2 (IsAbelianVariety IsInertia HasGoodReduction)
-/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves25GMEBSFU_y3cNOSDS_vk` from
-  `_root_.HDec.HSyn.GR9.OpenResearchLeaves26GMEBSFU_y3cNOSDS_vk`: `semistablePersistsSHcp` by the
+/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves25GMEBSFU_y3cNOSDS` from
+  `_root_.HDec.HSyn.GR9.OpenResearchLeaves26GMEBSFU_y3cNOSDS`: `semistablePersistsSHcp` by the
   contributions. -/
 theorem _root_.HDec.HSyn.GR9.openResearchLeaves25_of_OpenResearchLeaves26_hf_gm_eb_sf_u_y3c_nos_ds_vk
-    (n : _root_.HDec.HSyn.GR9.OpenResearchLeaves26GMEBSFU_y3cNOSDS_vk) (t : OpenTextbookLeaves11HF) :
+    (n : _root_.HDec.HSyn.GR9.OpenResearchLeaves26GMEBSFU_y3cNOSDS_vk) (t : OpenTextbookLeaves11HF)
+        :
     _root_.HDec.HSyn.GR9.OpenResearchLeaves25GMEBSFU_y3cNOSDS_vk where
   r9a := n.r9a
   r9b := n.r9b
@@ -1792,7 +1856,8 @@ end HDec.HSyn.GR9
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1837 (HDec.HSyn.GR9.OpenResearchLeaves24GMEBSFU_y3cNOSDS)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1837
+--   (HDec.HSyn.GR9.OpenResearchLeaves24GMEBSFU_y3cNOSDS)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -1805,7 +1870,7 @@ set_option linter.unusedVariables false
 open CategoryTheory AlgebraicGeometry Limits MonoidalCategory CartesianMonoidalCategory MonObj
 open NumberField
 open PkgI2 (IsAbelianVariety IsInertia HasGoodReduction)
-/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves23GMEBSFU_y3cNOSDS_vk` without `babaGranathRationalAb`
+/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves23GMEBSFU_y3cNOSDS` without `babaGranathRationalAb`
   (leaf-fold29). -/
 structure _root_.HDec.HSyn.GR9.OpenResearchLeaves24GMEBSFU_y3cNOSDS_vk : Prop where
   r9a : _root_.PkgI3.FaltingsSemisimple
@@ -1823,7 +1888,10 @@ structure _root_.HDec.HSyn.GR9.OpenResearchLeaves24GMEBSFU_y3cNOSDS_vk : Prop wh
   /-- height-split, H-17: Bost's lower bound `h_D(A) ≥ −(g/2) log 2π` (Sém. Bourbaki 795),
     replaces `r21`. -/
   bostLowerBound : _root_.ZInQ.HeightSplit.GRBostBound
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- height-split, H-18: the upper half of Pazuki 2012 Cor. 1.3(2), replaces `r22`. -/
   pazukiCor13Upper : _root_.ZInQ.HeightSplit.PazukiCor13Upper
@@ -1906,7 +1974,8 @@ end HDec.HSyn.GR9
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1952 (HDec.HSyn.GR9.openResearchLeaves24_of_OpenResearchLeaves25_gm_eb_sf_u_y3c_nos_ds)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1952
+--   (HDec.HSyn.GR9.openResearchLeaves24_of_OpenResearchLeaves25_gm_eb_sf_u_y3c_nos_ds)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -1919,9 +1988,10 @@ set_option linter.unusedVariables false
 open CategoryTheory AlgebraicGeometry Limits MonoidalCategory CartesianMonoidalCategory MonObj
 open NumberField
 open PkgI2 (IsAbelianVariety IsInertia HasGoodReduction)
-/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves24GMEBSFU_y3cNOSDS_vk` from
-  `_root_.HDec.HSyn.GR9.OpenResearchLeaves25GMEBSFU_y3cNOSDS_vk`: `dsThm965` by the contributions. -/
-theorem _root_.HDec.HSyn.GR9.openResearchLeaves24_of_OpenResearchLeaves25_gm_eb_sf_u_y3c_nos_ds_vk (n
+/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves24GMEBSFU_y3cNOSDS` from
+  `_root_.HDec.HSyn.GR9.OpenResearchLeaves25GMEBSFU_y3cNOSDS`: `dsThm965` by the contributions. -/
+theorem _root_.HDec.HSyn.GR9.openResearchLeaves24_of_OpenResearchLeaves25_gm_eb_sf_u_y3c_nos_ds_vk
+    (n
     : _root_.HDec.HSyn.GR9.OpenResearchLeaves25GMEBSFU_y3cNOSDS_vk) :
     _root_.HDec.HSyn.GR9.OpenResearchLeaves24GMEBSFU_y3cNOSDS_vk where
   r9a := n.r9a
@@ -1951,7 +2021,8 @@ end HDec.HSyn.GR9
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1996 (HDec.HSyn.GR9.OpenResearchLeaves23GMEBSFU_y3cNOSDS)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:1996
+--   (HDec.HSyn.GR9.OpenResearchLeaves23GMEBSFU_y3cNOSDS)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -1964,7 +2035,7 @@ set_option linter.unusedVariables false
 open CategoryTheory AlgebraicGeometry Limits MonoidalCategory CartesianMonoidalCategory MonObj
 open NumberField
 open PkgI2 (IsAbelianVariety IsInertia HasGoodReduction)
-/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves22GMEBSFU_y3cNOSDS_vk` without `elkiesX6StarPrinted`,
+/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves22GMEBSFU_y3cNOSDS` without `elkiesX6StarPrinted`,
   with the leaves `elkiesX6StarFunctionField` (elkies-coord-fold). -/
 structure _root_.HDec.HSyn.GR9.OpenResearchLeaves23GMEBSFU_y3cNOSDS_vk : Prop where
   r9a : _root_.PkgI3.FaltingsSemisimple
@@ -1982,7 +2053,10 @@ structure _root_.HDec.HSyn.GR9.OpenResearchLeaves23GMEBSFU_y3cNOSDS_vk : Prop wh
   /-- height-split, H-17: Bost's lower bound `h_D(A) ≥ −(g/2) log 2π` (Sém. Bourbaki 795),
     replaces `r21`. -/
   bostLowerBound : _root_.ZInQ.HeightSplit.GRBostBound
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- height-split, H-18: the upper half of Pazuki 2012 Cor. 1.3(2), replaces `r22`. -/
   pazukiCor13Upper : _root_.ZInQ.HeightSplit.PazukiCor13Upper
@@ -2065,7 +2139,8 @@ end HDec.HSyn.GR9
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:2111 (HDec.HSyn.GR9.openResearchLeaves23_of_OpenResearchLeaves24_hf_gm_eb_sf_u_y3c_nos_ds)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:2111
+--   (HDec.HSyn.GR9.openResearchLeaves23_of_OpenResearchLeaves24_hf_gm_eb_sf_u_y3c_nos_ds)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -2078,11 +2153,12 @@ set_option linter.unusedVariables false
 open CategoryTheory AlgebraicGeometry Limits MonoidalCategory CartesianMonoidalCategory MonObj
 open NumberField
 open PkgI2 (IsAbelianVariety IsInertia HasGoodReduction)
-/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves23GMEBSFU_y3cNOSDS_vk` from
-  `_root_.HDec.HSyn.GR9.OpenResearchLeaves24GMEBSFU_y3cNOSDS_vk`: `babaGranathRationalAb` by the
+/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves23GMEBSFU_y3cNOSDS` from
+  `_root_.HDec.HSyn.GR9.OpenResearchLeaves24GMEBSFU_y3cNOSDS`: `babaGranathRationalAb` by the
   contributions. -/
 theorem _root_.HDec.HSyn.GR9.openResearchLeaves23_of_OpenResearchLeaves24_hf_gm_eb_sf_u_y3c_nos_ds_vk
-    (n : _root_.HDec.HSyn.GR9.OpenResearchLeaves24GMEBSFU_y3cNOSDS_vk) (t : OpenTextbookLeaves11HF) :
+    (n : _root_.HDec.HSyn.GR9.OpenResearchLeaves24GMEBSFU_y3cNOSDS_vk) (t : OpenTextbookLeaves11HF)
+        :
     _root_.HDec.HSyn.GR9.OpenResearchLeaves23GMEBSFU_y3cNOSDS_vk where
   r9a := n.r9a
   r9b := n.r9b
@@ -2111,7 +2187,8 @@ end HDec.HSyn.GR9
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:2156 (HDec.HSyn.GR9.OpenResearchLeaves22GMEBSFU_y3cNOSDS)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:2156
+--   (HDec.HSyn.GR9.OpenResearchLeaves22GMEBSFU_y3cNOSDS)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -2124,7 +2201,7 @@ set_option linter.unusedVariables false
 open CategoryTheory AlgebraicGeometry Limits MonoidalCategory CartesianMonoidalCategory MonObj
 open NumberField
 open PkgI2 (IsAbelianVariety IsInertia HasGoodReduction)
-/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves21GMEBSFU_y3cNOSDS_vk` without `r16`, with the leaves
+/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves21GMEBSFU_y3cNOSDS` without `r16`, with the leaves
   `r16CoreY` (r16-split). -/
 structure _root_.HDec.HSyn.GR9.OpenResearchLeaves22GMEBSFU_y3cNOSDS_vk : Prop where
   r9a : _root_.PkgI3.FaltingsSemisimple
@@ -2142,7 +2219,10 @@ structure _root_.HDec.HSyn.GR9.OpenResearchLeaves22GMEBSFU_y3cNOSDS_vk : Prop wh
   /-- height-split, H-17: Bost's lower bound `h_D(A) ≥ −(g/2) log 2π` (Sém. Bourbaki 795),
     replaces `r21`. -/
   bostLowerBound : _root_.ZInQ.HeightSplit.GRBostBound
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- height-split, H-18: the upper half of Pazuki 2012 Cor. 1.3(2), replaces `r22`. -/
   pazukiCor13Upper : _root_.ZInQ.HeightSplit.PazukiCor13Upper
@@ -2225,7 +2305,8 @@ end HDec.HSyn.GR9
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:2271 (HDec.HSyn.GR9.openResearchLeaves22_of_OpenResearchLeaves23_gm_eb_sf_u_y3c_nos_ds)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:2271
+--   (HDec.HSyn.GR9.openResearchLeaves22_of_OpenResearchLeaves23_gm_eb_sf_u_y3c_nos_ds)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -2238,10 +2319,11 @@ set_option linter.unusedVariables false
 open CategoryTheory AlgebraicGeometry Limits MonoidalCategory CartesianMonoidalCategory MonObj
 open NumberField
 open PkgI2 (IsAbelianVariety IsInertia HasGoodReduction)
-/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves22GMEBSFU_y3cNOSDS_vk` from
-  `_root_.HDec.HSyn.GR9.OpenResearchLeaves23GMEBSFU_y3cNOSDS_vk`: `elkiesX6StarPrinted` by the
+/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves22GMEBSFU_y3cNOSDS` from
+  `_root_.HDec.HSyn.GR9.OpenResearchLeaves23GMEBSFU_y3cNOSDS`: `elkiesX6StarPrinted` by the
   contributions. -/
-theorem _root_.HDec.HSyn.GR9.openResearchLeaves22_of_OpenResearchLeaves23_gm_eb_sf_u_y3c_nos_ds_vk (n
+theorem _root_.HDec.HSyn.GR9.openResearchLeaves22_of_OpenResearchLeaves23_gm_eb_sf_u_y3c_nos_ds_vk
+    (n
     : _root_.HDec.HSyn.GR9.OpenResearchLeaves23GMEBSFU_y3cNOSDS_vk) :
     _root_.HDec.HSyn.GR9.OpenResearchLeaves22GMEBSFU_y3cNOSDS_vk where
   r9a := n.r9a
@@ -2271,7 +2353,8 @@ end HDec.HSyn.GR9
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:2316 (HDec.HSyn.GR9.OpenResearchLeaves21GMEBSFU_y3cNOSDS)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain1.lean:2316
+--   (HDec.HSyn.GR9.OpenResearchLeaves21GMEBSFU_y3cNOSDS)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -2284,7 +2367,7 @@ set_option linter.unusedVariables false
 open CategoryTheory AlgebraicGeometry Limits MonoidalCategory CartesianMonoidalCategory MonObj
 open NumberField
 open PkgI2 (IsAbelianVariety IsInertia HasGoodReduction)
-/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves20GMEBSFU_y3cNOSDS_vk` without `rayClassCMAb`,
+/-- `_root_.HDec.HSyn.GR9.OpenResearchLeaves20GMEBSFU_y3cNOSDS` without `rayClassCMAb`,
   `shimuraFamilyAb`, with the leaves `shimuraMainThmIDeligneY3AbU` (leaf-fold22). -/
 structure _root_.HDec.HSyn.GR9.OpenResearchLeaves21GMEBSFU_y3cNOSDS_vk : Prop where
   r9a : _root_.PkgI3.FaltingsSemisimple
@@ -2303,7 +2386,10 @@ structure _root_.HDec.HSyn.GR9.OpenResearchLeaves21GMEBSFU_y3cNOSDS_vk : Prop wh
   /-- height-split, H-17: Bost's lower bound `h_D(A) ≥ −(g/2) log 2π` (Sém. Bourbaki 795),
     replaces `r21`. -/
   bostLowerBound : _root_.ZInQ.HeightSplit.GRBostBound
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- height-split, H-18: the upper half of Pazuki 2012 Cor. 1.3(2), replaces `r22`. -/
   pazukiCor13Upper : _root_.ZInQ.HeightSplit.PazukiCor13Upper

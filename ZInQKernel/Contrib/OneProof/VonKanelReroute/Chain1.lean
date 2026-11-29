@@ -3,17 +3,19 @@ import ZInQKernel.Contrib.OneProof.VonKanelJ1.LiveBridge
 
 /-! # The live chain with von Känel's Lemma 4.1 (part 1 of 9)
 
-Copies of the declarations of the live chain under `HDec.HSyn.sixContactMin_of_open110` that carry the
-Javanpeykar row, each with the suffix `_vk` (bundles and theorems), in the original namespaces. The row is
-the field `vonKanelLemma41Print` (von Känel, Lemma 4.1) in place of `javanpeykarThm111An` and
-`javanpeykarBound`. At the gen-8 hand-off (`researchLeaves7_of_open8_hf_eb_sf_u_y3c_nos_ds_vk`) it gives
-the field `j1 : G0Split.JavanpeykarJ1` through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`, in place
-of `r18`, and the non-CM branch reads `r.j1` where it applied `javanpeykarJ1_of_le`. Each copied block
-keeps the scope and options of its source block (named in its `-- copied from` line); the originals are
-unchanged.
+Copies of the declarations of the live chain under `HDec.HSyn.sixContactMin_of_open110` that
+carry the Javanpeykar row, each with the suffix `_vk` (bundles and theorems), in the original
+namespaces. The row is the field `vonKanelLemma41Print` (von Känel, Lemma 4.1) in place of
+`javanpeykarThm111An` and `javanpeykarBound`. At the gen-8 hand-off
+(`researchLeaves7_of_open8_hf_eb_sf_u_y3c_nos_ds_vk`) it gives the field
+`j1 : G0Split.JavanpeykarJ1` through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`, in place of
+`r18`, and the non-CM branch reads `r.j1` where it applied `javanpeykarJ1_of_le`. Each copied
+block keeps the scope and options of its source block (named in its `-- copied from` line); the
+originals are unchanged.
 -/
 
--- copied from ZInQKernel/Contrib/OneProof/NOSNarrowChain.lean:27 (HDec.HSyn.ResearchLeaves3EBU_y3cNOS)
+-- copied from ZInQKernel/Contrib/OneProof/NOSNarrowChain.lean:27
+--   (HDec.HSyn.ResearchLeaves3EBU_y3cNOS)
 section
 set_option linter.style.longLine false
 set_option linter.style.haveILetI false
@@ -63,7 +65,9 @@ structure _root_.HDec.HSyn.ResearchLeaves3EBU_y3cNOS_vk : Prop where
   r16 : LeafModCurves.R16_EichlerShimuraJ1'
   -- (g0-assemble2) `r17 : R17_Carayol` (an `opaque` placeholder) removed: unused; its concrete form
   -- is `GluePieces3.carayolR17` (`LadicCond.CarayolR17'`).
-  /-- The bound the non-CM branch reads, `G0Split.JavanpeykarJ1` (stable Faltings height of `J₁(N)` at most `13·10⁶·N¹²`), from von Känel's Lemma 4.1 by `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`; replaces `r18`. -/
+  /-- The bound the non-CM branch reads, `G0Split.JavanpeykarJ1` (stable Faltings height of `J₁(N)`
+    at most `13·10⁶·N¹²`), from von Känel's Lemma 4.1 by
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`; replaces `r18`. -/
   j1 : _root_.HDec.HSyn.G0Split.JavanpeykarJ1
   /-- R19-R21 over def-faltings' `stableFaltingsHeight`. Its value is `⊤` (no metrized model) or
   the stable Faltings height in Faltings' normalization, so R19-R21 are true for the definition;
@@ -80,7 +84,8 @@ end HDec.HSyn
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/NOSNarrowChain.lean:88 (HDec.HSyn.ResearchLeaves3EBU_y3cNOS.h5)
+-- copied from ZInQKernel/Contrib/OneProof/NOSNarrowChain.lean:88
+--   (HDec.HSyn.ResearchLeaves3EBU_y3cNOS.h5)
 section
 set_option linter.style.longLine false
 set_option linter.style.haveILetI false
@@ -95,13 +100,15 @@ set_option linter.style.haveILetI false
 set_option maxHeartbeats 1000000
 open scoped MatrixGroups ModularForm
 /-- H5 from its finiteness half and h5-glue's `NeronModelMinimal`. -/
-theorem _root_.HDec.HSyn.ResearchLeaves3EBU_y3cNOS_vk.h5 (r : _root_.HDec.HSyn.ResearchLeaves3EBU_y3cNOS_vk) : LeafAdopt.H5 :=
+theorem _root_.HDec.HSyn.ResearchLeaves3EBU_y3cNOS_vk.h5 (r :
+    _root_.HDec.HSyn.ResearchLeaves3EBU_y3cNOS_vk) : LeafAdopt.H5 :=
   ⟨r.h5fin, ZInQ.H5Glue.neronModelMinimal⟩
 end HDec.HSyn
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/NOSNarrowChain.lean:102 (HDec.HSyn.G0RevIsog.reverseIsogeny_of_leaves3_eb_u_y3c_nos)
+-- copied from ZInQKernel/Contrib/OneProof/NOSNarrowChain.lean:102
+--   (HDec.HSyn.G0RevIsog.reverseIsogeny_of_leaves3_eb_u_y3c_nos)
 section
 set_option linter.style.longLine false
 set_option linter.style.haveILetI false
@@ -114,14 +121,16 @@ set_option linter.style.longLine false
 set_option linter.unusedVariables false
 set_option linter.style.haveILetI false
 set_option maxHeartbeats 1000000
-theorem _root_.HDec.HSyn.G0RevIsog.reverseIsogeny_of_leaves3_eb_u_y3c_nos_vk (r : _root_.HDec.HSyn.ResearchLeaves3EBU_y3cNOS_vk) (hDimF : G0Split.DimFinite) :
+theorem _root_.HDec.HSyn.G0RevIsog.reverseIsogeny_of_leaves3_eb_u_y3c_nos_vk (r :
+    _root_.HDec.HSyn.ResearchLeaves3EBU_y3cNOS_vk) (hDimF : G0Split.DimFinite) :
     G0Split.ReverseIsogeny :=
   reverseIsogeny_of_exists (isogenyReverseExists_of_r19 r.r19 r.h5.1 hDimF)
 end HDec.HSyn.G0RevIsog
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/NOSNarrowChain.lean:360 (HDec.HSyn.G0AssembleMod.newformLeaves_of3_hf_pz_eb_u_y3c_nos)
+-- copied from ZInQKernel/Contrib/OneProof/NOSNarrowChain.lean:360
+--   (HDec.HSyn.G0AssembleMod.newformLeaves_of3_hf_pz_eb_u_y3c_nos)
 section
 set_option linter.style.longLine false
 set_option linter.style.haveILetI false
@@ -142,7 +151,8 @@ open PkgI2 (IsAbelianVariety IsInertia HasGoodReduction)
 set_option maxHeartbeats 1000000
 open CategoryTheory AlgebraicGeometry
 open G0ModField
-theorem _root_.HDec.HSyn.G0AssembleMod.newformLeaves_of3_hf_pz_eb_u_y3c_nos_vk (r : _root_.HDec.HSyn.ResearchLeaves3EBU_y3cNOS_vk) (t : TextbookLeavesHFPZ)
+theorem _root_.HDec.HSyn.G0AssembleMod.newformLeaves_of3_hf_pz_eb_u_y3c_nos_vk (r :
+    _root_.HDec.HSyn.ResearchLeaves3EBU_y3cNOS_vk) (t : TextbookLeavesHFPZ)
     (hCar : LadicCond.CarayolR17') : G0ModNewform.NewformLeaves :=
   ⟨C9Rhof.eigenformTwist_of_hsyn t.t24, t.t25, C9Rhof.eigenformRepExists_of_hsyn r.r14, r.r16,
     hCar, r.r9a, r.r9b, t.t26, C9Rhof.frobeniusDense_of_hsyn t.frobeniusDense,
@@ -151,7 +161,8 @@ end HDec.HSyn.G0AssembleMod
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/NOSNarrowChain.lean:384 (HDec.HSyn.G0Split.hom_of_common3_hf_pz_eb_u_y3c_nos)
+-- copied from ZInQKernel/Contrib/OneProof/NOSNarrowChain.lean:384
+--   (HDec.HSyn.G0Split.hom_of_common3_hf_pz_eb_u_y3c_nos)
 section
 set_option linter.style.longLine false
 set_option linter.style.haveILetI false
@@ -172,7 +183,8 @@ open PkgI2 (IsAbelianVariety IsInertia HasGoodReduction)
 set_option maxHeartbeats 1000000
 open CategoryTheory AlgebraicGeometry Limits MonoidalCategory CartesianMonoidalCategory MonObj
 open _root_.ZInQ ZInQ ZInQ.JHeight LeafQM.AV ZInQ.DefFaltings
-theorem _root_.HDec.HSyn.G0Split.hom_of_common3_hf_pz_eb_u_y3c_nos_vk (r : _root_.HDec.HSyn.ResearchLeaves3EBU_y3cNOS_vk) (t : TextbookLeavesHFPZ) {K : Type} [Field K]
+theorem _root_.HDec.HSyn.G0Split.hom_of_common3_hf_pz_eb_u_y3c_nos_vk (r :
+    _root_.HDec.HSyn.ResearchLeaves3EBU_y3cNOS_vk) (t : TextbookLeavesHFPZ) {K : Type} [Field K]
     [NumberField K] (A J : PkgI3.AbVar K) (h : CommonConstituent A J) :
     ∃ f : PkgI3.AbVar.Hom A J, f ≠ 0 := by
   obtain ⟨ℓ, _, E, _, _, U, U', e, hU, he⟩ := h
@@ -181,7 +193,8 @@ end HDec.HSyn.G0Split
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/NOSNarrowChain.lean:3330 (HDec.CMBranch.nonCMBranch_of_u_y3c_nos)
+-- copied from ZInQKernel/Contrib/OneProof/NOSNarrowChain.lean:3330
+--   (HDec.CMBranch.nonCMBranch_of_u_y3c_nos)
 section
 set_option linter.style.longLine false
 set_option linter.style.haveILetI false
@@ -194,9 +207,10 @@ open CategoryTheory AlgebraicGeometry Limits MonoidalCategory CartesianMonoidalC
 open _root_.ZInQ ZInQ ZInQ.JHeight HDec.LeafQM.AV HDec.ZInQ.DefFaltings
 open HSyn HSyn.G0Split
 open scoped Quaternion TensorProduct
-/-- cm-branch's `_root_.HDec.CMBranch.nonCMBranch_of_y3c` on `_root_.HDec.HSyn.ResearchLeaves3EBU_y3cNOS_vk` (`_root_.HDec.HSyn.G0Split.hom_of_common3_hf_pz_eb_y3c` -> d2a6b's
-`_root_.HDec.HSyn.G0Split.hom_of_common3_hf_pz_eb_u_y3c_nos_vk`; the other fields read are the same). -/
-theorem _root_.HDec.CMBranch.nonCMBranch_of_u_y3c_nos_vk (r : _root_.HDec.HSyn.ResearchLeaves3EBU_y3cNOS_vk) (t : HSyn.TextbookLeavesHFPZ)
+/-- cm-branch's `_root_.HDec.CMBranch.nonCMBranch_of_y3c` on `_root_.HDec.HSyn.ResearchLeaves3EBU_y3cNOS` (`_root_.HDec.HSyn.G0Split.hom_of_common3_hf_pz_eb_y3c` -> d2a6b's
+`_root_.HDec.HSyn.G0Split.hom_of_common3_hf_pz_eb_u_y3c_nos`; the other fields read are the same). -/
+theorem _root_.HDec.CMBranch.nonCMBranch_of_u_y3c_nos_vk (r :
+    _root_.HDec.HSyn.ResearchLeaves3EBU_y3cNOS_vk) (t : HSyn.TextbookLeavesHFPZ)
     (hDimF : DimFinite) (hDim : DimBaseChange) (hPMH : ZInQ.H5Neron.ProductModelHeight)
     (hBC : StableHeightBaseChange) (hProdE : ProductExists) (hRev : ReverseIsogeny)
     (hThetaPt : ThetaPointOfFibre) (hCopies : HSyn.HeightCopiesAgree)

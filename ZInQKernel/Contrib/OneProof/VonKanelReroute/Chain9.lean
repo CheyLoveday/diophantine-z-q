@@ -3,21 +3,22 @@ import ZInQKernel.OneProof.H.TailZ117
 
 /-! # The live chain with von Känel's Lemma 4.1 (part 9 of 9)
 
-Copies of the declarations of the live chain under `HDec.HSyn.sixContactMin_of_open110` that carry the
-Javanpeykar row, each with the suffix `_vk` (bundles and theorems), in the original namespaces. The row is
-the field `vonKanelLemma41Print` (von Känel, Lemma 4.1) in place of `javanpeykarThm111An` and
-`javanpeykarBound`. At the gen-8 hand-off (`researchLeaves7_of_open8_hf_eb_sf_u_y3c_nos_ds_vk`) it gives
-the field `j1 : G0Split.JavanpeykarJ1` through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`, in place
-of `r18`, and the non-CM branch reads `r.j1` where it applied `javanpeykarJ1_of_le`. Each copied block
-keeps the scope and options of its source block (named in its `-- copied from` line); the originals are
-unchanged.
+Copies of the declarations of the live chain under `HDec.HSyn.sixContactMin_of_open110` that
+carry the Javanpeykar row, each with the suffix `_vk` (bundles and theorems), in the original
+namespaces. The row is the field `vonKanelLemma41Print` (von Känel, Lemma 4.1) in place of
+`javanpeykarThm111An` and `javanpeykarBound`. At the gen-8 hand-off
+(`researchLeaves7_of_open8_hf_eb_sf_u_y3c_nos_ds_vk`) it gives the field
+`j1 : G0Split.JavanpeykarJ1` through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`, in place of
+`r18`, and the non-CM branch reads `r.j1` where it applied `javanpeykarJ1_of_le`. Each copied
+block keeps the scope and options of its source block (named in its `-- copied from` line); the
+originals are unchanged.
 -/
 
 -- copied from ZInQKernel/OneProof/H/TailZ117.lean:15 (HDec.HSyn.OpenResearchLeaves88)
 section
 namespace HDec
 namespace HSyn
-/-- `OpenResearchLeaves87_vk` without `silverbergZarhinThm34`, `afCharpolyDS965`, `gaudronRemondSec9LowerGR1Weak`, with the leaves `silverbergZarhinThm34Printed`, `afConradThm514`, `gaudronRemondDuke163Bost` (glue-leaves-1128). -/
+/-- `OpenResearchLeaves87` without `silverbergZarhinThm34`, `afCharpolyDS965`, `gaudronRemondSec9LowerGR1Weak`, with the leaves `silverbergZarhinThm34Printed`, `afConradThm514`, `gaudronRemondDuke163Bost` (glue-leaves-1128). -/
 structure OpenResearchLeaves88_vk : Prop where
   /-- height-split, H-18: the upper half of Pazuki 2012 Cor. 1.3(2), replaces `r22`. -/
   pazukiCor13Upper : _root_.ZInQ.HeightSplit.PazukiCor13Upper
@@ -40,7 +41,10 @@ structure OpenResearchLeaves88_vk : Prop where
   htMult(rho dual, -w) (trace-form isomorphism V tensor C_l = Hom(E^n, C_l)), HTDual and the
   coefficient extension E in Qbar_l are proved in Lean (ModularHTCoeff.lean). -/
   modularHTCoeff : _root_.HTNewAssembly.ModularHTCoeff
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- carirr-refold, consequence of Darmon-Diamond-Taylor 1997 Thm 3.1 (proved:
   CarayolRefold.frob_of_DDT31 from carirr-odd's transcription CarayolDDT.CarayolDDT31), with the
@@ -215,12 +219,14 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/OneProof/H/TailZ117.lean:221 (HDec.HSyn.openResearchLeaves87_of_OpenResearchLeaves88)
+-- copied from ZInQKernel/OneProof/H/TailZ117.lean:221
+--   (HDec.HSyn.openResearchLeaves87_of_OpenResearchLeaves88)
 section
 namespace HDec
 namespace HSyn
-/-- `OpenResearchLeaves87_vk` from `OpenResearchLeaves88_vk`: `silverbergZarhinThm34`, `afCharpolyDS965`, `gaudronRemondSec9LowerGR1Weak` by the contributions. -/
-theorem openResearchLeaves87_of_OpenResearchLeaves88_vk (n : OpenResearchLeaves88_vk) : OpenResearchLeaves87_vk where
+/-- `OpenResearchLeaves87` from `OpenResearchLeaves88`: `silverbergZarhinThm34`, `afCharpolyDS965`, `gaudronRemondSec9LowerGR1Weak` by the contributions. -/
+theorem openResearchLeaves87_of_OpenResearchLeaves88_vk (n : OpenResearchLeaves88_vk) :
+    OpenResearchLeaves87_vk where
   pazukiCor13Upper := n.pazukiCor13Upper
   dsThm966Printed := n.dsThm966Printed
   afCharpolyDS965 := _root_.AfTateLam.Conrad.afCharpolyDS965_of_conrad n.afConradThm514
@@ -257,7 +263,8 @@ section
 namespace HDec
 namespace HSyn
 /-- **G0 with only the open leaves and the open glue** (glue-leaves-1128; generated). -/
-theorem sixContactMin_of_open110_vk (r : OpenResearchLeaves88_vk) (t : OpenTextbookLeaves18) (l : OpenAddedLeaves31) : ZInQ.SixContactMin :=
+theorem sixContactMin_of_open110_vk (r : OpenResearchLeaves88_vk) (t : OpenTextbookLeaves18) (l :
+    OpenAddedLeaves31) : ZInQ.SixContactMin :=
   sixContactMin_of_open109_vk (openResearchLeaves87_of_OpenResearchLeaves88_vk r) t l
 end HSyn
 end HDec

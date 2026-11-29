@@ -3,24 +3,26 @@ import ZInQKernel.Contrib.OneProof.CMjReroute.Chain2
 
 /-! # The live chain with von Känel's Lemma 4.1 (part 6 of 9)
 
-Copies of the declarations of the live chain under `HDec.HSyn.sixContactMin_of_open110` that carry the
-Javanpeykar row, each with the suffix `_vk` (bundles and theorems), in the original namespaces. The row is
-the field `vonKanelLemma41Print` (von Känel, Lemma 4.1) in place of `javanpeykarThm111An` and
-`javanpeykarBound`. At the gen-8 hand-off (`researchLeaves7_of_open8_hf_eb_sf_u_y3c_nos_ds_vk`) it gives
-the field `j1 : G0Split.JavanpeykarJ1` through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`, in place
-of `r18`, and the non-CM branch reads `r.j1` where it applied `javanpeykarJ1_of_le`. Each copied block
-keeps the scope and options of its source block (named in its `-- copied from` line); the originals are
-unchanged.
+Copies of the declarations of the live chain under `HDec.HSyn.sixContactMin_of_open110` that
+carry the Javanpeykar row, each with the suffix `_vk` (bundles and theorems), in the original
+namespaces. The row is the field `vonKanelLemma41Print` (von Känel, Lemma 4.1) in place of
+`javanpeykarThm111An` and `javanpeykarBound`. At the gen-8 hand-off
+(`researchLeaves7_of_open8_hf_eb_sf_u_y3c_nos_ds_vk`) it gives the field
+`j1 : G0Split.JavanpeykarJ1` through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`, in place of
+`r18`, and the non-CM branch reads `r.j1` where it applied `javanpeykarJ1_of_le`. Each copied
+block keeps the scope and options of its source block (named in its `-- copied from` line); the
+originals are unchanged.
 -/
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:24 (HDec.HSyn.OpenResearchLeaves67DSCMJ)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:24
+--   (HDec.HSyn.OpenResearchLeaves67DSCMJ)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
 /-- cmj-reroute copy without the fields `cmjDegreePrint` and `cmjDegree` (the degree of a singular
   modulus is not read on this route), with `cmFibreSplit` carrying the bound `card Pic(R0) <= 324`
-  of a sub-order. `OpenResearchLeaves66DSCMJ_vk` without `faltingsSemistableHeightBC`, with the leaves
+  of a sub-order. `OpenResearchLeaves66DSCMJ` without `faltingsSemistableHeightBC`, with the leaves
   `faltingsLemma1DVRPrint` (faltings-fold). -/
 structure OpenResearchLeaves67DSCMJ_vk : Prop where
   r9a : _root_.PkgI3.FaltingsSemisimple
@@ -120,7 +122,10 @@ structure OpenResearchLeaves67DSCMJ_vk : Prop where
     k(p)bar; semistab-assembly). GaudronRemondThm14An verbatim with IsSemistableRes replaced by
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- Silverberg-Zarhin, Semistable reduction and torsion subgroups of abelian varieties, Ann.
     Inst. Fourier 45 (1995), 403-420, Theorem 3.5, p. 406 (Raynaud's criterion as
@@ -204,12 +209,13 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:230 (HDec.HSyn.openResearchLeaves66_of_OpenResearchLeaves67_ds_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:230
+--   (HDec.HSyn.openResearchLeaves66_of_OpenResearchLeaves67_ds_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
-/-- `OpenResearchLeaves66DSCMJ_vk` from `OpenResearchLeaves67DSCMJ_vk`: `faltingsSemistableHeightBC` by
+/-- `OpenResearchLeaves66DSCMJ` from `OpenResearchLeaves67DSCMJ`: `faltingsSemistableHeightBC` by
   the
   contributions. -/
 theorem openResearchLeaves66_of_OpenResearchLeaves67_ds_cmj_vk (n : OpenResearchLeaves67DSCMJ_vk) :
@@ -243,14 +249,15 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:272 (HDec.HSyn.OpenResearchLeaves68DSCMJ)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:272
+--   (HDec.HSyn.OpenResearchLeaves68DSCMJ)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
 /-- cmj-reroute copy without the fields `cmjDegreePrint` and `cmjDegree` (the degree of a singular
   modulus is not read on this route), with `cmFibreSplit` carrying the bound `card Pic(R0) <= 324`
-  of a sub-order. `OpenResearchLeaves67DSCMJ_vk` without `fowlerProp27`, with the leaves
+  of a sub-order. `OpenResearchLeaves67DSCMJ` without `fowlerProp27`, with the leaves
   `fowlerProp27PrintCanonical`
   (fowler-fold). -/
 structure OpenResearchLeaves68DSCMJ_vk : Prop where
@@ -351,7 +358,10 @@ structure OpenResearchLeaves68DSCMJ_vk : Prop where
     k(p)bar; semistab-assembly). GaudronRemondThm14An verbatim with IsSemistableRes replaced by
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- Silverberg-Zarhin, Semistable reduction and torsion subgroups of abelian varieties, Ann.
     Inst. Fourier 45 (1995), 403-420, Theorem 3.5, p. 406 (Raynaud's criterion as
@@ -436,12 +446,13 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:480 (HDec.HSyn.openResearchLeaves67_of_OpenResearchLeaves68_ds_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:480
+--   (HDec.HSyn.openResearchLeaves67_of_OpenResearchLeaves68_ds_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
-/-- `OpenResearchLeaves67DSCMJ_vk` from `OpenResearchLeaves68DSCMJ_vk`: `fowlerProp27` by the
+/-- `OpenResearchLeaves67DSCMJ` from `OpenResearchLeaves68DSCMJ`: `fowlerProp27` by the
   contributions. -/
 theorem openResearchLeaves67_of_OpenResearchLeaves68_ds_cmj_vk (n : OpenResearchLeaves68DSCMJ_vk) :
     OpenResearchLeaves67DSCMJ_vk where
@@ -472,14 +483,15 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:519 (HDec.HSyn.OpenResearchLeaves69DSCMJ)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:519
+--   (HDec.HSyn.OpenResearchLeaves69DSCMJ)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
 /-- cmj-reroute copy without the fields `cmjDegreePrint` and `cmjDegree` (the degree of a singular
   modulus is not read on this route), with `cmFibreSplit` carrying the bound `card Pic(R0) <= 324`
-  of a sub-order. `OpenResearchLeaves68DSCMJ_vk` without `bShStandardModel` (bsh-fold). -/
+  of a sub-order. `OpenResearchLeaves68DSCMJ` without `bShStandardModel` (bsh-fold). -/
 structure OpenResearchLeaves69DSCMJ_vk : Prop where
   r9a : _root_.PkgI3.FaltingsSemisimple
   r9b : _root_.PkgI3.FaltingsTate
@@ -578,7 +590,10 @@ structure OpenResearchLeaves69DSCMJ_vk : Prop where
     k(p)bar; semistab-assembly). GaudronRemondThm14An verbatim with IsSemistableRes replaced by
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- Silverberg-Zarhin, Semistable reduction and torsion subgroups of abelian varieties, Ann.
     Inst. Fourier 45 (1995), 403-420, Theorem 3.5, p. 406 (Raynaud's criterion as
@@ -651,12 +666,13 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:713 (HDec.HSyn.openResearchLeaves68_of_OpenResearchLeaves69_ds_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:713
+--   (HDec.HSyn.openResearchLeaves68_of_OpenResearchLeaves69_ds_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
-/-- `OpenResearchLeaves68DSCMJ_vk` from `OpenResearchLeaves69DSCMJ_vk`: `bShStandardModel` by the
+/-- `OpenResearchLeaves68DSCMJ` from `OpenResearchLeaves69DSCMJ`: `bShStandardModel` by the
   contributions. -/
 theorem openResearchLeaves68_of_OpenResearchLeaves69_ds_cmj_vk (n : OpenResearchLeaves69DSCMJ_vk) :
     OpenResearchLeaves68DSCMJ_vk where
@@ -687,14 +703,15 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:752 (HDec.HSyn.OpenResearchLeaves70DSCMJ)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:752
+--   (HDec.HSyn.OpenResearchLeaves70DSCMJ)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
 /-- cmj-reroute copy without the fields `cmjDegreePrint` and `cmjDegree` (the degree of a singular
   modulus is not read on this route), with `cmFibreSplit` carrying the bound `card Pic(R0) <= 324`
-  of a sub-order. `OpenResearchLeaves69DSCMJ_vk` without `cmPotentialGood` (cm-serre-tate). -/
+  of a sub-order. `OpenResearchLeaves69DSCMJ` without `cmPotentialGood` (cm-serre-tate). -/
 structure OpenResearchLeaves70DSCMJ_vk : Prop where
   r9a : _root_.PkgI3.FaltingsSemisimple
   r9b : _root_.PkgI3.FaltingsTate
@@ -793,7 +810,10 @@ structure OpenResearchLeaves70DSCMJ_vk : Prop where
     k(p)bar; semistab-assembly). GaudronRemondThm14An verbatim with IsSemistableRes replaced by
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- Silverberg-Zarhin, Semistable reduction and torsion subgroups of abelian varieties, Ann.
     Inst. Fourier 45 (1995), 403-420, Theorem 3.5, p. 406 (Raynaud's criterion as
@@ -863,12 +883,13 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:943 (HDec.HSyn.openResearchLeaves69_of_OpenResearchLeaves70_ds_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:943
+--   (HDec.HSyn.openResearchLeaves69_of_OpenResearchLeaves70_ds_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
-/-- `OpenResearchLeaves69DSCMJ_vk` from `OpenResearchLeaves70DSCMJ_vk`: `cmPotentialGood` by the
+/-- `OpenResearchLeaves69DSCMJ` from `OpenResearchLeaves70DSCMJ`: `cmPotentialGood` by the
   contributions. -/
 theorem openResearchLeaves69_of_OpenResearchLeaves70_ds_cmj_vk (n : OpenResearchLeaves70DSCMJ_vk) :
     OpenResearchLeaves69DSCMJ_vk where
@@ -899,14 +920,15 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:982 (HDec.HSyn.OpenResearchLeaves71DSCMJ)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:982
+--   (HDec.HSyn.OpenResearchLeaves71DSCMJ)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
 /-- cmj-reroute copy without the fields `cmjDegreePrint` and `cmjDegree` (the degree of a singular
   modulus is not read on this route), with `cmFibreSplit` carrying the bound `card Pic(R0) <= 324`
-  of a sub-order. `OpenResearchLeaves70DSCMJ_vk` without `elliotWildInertiaTrivial`, with the leaves
+  of a sub-order. `OpenResearchLeaves70DSCMJ` without `elliotWildInertiaTrivial`, with the leaves
   `silverbergZarhinThm33` (elliot-wild). -/
 structure OpenResearchLeaves71DSCMJ_vk : Prop where
   r9a : _root_.PkgI3.FaltingsSemisimple
@@ -998,7 +1020,10 @@ structure OpenResearchLeaves71DSCMJ_vk : Prop where
     k(p)bar; semistab-assembly). GaudronRemondThm14An verbatim with IsSemistableRes replaced by
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- Silverberg-Zarhin, Semistable reduction and torsion subgroups of abelian varieties, Ann.
     Inst. Fourier 45 (1995), 403-420, Theorem 3.5, p. 406 (Raynaud's criterion as
@@ -1074,12 +1099,13 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:1172 (HDec.HSyn.openResearchLeaves70_of_OpenResearchLeaves71_ds_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:1172
+--   (HDec.HSyn.openResearchLeaves70_of_OpenResearchLeaves71_ds_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
-/-- `OpenResearchLeaves70DSCMJ_vk` from `OpenResearchLeaves71DSCMJ_vk`: `elliotWildInertiaTrivial` by the
+/-- `OpenResearchLeaves70DSCMJ` from `OpenResearchLeaves71DSCMJ`: `elliotWildInertiaTrivial` by the
   contributions. -/
 theorem openResearchLeaves70_of_OpenResearchLeaves71_ds_cmj_vk (n : OpenResearchLeaves71DSCMJ_vk) :
     OpenResearchLeaves70DSCMJ_vk where
@@ -1108,14 +1134,15 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:1209 (HDec.HSyn.OpenResearchLeaves72DSCMJ)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:1209
+--   (HDec.HSyn.OpenResearchLeaves72DSCMJ)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
 /-- cmj-reroute copy without the fields `cmjDegreePrint` and `cmjDegree` (the degree of a singular
   modulus is not read on this route), with `cmFibreSplit` carrying the bound `card Pic(R0) <= 324`
-  of a sub-order. `OpenResearchLeaves71DSCMJ_vk` without `cmjDegree`, with the leaves
+  of a sub-order. `OpenResearchLeaves71DSCMJ` without `cmjDegree`, with the leaves
   `cmjDegreePrint` (Fowler
   singular modulus degree (CM degree row closed)). -/
 structure OpenResearchLeaves72DSCMJ_vk : Prop where
@@ -1208,7 +1235,10 @@ structure OpenResearchLeaves72DSCMJ_vk : Prop where
     k(p)bar; semistab-assembly). GaudronRemondThm14An verbatim with IsSemistableRes replaced by
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- Silverberg-Zarhin, Semistable reduction and torsion subgroups of abelian varieties, Ann.
     Inst. Fourier 45 (1995), 403-420, Theorem 3.5, p. 406 (Raynaud's criterion as
@@ -1284,12 +1314,13 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:1400 (HDec.HSyn.openResearchLeaves71_of_OpenResearchLeaves72_ds_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:1400
+--   (HDec.HSyn.openResearchLeaves71_of_OpenResearchLeaves72_ds_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
-/-- `OpenResearchLeaves71DSCMJ_vk` from `OpenResearchLeaves72DSCMJ_vk`: `cmjDegree` by the
+/-- `OpenResearchLeaves71DSCMJ` from `OpenResearchLeaves72DSCMJ`: `cmjDegree` by the
   contributions. -/
 theorem openResearchLeaves71_of_OpenResearchLeaves72_ds_cmj_vk (n : OpenResearchLeaves72DSCMJ_vk) :
     OpenResearchLeaves71DSCMJ_vk where
@@ -1318,14 +1349,15 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:1437 (HDec.HSyn.OpenResearchLeaves73DSCMJ)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:1437
+--   (HDec.HSyn.OpenResearchLeaves73DSCMJ)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
 /-- cmj-reroute copy without the fields `cmjDegreePrint` and `cmjDegree` (the degree of a singular
   modulus is not read on this route), with `cmFibreSplit` carrying the bound `card Pic(R0) <= 324`
-  of a sub-order. `OpenResearchLeaves72DSCMJ_vk` without `neronSchemeExtensionDedekind`,
+  of a sub-order. `OpenResearchLeaves72DSCMJ` without `neronSchemeExtensionDedekind`,
   `faltingsLemma1DVRPrint`,
   `r9a`, `r9b`, `y3ToP1j` (outside-fold-1120). -/
 structure OpenResearchLeaves73DSCMJ_vk : Prop where
@@ -1410,7 +1442,10 @@ structure OpenResearchLeaves73DSCMJ_vk : Prop where
     k(p)bar; semistab-assembly). GaudronRemondThm14An verbatim with IsSemistableRes replaced by
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- Silverberg-Zarhin, Semistable reduction and torsion subgroups of abelian varieties, Ann.
     Inst. Fourier 45 (1995), 403-420, Theorem 3.5, p. 406 (Raynaud's criterion as
@@ -1472,12 +1507,13 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:1606 (HDec.HSyn.openResearchLeaves72_of_OpenResearchLeaves73_ds_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:1606
+--   (HDec.HSyn.openResearchLeaves72_of_OpenResearchLeaves73_ds_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
-/-- `OpenResearchLeaves72DSCMJ_vk` from `OpenResearchLeaves73DSCMJ_vk`: `neronSchemeExtensionDedekind`,
+/-- `OpenResearchLeaves72DSCMJ` from `OpenResearchLeaves73DSCMJ`: `neronSchemeExtensionDedekind`,
   `faltingsLemma1DVRPrint`, `r9a`, `r9b`, `y3ToP1j` by the contributions. -/
 theorem openResearchLeaves72_of_OpenResearchLeaves73_ds_cmj_vk (n : OpenResearchLeaves73DSCMJ_vk) :
     OpenResearchLeaves72DSCMJ_vk where
@@ -1511,14 +1547,15 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:1648 (HDec.HSyn.OpenResearchLeaves74DSCMJ)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:1648
+--   (HDec.HSyn.OpenResearchLeaves74DSCMJ)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
 /-- cmj-reroute copy without the fields `cmjDegreePrint` and `cmjDegree` (the degree of a singular
   modulus is not read on this route), with `cmFibreSplit` carrying the bound `card Pic(R0) <= 324`
-  of a sub-order. `OpenResearchLeaves73DSCMJ_vk` without `silverbergZarhinThm33` (outside-fold-1121).
+  of a sub-order. `OpenResearchLeaves73DSCMJ` without `silverbergZarhinThm33` (outside-fold-1121).
   -/
 structure OpenResearchLeaves74DSCMJ_vk : Prop where
   /-- height-split, H-18: the upper half of Pazuki 2012 Cor. 1.3(2), replaces `r22`. -/
@@ -1602,7 +1639,10 @@ structure OpenResearchLeaves74DSCMJ_vk : Prop where
     k(p)bar; semistab-assembly). GaudronRemondThm14An verbatim with IsSemistableRes replaced by
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- Silverberg-Zarhin, Semistable reduction and torsion subgroups of abelian varieties, Ann.
     Inst. Fourier 45 (1995), 403-420, Theorem 3.5, p. 406 (Raynaud's criterion as
@@ -1658,12 +1698,13 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:1810 (HDec.HSyn.openResearchLeaves73_of_OpenResearchLeaves74_ds_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain2.lean:1810
+--   (HDec.HSyn.openResearchLeaves73_of_OpenResearchLeaves74_ds_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
-/-- `OpenResearchLeaves73DSCMJ_vk` from `OpenResearchLeaves74DSCMJ_vk`: `silverbergZarhinThm33` by the
+/-- `OpenResearchLeaves73DSCMJ` from `OpenResearchLeaves74DSCMJ`: `silverbergZarhinThm33` by the
   contributions. -/
 theorem openResearchLeaves73_of_OpenResearchLeaves74_ds_cmj_vk (n : OpenResearchLeaves74DSCMJ_vk) :
     OpenResearchLeaves73DSCMJ_vk where

@@ -3,17 +3,19 @@ import ZInQKernel.Contrib.OneProof.DS965Reroute.Chain3
 
 /-! # The live chain with von Känel's Lemma 4.1 (part 4 of 9)
 
-Copies of the declarations of the live chain under `HDec.HSyn.sixContactMin_of_open110` that carry the
-Javanpeykar row, each with the suffix `_vk` (bundles and theorems), in the original namespaces. The row is
-the field `vonKanelLemma41Print` (von Känel, Lemma 4.1) in place of `javanpeykarThm111An` and
-`javanpeykarBound`. At the gen-8 hand-off (`researchLeaves7_of_open8_hf_eb_sf_u_y3c_nos_ds_vk`) it gives
-the field `j1 : G0Split.JavanpeykarJ1` through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`, in place
-of `r18`, and the non-CM branch reads `r.j1` where it applied `javanpeykarJ1_of_le`. Each copied block
-keeps the scope and options of its source block (named in its `-- copied from` line); the originals are
-unchanged.
+Copies of the declarations of the live chain under `HDec.HSyn.sixContactMin_of_open110` that
+carry the Javanpeykar row, each with the suffix `_vk` (bundles and theorems), in the original
+namespaces. The row is the field `vonKanelLemma41Print` (von Känel, Lemma 4.1) in place of
+`javanpeykarThm111An` and `javanpeykarBound`. At the gen-8 hand-off
+(`researchLeaves7_of_open8_hf_eb_sf_u_y3c_nos_ds_vk`) it gives the field
+`j1 : G0Split.JavanpeykarJ1` through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`, in place of
+`r18`, and the non-CM branch reads `r.j1` where it applied `javanpeykarJ1_of_le`. Each copied
+block keeps the scope and options of its source block (named in its `-- copied from` line); the
+originals are unchanged.
 -/
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain3.lean:224 (HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain3.lean:224
+--   (HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -151,7 +153,10 @@ structure OpenResearchLeaves60_y3x6NOSDS_vk : Prop where
     k(p)bar; semistab-assembly). GaudronRemondThm14An verbatim with IsSemistableRes replaced by
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- Silverberg-Zarhin, Semistable reduction and torsion subgroups of abelian varieties, Ann.
     Inst. Fourier 45 (1995), 403-420, Theorem 3.5, p. 406 (Raynaud's criterion as
@@ -227,7 +232,8 @@ end
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain3.lean:449 (HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain3.lean:449
+--   (HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -383,7 +389,10 @@ structure OpenResearchLeaves59_y3x6NOSDS_vk : Prop where
     k(p)bar; semistab-assembly). GaudronRemondThm14An verbatim with IsSemistableRes replaced by
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- Silverberg-Zarhin, Semistable reduction and torsion subgroups of abelian varieties, Ann.
     Inst. Fourier 45 (1995), 403-420, Theorem 3.5, p. 406 (Raynaud's criterion as
@@ -447,7 +456,8 @@ end
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain3.lean:688 (HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain3.lean:688
+--   (HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -626,7 +636,10 @@ structure OpenResearchLeaves54SFU_y3x6NOSDS_vk : Prop where
     k(p)bar; semistab-assembly). GaudronRemondThm14An verbatim with IsSemistableRes replaced by
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- y3-p1j (leaf, kind consequence, flag ELLIOT): the manuscript's map `Y₃ → P¹_j`
     (diophantine_zq.tex L420-440; normalizer quotient cited to Baba–Granath and Lin–Yang at
@@ -647,7 +660,8 @@ end
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain3.lean:899 (HDec.HSyn.GR9.OpenResearchLeaves36EBCFSFU_y3x6NOSDS)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain3.lean:899
+--   (HDec.HSyn.GR9.OpenResearchLeaves36EBCFSFU_y3x6NOSDS)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -670,7 +684,10 @@ structure OpenResearchLeaves36EBCFSFU_y3x6NOSDS_vk : Prop where
   /-- height-split, H-17: Bost's lower bound `h_D(A) ≥ −(g/2) log 2π` (Sém. Bourbaki 795),
     replaces `r21`. -/
   bostLowerBound : _root_.ZInQ.HeightSplit.GRBostBound
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- height-split, H-18: the upper half of Pazuki 2012 Cor. 1.3(2), replaces `r22`. -/
   pazukiCor13Upper : _root_.ZInQ.HeightSplit.PazukiCor13Upper
@@ -777,7 +794,8 @@ end
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain3.lean:1030 (HDec.HSyn.GR9.OpenResearchLeaves35EBCFSFU_y3x6NOSDS)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain3.lean:1030
+--   (HDec.HSyn.GR9.OpenResearchLeaves35EBCFSFU_y3x6NOSDS)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -801,7 +819,10 @@ structure OpenResearchLeaves35EBCFSFU_y3x6NOSDS_vk : Prop where
   /-- height-split, H-17: Bost's lower bound `h_D(A) ≥ −(g/2) log 2π` (Sém. Bourbaki 795),
     replaces `r21`. -/
   bostLowerBound : _root_.ZInQ.HeightSplit.GRBostBound
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- height-split, H-18: the upper half of Pazuki 2012 Cor. 1.3(2), replaces `r22`. -/
   pazukiCor13Upper : _root_.ZInQ.HeightSplit.PazukiCor13Upper
@@ -904,7 +925,8 @@ end
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain3.lean:1150 (HDec.HSyn.openResearchLeaves59_y3x6_of_60_y3x6_nos_ds)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain3.lean:1150
+--   (HDec.HSyn.openResearchLeaves59_y3x6_of_60_y3x6_nos_ds)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -943,7 +965,8 @@ end
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain3.lean:1188 (HDec.HSyn.openResearchLeaves54SFU_y3x6_of_59_y3x6_nos_ds)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain3.lean:1188
+--   (HDec.HSyn.openResearchLeaves54SFU_y3x6_of_59_y3x6_nos_ds)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -987,7 +1010,8 @@ end
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain3.lean:1239 (HDec.HSyn.GR9.openResearchLeaves36EBCFSFU_y3x6_of_54SFU_y3x6_nos_ds)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain3.lean:1239
+--   (HDec.HSyn.GR9.openResearchLeaves36EBCFSFU_y3x6_of_54SFU_y3x6_nos_ds)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -1057,7 +1081,8 @@ end
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain3.lean:1313 (HDec.HSyn.GR9.openResearchLeaves35EBCFSFU_y3x6_of_36_y3x6_nos_ds)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain3.lean:1313
+--   (HDec.HSyn.GR9.openResearchLeaves35EBCFSFU_y3x6_of_36_y3x6_nos_ds)
 section
 set_option linter.style.haveILetI false
 noncomputable section
@@ -1104,7 +1129,8 @@ end
 end
 end
 
--- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain3.lean:1361 (HDec.HSyn.GR9.openResearchLeaves34_y3c_of_35EBCFSFU_y3x6_nos_ds)
+-- copied from ZInQKernel/Contrib/OneProof/DS965Reroute/Chain3.lean:1361
+--   (HDec.HSyn.GR9.openResearchLeaves34_y3c_of_35EBCFSFU_y3x6_nos_ds)
 section
 set_option linter.style.haveILetI false
 noncomputable section

@@ -3,17 +3,19 @@ import ZInQKernel.Contrib.OneProof.CMjReroute.Chain3
 
 /-! # The live chain with von Känel's Lemma 4.1 (part 7 of 9)
 
-Copies of the declarations of the live chain under `HDec.HSyn.sixContactMin_of_open110` that carry the
-Javanpeykar row, each with the suffix `_vk` (bundles and theorems), in the original namespaces. The row is
-the field `vonKanelLemma41Print` (von Känel, Lemma 4.1) in place of `javanpeykarThm111An` and
-`javanpeykarBound`. At the gen-8 hand-off (`researchLeaves7_of_open8_hf_eb_sf_u_y3c_nos_ds_vk`) it gives
-the field `j1 : G0Split.JavanpeykarJ1` through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`, in place
-of `r18`, and the non-CM branch reads `r.j1` where it applied `javanpeykarJ1_of_le`. Each copied block
-keeps the scope and options of its source block (named in its `-- copied from` line); the originals are
-unchanged.
+Copies of the declarations of the live chain under `HDec.HSyn.sixContactMin_of_open110` that
+carry the Javanpeykar row, each with the suffix `_vk` (bundles and theorems), in the original
+namespaces. The row is the field `vonKanelLemma41Print` (von Känel, Lemma 4.1) in place of
+`javanpeykarThm111An` and `javanpeykarBound`. At the gen-8 hand-off
+(`researchLeaves7_of_open8_hf_eb_sf_u_y3c_nos_ds_vk`) it gives the field
+`j1 : G0Split.JavanpeykarJ1` through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`, in place of
+`r18`, and the non-CM branch reads `r.j1` where it applied `javanpeykarJ1_of_le`. Each copied
+block keeps the scope and options of its source block (named in its `-- copied from` line); the
+originals are unchanged.
 -/
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:24 (HDec.HSyn.OpenResearchLeaves75DSCMJ)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:24
+--   (HDec.HSyn.OpenResearchLeaves75DSCMJ)
 section
 set_option linter.style.haveILetI false
 namespace HDec
@@ -103,7 +105,10 @@ structure OpenResearchLeaves75DSCMJ_vk : Prop where
     k(p)bar; semistab-assembly). GaudronRemondThm14An verbatim with IsSemistableRes replaced by
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- Silverberg-Zarhin, Semistable reduction and torsion subgroups of abelian varieties, Ann.
     Inst. Fourier 45 (1995), 403-420, Theorem 3.5, p. 406 (Raynaud's criterion as
@@ -159,7 +164,8 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:185 (HDec.HSyn.openResearchLeaves74_of_OpenResearchLeaves75_ds_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:185
+--   (HDec.HSyn.openResearchLeaves74_of_OpenResearchLeaves75_ds_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
@@ -186,14 +192,15 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:215 (HDec.HSyn.OpenResearchLeaves76DSCMJ)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:215
+--   (HDec.HSyn.OpenResearchLeaves76DSCMJ)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
 /-- cmj-reroute copy without the fields `cmjDegreePrint` and `cmjDegree` (the degree of a singular
   modulus is not read on this route), with `cmFibreSplit` carrying the bound `card Pic(R0) <= 324`
-  of a sub-order. `OpenResearchLeaves75DSCMJ_vk` without `silverbergZarhinThm35`, with the leaves
+  of a sub-order. `OpenResearchLeaves75DSCMJ` without `silverbergZarhinThm35`, with the leaves
   `silverbergZarhinThm34` (sz35-swap-1121). -/
 structure OpenResearchLeaves76DSCMJ_vk : Prop where
   /-- height-split, H-18: the upper half of Pazuki 2012 Cor. 1.3(2), replaces `r22`. -/
@@ -282,7 +289,10 @@ structure OpenResearchLeaves76DSCMJ_vk : Prop where
     k(p)bar; semistab-assembly). GaudronRemondThm14An verbatim with IsSemistableRes replaced by
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- y3-route-a, the manuscript's own conclusion (diophantine_zq.tex L473-477; one object: the
     integral model X35/G5 of Y3 with its universal family): the moduli problem of abelian surfaces
@@ -333,12 +343,13 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:377 (HDec.HSyn.openResearchLeaves75_of_OpenResearchLeaves76_ds_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:377
+--   (HDec.HSyn.openResearchLeaves75_of_OpenResearchLeaves76_ds_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
-/-- `OpenResearchLeaves75DSCMJ_vk` from `OpenResearchLeaves76DSCMJ_vk`: `silverbergZarhinThm35` by the
+/-- `OpenResearchLeaves75DSCMJ` from `OpenResearchLeaves76DSCMJ`: `silverbergZarhinThm35` by the
   contributions. -/
 theorem openResearchLeaves75_of_OpenResearchLeaves76_ds_cmj_vk (n : OpenResearchLeaves76DSCMJ_vk) :
     OpenResearchLeaves75DSCMJ_vk where
@@ -361,14 +372,15 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:408 (HDec.HSyn.OpenResearchLeaves77DSCMJ)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:408
+--   (HDec.HSyn.OpenResearchLeaves77DSCMJ)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
 /-- cmj-reroute copy without the fields `cmjDegreePrint` and `cmjDegree` (the degree of a singular
   modulus is not read on this route), with `cmFibreSplit` carrying the bound `card Pic(R0) <= 324`
-  of a sub-order. `OpenResearchLeaves76DSCMJ_vk` without `panPrintedF`, with the leaf `panThm104F`
+  of a sub-order. `OpenResearchLeaves76DSCMJ` without `panPrintedF`, with the leaf `panThm104F`
   (pb-refereed-fold;
   `bergerSurveyF` keeps its dimension form, berger-restore). -/
 structure OpenResearchLeaves77DSCMJ_vk : Prop where
@@ -441,7 +453,10 @@ structure OpenResearchLeaves77DSCMJ_vk : Prop where
     k(p)bar; semistab-assembly). GaudronRemondThm14An verbatim with IsSemistableRes replaced by
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- y3-route-a, the manuscript's own conclusion (diophantine_zq.tex L473-477; one object: the
     integral model X35/G5 of Y3 with its universal family): the moduli problem of abelian surfaces
@@ -508,12 +523,13 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:570 (HDec.HSyn.openResearchLeaves76_of_OpenResearchLeaves77_ds_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:570
+--   (HDec.HSyn.openResearchLeaves76_of_OpenResearchLeaves77_ds_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
-/-- `OpenResearchLeaves76DSCMJ_vk` from `OpenResearchLeaves77DSCMJ_vk`: `panPrintedF` by the
+/-- `OpenResearchLeaves76DSCMJ` from `OpenResearchLeaves77DSCMJ`: `panPrintedF` by the
   contribution. -/
 theorem openResearchLeaves76_of_OpenResearchLeaves77_ds_cmj_vk (n : OpenResearchLeaves77DSCMJ_vk) :
     OpenResearchLeaves76DSCMJ_vk where
@@ -536,7 +552,8 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:601 (HDec.HSyn.OpenResearchLeaves78CMJ)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:601
+--   (HDec.HSyn.OpenResearchLeaves78CMJ)
 section
 set_option linter.style.haveILetI false
 namespace HDec
@@ -616,7 +633,10 @@ structure OpenResearchLeaves78CMJ_vk : Prop where
     k(p)bar; semistab-assembly). GaudronRemondThm14An verbatim with IsSemistableRes replaced by
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- y3-route-a, the manuscript's own conclusion (diophantine_zq.tex L473-477; one object: the
     integral model X35/G5 of Y3 with its universal family): the moduli problem of abelian surfaces
@@ -684,13 +704,14 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:764 (HDec.HSyn.openResearchLeaves77DS_of_OpenResearchLeaves78_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:764
+--   (HDec.HSyn.openResearchLeaves77DS_of_OpenResearchLeaves78_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
-/-- `OpenResearchLeaves77DSCMJ_vk` (the bundle of the copy chain of #197) from
-  `OpenResearchLeaves78CMJ_vk`, field by field. -/
+/-- `OpenResearchLeaves77DSCMJ` (the bundle of the copy chain of #197) from
+  `OpenResearchLeaves78CMJ`, field by field. -/
 theorem openResearchLeaves77DS_of_OpenResearchLeaves78_cmj_vk (n : OpenResearchLeaves78CMJ_vk) :
     OpenResearchLeaves77DSCMJ_vk where
   pazukiCor13Upper := n.pazukiCor13Upper
@@ -712,12 +733,13 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:796 (HDec.HSyn.openResearchLeaves60_y3x6_of_OpenResearchLeaves63_nos_ds_vp_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:796
+--   (HDec.HSyn.openResearchLeaves60_y3x6_of_OpenResearchLeaves63_nos_ds_vp_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
-/-- `OpenResearchLeaves60_y3x6NOSDS_vk` from the new generation (fold-c8's conversion without the
+/-- `OpenResearchLeaves60_y3x6NOSDS` from the new generation (fold-c8's conversion without the
   Gonzalez-Rotger field). -/
 theorem openResearchLeaves60_y3x6_of_OpenResearchLeaves63_nos_ds_vp_cmj_vk (n :
     OpenResearchLeaves63NOSDSCMJ_vk)
@@ -750,7 +772,8 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:834 (HDec.HSyn.sixContactMin_of_open82_nos_ds_vp_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:834
+--   (HDec.HSyn.sixContactMin_of_open82_nos_ds_vp_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
@@ -783,7 +806,8 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:867 (HDec.HSyn.sixContactMin_of_open83_nos_ds_vp_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:867
+--   (HDec.HSyn.sixContactMin_of_open83_nos_ds_vp_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
@@ -792,13 +816,15 @@ namespace HSyn
 theorem sixContactMin_of_open83_nos_ds_vp_cmj_vk (r : OpenResearchLeaves64NOSDSCMJ_vk) (t :
     OpenTextbookLeaves18)
     (l : OpenAddedLeaves28VP) : ZInQ.SixContactMin :=
-  sixContactMin_of_open82_nos_ds_vp_cmj_vk (openResearchLeaves63_of_OpenResearchLeaves64_nos_ds_cmj_vk
+  sixContactMin_of_open82_nos_ds_vp_cmj_vk
+      (openResearchLeaves63_of_OpenResearchLeaves64_nos_ds_cmj_vk
       r) t l
 end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:881 (HDec.HSyn.sixContactMin_of_open84_ds_vp_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:881
+--   (HDec.HSyn.sixContactMin_of_open84_ds_vp_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
@@ -807,21 +833,24 @@ namespace HSyn
 theorem sixContactMin_of_open84_ds_vp_cmj_vk (r : OpenResearchLeaves65DSCMJ_vk) (t :
     OpenTextbookLeaves18) (l :
     OpenAddedLeaves28VP) : ZInQ.SixContactMin :=
-  sixContactMin_of_open83_nos_ds_vp_cmj_vk (openResearchLeaves64NOS_of_OpenResearchLeaves65_ds_cmj_vk r)
+  sixContactMin_of_open83_nos_ds_vp_cmj_vk
+      (openResearchLeaves64NOS_of_OpenResearchLeaves65_ds_cmj_vk r)
       t l
 end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:898 (HDec.HSyn.openResearchLeaves65_of_OpenResearchLeaves66_ds_vp_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:898
+--   (HDec.HSyn.openResearchLeaves65_of_OpenResearchLeaves66_ds_vp_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
-/-- `OpenResearchLeaves65DSCMJ_vk` from `OpenResearchLeaves66DSCMJ_vk`: `deRhamVpAbVarDirect`,
+/-- `OpenResearchLeaves65DSCMJ` from `OpenResearchLeaves66DSCMJ`: `deRhamVpAbVarDirect`,
   `cmFibreSplit`
   by the contributions. -/
-theorem openResearchLeaves65_of_OpenResearchLeaves66_ds_vp_cmj_vk (n : OpenResearchLeaves66DSCMJ_vk) (l :
+theorem openResearchLeaves65_of_OpenResearchLeaves66_ds_vp_cmj_vk (n :
+    OpenResearchLeaves66DSCMJ_vk) (l :
     OpenAddedLeaves28VP) : OpenResearchLeaves65DSCMJ_vk where
   r9a := n.r9a
   r9b := n.r9b
@@ -855,7 +884,8 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:939 (HDec.HSyn.sixContactMin_of_open85_ds_vp_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:939
+--   (HDec.HSyn.sixContactMin_of_open85_ds_vp_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
@@ -864,12 +894,14 @@ namespace HSyn
 theorem sixContactMin_of_open85_ds_vp_cmj_vk (r : OpenResearchLeaves66DSCMJ_vk) (t :
     OpenTextbookLeaves18) (l :
     OpenAddedLeaves28VP) : ZInQ.SixContactMin :=
-  sixContactMin_of_open84_ds_vp_cmj_vk (openResearchLeaves65_of_OpenResearchLeaves66_ds_vp_cmj_vk r l) t l
+  sixContactMin_of_open84_ds_vp_cmj_vk (openResearchLeaves65_of_OpenResearchLeaves66_ds_vp_cmj_vk r
+      l) t l
 end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:952 (HDec.HSyn.sixContactMin_of_open86_ds_vp_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:952
+--   (HDec.HSyn.sixContactMin_of_open86_ds_vp_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
@@ -878,12 +910,14 @@ namespace HSyn
 theorem sixContactMin_of_open86_ds_vp_cmj_vk (r : OpenResearchLeaves67DSCMJ_vk) (t :
     OpenTextbookLeaves18) (l :
     OpenAddedLeaves28VP) : ZInQ.SixContactMin :=
-  sixContactMin_of_open85_ds_vp_cmj_vk (openResearchLeaves66_of_OpenResearchLeaves67_ds_cmj_vk r) t l
+  sixContactMin_of_open85_ds_vp_cmj_vk (openResearchLeaves66_of_OpenResearchLeaves67_ds_cmj_vk r) t
+      l
 end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:966 (HDec.HSyn.sixContactMin_of_open87_ds_vp_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:966
+--   (HDec.HSyn.sixContactMin_of_open87_ds_vp_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
@@ -892,12 +926,14 @@ namespace HSyn
 theorem sixContactMin_of_open87_ds_vp_cmj_vk (r : OpenResearchLeaves68DSCMJ_vk) (t :
     OpenTextbookLeaves18) (l :
     OpenAddedLeaves28VP) : ZInQ.SixContactMin :=
-  sixContactMin_of_open86_ds_vp_cmj_vk (openResearchLeaves67_of_OpenResearchLeaves68_ds_cmj_vk r) t l
+  sixContactMin_of_open86_ds_vp_cmj_vk (openResearchLeaves67_of_OpenResearchLeaves68_ds_cmj_vk r) t
+      l
 end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:980 (HDec.HSyn.sixContactMin_of_open88_ds_vp_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:980
+--   (HDec.HSyn.sixContactMin_of_open88_ds_vp_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
@@ -906,12 +942,14 @@ namespace HSyn
 theorem sixContactMin_of_open88_ds_vp_cmj_vk (r : OpenResearchLeaves69DSCMJ_vk) (t :
     OpenTextbookLeaves18) (l :
     OpenAddedLeaves28VP) : ZInQ.SixContactMin :=
-  sixContactMin_of_open87_ds_vp_cmj_vk (openResearchLeaves68_of_OpenResearchLeaves69_ds_cmj_vk r) t l
+  sixContactMin_of_open87_ds_vp_cmj_vk (openResearchLeaves68_of_OpenResearchLeaves69_ds_cmj_vk r) t
+      l
 end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:994 (HDec.HSyn.sixContactMin_of_open89_ds_vp_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:994
+--   (HDec.HSyn.sixContactMin_of_open89_ds_vp_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
@@ -920,12 +958,14 @@ namespace HSyn
 theorem sixContactMin_of_open89_ds_vp_cmj_vk (r : OpenResearchLeaves70DSCMJ_vk) (t :
     OpenTextbookLeaves18) (l :
     OpenAddedLeaves28VP) : ZInQ.SixContactMin :=
-  sixContactMin_of_open88_ds_vp_cmj_vk (openResearchLeaves69_of_OpenResearchLeaves70_ds_cmj_vk r) t l
+  sixContactMin_of_open88_ds_vp_cmj_vk (openResearchLeaves69_of_OpenResearchLeaves70_ds_cmj_vk r) t
+      l
 end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1008 (HDec.HSyn.sixContactMin_of_open90_ds_vp_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1008
+--   (HDec.HSyn.sixContactMin_of_open90_ds_vp_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
@@ -934,12 +974,14 @@ namespace HSyn
 theorem sixContactMin_of_open90_ds_vp_cmj_vk (r : OpenResearchLeaves71DSCMJ_vk) (t :
     OpenTextbookLeaves18) (l :
     OpenAddedLeaves28VP) : ZInQ.SixContactMin :=
-  sixContactMin_of_open89_ds_vp_cmj_vk (openResearchLeaves70_of_OpenResearchLeaves71_ds_cmj_vk r) t l
+  sixContactMin_of_open89_ds_vp_cmj_vk (openResearchLeaves70_of_OpenResearchLeaves71_ds_cmj_vk r) t
+      l
 end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1021 (HDec.HSyn.sixContactMin_of_open91_ds_vp_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1021
+--   (HDec.HSyn.sixContactMin_of_open91_ds_vp_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
@@ -949,12 +991,14 @@ namespace HSyn
 theorem sixContactMin_of_open91_ds_vp_cmj_vk (r : OpenResearchLeaves72DSCMJ_vk) (t :
     OpenTextbookLeaves18) (l :
     OpenAddedLeaves28VP) : ZInQ.SixContactMin :=
-  sixContactMin_of_open90_ds_vp_cmj_vk (openResearchLeaves71_of_OpenResearchLeaves72_ds_cmj_vk r) t l
+  sixContactMin_of_open90_ds_vp_cmj_vk (openResearchLeaves71_of_OpenResearchLeaves72_ds_cmj_vk r) t
+      l
 end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1035 (HDec.HSyn.sixContactMin_of_open92_ds_vp_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1035
+--   (HDec.HSyn.sixContactMin_of_open92_ds_vp_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
@@ -963,12 +1007,14 @@ namespace HSyn
 theorem sixContactMin_of_open92_ds_vp_cmj_vk (r : OpenResearchLeaves73DSCMJ_vk) (t :
     OpenTextbookLeaves18) (l :
     OpenAddedLeaves28VP) : ZInQ.SixContactMin :=
-  sixContactMin_of_open91_ds_vp_cmj_vk (openResearchLeaves72_of_OpenResearchLeaves73_ds_cmj_vk r) t l
+  sixContactMin_of_open91_ds_vp_cmj_vk (openResearchLeaves72_of_OpenResearchLeaves73_ds_cmj_vk r) t
+      l
 end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1048 (HDec.HSyn.sixContactMin_of_open93_ds_vp_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1048
+--   (HDec.HSyn.sixContactMin_of_open93_ds_vp_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
@@ -977,25 +1023,30 @@ namespace HSyn
 theorem sixContactMin_of_open93_ds_vp_cmj_vk (r : OpenResearchLeaves74DSCMJ_vk) (t :
     OpenTextbookLeaves18) (l :
     OpenAddedLeaves28VP) : ZInQ.SixContactMin :=
-  sixContactMin_of_open92_ds_vp_cmj_vk (openResearchLeaves73_of_OpenResearchLeaves74_ds_cmj_vk r) t l
+  sixContactMin_of_open92_ds_vp_cmj_vk (openResearchLeaves73_of_OpenResearchLeaves74_ds_cmj_vk r) t
+      l
 end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1061 (HDec.HSyn.sixContactMin_of_open94_ds_vp_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1061
+--   (HDec.HSyn.sixContactMin_of_open94_ds_vp_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
 /-- The same height estimate from the updated research hypotheses. -/
-theorem sixContactMin_of_open94_ds_vp_cmj_vk (r : OpenResearchLeaves75DSCMJ_vk) (t : OpenTextbookLeaves18)
+theorem sixContactMin_of_open94_ds_vp_cmj_vk (r : OpenResearchLeaves75DSCMJ_vk) (t :
+    OpenTextbookLeaves18)
     (l : OpenAddedLeaves28VP) : ZInQ.SixContactMin :=
-  sixContactMin_of_open93_ds_vp_cmj_vk (openResearchLeaves74_of_OpenResearchLeaves75_ds_cmj_vk r) t l
+  sixContactMin_of_open93_ds_vp_cmj_vk (openResearchLeaves74_of_OpenResearchLeaves75_ds_cmj_vk r) t
+      l
 end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1074 (HDec.HSyn.sixContactMin_of_open95_ds_vp_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1074
+--   (HDec.HSyn.sixContactMin_of_open95_ds_vp_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
@@ -1004,12 +1055,14 @@ namespace HSyn
 theorem sixContactMin_of_open95_ds_vp_cmj_vk (r : OpenResearchLeaves76DSCMJ_vk) (t :
     OpenTextbookLeaves18) (l :
     OpenAddedLeaves28VP) : ZInQ.SixContactMin :=
-  sixContactMin_of_open94_ds_vp_cmj_vk (openResearchLeaves75_of_OpenResearchLeaves76_ds_cmj_vk r) t l
+  sixContactMin_of_open94_ds_vp_cmj_vk (openResearchLeaves75_of_OpenResearchLeaves76_ds_cmj_vk r) t
+      l
 end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1088 (HDec.HSyn.sixContactMin_of_open96_ds_vp_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1088
+--   (HDec.HSyn.sixContactMin_of_open96_ds_vp_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
@@ -1018,19 +1071,22 @@ namespace HSyn
 theorem sixContactMin_of_open96_ds_vp_cmj_vk (r : OpenResearchLeaves77DSCMJ_vk) (t :
     OpenTextbookLeaves18) (l :
     OpenAddedLeaves28VP) : ZInQ.SixContactMin :=
-  sixContactMin_of_open95_ds_vp_cmj_vk (openResearchLeaves76_of_OpenResearchLeaves77_ds_cmj_vk r) t l
+  sixContactMin_of_open95_ds_vp_cmj_vk (openResearchLeaves76_of_OpenResearchLeaves77_ds_cmj_vk r) t
+      l
 end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1101 (HDec.HSyn.sixContactMin_of_open98_vp_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1101
+--   (HDec.HSyn.sixContactMin_of_open98_vp_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
 /-- **G0 with only the open leaves and the open glue**, with the field `vpDual` in place of the pair
 `scholzeH1AbVar`, `t10TateDuality` (vpdual-merge; the copy of `sixContactMin_of_open98`). -/
-theorem sixContactMin_of_open98_vp_cmj_vk (r : OpenResearchLeaves78CMJ_vk) (t : OpenTextbookLeaves18) (l :
+theorem sixContactMin_of_open98_vp_cmj_vk (r : OpenResearchLeaves78CMJ_vk) (t :
+    OpenTextbookLeaves18) (l :
     OpenAddedLeaves29VP) : ZInQ.SixContactMin :=
   sixContactMin_of_open96_ds_vp_cmj_vk (openResearchLeaves77DS_of_OpenResearchLeaves78_cmj_vk r) t
       (openAddedLeaves28_of_OpenAddedLeaves29_vp l)
@@ -1038,13 +1094,15 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1117 (HDec.HSyn.sixContactMin_of_open99_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1117
+--   (HDec.HSyn.sixContactMin_of_open99_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
 /-- **G0 with only the open leaves and the open glue** (tate-prints-fold). -/
-theorem sixContactMin_of_open99_cmj_vk (r : OpenResearchLeaves78CMJ_vk) (t : OpenTextbookLeaves18) (l :
+theorem sixContactMin_of_open99_cmj_vk (r : OpenResearchLeaves78CMJ_vk) (t : OpenTextbookLeaves18)
+    (l :
     OpenAddedLeaves30) :
     ZInQ.SixContactMin :=
   sixContactMin_of_open98_vp_cmj_vk r t (openAddedLeaves29VP_of_OpenAddedLeaves30 l)
@@ -1052,14 +1110,15 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1134 (HDec.HSyn.OpenResearchLeaves79CMJ)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1134
+--   (HDec.HSyn.OpenResearchLeaves79CMJ)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
 /-- cmj-reroute copy without the fields `cmjDegreePrint` and `cmjDegree` (the degree of a singular
   modulus is not read on this route), with `cmFibreSplit` carrying the bound `card Pic(R0) <= 324`
-  of a sub-order. `OpenResearchLeaves78CMJ_vk` without `gaudronRemondThm14AnSS`, with the leaves
+  of a sub-order. `OpenResearchLeaves78CMJ` without `gaudronRemondThm14AnSS`, with the leaves
   `gaudronRemondThm14Printed` (gr14-printed). -/
 structure OpenResearchLeaves79CMJ_vk : Prop where
   /-- height-split, H-18: the upper half of Pazuki 2012 Cor. 1.3(2), replaces `r22`. -/
@@ -1125,7 +1184,10 @@ structure OpenResearchLeaves79CMJ_vk : Prop where
   BostGR9.gaudronRemondSec9LowerAn_of_ss, BostGR9.sec9Printed_of_an,
   BostGR9.grBostBound_of_sec9Printed and BostGR9.r21_of_grBost' (R21). -/
   gaudronRemondSec9LowerAnSS : _root_.ZInQ.BostGR9.GaudronRemondSec9LowerAnSS
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- y3-route-a, the manuscript's own conclusion (diophantine_zq.tex L473-477; one object: the
     integral model X35/G5 of Y3 with its universal family): the moduli problem of abelian surfaces
@@ -1204,12 +1266,13 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1301 (HDec.HSyn.openResearchLeaves78_of_OpenResearchLeaves79_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1301
+--   (HDec.HSyn.openResearchLeaves78_of_OpenResearchLeaves79_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
-/-- `OpenResearchLeaves78CMJ_vk` from `OpenResearchLeaves79CMJ_vk`: `gaudronRemondThm14AnSS` by the
+/-- `OpenResearchLeaves78CMJ` from `OpenResearchLeaves79CMJ`: `gaudronRemondThm14AnSS` by the
   contributions. -/
 theorem openResearchLeaves78_of_OpenResearchLeaves79_cmj_vk (n : OpenResearchLeaves79CMJ_vk) :
     OpenResearchLeaves78CMJ_vk where
@@ -1233,27 +1296,30 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1333 (HDec.HSyn.sixContactMin_of_open100_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1333
+--   (HDec.HSyn.sixContactMin_of_open100_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
 /-- **G0 with only the open leaves and the open glue** (gr14-printed; generated). -/
-theorem sixContactMin_of_open100_cmj_vk (r : OpenResearchLeaves79CMJ_vk) (t : OpenTextbookLeaves18) (l :
+theorem sixContactMin_of_open100_cmj_vk (r : OpenResearchLeaves79CMJ_vk) (t : OpenTextbookLeaves18)
+    (l :
     OpenAddedLeaves30) : ZInQ.SixContactMin :=
   sixContactMin_of_open99_cmj_vk (openResearchLeaves78_of_OpenResearchLeaves79_cmj_vk r) t l
 end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1349 (HDec.HSyn.OpenResearchLeaves80CMJ)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1349
+--   (HDec.HSyn.OpenResearchLeaves80CMJ)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
 /-- cmj-reroute copy without the fields `cmjDegreePrint` and `cmjDegree` (the degree of a singular
   modulus is not read on this route), with `cmFibreSplit` carrying the bound `card Pic(R0) <= 324`
-  of a sub-order. `OpenResearchLeaves79CMJ_vk` without `gaudronRemondSec9LowerAnSS`,
+  of a sub-order. `OpenResearchLeaves79CMJ` without `gaudronRemondSec9LowerAnSS`,
   `gaudronRemondThm14Printed`, with
 the leaves `gaudronRemondSec9LowerGR1Weak`, `gaudronRemondThm14GR1`, `egaIV_9_7_7_OL`
 (item-m-fold). -/
@@ -1306,7 +1372,10 @@ structure OpenResearchLeaves80CMJ_vk : Prop where
   polarization (exists and is unique: Y3Hodge.lemmaP_H1, Lemma P on the genuine H_1) and level
   structure, reciprocity at CM points of H -/
   deligneCanonicalModelY3EveryPrint : _root_.Y3Hodge.DeligneCanonicalModelY3EveryPrint
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- y3-route-a, the manuscript's own conclusion (diophantine_zq.tex L473-477; one object: the
   integral model X35/G5 of Y3 with its universal family): the moduli problem of abelian surfaces
@@ -1405,12 +1474,13 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1522 (HDec.HSyn.openResearchLeaves79_of_OpenResearchLeaves80_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1522
+--   (HDec.HSyn.openResearchLeaves79_of_OpenResearchLeaves80_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
-/-- `OpenResearchLeaves79CMJ_vk` from `OpenResearchLeaves80CMJ_vk`: `gaudronRemondSec9LowerAnSS`,
+/-- `OpenResearchLeaves79CMJ` from `OpenResearchLeaves80CMJ`: `gaudronRemondSec9LowerAnSS`,
 `gaudronRemondThm14Printed` by the contributions. -/
 theorem openResearchLeaves79_of_OpenResearchLeaves80_cmj_vk (n : OpenResearchLeaves80CMJ_vk) :
     OpenResearchLeaves79CMJ_vk where
@@ -1437,7 +1507,8 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1557 (HDec.HSyn.sixContactMin_of_open101_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1557
+--   (HDec.HSyn.sixContactMin_of_open101_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
@@ -1450,14 +1521,15 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1573 (HDec.HSyn.OpenResearchLeaves83CMJ)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1573
+--   (HDec.HSyn.OpenResearchLeaves83CMJ)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
 /-- cmj-reroute copy without the fields `cmjDegreePrint` and `cmjDegree` (the degree of a singular
   modulus is not read on this route), with `cmFibreSplit` carrying the bound `card Pic(R0) <= 324`
-  of a sub-order. `OpenResearchLeaves80CMJ_vk` without `y3FullThreeRepZ30`, with the leaves
+  of a sub-order. `OpenResearchLeaves80CMJ` without `y3FullThreeRepZ30`, with the leaves
   `buzzardXDV15Lit`, `milneProp207At3`, `milneTorsionCount`, `buzzardLemma22Full5`,
   `milneThm125Pts`, `milneZeroPreservingHomLN`, `egaIV1757SmoothNormal`, `raynaudLNM119Normal`,
   `milneProp207At5` (y3-f3-1127). -/
@@ -1510,7 +1582,10 @@ structure OpenResearchLeaves83CMJ_vk : Prop where
   polarization (exists and is unique: Y3Hodge.lemmaP_H1, Lemma P on the genuine H_1) and level
   structure, reciprocity at CM points of H -/
   deligneCanonicalModelY3EveryPrint : _root_.Y3Hodge.DeligneCanonicalModelY3EveryPrint
-  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8 (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)` and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
+  /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
+    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
+    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- carirr-refold, consequence of Darmon-Diamond-Taylor 1997 Thm 3.1 (proved:
   CarayolRefold.frob_of_DDT31 from carirr-odd's transcription CarayolDDT.CarayolDDT31), with the
@@ -1690,12 +1765,13 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1827 (HDec.HSyn.openResearchLeaves80_of_OpenResearchLeaves83_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1827
+--   (HDec.HSyn.openResearchLeaves80_of_OpenResearchLeaves83_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
-/-- `OpenResearchLeaves80CMJ_vk` from `OpenResearchLeaves83CMJ_vk`: `y3FullThreeRepZ30` by the
+/-- `OpenResearchLeaves80CMJ` from `OpenResearchLeaves83CMJ`: `y3FullThreeRepZ30` by the
   contributions. -/
 theorem openResearchLeaves80_of_OpenResearchLeaves83_cmj_vk (n : OpenResearchLeaves83CMJ_vk) :
     OpenResearchLeaves80CMJ_vk where
@@ -1722,13 +1798,15 @@ end HSyn
 end HDec
 end
 
--- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1862 (HDec.HSyn.sixContactMin_of_open104_cmj)
+-- copied from ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean:1862
+--   (HDec.HSyn.sixContactMin_of_open104_cmj)
 section
 set_option linter.style.haveILetI false
 namespace HDec
 namespace HSyn
 /-- **G0 with only the open leaves and the open glue** (y3-f3-1127; skip-generation). -/
-theorem sixContactMin_of_open104_cmj_vk (r : OpenResearchLeaves83CMJ_vk) (t : OpenTextbookLeaves18) (l :
+theorem sixContactMin_of_open104_cmj_vk (r : OpenResearchLeaves83CMJ_vk) (t : OpenTextbookLeaves18)
+    (l :
     OpenAddedLeaves30) : ZInQ.SixContactMin :=
   sixContactMin_of_open101_cmj_vk (openResearchLeaves80_of_OpenResearchLeaves83_cmj_vk r) t l
 end HSyn
