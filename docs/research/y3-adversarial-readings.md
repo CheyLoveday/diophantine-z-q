@@ -556,7 +556,7 @@ pp. 1-2, 45, 125-132. Lean read with kernel printouts of every constant used (`#
 world; SHA-256 b74221a0…586e and 42511a3e…5cc2) and a printout fixing the Artin map's normalization (913b1b0b…77ca).
 
 Comparison of the version of record with the author's edition (2026-11-29): every item below carries the same number
-and the same statement in both copies, typography aside. The version of record's title and copyright pages identify
+and the same statement in both copies, typography aside. The version of record's series and copyright pages identify
 Graduate Texts in Mathematics 288 (Springer, 2021), ISBN 978-3-030-56692-0 (eBook ISBN 978-3-030-56694-4),
 DOI 10.1007/978-3-030-56694-4, open access under CC BY-NC 4.0.
 
@@ -866,8 +866,9 @@ de ℚ", p. 413). The rating does not change: LEAF in the strict count, GLUE in 
 
 Outline at F = ℚ (2026-11-29, three lenses). Read with the outline test of the same day, Carayol's proof of
 Corollaire 0.8 and of Théorème (A) at F = ℚ is an outline: it rests on Deligne's unpublished letter [D.2] and on
-modifications of [L.1] that it calls "faciles", with no locator (pp. 419, 451). The row's print is DDT, whose proof
-of (d) cites Théorème (A) precisely, so the strict rating stands; the outline belongs to the strictest residual.
+modifications of its own arguments that it calls "faciles et toujours contenues dans [L.1]" (p. 419), with no
+locator in [L.1] beyond "à la fin de l'article" for the proposition of 11.4 (p. 451). The row's print is DDT, whose
+proof of (d) cites Théorème (A) precisely, so the strict rating stands; the outline belongs to the strictest residual.
 
 ### 14.4 Unit U29 (2026-11-29): the definition re-sourced
 
