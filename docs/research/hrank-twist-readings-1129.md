@@ -29,10 +29,10 @@ and R2–R6a in `ZInQKernel/Contrib/OneProof/HRankTwist/LocalPrints.lean`.
 | BCDT | LEAF | GLUE | the label "Theorem A", confirmed only by position and the adjacent "Theorem B"; the version of record not compared, including the copy's [Fa2] citation on p. 3, which the row does not use; possible missing proof corrections |
 | R1 | LEAF | GLUE | (i′) the choice of K: Bump–Friedberg–Hoffstein's Theorem (ii), whose reduction to the sign −1 on p. 544 needs a repair not printed there, Waldspurger [37] having no lawful copy; (ii′) the step from P_K to P = P_K + P̄_K, through π∘w_N = π + T with T torsion, not printed; D𝕋, the identification of the Hecke correspondences (2.3) with the classical Hecke operators, asserted on pp. 230 and 306 without proof; the repair of the decomposition on p. 308 (§4). The newform match was closed, and the period identity of p. 312 left the residuals, on 2026-11-29 |
 | R2 | LEAF | GLUE | the number 2.12, supported for the 1995 printing only by neighbouring numbers that [DFG] cites |
-| R3 | LEAF | GLUE | Serre–Tate [30], § 2, to which the print cites the statement, not read |
+| R3 | LEAF | LEAF | none: [30] read; (a), potential good reduction from integral j, closed as a reading argument from [O74], [N64] and [30]; (b), the finite-order lemma, proved in Lean (#309, landed in 82fc3e00); (c) closed by the inertia route, with the Lean theorems of #311, landed in b95e5907 and #312, landed in 6e160052 (§6) |
 | R4 | LEAF | LEAF | none: (v′), the existence of the unramified character χ, is proved in Lean (#298) |
 | R5 | LEAF | LEAF | none |
-| R6S′ | LEAF | GLUE | the cited material of MG and of Serre–Tate [30], not read, the definition of the Frobenius element (MG, p. I−7) included |
+| R6S′ | LEAF | GLUE | the cited material of MG, not read and with no lawful copy found, the definition of the Frobenius element (MG, p. I−7) included. [30] was read, and the passage from unit Δ to its good reduction closed (#311, landed in b95e5907), on 2026-11-29 |
 | R6a | LEAF | LEAF | none; D3 ([T66] p. 138) is the row's accepted step |
 
 No person has read these pages. Under the maintainer's ruling of 2026-11-26 (STATEMENT-CHECKS.md, "Adversarial AI
@@ -63,6 +63,9 @@ definitions use, and a third layer for two of its certification items (§3).
 | [T66] J. Tate, Endomorphisms of abelian varieties over finite fields, *Invent. Math.* 2 (1966) 134–144 | scan of the printed journal | `8c8b61872f6a4bad54cd3f7f3d04e2da5ef1bcead16977574b8c8f083ae7da66` | printed page = PDF page + 132 |
 | [BFH] D. Bump, S. Friedberg, J. Hoffstein, Nonvanishing theorems for L-functions of modular forms and their derivatives, *Invent. Math.* 102 (1990) 543–618 | scan of the printed journal (GDZ, PPN356556735_0102, LOG_0038) | `3a70bd2da3d68a6d8116efa64e1f7b19e946c5b21f8053e6fb04abc1b6f8357b` | printed page = PDF page + 541 |
 | [W85] J.-L. Waldspurger, Sur les valeurs de certaines fonctions L automorphes en leur centre de symétrie, *Compositio Math.* 54 (1985) 173–242 | the journal's PDF from numdam | `8617e704eceacf3ee5aa7c266b6f51db44b64e7d59622fc3a7de542e425a3158` | printed page = PDF page + 171 |
+| [30] J.-P. Serre, J. Tate, Good reduction of abelian varieties, *Ann. of Math.* 88 (1968) 492–517 | scan of the printed journal, on Serre's page at the Collège de France (www.college-de-france.fr) | `93a2f4e0cd8d9e49c4d96baa76753ca8debf2d1f06e58d563fe1f30fd81dfeb7` | printed page = PDF page + 490 |
+| [O74] F. Oort, Good and stable reduction of abelian varieties, *Manuscripta Math.* 11 (1974) 171–197 | scan of the printed journal (GDZ, PPN365956996_0011, LOG_0016) | `721521dd612447222923cd8be7e647aa3cf960722c454b7aaa9d301c66d65950` | printed page = PDF page + 169 |
+| [N64] A. Néron, Modèles minimaux des variétés abéliennes sur les corps locaux et globaux, *Publ. Math. IHÉS* 21 (1964) 5–128 | the journal's scan from numdam | `b9ca2006941fca89642a570630c1c8cb1fe063b6299d88a2fd6aa092d0804504` | printed page = PDF page + 3 |
 
 [DFG] F. Diamond, M. Flach, L. Guo, *Ann. Sci. ÉNS* (4) 37 (2004) 663–727, was used only as evidence for the numbering
 of [DDT]. MG is Serre's McGill course, *Abelian l-adic representations and elliptic curves*, Benjamin 1968 ([S72]
@@ -470,8 +473,77 @@ congruence Card(Φ_p)·v_p(Δ) ≡ 0 (mod 12), and case b).
 **Proof.** Cited precisely, not proved: "les résultats de Serre-Tate [30], § 2", "([30], p. 498, cor. 3)" and "([30],
 p. 497, dém. du th. 2)".
 
-**Rating.** Strict LEAF: the statement exactly as printed, after the stated reading steps. Strictest GLUE: the print
-cites its statement to Serre–Tate [30], § 2, which was not read.
+**Serre–Tate [30], read 2026-11-29.** Three further lenses (fidelity, skeptic, red team) read [30] in the copy of §1,
+with [S72] pp. 293–294 and 311–312. Every fact that §5.6 a) attributes to [30] is in [30], at the cited place and under
+hypotheses that Serre's setting meets (a discrete valuation with perfect residue field, l different from the residue
+characteristic):
+- the image of inertia is finite under potential good reduction: Theorem 2 (i), p. 496, from Theorem 1;
+- one kernel N for all l: Theorem 2 (ii), p. 496, proved on pp. 496–497; N acts trivially on every E_n with p ∤ n, in
+  one line from N ⊆ ker ρ_l and the maps T_l(A) → A_{l^k};
+- the inertia group of K(A_m)/K is I(v̄)/N for every m ≥ 3 prime to p: Corollary 2 (a), p. 497, which gives
+  ker(I_p → Aut E_n) ⊆ N for n ≥ 3;
+- N ≠ I_p when E is not semi-stable at p: by Theorem 1, (c)⇒(a), p. 493 (proved on pp. 494–496), a trivial action of
+  inertia on T_l would give good reduction; (c) below says how this reaches the row's Weierstrass model;
+- "([30], p. 498, cor. 3)" and "([30], p. 497, dém. du th. 2)" are exact. Φ_p ≅ Gal(L/ℚ_{p,nr}) needs Corollary 3's
+  henselian base with algebraically closed residue field, and the embedding in Aut(Ẽ) is a short derivation from the
+  proof of Theorem 2; the row states neither.
+
+Three steps are not proved in [30]. All three are now closed.
+- **(a) Potential good reduction from j integral at p.** [30] states it with a citation: "Indeed, if A is an elliptic
+  curve, then A has potential good reduction at v if and only if its modular invariant j is integral at v (cf. Deuring
+  [6, p. 225])" (p. 496). No lawful copy of Deuring, *Abh. Math. Sem. Hamburg* 14 (1941), was found. Three lenses
+  read a reading argument from printed statements in [O74], [N64] and [30] (copies in §1), and two more lenses read
+  its corrected glue:
+  1. [O74] Theorem (4.1), p. 192 (perfect residue fields, p. 171; proof pp. 192–195): over K′ = ℚ_p(E[ℓ]), for a prime
+     ℓ ≥ 5 with ℓ ≠ p, E has stable reduction, which by Remark (4.3) means "the unipotent radical of A°₀ is zero",
+     A₀ being the special fibre of the Néron minimal model (p. 176).
+  2. [N64] (a discrete valuation with perfect residue field, p. 7): by Prop. 4 (ii), p. 95, the curve has a p-standard
+     model in case a), b) or one of (c1)–(c8). Column 5 of the table, pp. 124–125, gives G_a for 𝒢_p0 in every case
+     (c), which step 1 excludes. Prop. 5, p. 96 (residue characteristic 2 on p. 97), gives v(j) = −m < 0 in case b),
+     which integral j excludes. So the curve over K′ is in case a), and its group is the curve itself (Prop. 3 a),
+     p. 93; p. 101).
+  3. [30] Lemma 1, pp. 494–495, Lemma 2, p. 495, and Theorem 1 (b)⇒(a), pp. 493–496: the identity component of the
+     special fibre is an elliptic curve, so every E_m with p ∤ m is unramified over K′, and E has good reduction over
+     K′ in [30]'s sense.
+
+  The first wording of step 3 went through [30]'s sentence on p. 494 that good reduction holds "if and only if A_v is
+  proper over O_v, i.e., is an abelian scheme over O_v (cf. [13, loc. cit.])", which [30] cites to Mumford's
+  *Geometric invariant theory* and does not prove; the lenses replaced it by Lemmas 1 and 2 and Theorem 1. The
+  reading step that [N64]'s 𝒢_p0 is [30]'s Ã° and [O74]'s A°₀ is closed by printed cross-references: [30] p. 494,
+  "Let A_v be the Néron minimum model of A relative to v (cf. [14, Ch. II])", [14] being [N64]; [O74] p. 176, which
+  says A₀ is "denoted by Ã in [17]", [17] being [30]; and [O74] p. 180, which gives "Néron, table on pages 124/125"
+  for the case g = 1 (an earlier wording said p. 179). Notes, not residuals: the prime-to-p torsion of G_m and G_a,
+  the extension of valuations v′ = e·v, the freeness line in Lemma 1, the citations of EGA in Lemma 3, and the
+  uniqueness glue for the reading step.
+- **(b) The finite-order lemma.** In the proof of Corollary 2 (a), p. 497: "The kernel of Aut (T_l) → Aut
+  (T_l/l′T_l) = Aut (A_{l′}) has no element of finite order except 1", with l′ = l for l ≥ 3 and l′ = 4 for l = 2,
+  stated without proof. It is proved in Lean: `ZInQ.SerreTate.ker_reduceAut_eq_one_of_isOfFinOrder`, in
+  `ZInQKernel/Contrib/OneProof/SerreTate/TorsionFreeKernel.lean` (#309, landed in 82fc3e00).
+- **(c) The good-reduction dictionary.** [30] defines good reduction by an abelian-scheme model (pp. 492–493), and its
+  proof of Theorem 1 uses the equivalent condition that the Néron model is proper (p. 494). [S72] defines it by a
+  Weierstrass equation with coefficients in the valuation ring and unit discriminant (§1.11, p. 273), and takes the
+  prime divisors of Δ of the standard model as the primes of bad reduction (§5.1, p. 303). Two lenses (fidelity,
+  skeptic) found the identification NOT PRINTED, with a proof or a precise citation, in either direction and in
+  either source; [S72]'s footnote 2, p. 272, cites Néron [16], Ogg [19] and [30] without a locator. R3 used it only
+  for N ≠ I_p, and the inertia route gives N ≠ I_p without it. If N were I_p, inertia would act trivially on every
+  E_n with p ∤ n. Then for a prime ℓ ≠ p prime to the order of the component group (Lemma 1, pp. 494–495), Lemma 2,
+  p. 495, would put E[ℓ] in the identity component of the special fibre with rank 2, which by [N64]'s table is
+  neither G_m nor G_a; so the p-standard model would be in case a), with nonsingular reduction. Its discriminant
+  would then be a unit, by `ZInQ.SerreTate.weierstrass_isUnit_Δ_iff_reduction_nonsingular` (#311, landed in b95e5907). That
+  equation is a change of variables of the given one, so `ZInQ.SerreTate.weierstrass_hasGoodReduction_minimal_iff`
+  (#312, landed in 6e160052) would give the minimal model good reduction, which contradicts the hypothesis that E is
+  not semi-stable at p. Both delta lenses CONFIRMED the route.
+
+Verdicts: on [30], fidelity CLEARS PARTLY (MAJOR: (a); MINOR: (b) and the dictionary), skeptic CLEARS, with a
+narrowly stated Deuring residual, and red team CLEARS PARTLY (BLOCKING only for (a)). On the reading argument for
+(a), fidelity CLOSES with the replaced step 3 and the reading step; skeptic and red team NARROWS under the rule that
+every premise be printed, the remainders being the glue listed as notes; the two delta lenses CONCUR on the replaced
+step and close the reading step.
+
+**Rating.** LEAF in both readings: the statement exactly as printed, after the stated reading steps. [30] proves what
+§5.6 a) cites to it, (a) is closed as a reading argument from printed statements, (b) is a Lean theorem, and (c) is
+not needed on the inertia route, whose model transfer is proved in Lean (#311, #312). Earlier
+the same day the row was strictest GLUE, its statement then cited to [30], not read.
 
 ## 7. R4 · `ddtThm31ae` ([DDT] Thm 3.1 (a), (e))
 
@@ -640,7 +712,10 @@ steps, each supported by a printed page. All three lenses agree.
   "Hence f_l(X) = X² − (Tr φ) X + (deg φ) has coefficients in Z, independent of l."
 - **D3. That endomorphism acts as the arithmetic Frobenius.** [T66] p. 138: "The effect of π on A(k̄), and therefore on
   V_l(A), is the same as that of the Frobenius automorphism of k̄/k, which is a topological generator of G." This is the
-  same step that R6a uses.
+  same step that R6a uses. Serre–Tate [30] print it as well, at a place of good reduction (read on 2026-11-29): by
+  Lemma 2 (p. 495) the reduction map is an isomorphism of the inertia invariants A_m^I onto Ã_m that "commutes with the
+  action of D(v̄)", and p. 499 concludes that "the action of σ on T_l(A′) = T_l(A) is transformed by r into the action of
+  the Frobenius endomorphism of the k-abelian variety A′" (the print has A′ there for the special fibre Ã′).
 
 D1 and D2 are reading steps of this row. With these steps, the trace in this row and the trace in [T74] Theorem 2 are
 the same notion. Specialise Theorem 2 to the field 𝔽_p and the curve Ẽ_p, using the same Frobenius and the same basis:
@@ -660,9 +735,29 @@ whether the cited definition in MG, not read, still counts as a residual for the
 said yes). The ruling split the count out and named MG p. I−7 in the strictest residual, with the note that the sign is
 fixed by the printed pages. The split statement read here raised MINOR items only.
 
+**Serre–Tate [30], read 2026-11-29.** The three lenses of §6 also read the remark's citation of [30]. "(cf. [30],
+ainsi que MG, p. IV−5)" is attached to the exceptional set S_E, and its precise form, "Plus précisément, si v ∈ Σ − S_E,
+et si l ≠ p_v, la représentation ρ_l est non ramifiée en v", is [30] §1, Theorem 1, (a)⇔(c), p. 493: "(a) A has good
+reduction at v. … (c) T_l(A) is unramified at v.", for a perfect residue field and l different from its characteristic,
+proved on pp. 494–496. The row's first conjunct is (a)⇒(c); the converse, that S_E is exactly the exceptional set, is
+not stated. [30] does not print the polynomial 1 − Tr(F_v)T + NvT², which the remark cites to MG, nor its determinant:
+its Theorem 3, p. 499, gives integral coefficients independent of l and roots of absolute value (Nv)^{1/2}, using
+Weil. It does print D3 at a place of good reduction (above). Verdicts: fidelity CLEARS the [30] part; skeptic and red
+team CLEAR PARTLY, the remainder being MG.
+
+**From unit Δ to [30]'s good reduction.** Theorem 1 (a)⇒(c) needs good reduction in [30]'s sense, and the row gives
+an equation that is minimal with a unit discriminant at p. The dictionary (c) of §6 is not printed, but this direction
+needs only the discriminant criterion and the reading step on 𝒢_p0 (§6). A unit discriminant gives nonsingular
+reduction, by `ZInQ.SerreTate.weierstrass_isUnit_Δ_iff_reduction_nonsingular` (#311, landed in b95e5907). So the equation is in
+[N64]'s case a) (p. 92), its group is the curve itself (Prop. 3 a), p. 93), and it is "elle-même p-simple
+p-minimale" (p. 101). By the reading step its identity component is [30]'s Ã°, an elliptic curve, and [30] Lemmas 1
+and 2 (pp. 494–495) make every E_m with p ∤ m unramified, which is Theorem 1 (b), so (a) holds. The three lenses of
+the reading argument in §6 read this route, which narrowed to the discriminant criterion and the reading step.
+
 **Rating.** Strict LEAF: the trace clause of §4.1, Remarques 2) at K = ℚ, after the stated reading steps. Strictest
-GLUE: the cited material of MG and of Serre–Tate [30] was not read, the definition of the Frobenius element (MG, p. I−7)
-included; the arithmetic sign itself is fixed by the printed pages above.
+GLUE: the cited material of MG was not read, and no lawful copy of MG was found, the definition of the Frobenius
+element (MG, p. I−7) included. [30] is now read, the passage from unit Δ to its good reduction is closed
+(#311), and the arithmetic sign itself is fixed by the printed pages above.
 
 ## 10. R6a · `tate1974Thm2` ([T74] Thm 2 and display (28))
 
@@ -739,6 +834,9 @@ unless the "n ≥ 1" subscript is counted as a line).
 The quotations of [AL], [BFH], [W85] and [GZ] added on 2026-11-29 (§4) were checked against the page images by the
 lenses that read them and again by the drafter; no checker on a fourth model family has compared them.
 
+The quotations of [30], [O74] and [N64] added on 2026-11-29 (§§6, 9) were checked against the page images by the
+lenses that read them and again by the drafter; no checker on a fourth model family has compared them.
+
 ## 13. What a later edition should change
 
 1. **BCDT.** Compare the text of the version of record with the copy read: Theorem A and its label, the
@@ -751,3 +849,6 @@ lenses that read them and again by the drafter; no checker on a fourth model fam
    locator; or a lawful copy of Waldspurger [37]. (ii′): a printed proof of π∘w_N = π + T with T torsion, or a Lean
    proof. D𝕋: a lawful copy of a source that proves it in GZ's generality, such as the page of Shimura's book that
    Ribet cites. The step on p. 308: a printed repair, or a Lean proof.
+5. **R3.** Read [N64]'s Ch. II definition of 𝒢_p(A), which would make the reading step on 𝒢_p0 explicit (a note, not a
+   residual).
+6. **R6S′.** Find a lawful copy of MG (pp. I−7, I−11, IV−5).
