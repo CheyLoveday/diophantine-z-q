@@ -508,10 +508,12 @@ def render(m):
         w(f'### {f}')
         w('')
         if top:
-            w(f"* Argument `{f}` of `frozenTarget`; kind **{k['kind']}**, strict **{k['strictest']}**"
+            w(f"* Argument `{f}` of `frozenTarget`; kind **{k['kind']}**, strict **{k['strict']}**, "
+              f"strictest **{k['strictest']}**"
               + (f"; flag: {k['flag']}" if k['flag'] else '') + '.')
         else:
-            w(f"* Bundle field `HDec.HSyn.{h['bundle']}.{f}`; kind **{k['kind']}**, strict **{k['strictest']}**"
+            w(f"* Bundle field `HDec.HSyn.{h['bundle']}.{f}`; kind **{k['kind']}**, strict **{k['strict']}**, "
+              f"strictest **{k['strictest']}**"
               + (f"; flag: {k['flag']}" if k['flag'] else '') + '.')
         w(f"* Source: {k['source']}")
         bits = []

@@ -91,6 +91,25 @@ that replaces an older one says so, and the older line stays.
   constructed objects with the print's own normalizations (an identification between sections only where the print
   states it), and nothing added beyond the print; the steps from it to the statement it replaces are proved in Lean.
   A conjunct that needs another source's objects or a reader's normalization is a consequence step.
+- 2026-11-29 (delegated): Prerequisites inside a printed proof. A proof printed in the source meets the proof
+  condition of the strict count when every load-bearing citation in it is precise (a numbered result, a section or a
+  page of a printed source, books included under the Books line); a standard named theorem used as a tool without a
+  locator, and a precisely cited source that was not read, are strictest residuals, not strict failures.
+- 2026-11-29 (delegated): Proof and outline. Readers classify each load-bearing step of a printed proof as argued,
+  precisely cited, routine (with the reason), a standard named tool, or announced only. A proof whose load-bearing
+  steps are all of the first four kinds meets the strict proof condition, its omissions being strictest residuals; one
+  announced-only load-bearing step makes it an outline, an argument step that needs Lean or the maintainer. A deferral
+  to another work's arguments counts as precisely cited only when the print itself fixes which argument is meant (a
+  reader's choice of locator does not), and carrying that argument over is left to the reader, a strictest residual.
+  When readers disagree, the stricter reading holds.
+- 2026-11-29 (delegated): Constructions in one print, scope. A numbered theorem of the print includes the assertion of
+  a numbered section and a numbered display, read with the definitions in force there; an unnumbered remark without
+  proof is not one.
+- 2026-11-29 (delegated): Source access, archives and J-STAGE. J-STAGE's robots rules disallow the AI agents on its
+  PDF URLs, and copies fetched there are withdrawn, as with cambridge.org. An archived copy counts only when the
+  article's own licence allows redistribution, the archive's robots rules allow the fetch, and the file is the version
+  of record or the accepted manuscript with its provenance recorded; an archive capture of a host whose robots rules
+  disallow the agents does not count.
 - 2026-11-28 (delegated): Journal text. An author-posted copy counts as the copy read when it is the version of record
   or the author's final version, posted at or after acceptance, and the statement's number in the journal version is
   confirmed by an independent record of that version (the publisher's page or preview, Crossref, zbMATH or
