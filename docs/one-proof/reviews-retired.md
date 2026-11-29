@@ -121,3 +121,19 @@ falls by one. The readings of the old rows stand as records: Boutot-Carayol III 
 print behind one of the two statements the new row follows from, and the derived steps of milneShimuraFamilyPrint
 (unit U22), with the steps that Milne's Corvallis paper leaves outlined, asserted or unprinted (section 15, unit U28),
 are the new row's flag (docs/research/y3-adversarial-readings.md).
+
+Later (hrank-twist fold, 2026-11-29): the rows of hRank moved here. The pole proof read hRank only through a point of
+infinite order on each curve E_l: frozenTarget passed it through rankOne_of_aec to PoleRC.crm_of_restrictedConverse_M,
+which reads rank 1 only through PoleRC.exists_not_isOfFinAddOrder_of_rank. The fold removes hRank from the open
+statements and adds eight printed rows, each a separate argument of frozenTarget, stated in
+ZInQKernel/Contrib/OneProof/HRankTwist/: bcdtThmAPrinted (Breuil-Conrad-Diamond-Taylor, J. Amer. Math. Soc. 14 (2001),
+Theorem A with condition (2)); gzThm73NonTorsionAtLevel (Gross-Zagier, Invent. Math. 84 (1986), Theorem (7.3),
+clause 1), in the form proved in Chap. V §2, pp. 309-312); ddtProp212a and ddtThm31ae (Darmon-Diamond-Taylor, Fermat's
+Last Theorem, 2007 revision, Prop. 2.12 (a), p. 57, and Thm 3.1 (a), (e), pp. 85-86); serre1972Sec56a and
+serre1972Sec41Rem2Trace (Serre, Invent. Math. 15 (1972), §5.6 a), pp. 311-312, and §4.1, Remarques 2), p. 294, with
+§3.6, pp. 290-291); alThm3 (Atkin-Lehner, Math. Ann. 185 (1970), Thm 3, p. 147); and tate1974Thm2 (Tate, Invent.
+Math. 23 (1974), Thm 2, p. 187). The four readings of hRank were of the old statement: 119a412d of Silverman's report
+(AEC, App. C, 16.5.5), and fa21b107, 014ea897b and a6d49800b of Miller, LMS J. Comput. Math. 14 (2011), Thm 4.4. They
+do not rate the new rows and are kept here as a record; hRank's rating in kinds.tsv (GLUE: a weakening of Miller's
+Thm 4.4, the same-count swaps to ForwardRankAtMostOne and MillerRankOneOnMinimalQ declined) is retired with the
+field. The readings of the new rows are in docs/research/hrank-twist-readings-1129.md.
