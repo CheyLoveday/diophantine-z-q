@@ -31,3 +31,6 @@ at least as strong as the current fields, and the fold rule forbids them as same
 Remains: `E`; R10; the RCSteps premise for R6 (the owner's call); the converses of G-2 and E-9.
 Known issue: the first c03 run started while build 10 was still running, so two Lean processes overlapped for
 about a second (logged).
+
+Final SHA of the report and log: 3c6cc6a68. This note is the last commit on top of it; its SHA cannot be written
+inside itself and is given in the run's final message.
