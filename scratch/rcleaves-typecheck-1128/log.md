@@ -1028,3 +1028,78 @@ in the application
   h3 d hd hp
 EXIT 1
 ```
+
+### Build 12: ZInQKernel.Contrib.OneProof.RC.EvenReading.DensityLeaf
+
+Built only after items 1-5 were committed. No `error` in the output. Tail:
+
+```
+Build completed successfully (10918 jobs).
+EXIT 0
+```
+
+### Build 13: ZInQKernel.Contrib.CloudB3RC53.Companion.Leaf
+
+Built only after items 1-5 were committed. No `error` in the output. Tail:
+
+```
+Build completed successfully (11554 jobs).
+EXIT 0
+```
+
+### c06_G1comp.lean
+
+```lean
+import ZInQKernel.Contrib.OneProof.RC.EvenReading.DensityLeaf
+import ZInQKernel.Contrib.CloudB3RC53.Companion.Leaf
+
+noncomputable section
+
+namespace ZInQ.Manuscript.RC.EvenReading
+open ZInQ.Manuscript ZInQ.Contrib.CloudB3RC53
+open AddressGenuine AppE ZInQ.Manuscript.RC.Even PrintsAnalytic Wiring
+
+-- c06a: the G-1 bridge as a composition
+example {ℓ : ℕ} {W : WData ℓ} (hcomp : CompanionLeaf W) (hbranch : ¬ W.OddEmptyUnit)
+    (h : AddressDensityLeafGenuineEven W) : AddressDensityLeaf W :=
+  addressDensityLeaf_of_genuineEven hcomp hbranch h
+
+-- c06b: the source of G-1 from the App E prints
+example (hWN : WaldspurgerNonvanishing) (hW : WaldspurgerCor2) (hR : RamseyAlgebraicModel)
+    (hB : PoleS12.BCDTThmA) (hH : HasseConvergence) {ℓ : ℕ} {W : WData ℓ} (hℓ : 0 < ℓ)
+    (hcomp : CompanionLeaf W) (hbranch : ¬ W.OddEmptyUnit) (hN : LstarNormalized W.toRCData)
+    (D : LabelData W) (Sold : Finset ℕ) (hSold : ∀ p ∈ Sold, p.Prime) :
+    ∃ (C : CentralNormalization (Ecurve ℓ)) (hk : W.kfin < 0) (S : Finset ℕ),
+      C.Lstar = W.Lstar ∧ Sold ⊆ S ∧ W.kfin.natAbs.primeFactors ⊆ S ∧ D.m₂.primeFactors ⊆ S ∧
+        Nonempty (GenuineEvenSource C hk S) :=
+  genuineEvenSource_for_labels hWN hW hR hB hH hℓ hcomp hbranch hN D Sold hSold
+
+end ZInQ.Manuscript.RC.EvenReading
+
+namespace ZInQ.Contrib.CloudB3RC53.Companion
+open ZInQ.Manuscript.RC ZInQ.Manuscript.RC.Wiring ZInQ.Manuscript.RC.Nonvanishing
+
+-- c06c: the companion route: exists_companion gives k; data with kfin := k, the same h_*, and
+-- primes(k) ⊆ W.S meet CompanionLeaf
+example (hHL : HoffsteinLuo) (hTS : BFHTwistSign) (hBCDT : ZInQ.Manuscript.PoleS12.BCDTThmA)
+    {ℓ : ℕ} (hℓ : 0 < ℓ) (hw : ZInQ.Contrib.CloudB3RC53.RootNumber (Ecurve ℓ) (-1)) {S : Finset ℕ}
+    (hS : ∀ p ∈ S, p.Prime) (h2 : 2 ∈ S) (h3 : 3 ∈ S) (hℓS : ∀ p : ℕ, p.Prime → p ∣ ℓ → p ∈ S)
+    (hlevel : ∀ p : ℕ, p.Prime → p ∣ CST.newformLevel (Ecurve ℓ) → p ∈ S)
+    {hstar : ℤ} (hstar0 : hstar ≠ 0) :
+    ∃ k : ℤ, (∀ p ∈ S, ¬ (p : ℤ) ∣ k) ∧ ∀ W : WData ℓ, W.hstar = hstar → W.kfin = k →
+      LstarTarget W.toRCData → (∀ p : ℕ, p.Prime → (p : ℤ) ∣ W.kfin → p ∈ W.S) →
+      CompanionLeaf W := by
+  obtain ⟨k, hk0, hsq, h1, h3', h4, h2N, hcop, hL0, hSk⟩ :=
+    exists_companion hHL hTS hBCDT hℓ hw hS h2 h3 hℓS hlevel hstar0
+  refine ⟨k, hSk, fun W hh hk hL hWS => ?_⟩
+  subst hh hk
+  exact companionLeaf_of W hL ⟨hk0, hsq, h1, h3', h4, h2N, hcop, hL0⟩ hWS
+
+end ZInQ.Contrib.CloudB3RC53.Companion
+```
+
+Output:
+
+```
+EXIT 0
+```

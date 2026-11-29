@@ -26,6 +26,7 @@ nor its citations. Checks that assume `E` take it as an explicit hypothesis `hE 
 | 3b E-9 | pinned ⇒ current CHECKED (∃-introduction; also the tree's `rc11Inputs_of_fixedLevel`); at N₀ = 0 `local_sq` ranges over every prime (CHECKED); **every `BinaryFamily 0` is constant** (new, CHECKED); the cube clause at N₀ = 0 is exactly "∀ partitionable corank-zero d ≠ 0: d odd, squarefree, `unitSym d`" (CHECKED); bullet 2 at any N implies bullet 2 at 0, and the cube clause at 0 implies it at any N (CHECKED); both alternative routes give bullet 2 from their hypotheses (CHECKED) | **pinned ⇒ current; current ⇒ pinned OPEN.** The N₀ = 0 reading of the current field is incomparable with the pinned form part by part: weaker bullet 2, stronger cube clause. Pinning is not weaker at the same count |
 | 4 G-3 | with the equality conjunct, `EvenUpperRC11Inputs W` and `∃ C₁, EvenUpper33b W C₁` CHECKED; the reverse inclusion alone suffices (monotonicity CHECKED); the forward-only sketch FAILS to elaborate (error kept) | the scan's correction confirmed in Lean. The weakest conjunct that works is `∀ d, W.Partitionable d → partitionCertificate … d` (the reverse of the plan's sketch) |
 | 5 departure 28 | the brief's term elaborates (CHECKED) | **hprimId's regularity content is redundant.** What remains is the interface identification `D.uPrim Fam 0` = the t-expansion of `uprim` |
+| 6 G-1 bridge, companion route | both compositions CHECKED | G-1: genuine ⇒ current, given `CompanionLeaf W` and the branch (converse not attempted; the scan's obstructions O1–O3 stand). Companion: `exists_companion` then `companionLeaf_of` give `CompanionLeaf W` for data with `kfin := k`, the same h_* and `primes(k) ⊆ W.S` |
 
 ## Item 1: the fold direction of R1 and R2
 
@@ -238,6 +239,25 @@ regularity conjunct at each ring instance (h, k′): `RegularityInputsHPK`, `Reg
   u_{prim,0}(0) = 0 is not in hprimId: it comes from `limit` and the Heegner data through `baseZero_core`.
   **Departure 28 should be reworded as "interface identification (definition)", not conclusion-shaped.**
 
+## Item 6: the G-1 bridge and the companion route
+
+- **G-1, CHECKED (c06a):** `addressDensityLeaf_of_genuineEven hcomp hbranch h : AddressDensityLeaf W`
+  (RC/EvenReading/DensityLeaf.lean:68) for `hcomp : CompanionLeaf W` (an RCLeaves field, `post.companion`),
+  `hbranch : ¬ W.OddEmptyUnit` (the branch, given) and `h : AddressDensityLeafGenuineEven W` (:58; open). The
+  source part, CHECKED (c06b): `genuineEvenSource_for_labels` (:30) gives `C`, `hk`, `S` with
+  `GenuineEvenSource C hk S` from print-new `WaldspurgerNonvanishing`, `WaldspurgerCor2`, `RamseyAlgebraicModel`
+  (manuscript bibitems and theorem numbers as the scan lists them, UNVERIFIED), `PoleS12.BCDTThmA` (Prints
+  `bcdt`, Theorem A, tex 1092), proved `HasseConvergence`, `CompanionLeaf W`, the branch and
+  `LstarNormalized W.toRCData` (proved, `lstarNormalized_of_instance`). Direction: genuine ⇒ current.
+- **Companion, CHECKED (c06c):** from `exists_companion` (ZInQKernel/Contrib/CloudB3RC53/Companion/Leaf.lean:79;
+  hypotheses `HoffsteinLuo` proved from field `hlPrint`, `BFHTwistSign` proved, `BCDTThmA` Prints,
+  `RootNumber (Ecurve ℓ) (-1)` proved from Dokchitser–Dokchitser (`dd`) and Selmer corank one, the support
+  conditions data), `∃ k, (∀ p ∈ S, ¬ (p : ℤ) ∣ k) ∧ ∀ W, W.hstar = hstar → W.kfin = k → LstarTarget W.toRCData →
+  (∀ p, p.Prime → (p : ℤ) ∣ W.kfin → p ∈ W.S) → CompanionLeaf W` (through `companionLeaf_of`, :116). Note the
+  order of choices this makes explicit: `exists_companion`'s k avoids its base support S, while `CompanionLeaf`
+  needs k's primes in `W.S`. So `W.S` must be a support enlarged after k is chosen, as the scan's companion row
+  says.
+
 ## Checks
 
 | item | declarations (file:line) | statement checked | outcome | conclusion |
@@ -262,6 +282,7 @@ regularity conjunct at each ring instance (h, k′): `RegularityInputsHPK`, `Reg
 | 4 | `rc11Inputs_of_sourceFamily` Application.lean:253, `evenUpper33b_of_sourceFamily` :263, `withPartitionCertificate_eq` AuxInputs/Assembly.lean:142 | with `hP` (equality): `EvenUpperRC11Inputs W`, `∃ C₁, EvenUpper33b W C₁`; with `hrev` alone: `EvenUpperRC11Inputs W` | passed (c04) | equality or reverse inclusion suffices |
 | 4 | same | forward inclusion only ⇒ `EvenUpperRC11Inputs W` | c04b: `Application type mismatch … hp has type W.Partitionable d but is expected to have type (withPartitionCertificate W hS A).Partitionable d` | sketch does not elaborate |
 | 5 | `coord_regular` Coordinate47.lean:114, `hcentral_of_selmer` BaseZeroLimit/Central.lean:177, `rhoT`/`rhoT_maximalIdeal` Rings/LambdaT.lean:65, :81, `rowOf`/`baseLam` BaseZeroLam/Lam.lean:121, :65 | the brief's term, type `∃ u₀ : LambdaT, algebraMap _ _ u₀ = M.uprim ∧ IsClassFunctionalCoord (central)` | passed (c05) | hprimId's regularity redundant |
+| 6 | `addressDensityLeaf_of_genuineEven` DensityLeaf.lean:68, `genuineEvenSource_for_labels` :30, `exists_companion` Companion/Leaf.lean:79, `companionLeaf_of` :116 | the bridge; the source from the prints; `∃ k, … ∀ W, W.hstar = hstar → W.kfin = k → LstarTarget → primes(k) ⊆ W.S → CompanionLeaf W` | passed (c06) | routes type-check |
 
 All passing theorems depend on `[propext, Classical.choice, Quot.sound]` only.
 
@@ -278,6 +299,7 @@ Scan (docs/research/rcleaves-scan-1128.md at 7e0de2e0):
 | E-9 alternatives give bullet 2 modulo `AppEFromKato` | UNCHECKED → **CHECKED** |
 | G-3 "refuted as sketched; V with the equality conjunct" | **CHECKED** in Lean on the RC/ declarations (c04, c04b); the reverse inclusion alone also suffices |
 | departure 28 (hprimId conclusion-shaped) | **REFUTED as stated** (c05: the regularity is derivable from `central`, `hu`, `hSel`); what remains is an interface identification, as the integrator's check said |
+| G-1 bridge (genuine ⇒ current) and the companion route (`exists_companion` + `companionLeaf_of`) | UNCHECKED → **CHECKED** (c06) |
 
 Plan (appendix-plan-1128.md, second pass), rows in its format:
 
