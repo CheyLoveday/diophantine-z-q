@@ -41,3 +41,10 @@ Remaining bundle-path links (traced from the brief, unchanged at this base since
 - Step (4) by the first way (isLocalization_isLocalization_atPrime_isLocalization, IsScalarTower.of_algebraMap_eq' rfl, IsLocalization.algEquiv q.primeCompl); no copy of the Sol bookkeeping.
 - rw of the comap equality inside IsLocalization.AtPrime fails (motive: primeCompl depends on IsPrime); fixed by Submonoid.ext on primeCompl and ▸.
 - axioms: 'Y3Buzzard.SmoothNormal.egaIV17_5_7_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+## Item 2
+
+- Y3Buzzard.RowsEga1757Bz22.isGen_of_isGenAt (M : ℕ) [NeZero M] {S : Scheme.{0}} (A : FEC S) (het : Etale (A.iota (M : O))) (hF : LevelM.GeomFreeAtM M A) {k : Type} [Field k] (s : Spec (CommRingCat.of k) ⟶ S) (Q : Over.mk s ⟶ A.F) (hQ : IsGenAt M A s Q) : IsGen M A Q.left — port of the proof block of LevelM.surjM (FrameRepM.lean:481-512 at the base), provenance comment above it.
+- Y3Buzzard.buzzardLemma22Full5_of_xdv15 (hL : XDV15.BuzzardXDV15Lit) (hM5 : MilneProp207 5) (hR : MilneRem84) : BuzzardLemma22Full5 (ZInQKernel/Contrib/OneProof/RowsEga1757Bz22/BuzzardLemma22.lean). Built first try (lake build, Build completed successfully).
+- axioms: both depend on [propext, Classical.choice, Quot.sound].
+- scratch/rows-ega1757-bz22/NoUnusedHyps.lean: the same proof for the statement without [IsAlgClosed k], Function.Injective A.iota and IsMonHom θ.hom compiles (no output): none of the three is used.

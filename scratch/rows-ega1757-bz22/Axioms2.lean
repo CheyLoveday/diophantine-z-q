@@ -1,0 +1,3 @@
+import ZInQKernel.Contrib.OneProof.RowsEga1757Bz22.BuzzardLemma22
+#print axioms Y3Buzzard.buzzardLemma22Full5_of_xdv15
+#print axioms Y3Buzzard.RowsEga1757Bz22.isGen_of_isGenAt
