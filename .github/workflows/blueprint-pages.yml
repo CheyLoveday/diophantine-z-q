@@ -28,7 +28,7 @@ permissions:
 
 env:
   AUTOFORM_SOURCE: "https://github.com/facebookresearch/autoform-bot.git"
-  AUTOFORM_REF: "312ea6fc4f96e53a84da5e0565debd85a64b623e"
+  AUTOFORM_REF: "2215d8b1f95222ff53d16f58ace1aae5a49fe27f"
 
 # Deploys queue in one group, so none is cancelled by a build that cannot
 # deploy; every other run gets a group of its own. A run deploys under the
