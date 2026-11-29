@@ -29,7 +29,7 @@ the Kummer identification in `ZInQKernel/Contrib/OneProof/KummerSelmerMProof.lea
 `ZInQKernel/Contrib/OneProof/CasselsTatePairing.lean`. The theorem that
 `ZInQ.OneProof.frozenTarget` uses is `ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows`
 (`ZInQKernel/Contrib/OneProof/HRankV1/`, `ZInQKernel/Contrib/OneProof/HRankTwist/`). It leaves Theorem 5.3,
-the Cassels–Tate pairing on the curves $E_\ell$ and eight printed theorems, the hypotheses `hRC`, `hCT`
+the Cassels–Tate pairing on the curves $E_\ell$ and seven printed theorems, the hypotheses `hRC`, `hCT`
 and `bcdtThmAPrinted` to `tate1974Thm2`, and uses Carayol's theorem on the conductor, one of the open
 statements of the height decomposition. Three steps differ from the manuscript's text:
 - the manuscript leaves the construction of $n$ to its supplementary files S11 and S12; the Lean proof
@@ -41,7 +41,8 @@ statements of the height decomposition. Three steps differ from the manuscript's
   theorem, local statements of Darmon–Diamond–Taylor, Serre, Atkin–Lehner and Tate, and Gross–Zagier.
 
 - [The cited input: the Cassels–Tate pairing](cited-inputs.md)
-- [The eight printed inputs for a point of infinite order](printed-rank-inputs.md)
+- [The seven printed inputs for a point of infinite order](printed-rank-inputs.md)
+- [Serre's Frobenius polynomial at primes of good reduction, from Tate's theorem](serre-trace-from-tate.md)
 - [A point of infinite order from analytic rank one](point-of-infinite-order.md)
 - [Lemma 5.4 from the Cassels–Tate pairing](lemma-5-4.md)
 - [The simultaneous construction](simultaneous-construction.md)

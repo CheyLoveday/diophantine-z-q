@@ -21,7 +21,7 @@ statement as glue until it is re-cited to a source that proves it and that page 
 `ZInQ.OneProof.frozenTarget` takes the pairing as its hypothesis `hCT`, beside Theorem 5.3 (`hRC`). The
 other cited input of the manuscript's Section 5.1, the rank half of Lemma 5.5, enters only as
 [a point of infinite order](point-of-infinite-order.md) on the curves $E_\ell$, proved from
-[eight printed inputs](printed-rank-inputs.md).
+[seven printed inputs](printed-rank-inputs.md).
 
 ## Depends on
 

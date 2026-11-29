@@ -14,8 +14,9 @@ $E_\ell:y^2=x(x-\ell)(x+3\ell)$. If $L(E_\ell,s)$ vanishes to order exactly $1$ 
 $E_\ell(\mathbb Q)$ has a point of infinite order.
 
 This is the part of the manuscript's Lemma 5.5 that the derivation of Theorem 5.2 uses. It is proved from
-[the eight printed inputs](printed-rank-inputs.md) and
-[Carayol's theorem on the conductor](../height-decomposition/modular-galois/carayol-conductor.md), one
+[the seven printed inputs](printed-rank-inputs.md),
+[Serre's Frobenius polynomial at primes of good reduction](serre-trace-from-tate.md), which is proved from
+one of them, and [Carayol's theorem on the conductor](../height-decomposition/modular-galois/carayol-conductor.md), one
 of the open statements of the height decomposition.
 
 **Proof sketch.** Modularity gives a newform $g$ of weight $2$ and trivial character whose coefficients
@@ -23,7 +24,7 @@ $a_p(g)$ agree with $a_p(E_\ell)$ outside a finite set of primes. At each prime 
 $g$, the Tate module of $E_\ell$ and Darmon–Diamond–Taylor's Theorem 3.1 give conjugate $\ell'$-adic
 representations for an auxiliary prime $\ell'\ne p$, and the reduction type of $E_\ell$ at $p$ (computed
 and proved) fixes the level of $g$ and $a_p(g)$ there:
-- at $p\nmid6\ell$ (good reduction), Serre's Frobenius traces and Tate's point counts make $p$ prime to
+- at $p\nmid6\ell$ (good reduction), Serre's Frobenius polynomial and Tate's point counts make $p$ prime to
   the level and give $a_p(g)=a_p(E_\ell)$;
 - at $p=2$ and $p\mid\ell$ (additive reduction), Serre's §5.6 a) and Theorem 3.1(e) force $p^2$ to divide
   the level, and Atkin–Lehner gives $a_p(g)=0=a_p(E_\ell)$;
@@ -35,7 +36,8 @@ of $L(E_\ell,s)$, and Gross–Zagier at the level of $g$ gives the point.
 
 ## Depends on
 
-- [The eight printed inputs for a point of infinite order](printed-rank-inputs.md)
+- [The seven printed inputs for a point of infinite order](printed-rank-inputs.md)
+- [Serre's Frobenius polynomial at primes of good reduction, from Tate's theorem](serre-trace-from-tate.md)
 - [Carayol's theorem on the conductor](../height-decomposition/modular-galois/carayol-conductor.md)
 
 ## Sources
