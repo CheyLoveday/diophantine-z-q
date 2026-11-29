@@ -15,9 +15,12 @@ The chain uses the first two. In `Contrib/OneProof/PoleCompletenessFromRCGenuine
 `ZInQ.Manuscript.PoleS12.simultaneousConstruction` is
 `simultaneousConstruction_of matrixRealization dimThreeCount`, with
 `dimThreeCount := dimThreeCount_S12 localGoodUnram`.
-`PoleS12.SilvermanRank.poleCompleteness_of_rankOne` (`Contrib/OneProof/SilvermanRankOne.lean`)
-passes it to `PoleRC.poleCompleteness_of_crm`, and `ZInQ.OneProof.frozenTarget`
-(`ZInQKernel/OneProof/Main.lean`) obtains pole completeness from that theorem.
+`PoleS12.SilvermanRank.poleCompleteness_of_pointHyp` (`Contrib/OneProof/SilvermanPointHyp.lean`)
+passes it to `PoleRC.poleCompleteness_of_crm`, and at c180eca2d `ZInQ.OneProof.frozenTarget`
+(`ZInQKernel/OneProof/Main.lean`) obtains pole completeness from that theorem through
+`PoleS12.HRankV1.poleCompleteness_of_rows` (`Contrib/OneProof/HRankV1/Assembly.lean`).
+`PoleS12.SilvermanRank.poleCompleteness_of_rankOne` (`Contrib/OneProof/SilvermanRankOne.lean`),
+the route before the rank fold (8fa746089), passes it the same way.
 
 Notation, all from `ZInQ.Manuscript.PoleRC`: `E_ℓ : y² = x(x − ℓ)(x + 3ℓ)`; `LocM K ℓ a b`
 says that the class of `(a, b)` in `(K*/K*²)²` is in the Kummer image of `E_ℓ(K)` in the
@@ -132,11 +135,14 @@ the toggles; `localGoodUnram` reduces to `𝔽_p` (the Kummer map of the reduced
   `PoleRC.kummerSelmerM_proof`. `lemma54At_of_casselsTate`
   (`Contrib/OneProof/Lemma54FromCasselsTate.lean`) uses it, and the chain reaches it through
   `PoleS12.lemma54At_of_casselsTatePairing` (`Contrib/OneProof/CasselsTatePairing.lean`), which
-  `SilvermanRank.poleCompleteness_of_rankOne` takes for Lemma 5.4 at the curves `E_ℓ`.
+  `SilvermanRank.poleCompleteness_of_rankOne` and `SilvermanRank.poleCompleteness_of_pointHyp`
+  take for Lemma 5.4 at the curves `E_ℓ`.
 
-`frozenTarget` takes none of `Lemma54`, `BCDTThmA` and `KolyvaginThm1` as a hypothesis; its
-pole inputs are `RestrictedConverseGenuine`, `CasselsTatePairingCurves` and
-`SilvermanRank.SilvermanAEC_C_16_5_5_RankOne` (`ZInQKernel/OneProof/Main.lean`).
+At c180eca2d, `frozenTarget` takes none of `Lemma54`, `BCDTThmA` and `KolyvaginThm1` as a
+hypothesis; its pole inputs are `RestrictedConverseGenuine`, `CasselsTatePairingCurves` and the
+eight printed inputs of the rank fold (8fa746089), read with the research bundle's
+`carayolThmAFrob` (`ZInQKernel/OneProof/Main.lean`). Before that fold the third input was
+`SilvermanRank.SilvermanAEC_C_16_5_5_RankOne`.
 
 `docs/research/pc-s12.md` checks each step of the manuscript's lines 1019–1121 and of S12
 against the Lean names of this directory and lists the remaining issues of the source text.

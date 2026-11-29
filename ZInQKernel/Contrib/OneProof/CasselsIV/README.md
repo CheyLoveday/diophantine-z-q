@@ -22,13 +22,22 @@ page images rendered at 150 dpi.
     CasselsTatePairingCurvesPS`.
   - `PoleS12.SilvermanRank.poleCompleteness_of_rankOne_casselsIV`: the consumer
     `poleCompleteness_of_rankOne_PS` fed by it.
+- `RowsFold.lean`
+  - `PoleS12.SilvermanRank.poleCompleteness_of_pointHyp_casselsIV`: the proof of
+    `SilvermanRank.poleCompleteness_of_pointHyp` (`Contrib/OneProof/SilvermanPointHyp.lean`), with
+    Lemma 5.4 at the curves `E_ℓ` from Theorem 1.1 (`casselsTatePairingCurvesPS_of_casselsIV`, then
+    `lemma54At_of_casselsTatePairingPS`) in place of `lemma54At_of_casselsTatePairing`.
+  - `PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV`: `HRankV1.poleCompleteness_of_rows`
+    (`Contrib/OneProof/HRankV1/Assembly.lean`) with its Cassels–Tate input
+    `CasselsTatePairingCurves` replaced by `CasselsIVThm11Elliptic`.
+  - Only `ZInQKernel/Contrib/AllContrib.lean` imports it.
 - `FoldCheck.lean`: `ZInQ.OneProof.CasselsIV.frozenTarget_with_casselsIV`, the body of
   `frozenTarget` at its base (`TailZ106`, bundle `OpenResearchLeaves78`, top
   `sixContactMin_of_open99`) with `hCT : CasselsIVThm11Elliptic`. It imports `Main`'s import list
   at that base, not `Main`.
 
-Every declaration has a `#print axioms` line. Expected axioms: `propext`, `Classical.choice`,
-`Quot.sound`.
+Every declaration of `Row.lean`, `Glue.lean` and `FoldCheck.lean` has a `#print axioms` line;
+`RowsFold.lean` has none. Expected axioms: `propext`, `Classical.choice`, `Quot.sound`.
 
 ## The statement
 
@@ -77,8 +86,9 @@ is the alternating property, and the row states it as `∀ ξ, l ξ ξ = 0`.
 
 - Restate the root binder `hCT` of `ZInQ.OneProof.frozenTarget` from
   `PoleS12.CasselsTatePairingCurves` to `SelmerTwoPower.CasselsIVThm11Elliptic`.
-- Route it through `casselsTatePairingCurvesPS_of_casselsIV` and `poleCompleteness_of_rankOne_PS`,
-  exactly as `frozenTarget_with_casselsIV` does.
+- Route it through `HRankV1.poleCompleteness_of_rows_casselsIV` (`RowsFold.lean`), the pole route
+  of `frozenTarget` since the rank fold (8fa746089). `frozenTarget_with_casselsIV` routes it the
+  older way, through `casselsTatePairingCurvesPS_of_casselsIV` and `poleCompleteness_of_rankOne_PS`.
 - One hypothesis replaces one, so the count is unchanged.
 - The new row is a direct instance of one refereed print. It quantifies over all elliptic curves
   over `ℚ`, as the print does, not only over the curves `E_ℓ`.
