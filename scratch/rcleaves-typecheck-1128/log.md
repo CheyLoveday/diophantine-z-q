@@ -535,3 +535,496 @@ Output:
 'ZInQ.Manuscript.RC.Wiring.BaseZeroCoreText.uprim_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
 EXIT 0
 ```
+
+### Rule breach: c03_G2E9.lean started during build 10
+
+The first run of c03_G2E9.lean started while build target 10 (ZInQKernel.Contrib.OneProof.RC.AppE32Fixed.Fixed) was
+still running in the same worktree. The two Lean processes overlapped. The check stopped at the import, about one
+second in:
+
+```
+<scratch>/c03_G2E9.lean:1:0: error: object file '<worktree>/.lake/build/lib/lean/ZInQKernel/Contrib/OneProof/RC/AppE32Fixed/Fixed.olean' of module ZInQKernel.Contrib.OneProof.RC.AppE32Fixed.Fixed does not exist
+EXIT 1
+```
+
+It is rerun below after build 11 completed.
+
+### Build 7: ZInQKernel.Contrib.OneProof.RC.AuxInputs.Assembly
+
+No `error` in the output. Tail:
+
+```
+Build completed successfully (11009 jobs).
+EXIT 0
+```
+
+### Build 8: ZInQKernel.Contrib.OneProof.RC.EvenUpperCubes.Application
+
+No `error` in the output. Tail:
+
+```
+Build completed successfully (11033 jobs).
+EXIT 0
+```
+
+### Build 9: ZInQKernel.Contrib.RC53Assist.EvenUpper.Faithful
+
+No `error` in the output. Tail:
+
+```
+Build completed successfully (10670 jobs).
+EXIT 0
+```
+
+### Build 10: ZInQKernel.Contrib.OneProof.RC.AppE32Fixed.Fixed
+
+No `error` in the output. Tail:
+
+```
+Build completed successfully (10680 jobs).
+EXIT 0
+```
+
+### Build 11: ZInQKernel.Contrib.OneProof.RC.GlueSweep.EvenKato
+
+No `error` in the output. Tail:
+
+```
+Build completed successfully (10714 jobs).
+EXIT 0
+```
+
+### c03_G2E9.lean (rerun after build 11; first run see the breach note above)
+
+```lean
+import ZInQKernel.Contrib.OneProof.RC.AuxInputs.Assembly
+import ZInQKernel.Contrib.RC53Assist.EvenUpper.Faithful
+import ZInQKernel.Contrib.OneProof.RC.AppE32Fixed.Fixed
+import ZInQKernel.Contrib.OneProof.RC.GlueSweep.EvenKato
+import ZInQKernel.Contrib.OneProof.RC.Wiring.Leaves
+
+noncomputable section
+
+namespace ZInQ.Manuscript.RC.AuxInputs
+open ZInQ.Manuscript AddressGenuine PrintsAnalytic Symbols Wiring ZInQ.Manuscript.RC.Even
+open ZInQ.Contrib.CloudB3RC53 ZInQ.Contrib.CloudB3RC53.CoefficientDictionary
+
+variable {ℓ : ℕ} {W : WData ℓ} {L : CentralNormalization (Ecurve ℓ)}
+
+-- c03a: G-2 composition
+example (P : SourceFamily W L) (hS : SupportSpec W) (hL : LstarTarget W.toRCData)
+    (hReal : ∀ τ h B, (P τ h).BudgetRealization hS B)
+    (hpart : ∀ d, partitionCertificate W hS (symbolFamily P hS) d → W.Partitionable d) :
+    AuxFactorInputs W :=
+  auxFactorInputs_of_compatible_partition P hS hL hReal hpart
+
+-- c03b: the symbols are zero off `HasReference`, the source's symbol on it; no unit seed off it
+theorem symbolFamily_eq_zero (P : SourceFamily W L) (hS : SupportSpec W)
+    {τ : SqClass (conductor W.S)} (h : ¬ HasReference W τ) : symbolFamily P hS τ = fun _ => 0 := by
+  classical
+  unfold symbolFamily
+  exact dif_neg h
+theorem symbolFamily_eq_source (P : SourceFamily W L) (hS : SupportSpec W)
+    {τ : SqClass (conductor W.S)} (h : HasReference W τ) :
+    symbolFamily P hS τ = (P τ h).symbol hS := by
+  classical
+  unfold symbolFamily
+  exact dif_pos h
+theorem no_unitSeed_of_not_hasReference (P : SourceFamily W L) (hS : SupportSpec W)
+    {τ : SqClass (conductor W.S)} (h : ¬ HasReference W τ) :
+    ¬ ∃ Γ, IsUnitSeed (evenSign W.S) (symbolFamily P hS τ) Γ := by
+  rintro ⟨Γ, -, h1⟩
+  rw [symbolFamily_eq_zero P hS h] at h1
+  exact zero_ne_one h1
+-- prepared types have a reference, so the seeds of `AuxFactorInputs` land at `HasReference` types
+example (hS : SupportSpec W) (hL : LstarTarget W.toRCData) {τ : SqClass (conductor W.S)}
+    (ht : PreparedType W (evenTypes W.S hS.1) τ) : HasReference W τ :=
+  prepared_hasReference W hS hL ht
+example (P : SourceFamily W L) (hS : SupportSpec W) (hL : LstarTarget W.toRCData)
+    (hReal : ∀ τ h B, (P τ h).BudgetRealization hS B) (τ : SqClass (conductor W.S))
+    (h : HasReference W τ) : ∃ Γ, IsUnitSeed (evenSign W.S) (symbolFamily P hS τ) Γ := by
+  rw [symbolFamily_eq_source P hS h]
+  exact ((P τ h).rules_and_seed hS (hReal τ h)).2
+
+end ZInQ.Manuscript.RC.AuxInputs
+
+namespace ZInQ.Manuscript.RC.Wiring
+open ZInQ.Manuscript ZInQ.Manuscript.SelmerTwoPower ZInQ.Contrib.CloudB3RC53
+open ZInQ.Manuscript.RC.EvenUpperText (N₀ Scalar32 scalar32_iff_even rc11Inputs_of_fixedLevel
+  FixedLevelInputs)
+
+/-- E-9: `EvenUpperRC11Inputs` with `N₀ := N₀ ℓ` (Faithful.lean:43), all else verbatim. -/
+def EvenUpperRC11InputsPinned {ℓ : ℕ} (W : WData ℓ) : Prop :=
+  ∃ (unitSym : ℤ → Prop) (C₀ : ℤ),
+    (∀ p, unitSym p → p ≠ 0 ∧ W.Lstar p ≠ 0 ∧ padicValRat 2 (W.Lstar p) ≤ 2 * omega p + C₀) ∧
+    (∀ L : Even.CentralNormalization (Ecurve ℓ), L.Lstar = W.Lstar →
+      Even.EvenScalar32 (Ecurve ℓ) (N₀ ℓ) L) ∧
+    (∀ d : ℤ, d ≠ 0 → W.Partitionable d → Z2Corank (selmerTwoPower (Etw ℓ d)) 0 →
+      ∀ b : ℕ, ∃ fam : Even.BinaryFamily (N₀ ℓ), b ≤ fam.b ∧ fam.h 0 = d ∧
+        ∀ x, x ≠ 0 → unitSym (fam.h x))
+
+-- c03c: pinned → current (∃-introduction); the tree's own pinned form does the same
+theorem rc11_of_pinned {ℓ : ℕ} (W : WData ℓ) (h : EvenUpperRC11InputsPinned W) :
+    EvenUpperRC11Inputs W := by
+  obtain ⟨u, C₀, h1, h2, h3⟩ := h
+  exact ⟨u, C₀, N₀ ℓ, h1, h2, h3⟩
+example {ℓ : ℕ} (W : WData ℓ) (h : FixedLevelInputs W) : EvenUpperRC11Inputs W :=
+  rc11Inputs_of_fixedLevel h
+
+-- c03d: at N = 0, `local_sq` ranges over every prime
+example (p : Nat.Primes) : (p : ℕ) ∣ 2 * 0 := by simp
+
+-- c03e: a binary family of level 0 is constant
+theorem binaryFamily_const_of_zero (fam : Even.BinaryFamily 0) (x : Fin fam.b → ZMod 2) :
+    fam.h x = fam.h 0 := by
+  have hne : ∀ y, fam.h y ≠ 0 := fun y h0 => by
+    have := Int.odd_iff.mp (fam.odd y)
+    rw [h0] at this
+    simp at this
+  have ha := hne x
+  have hb := hne 0
+  have hval : ∀ p : ℕ, p.Prime →
+      padicValNat p (fam.h x).natAbs = padicValNat p (fam.h 0).natAbs := by
+    intro p hp
+    haveI := Fact.mk hp
+    obtain ⟨r, hr⟩ := fam.local_sq x ⟨p, hp⟩ (by simp)
+    have hab : fam.h x * fam.h 0 ≠ 0 := mul_ne_zero ha hb
+    have hr0 : r ≠ 0 := by
+      rintro rfl
+      rw [mul_zero] at hr
+      exact hab (by exact_mod_cast hr)
+    have h1 := congrArg Padic.valuation hr
+    rw [Padic.valuation_intCast, Padic.valuation_mul hr0 hr0] at h1
+    have h2 : padicValInt p (fam.h x * fam.h 0) =
+        padicValNat p (fam.h x).natAbs + padicValNat p (fam.h 0).natAbs := by
+      show padicValNat p (fam.h x * fam.h 0).natAbs = _
+      rw [Int.natAbs_mul]
+      exact padicValNat.mul (Int.natAbs_ne_zero.mpr ha) (Int.natAbs_ne_zero.mpr hb)
+    have hle : ∀ y, padicValNat p (fam.h y).natAbs ≤ 1 := fun y => by
+      have hs := Int.squarefree_natAbs.mpr (fam.sqfree y)
+      have := (Nat.squarefree_iff_factorization_le_one (Int.natAbs_ne_zero.mpr (hne y))).mp hs p
+      rwa [Nat.factorization_def _ hp] at this
+    have := hle x
+    have := hle 0
+    rw [h2] at h1
+    push_cast at h1
+    omega
+  have habs : (fam.h x).natAbs = (fam.h 0).natAbs :=
+    (Nat.eq_iff_prime_padicValNat_eq _ _ (Int.natAbs_ne_zero.mpr ha)
+      (Int.natAbs_ne_zero.mpr hb)).mpr hval
+  rcases Int.natAbs_eq_natAbs_iff.mp habs with h | h
+  · exact h
+  · have := fam.sign x
+    rw [h] at this
+    omega
+
+-- c03f: the cube clause at N₀ = 0 is exactly "Odd, squarefree, unitSym" at each such d
+def binaryFamilyConstAt (b : ℕ) (d : ℤ) (hodd : Odd d) (hsq : Squarefree d) :
+    Even.BinaryFamily 0 where
+  b := b
+  h := fun _ => d
+  odd := fun _ => hodd
+  sqfree := fun _ => hsq
+  sign := fun _ => Iff.rfl
+  local_sq := fun _ _ _ => ⟨(d : ℚ_[_]), by push_cast; ring⟩
+  hom := fun _ _ => ⟨d * d, by ring⟩
+
+theorem cube0_iff {ℓ : ℕ} (W : WData ℓ) (unitSym : ℤ → Prop) :
+    (∀ d : ℤ, d ≠ 0 → W.Partitionable d → Z2Corank (selmerTwoPower (Etw ℓ d)) 0 →
+      ∀ b : ℕ, ∃ fam : Even.BinaryFamily 0, b ≤ fam.b ∧ fam.h 0 = d ∧
+        ∀ x, x ≠ 0 → unitSym (fam.h x)) ↔
+    (∀ d : ℤ, d ≠ 0 → W.Partitionable d → Z2Corank (selmerTwoPower (Etw ℓ d)) 0 →
+      Odd d ∧ Squarefree d ∧ unitSym d) := by
+  constructor
+  · intro h d hd hp hc
+    obtain ⟨fam, hb, h0, hu⟩ := h d hd hp hc 1
+    have hpos : 0 < fam.b := hb
+    let x : Fin fam.b → ZMod 2 := Pi.single ⟨0, hpos⟩ 1
+    have hx : x ≠ 0 := fun hx0 => by
+      have := congrFun hx0 ⟨0, hpos⟩
+      simp [x] at this
+    refine ⟨h0 ▸ fam.odd 0, h0 ▸ fam.sqfree 0, ?_⟩
+    have := hu x hx
+    rwa [binaryFamily_const_of_zero fam x, h0] at this
+  · intro h d hd hp hc b
+    obtain ⟨hodd, hsq, hu⟩ := h d hd hp hc
+    exact ⟨binaryFamilyConstAt b d hodd hsq, le_rfl, rfl, fun _ _ => hu⟩
+
+-- c03g: level-0 families are level-N families; so bullet 2 at N gives bullet 2 at 0, and the cube
+-- clause at 0 gives the cube clause at N
+def binaryFamilyOfZero (N : ℕ) (fam : Even.BinaryFamily 0) : Even.BinaryFamily N where
+  b := fam.b
+  h := fam.h
+  odd := fam.odd
+  sqfree := fam.sqfree
+  sign := fam.sign
+  local_sq := fun x p _ => fam.local_sq x p (by simp)
+  hom := fam.hom
+theorem evenScalar32_zero_of {ℓ N : ℕ} {L : Even.CentralNormalization (Ecurve ℓ)}
+    (h : Even.EvenScalar32 (Ecurve ℓ) N L) : Even.EvenScalar32 (Ecurve ℓ) 0 L := by
+  obtain ⟨Cev, C, H⟩ := h
+  exact ⟨Cev, C, fun fam => H (binaryFamilyOfZero N fam)⟩
+theorem cubeN_of_cube0 {ℓ N : ℕ} (W : WData ℓ) (unitSym : ℤ → Prop)
+    (h : ∀ d : ℤ, d ≠ 0 → W.Partitionable d → Z2Corank (selmerTwoPower (Etw ℓ d)) 0 →
+      ∀ b : ℕ, ∃ fam : Even.BinaryFamily 0, b ≤ fam.b ∧ fam.h 0 = d ∧
+        ∀ x, x ≠ 0 → unitSym (fam.h x)) :
+    ∀ d : ℤ, d ≠ 0 → W.Partitionable d → Z2Corank (selmerTwoPower (Etw ℓ d)) 0 →
+      ∀ b : ℕ, ∃ fam : Even.BinaryFamily N, b ≤ fam.b ∧ fam.h 0 = d ∧
+        ∀ x, x ≠ 0 → unitSym (fam.h x) := by
+  intro d hd hp hc b
+  obtain ⟨fam, hb, h0, hu⟩ := h d hd hp hc b
+  exact ⟨binaryFamilyOfZero N fam, hb, h0, hu⟩
+
+-- c03h: the alternative routes give bullet 2 (at N₀ ℓ, for every normalization of W.Lstar)
+open ZInQ.Manuscript.RC.PrintsArith in
+example (hK : KatoZetaLeaf) (hcm : CMjInteger) (hB : PoleS12.BCDTThmA) {ℓ : ℕ} (hℓ : 0 < ℓ)
+    {W : WData ℓ} (C : Even.CentralNormalization (Ecurve ℓ)) (hCW : C.Lstar = W.Lstar)
+    (hE : @Even.AppEFromKato (Ecurve ℓ) (PoleRC.curve_isElliptic (by exact_mod_cast hℓ.ne'))
+      (N₀ ℓ) C) :
+    ∀ L : Even.CentralNormalization (Ecurve ℓ), L.Lstar = W.Lstar →
+      Even.EvenScalar32 (Ecurve ℓ) (N₀ ℓ) L :=
+  fun L hLW => (scalar32_iff_even L hLW).mp
+    (AppE32Fixed.evenScalar32_of_kato_fixed hK hcm hB hℓ C hCW hE).2
+open ZInQ.Manuscript.RC.PrintsArith in
+example (hK : KatoZetaLeaf) (hcm : CMjInteger) {ℓ : ℕ} (hℓ : 0 < ℓ) {N : ℕ} (hN : N ≠ 0)
+    (L : Even.CentralNormalization (Ecurve ℓ))
+    (hE : @Even.AppEFromKato (Ecurve ℓ) (ecurve_isElliptic hℓ) N L) :
+    Even.EvenScalar32 (Ecurve ℓ) N L :=
+  GlueSweep.Even.evenScalar32_of_kato_ecurve hK hcm hℓ hN hE
+
+#print axioms binaryFamily_const_of_zero
+#print axioms cube0_iff
+
+end ZInQ.Manuscript.RC.Wiring
+```
+
+Output:
+
+```
+<scratch>/c03_G2E9.lean:27:8: warning: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+<scratch>/c03_G2E9.lean:33:8: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+<scratch>/c03_G2E9.lean:44:53: warning: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<scratch>/c03_G2E9.lean:90:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+<scratch>/c03_G2E9.lean:112:4: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  e ≤ -1
+  d ≤ -1
+  c ≤ -1
+  0 ≤ b ≤ 1
+  0 ≤ a ≤ 1
+  a - b ≤ -1
+  a + b ≥ 0
+where
+ a := ↑(padicValNat p (fam.h x).natAbs)
+ b := ↑(padicValNat p (fam.h 0).natAbs)
+ c := fam.h x * fam.h 0
+ d := fam.h 0
+ e := fam.h x
+'ZInQ.Manuscript.RC.Wiring.binaryFamily_const_of_zero' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'ZInQ.Manuscript.RC.Wiring.cube0_iff' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+EXIT 1
+```
+
+### c03b_G2E9.lean
+
+c03 with the final step of the valuation argument replaced by an explicit `have hfin` (and `dite_eq_*` for the deprecated `dif_*`). Diff against c03:
+
+```diff
+27c27
+<   exact dif_neg h
+---
+>   exact dite_eq_right h
+33c33
+<   exact dif_pos h
+---
+>   exact dite_eq_left h
+110,111c110,114
+<     rw [h2] at h1
+<     push_cast at h1
+---
+>     have hfin : ((padicValNat p (fam.h x).natAbs : ℤ) + padicValNat p (fam.h 0).natAbs) =
+>         2 * r.valuation := by
+>       rw [h2] at h1
+>       push_cast at h1
+>       linarith
+```
+
+Output (errors and axioms):
+
+```
+<scratch>/c03b_G2E9.lean:114:6: error: linarith failed to find a contradiction
+case h1
+fam : Even.BinaryFamily 0
+x : Fin fam.b → ZMod 2
+hne : ∀ (y : Fin fam.b → ZMod 2), fam.h y ≠ 0
+ha : fam.h x ≠ 0
+hb : fam.h 0 ≠ 0
+p : ℕ
+hp : Nat.Prime p
+this✝¹ : Fact (Nat.Prime p)
+r : ℚ_[↑⟨p, hp⟩]
+hr : ↑(fam.h x * fam.h 0) = r * r
+hab : fam.h x * fam.h 0 ≠ 0
+hr0 : r ≠ 0
+h2 : padicValInt p (fam.h x * fam.h 0) = padicValNat p (fam.h x).natAbs + padicValNat p (fam.h 0).natAbs
+hle : ∀ (y : Fin fam.b → ZMod 2), padicValNat p (fam.h y).natAbs ≤ 1
+this✝ : padicValNat p (fam.h x).natAbs ≤ 1
+this : padicValNat p (fam.h 0).natAbs ≤ 1
+h1 : padicValRat p ↑(fam.h x).natAbs + padicValRat p ↑(fam.h 0).natAbs = r.valuation + r.valuation
+a✝ : ↑(padicValNat p (fam.h x).natAbs) + ↑(padicValNat p (fam.h 0).natAbs) < 2 * r.valuation
+⊢ False
+failed
+'ZInQ.Manuscript.RC.Wiring.binaryFamily_const_of_zero' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'ZInQ.Manuscript.RC.Wiring.cube0_iff' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+EXIT 1
+```
+
+### c03c_G2E9.lean
+
+`push_cast` had turned the natural casts into `padicValRat`; c03c uses `Nat.cast_add` instead. Diff against c03b:
+
+```diff
+112,113c112
+<       rw [h2] at h1
+<       push_cast at h1
+---
+>       rw [h2, Nat.cast_add] at h1
+```
+
+Output:
+
+```
+<scratch>/c03c_G2E9.lean:44:53: warning: Variable name `hL` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hL
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+<scratch>/c03c_G2E9.lean:90:4: warning: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'ZInQ.Manuscript.RC.Wiring.binaryFamily_const_of_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZInQ.Manuscript.RC.Wiring.cube0_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT 0
+```
+
+### c04_G3.lean
+
+```lean
+import ZInQKernel.Contrib.OneProof.RC.EvenUpperCubes.Application
+import ZInQKernel.Contrib.OneProof.RC.Wiring.Leaves
+
+noncomputable section
+namespace ZInQ.Manuscript.RC.EvenUpperCubes
+open ZInQ.Manuscript SelmerTwoPower AddressGenuine AuxInputs EvenUpperText PrintsAnalytic Symbols Wiring
+open ZInQ.Contrib.CloudB3RC53 CoefficientDictionary ZInQ.Contrib.RC53Assist.AuxFactor
+
+attribute [local instance] Nat.fact_prime_two
+
+variable {ℓ : ℕ} {W : WData ℓ} {C : Even.CentralNormalization (Ecurve ℓ)}
+
+-- c04a: with the equality conjunct, both conclusions pass to `W`
+example (hS : SupportSpec W) (P : SourceFamily W C) (hCW : C.Lstar = W.Lstar)
+    (hRules : SourceRules hS P) (hℓ : 0 < ℓ) (hM : ModularNewform) (hH : HasseConvergence)
+    (hs : Even.EvenScalar32 (Ecurve ℓ) (N₀ ℓ) C)
+    (hP : W.Partitionable = partitionCertificate W hS (symbolFamily P hS)) :
+    EvenUpperRC11Inputs W := by
+  have h := rc11Inputs_of_sourceFamily hS P hCW hRules hℓ hM hH hs
+  rwa [withPartitionCertificate_eq hS _ hP] at h
+example (hS : SupportSpec W) (P : SourceFamily W C) (hCW : C.Lstar = W.Lstar)
+    (hRules : SourceRules hS P) (hℓ : 0 < ℓ) (hM : ModularNewform) (hH : HasseConvergence)
+    (hPrints : Prints) (hAppE : Even.AppEOutputs (Ecurve ℓ) (N₀ ℓ) C)
+    (hP : W.Partitionable = partitionCertificate W hS (symbolFamily P hS)) :
+    ∃ C₁ : ℤ, EvenUpper33b W C₁ := by
+  have h := evenUpper33b_of_sourceFamily hS P hCW hRules hℓ hM hH hPrints hAppE
+  rwa [withPartitionCertificate_eq hS _ hP] at h
+
+-- c04b: monotonicity: the reverse inclusion suffices
+theorem rc11_of_reverse (hS : SupportSpec W)
+    (A : SqClass (conductor W.S) → Config (SqClass (conductor W.S)) → ZMod 2)
+    (hrev : ∀ d, W.Partitionable d → partitionCertificate W hS A d)
+    (h : EvenUpperRC11Inputs (withPartitionCertificate W hS A)) : EvenUpperRC11Inputs W := by
+  obtain ⟨u, C₀, N, h1, h2, h3⟩ := h
+  exact ⟨u, C₀, N, h1, h2, fun d hd hp hc b => h3 d hd (hrev d hp) hc b⟩
+example (hS : SupportSpec W) (P : SourceFamily W C) (hCW : C.Lstar = W.Lstar)
+    (hRules : SourceRules hS P) (hℓ : 0 < ℓ) (hM : ModularNewform) (hH : HasseConvergence)
+    (hs : Even.EvenScalar32 (Ecurve ℓ) (N₀ ℓ) C)
+    (hrev : ∀ d, W.Partitionable d → partitionCertificate W hS (symbolFamily P hS) d) :
+    EvenUpperRC11Inputs W :=
+  rc11_of_reverse hS _ hrev (rc11Inputs_of_sourceFamily hS P hCW hRules hℓ hM hH hs)
+
+end ZInQ.Manuscript.RC.EvenUpperCubes
+```
+
+Output:
+
+```
+EXIT 0
+```
+
+### c04b_G3_forward.lean
+
+```lean
+import ZInQKernel.Contrib.OneProof.RC.EvenUpperCubes.Application
+import ZInQKernel.Contrib.OneProof.RC.Wiring.Leaves
+
+noncomputable section
+namespace ZInQ.Manuscript.RC.EvenUpperCubes
+open ZInQ.Manuscript SelmerTwoPower AddressGenuine AuxInputs EvenUpperText PrintsAnalytic Symbols Wiring
+open ZInQ.Contrib.CloudB3RC53 CoefficientDictionary ZInQ.Contrib.RC53Assist.AuxFactor
+
+variable {ℓ : ℕ} {W : WData ℓ}
+
+-- c04c: the plan's forward-only sketch (expected to fail: the cube clause needs the reverse)
+example (hS : SupportSpec W)
+    (A : SqClass (conductor W.S) → Config (SqClass (conductor W.S)) → ZMod 2)
+    (hfwd : ∀ d, partitionCertificate W hS A d → W.Partitionable d)
+    (h : EvenUpperRC11Inputs (withPartitionCertificate W hS A)) : EvenUpperRC11Inputs W := by
+  obtain ⟨u, C₀, N, h1, h2, h3⟩ := h
+  exact ⟨u, C₀, N, h1, h2, fun d hd hp hc b => h3 d hd hp hc b⟩
+
+end ZInQ.Manuscript.RC.EvenUpperCubes
+```
+
+Output:
+
+```
+<scratch>/c04b_G3_forward.lean:17:55: error: Application type mismatch: The argument
+  hp
+has type
+  W.Partitionable d
+but is expected to have type
+  (withPartitionCertificate W hS A).Partitionable d
+in the application
+  h3 d hd hp
+EXIT 1
+```

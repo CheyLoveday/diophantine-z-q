@@ -22,9 +22,10 @@ nor its citations. Checks that assume `E` take it as an explicit hypothesis `hE 
 | 1b R2 (`eq35 := Eq35InputsGenuineABoundedRP`) | consumer CHECKED; RP ⇒ RL and R ⇒ RL CHECKED; under `E`: R ⇔ RL and RP ⇒ R CHECKED; R ⇒ RP OPEN | **as R1: at least as strong relative to `E`, not shown equivalent** |
 | 2a S15 (vacuity trap) | the two tree statements CHECKED as stated; the trap also reaches the current form once tied to 2-power-torsion data (new: `regularityInputsHPKActual_iff`, CHECKED); the wired HPK is not tied and is target-shaped under `E`; ILP with u ≠ 0 needs H¹(L.finiteFibre 𝔭) ≠ 0 at every height-one 𝔭 ≠ (2) (CHECKED) | **whether ILP forces u = 0: OPEN** (missing theory: the Λ-adic coefficient module at 𝔭 and its cohomology) |
 | 2b S16 / R6 | range of the x = 0 clause CHECKED (every final family); the tree has the predicate (`SelmerCorankOneOverK ℓ D.kfin`, RC/Skeleton/Steps.lean:155); R6 ⇐ current CHECKED (weaker); the base_zero consumers close under R6 (CHECKED); height_one and clearing close only as `SelmerCorankOneOverK ℓ D.kfin → target` (CHECKED) | **R6 is a gain if `RCSteps.height_one` and `RCSteps.clearing` take the premise `SelmerCorankOneOverK ℓ D.kfin`.** The skeleton has that premise where it uses them (RC/Skeleton/Skeleton.lean:152, before :159 and :170) |
-| 3 | pending | |
-| 4 | pending | |
-| 5 departure 28 | pending | |
+| 3a G-2 | composition CHECKED; seeds exactly at `HasReference` types CHECKED (symbols zero off `HasReference`, no unit seed there; seeds at every `HasReference` type; `PreparedType ⇒ HasReference`) | route ⇒ `AuxFactorInputs W` CHECKED; **converse OPEN** (obstruction: `BudgetRealization` needs genuine `GaloisConstituentModel`s of a fixed `SourceFamily`'s readings, which an abstract alphabet and table do not provide). The route is stronger or equal |
+| 3b E-9 | pinned ⇒ current CHECKED (∃-introduction; also the tree's `rc11Inputs_of_fixedLevel`); at N₀ = 0 `local_sq` ranges over every prime (CHECKED); **every `BinaryFamily 0` is constant** (new, CHECKED); the cube clause at N₀ = 0 is exactly "∀ partitionable corank-zero d ≠ 0: d odd, squarefree, `unitSym d`" (CHECKED); bullet 2 at any N implies bullet 2 at 0, and the cube clause at 0 implies it at any N (CHECKED); both alternative routes give bullet 2 from their hypotheses (CHECKED) | **pinned ⇒ current; current ⇒ pinned OPEN.** The N₀ = 0 reading of the current field is incomparable with the pinned form part by part: weaker bullet 2, stronger cube clause. Pinning is not weaker at the same count |
+| 4 G-3 | with the equality conjunct, `EvenUpperRC11Inputs W` and `∃ C₁, EvenUpper33b W C₁` CHECKED; the reverse inclusion alone suffices (monotonicity CHECKED); the forward-only sketch FAILS to elaborate (error kept) | the scan's correction confirmed in Lean. The weakest conjunct that works is `∀ d, W.Partitionable d → partitionCertificate … d` (the reverse of the plan's sketch) |
+| 5 departure 28 | the brief's term elaborates (CHECKED) | **hprimId's regularity content is redundant.** What remains is the interface identification `D.uPrim Fam 0` = the t-expansion of `uprim` |
 
 ## Item 1: the fold direction of R1 and R2
 
@@ -140,6 +141,103 @@ regularity conjunct at each ring instance (h, k′): `RegularityInputsHPK`, `Reg
     its own `hSelK` (Skeleton.lean:152). This changes the RCSteps interface, not a frozen chain file. Stopped
     here, as the brief asks.
 
+## Item 3: G-2 and the E-9 pin
+
+### (a) G-2
+
+- **Composition, CHECKED (c03a):** `auxFactorInputs_of_compatible_partition P hS hL hReal hpart : AuxFactorInputs
+  W` (RC/AuxInputs/Assembly.lean:161; target RC/Wiring/AuxFactor3.lean:89), with variables `P : SourceFamily W L`,
+  `hS : SupportSpec W`, `hL : LstarTarget W.toRCData`, `hReal : ∀ τ h B, (P τ h).BudgetRealization hS B`,
+  `hpart : ∀ d, partitionCertificate W hS (symbolFamily P hS) d → W.Partitionable d`. Statuses as in the scan:
+  `P` from `sourceFamily_of_prints` (Assembly.lean:81: print-new `WaldspurgerNonvanishing`, `WaldspurgerCor2`,
+  `RamseyAlgebraicModel`, Prints `bcdt`, proved `HasseConvergence`, data `hcond`, `EvenLowerBound` from (3.2));
+  `hS` proved; `hL` proved; `hReal` open; `hpart` data.
+- **Seeds, CHECKED (c03b):** `symbolFamily_eq_zero : ¬ HasReference W τ → symbolFamily P hS τ = fun _ => 0`;
+  `symbolFamily_eq_source : (h : HasReference W τ) → symbolFamily P hS τ = (P τ h).symbol hS`;
+  `no_unitSeed_of_not_hasReference : ¬ HasReference W τ → ¬ ∃ Γ, IsUnitSeed (evenSign W.S) (symbolFamily P hS τ)
+  Γ`; at every `HasReference` type a unit seed exists (from `rules_and_seed` and `hReal`); and `PreparedType W
+  (evenTypes W.S hS.1) τ → HasReference W τ` (`prepared_hasReference`, Source.lean:31). So the route has seeds at
+  exactly the `HasReference` types.
+- **Converse (`AuxFactorInputs W` ⇒ the route's inputs): OPEN.** `AuxFactorInputs` is existential in the
+  alphabet `L`, type data `T` and table `A`, constrained only by rules, vanishing off filters, seeds at
+  prepared types and the forward certificate. The route needs a `SourceFamily W L` over `SqClass (conductor
+  W.S)` and, for every reference type and budget B, a `BudgetRealization`: a `GaloisConstituentModel` of the
+  source's reading with Fourier and theta data and a coefficient comparison (Assembly.lean:47–58). None of this
+  can be produced from `A`. Nor was it refuted: a refutation would need a W with `AuxFactorInputs W` and no
+  realizations, which needs a non-existence theorem for the genuine models that the tree does not have.
+
+### (b) E-9
+
+- **pinned ⇒ current, CHECKED (c03c):** `rc11_of_pinned : EvenUpperRC11InputsPinned W → EvenUpperRC11Inputs W`
+  (`EvenUpperRC11InputsPinned` is the field with `N₀ := EvenUpperText.N₀ ℓ`, Faithful.lean:43). The tree's own
+  pinned form gives the same (`rc11Inputs_of_fixedLevel`, Faithful.lean:254, CHECKED).
+- **The N₀ = 0 reading, CHECKED.** `(p : ℕ) ∣ 2 * 0` for every prime (c03d), so `local_sq` asks h_x·h_0 to be a
+  square in every ℚ_p. New lemma `binaryFamily_const_of_zero (fam : Even.BinaryFamily 0) (x) : fam.h x = fam.h
+  0` (c03e, through c03c's final file): v_p(h_x h_0) is even for every p, so squarefreeness gives v_p(h_x) =
+  v_p(h_0) for every p, hence |h_x| = |h_0|, and `sign` gives equality. At N₀ = 0:
+  - cube clause, CHECKED (`cube0_iff`): equivalent to `∀ d ≠ 0, W.Partitionable d → Z2Corank (selmerTwoPower
+    (Etw ℓ d)) 0 → Odd d ∧ Squarefree d ∧ unitSym d`. Every partitionable corank-zero d must itself be a unit
+    of the supplied predicate (and then, by (3.3a), have L_*(d) ≠ 0 and v₂ L_*(d) ≤ 2ω(d) + C₀);
+  - bullet 2: `EvenScalar32 (Ecurve ℓ) 0 L` quantifies only over constant families, so it reduces to
+    single-parameter statements. CHECKED (`evenScalar32_zero_of`): `EvenScalar32 E N L → EvenScalar32 E 0 L` at
+    every N. The cube clause at 0 implies the cube clause at every N (`cubeN_of_cube0`, CHECKED).
+  So neither the pinned form nor the N₀ = 0 reading implies the other as a whole: at 0 bullet 2 is weaker and
+  the cube clause stronger. **current ⇒ pinned: OPEN.** The obstruction: the current field's witness N₀ is
+  arbitrary, and no transport of binary families or of (3.2) between levels other than the inclusion
+  `BinaryFamily 0 ⊆ BinaryFamily N` is in the tree.
+- **Alternative routes, CHECKED (c03h).** `(evenScalar32_of_kato_fixed hK hcm hB hℓ C hCW hE).2` with
+  `scalar32_iff_even` gives `∀ L, L.Lstar = W.Lstar → EvenScalar32 (Ecurve ℓ) (N₀ ℓ) L` (bullet 2 of the pinned
+  form). `evenScalar32_of_kato_ecurve hK hcm hℓ hN hE : EvenScalar32 (Ecurve ℓ) N L` at any N ≠ 0. Hypotheses:
+  `KatoZetaLeaf` (PRINT in the tree's lane RC9 vocabulary; not a kinds.tsv row and not in `Prints`; manuscript
+  bibitem `kato`, cited without a number at tex 1886, and App E cites numbered results such as "Proposition 8.12"
+  at tex 6895, UNVERIFIED); `CMjInteger` (GLUE;
+  no row); `PoleS12.BCDTThmA` (from `Prints.bcdt`; bibitem `bcdt`, Theorem A, UNVERIFIED); `AppEFromKato (N₀ ℓ) C`
+  (ELLIOT, open: App E, tex 6846–7787). These add rows; they are a route, not a fold gain.
+
+## Item 4: G-3's equality
+
+- **CHECKED (c04a):** with `hP : W.Partitionable = partitionCertificate W hS (symbolFamily P hS)`,
+  `rc11Inputs_of_sourceFamily … ` rewritten by `withPartitionCertificate_eq hS _ hP` gives `EvenUpperRC11Inputs
+  W`, and `evenUpper33b_of_sourceFamily …` gives `∃ C₁, EvenUpper33b W C₁`.
+- **Monotonicity, CHECKED (c04b):** `rc11_of_reverse (hrev : ∀ d, W.Partitionable d → partitionCertificate W hS
+  A d) : EvenUpperRC11Inputs (withPartitionCertificate W hS A) → EvenUpperRC11Inputs W`, and the composition with
+  `rc11Inputs_of_sourceFamily` under `hrev` alone.
+- **Forward-only (the plan's sketch): fails to elaborate (c04c).** The cube clause's hypothesis needs the
+  certificate from `W.Partitionable d`. Error, whole:
+  ```
+  c04b_G3_forward.lean:17:55: error: Application type mismatch: The argument
+    hp
+  has type
+    W.Partitionable d
+  but is expected to have type
+    (withPartitionCertificate W hS A).Partitionable d
+  in the application
+    h3 d hd hp
+  ```
+  This is a failed attempt, not a refutation. It agrees with the scan's abstract check c04. For the fused leaf
+  the cheapest faithful conjunct is the equality (aux_factor uses the forward inclusion, even_upper the
+  reverse one).
+
+## Item 5: departure 28 (base_zero's hprimId)
+
+- **CHECKED (c05a):** for `M : BaseZeroCoreText D Fam P` and `hSel : SelmerCorankOneOverK ℓ D.kfin`,
+  `coord_regular rhoT rhoT_maximalIdeal M.Dm (hcentral_of_selmer hSel M.central) M.z (rowOf (baseLam M.pd2 M.ψ
+  M.cz) M.e2) M.uprim M.hu` elaborates, with type `∃ u₀ : Rings.LambdaT, algebraMap Rings.LambdaT (FractionRing
+  Uniform.Lambda) u₀ = M.uprim ∧ Central.IsClassFunctionalCoord (M.Dm.map rhoT) (fun i => rhoT (M.z i)) (fun i
+  => rhoT (rowOf … i)) (rhoT u₀)`. Packaged as `BaseZeroCoreText.uprim_regular` (c05b), which does not use
+  `hprimId`. `M.toCore hSel` elaborates (c05c).
+- **So hprimId's regularity content is redundant.** The regularity of `uprim` at (t), and the residue of its
+  integral representative as the central coordinate, follow from `central`, `hu` and the leaf's premise. This is
+  the text's local argument (tex 4362–4369) already in the tree.
+- **What remains of departure 28:** the identification of the interface series `D.uPrim Fam 0` with the
+  t-expansion of `uprim`. Given the regularity, `IsTExpansion uprim U` determines U (`IsTExpansion.unique_right`,
+  RC/Wiring/Uniform.lean:122). The text fixes it by "for the same coordinates as above" (tex 4334–4335), and the
+  discharger chooses the data (RCLeaves.data, Leaves.lean:604–606). Nothing else in the field is
+  conclusion-shaped. The regularity of `D.uPrim F x` at t = 0 is part of the interface's type (`PowerSeries`,
+  RC/Skeleton/Steps.lean:115), an already recorded departure, and is not added by hprimId. The vanishing
+  u_{prim,0}(0) = 0 is not in hprimId: it comes from `limit` and the Heegner data through `baseZero_core`.
+  **Departure 28 should be reworded as "interface identification (definition)", not conclusion-shaped.**
+
 ## Checks
 
 | item | declarations (file:line) | statement checked | outcome | conclusion |
@@ -156,6 +254,14 @@ regularity conjunct at each ring instance (h, k′): `RegularityInputsHPK`, `Reg
 | 2a | `InnerLimitSwitchPinned.fiberDim_eq_pinned` InnerLimitAddressPin.lean:460 | `RegularityInputsILP ℓ h k u → u ≠ 0 → ∀ P, height 1, ≠ (2) → ∃ … L, 1 ≤ finrank (H¹ (L.finiteFibre P))` | passed (c02) | necessary condition for ILP |
 | 2b | `PrimRegularityInputsHPK` GenuineSwitchHPK.lean:237 | the x = 0 instance at every final family | passed (c02) | S16 range |
 | 2b | `baseZeroInputsCST_of_leaf` Assembly.lean:172, `clearingTarget_of_G3Q2` ClearingFull.lean:104 | R6 ⇐ HPK; R6 + hSel ⇒ HPK; R6 ⇒ BaseZeroTarget; R6 ⇒ BaseZeroInputsCST; R6 ⇒ (hSel → HeightOneTarget), (hSel → ClearingTarget); R6 ⇒ InLamHalf at x ≠ 0 | c02: `Unknown identifier BaseZeroAssembly.BaseZeroInputsCST` (the namespace was wrong); c02r (namespace fixed): passed | R6 closes base_zero; height_one, clearing need the premise |
+| 3a | `auxFactorInputs_of_compatible_partition` AuxInputs/Assembly.lean:161 | `(P hS hL hReal hpart) : AuxFactorInputs W` | passed (c03) | composition holds |
+| 3a | `symbolFamily` Assembly.lean:91, `prepared_hasReference` Source.lean:31, `rules_and_seed` Assembly.lean:60 | `¬ HasReference W τ → symbolFamily P hS τ = fun _ => 0`; `HasReference W τ → symbolFamily P hS τ = (P τ h).symbol hS`; no unit seed off `HasReference`; a seed at every `HasReference` type; `PreparedType … τ → HasReference W τ` | passed (c03) | seeds exactly at `HasReference` |
+| 3b | `rc11Inputs_of_fixedLevel` Faithful.lean:254 | `EvenUpperRC11InputsPinned W → EvenUpperRC11Inputs W`; `FixedLevelInputs W → EvenUpperRC11Inputs W` | passed (c03) | pinned ⇒ current |
+| 3b | `BinaryFamily` EvenSource.lean:144 (`local_sq` :155) | `(p : ℕ) ∣ 2 * 0`; `∀ fam : BinaryFamily 0, ∀ x, fam.h x = fam.h 0`; `cube0_iff`; `EvenScalar32 E N L → EvenScalar32 E 0 L`; cube at 0 ⇒ cube at N | c03 (rerun): `omega could not prove the goal` (`push_cast` had turned the casts into `padicValRat`), sorry in two declarations; c03b: `linarith failed` (same cause); c03c: passed (errors whole in the log) | N₀ = 0 reading settled |
+| 3b | `evenScalar32_of_kato_fixed` AppE32Fixed/Fixed.lean:28, `evenScalar32_of_kato_ecurve` GlueSweep/EvenKato.lean:31, `scalar32_iff_even` Faithful.lean:206 | bullet 2 at `N₀ ℓ` for every L with `L.Lstar = W.Lstar`; `EvenScalar32 (Ecurve ℓ) N L` at N ≠ 0 | passed (c03) | routes give bullet 2 |
+| 4 | `rc11Inputs_of_sourceFamily` Application.lean:253, `evenUpper33b_of_sourceFamily` :263, `withPartitionCertificate_eq` AuxInputs/Assembly.lean:142 | with `hP` (equality): `EvenUpperRC11Inputs W`, `∃ C₁, EvenUpper33b W C₁`; with `hrev` alone: `EvenUpperRC11Inputs W` | passed (c04) | equality or reverse inclusion suffices |
+| 4 | same | forward inclusion only ⇒ `EvenUpperRC11Inputs W` | c04b: `Application type mismatch … hp has type W.Partitionable d but is expected to have type (withPartitionCertificate W hS A).Partitionable d` | sketch does not elaborate |
+| 5 | `coord_regular` Coordinate47.lean:114, `hcentral_of_selmer` BaseZeroLimit/Central.lean:177, `rhoT`/`rhoT_maximalIdeal` Rings/LambdaT.lean:65, :81, `rowOf`/`baseLam` BaseZeroLam/Lam.lean:121, :65 | the brief's term, type `∃ u₀ : LambdaT, algebraMap _ _ u₀ = M.uprim ∧ IsClassFunctionalCoord (central)` | passed (c05) | hprimId's regularity redundant |
 
 All passing theorems depend on `[propext, Classical.choice, Quot.sound]` only.
 
@@ -167,17 +273,26 @@ Scan (docs/research/rcleaves-scan-1128.md at 7e0de2e0):
 |---|---|
 | "The regularity clauses of eq35 and prim_regular reduce to u ∈ Λ[1/2] plus hE" (structural finding 2) | UNCHECKED → **CHECKED** (c01c, c01f) |
 | D11 / S15: the trap | CHECKED for the finite-data tie; **extended**: the same collapse holds for the current HPK form when tied (c02c). Whether the trap reaches ILP is OPEN |
+| G-2 (route, seeds exactly at `HasReference` types; converse not derivable) | composition and seed placement UNCHECKED → **CHECKED**; converse stays not derived (**OPEN**, obstruction `BudgetRealization`) |
+| E-9 pinned ⇒ current; at N₀ = 0 families are constant, bullet 2 concerns constant families, the cube clause becomes "every partitionable corank-zero d satisfies `unitSym d`" | UNCHECKED → **CHECKED** (constancy proved, `binaryFamily_const_of_zero`); the cube clause also forces d odd and squarefree; "neither form implies the other" CHECKED part by part (bullet 2 at N ⇒ at 0; cube at 0 ⇒ at N) |
+| E-9 alternatives give bullet 2 modulo `AppEFromKato` | UNCHECKED → **CHECKED** |
+| G-3 "refuted as sketched; V with the equality conjunct" | **CHECKED** in Lean on the RC/ declarations (c04, c04b); the reverse inclusion alone also suffices |
+| departure 28 (hprimId conclusion-shaped) | **REFUTED as stated** (c05: the regularity is derivable from `central`, `hu`, `hSel`); what remains is an interface identification, as the integrator's check said |
 
 Plan (appendix-plan-1128.md, second pass), rows in its format:
 
 | # | field | departure | kind |
 |---|---|---|---|
+| S8 | base_zero | typecheck-1128 c05: `hprimId`'s regularity at (t) is derivable from `central`, `hu` and `SelmerCorankOneOverK` (`coord_regular` ∘ `hcentral_of_selmer`, CHECKED); it adds only the interface identification `D.uPrim Fam 0` = t-expansion of `uprim` | definition (not conclusion-shaped) |
 | S14 | eq35, prim_regular | CHECKED (typecheck-1128 c01): under `E`, `RegularityInputsHPK u ↔ u ∈ Λ[1/2]`, `PrimRegularityInputsHPK ↔ PrimRegularityInputs`, `Eq35InputsGenuineABoundedR ↔ …RL` | conclusion-shaped (confirmed) |
 | S15 | prim_regular | CHECKED: the trap reaches any form tied to 2-power-torsion actual fibres, HPK included (`regularityInputsHPKActual_iff`); the wired HPK is not tied. ILP with u ≠ 0 needs H¹(L.finiteFibre 𝔭) ≠ 0 at every odd height-one 𝔭 (CHECKED); whether ILP forces u = 0 is OPEN | trap; refined |
 | S16 | prim_regular | CHECKED: the x = 0 clause ranges over every final family; its consumers are base_zero (has the corank premise), height_one and clearing (used in the skeleton only after `hSelK`, Skeleton.lean:152) | scope; for the owner |
 
 - R1. CHECKED: consumers. Fold direction: ILP ⇒ PRI; under `E`, HPK ⇔ PRI, so ILP ⇒ HPK; HPK ⇒ ILP OPEN (needs R10). **Stronger-or-equal relative to `E`; not an equivalent swap as it stands.**
 - R2. Same as R1, through RL (`Eq35InputsGenuineABoundedRL`): R ⇔ RL under `E`; RP ⇒ RL; RL ⇒ RP OPEN.
+- G-2. CHECKED: route ⇒ `AuxFactorInputs W`, seeds exactly at `HasReference` types. Converse OPEN (`BudgetRealization`).
+- G-3. CHECKED with `W.Partitionable = partitionCertificate W hS (symbolFamily P hS)`, or the reverse inclusion alone; the forward-only sketch does not elaborate.
+- E-9. CHECKED pinned ⇒ current; current ⇒ pinned OPEN; at N₀ = 0 the current field has constant families (CHECKED), so it is not a faithful reading; pinning is not weaker (owner's call).
 - R6. CHECKED weaker. base_zero closes; `RCSteps.height_one` and `RCSteps.clearing` need the premise
   `SelmerCorankOneOverK ℓ D.kfin` (cheap; skeleton has it at :152). Not a change to a frozen chain file.
 
@@ -187,6 +302,8 @@ Plan (appendix-plan-1128.md, second pass), rows in its format:
 |---|---|---|
 | regularity "also holds at the unknown full-corank-one base" | 4922–4923 | OK (the scope is full corank one; the Lean field asks more, S16) |
 | "The same proof applies at the unknown full-corank-one base … rank-one start" | 5196–5199 | OK as a sketch; unverified in Lean beyond the base_zero route |
+| "u_{prim,0}(0) = ũ₀(0) = 0 for the same coordinates as above. The primitive coordinate is regular at (t) by the local argument below" | 4334–4336 | OK (regularity: the local argument is `coord_regular`, CHECKED on the leaf's fields; "same coordinates": an interface identification) |
+| "This proves regularity at (t) and u_{prim,0}(0) = 0 directly" | 4368–4369 | OK for the regularity (CHECKED, c05); the vanishing rests on (4.5) and the height formula, not rechecked here |
 
 ## Known issues
 
@@ -195,3 +312,8 @@ Plan (appendix-plan-1128.md, second pass), rows in its format:
   it was read, not type-checked.
 - The x = 0 use inside the clearing proof (`clearingTarget_of_inputs`, Clearing.lean:225) was not traced; the
   conclusion for R6 rests on the statement of `ClearingTarget`, which has no Selmer premise.
+- Rule breach: the first run of check c03 started while build target 10 was still running, so two of this run's
+  Lean processes overlapped for about a second (the check failed at the import; log, "Rule breach"). Every other
+  build and check ran alone.
+- `binaryFamily_const_of_zero` and `cube0_iff` are scratch theorems over the tree's definitions; they are not in
+  the tree.
