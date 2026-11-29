@@ -3,7 +3,7 @@ article_id: af_70dd910be7c9583b5f9744da
 declaration: def
 origin: cited
 statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves88.silverbergZarhinThm34Printed
+lean: HDec.HSyn.OpenResearchLeaves89.silverbergZarhinThm34Printed
 ---
 
 # Grothendieck's semistable reduction theorem

@@ -10,9 +10,9 @@ web access (`docs/research/locators.md`) read some of them, as marked; the other
 
 ## The decomposition
 
-The minimal height hypothesis is proved from the thirty statements of the chapter in the project's
-assembly of the proof of the manuscript's Theorem 4.1; the trust assessment of that proof is the
-project-authored note `docs/research/h-trust.md`.
+The minimal height hypothesis is proved from the twenty-nine statements of the chapter in the
+project's assembly of the proof of the manuscript's Theorem 4.1; the trust assessment of that proof
+is the project-authored note `docs/research/h-trust.md`.
 
 ## Pazuki bound
 
@@ -34,14 +34,6 @@ arXiv:2202.05818v2: Fact 4.20 in §4.19, p. 28, with the conventions on pp. 2–
 *Galois representations*, Ann. Fac. Sci. Toulouse Math. (6) 13 (2004). Kato's §11.3, Taylor and the
 journal numbering of Gee are unverified.
 
-## Javanpeykar bound
-
-A. Javanpeykar, *Polynomial bounds for Arakelov invariants of Belyi curves*, Algebra Number Theory 8
-(2014), Theorem 1.1.1, p. 90 (arXiv:1403.6404v1, p. 1), and §2.3, p. 98 (arXiv p. 9); the
-manuscript's citation. AI-read: arXiv:1403.6404v1, pp. 1 and 9, and p. 90; p. 98 not checked.
-Independence of the height: G. Faltings, Invent. Math. 73 (1983), 349–366; P. Deligne, Sém. Bourbaki
-616 (1983/84); locators unverified.
-
 ## Carayol conductor
 
 H. Darmon, F. Diamond and R. Taylor, *Fermat's Last Theorem*, Current Developments in Mathematics
@@ -60,15 +52,18 @@ defined on p. 613; the manuscript's citation (`diophantine_zq.tex`, lines 588–
 ## Berger monodromy theorem
 
 L. Berger, *Représentations $p$-adiques et équations différentielles*, Invent. Math. 148 (2002),
-219–284, the manuscript's citation; its theorem number in the journal is unverified. In arXiv
-math/0102179v3 it is Théorème 0.6 = Théorème 5.19, pp. 6 and 56. An earlier AI reading of the author
-copy, with no recorded hash or quote, gives Théorème 0.7, p. 6, proved as Corollaire 5.22, with
-Théorème 0.8 there Sen's theorem. The typeset journal pages are unread. Potential semistability in
-the sense of J.-M. Fontaine, *Représentations $p$-adiques semi-stables*, Astérisque 223 (1994), Exp.
-III: potential $B_{\rm st}$-admissibility, 5.6.1, p. 166; admissibility by dimension, 1.8.5, pp.
-134–135; $B_{\rm st}$ inside $B_{\rm dR}$ as in J.-M. Fontaine, *Le corps des périodes $p$-adiques*,
+219–284, the manuscript's citation: Théorème 0.7, p. 6, proved as Corollaire 5.22, p. 52, read in
+the author's post-referee copy (dated May 2002). Two refereed papers cite it as Théorème 0.7 of the
+journal paper (Diamond–Flach–Guo, Ann. Sci. ÉNS 37 (2004), p. 669; Ohkubo, Algebra Number Theory 7
+(2013), p. 1978); in arXiv math/0102179v3 it is Théorème 0.6 = Théorème 5.19, pp. 6 and 56. The
+journal pages were not compared. Potential semistability in the sense of J.-M. Fontaine,
+*Représentations $p$-adiques semi-stables*, Astérisque 223 (1994), Exp. III: potential
+$B_{\rm st}$-admissibility, 5.6.1, p. 166; admissibility by dimension, 1.8.5, pp. 134–135;
+$B_{\rm st}$ inside $B_{\rm dR}$ as in J.-M. Fontaine, *Le corps des périodes $p$-adiques*,
 Astérisque 223 (1994), Exp. II, 4.2.4–4.2.5, p. 86. The basis form: P. Colmez, Astérisque 319
-(2008), 117–186, Théorème 0.1, p. 118 (a corroborating record, not this row's source).
+(2008), 117–186, Théorème 0.1, p. 118 (a corroborating record, not this row's source). AI-read: a
+three-lens adversarial reading of page images of the author copy, 2026-11-27
+(docs/research/berger-thm07-readings-1129.md); no person has read these pages.
 
 ## Pan Theorem 1.0.4
 
@@ -172,17 +167,6 @@ J. Voight, *Quaternion Algebras*, Graduate Texts in Mathematics 288, Springer (2
 J.-F. Boutot, H. Carayol, *Uniformisation $p$-adique des courbes de Shimura : les théorèmes de
 Čerednik et de Drinfeld*, Astérisque 196–197 (1991), 45–158, Ch. III, 0.5 (p. 127) and 1.5 (p. 129).
 
-## Boutot–Carayol III 1.4
-
-J.-F. Boutot, H. Carayol, Astérisque 196–197 (1991), Ch. III, 1.1–1.4 (pp. 127–129).
-
-## Milne 14.8, Deligne Hodge II 4.4.3
-
-J. S. Milne, *Introduction to Shimura varieties*, in *Harmonic Analysis, the Trace Formula, and
-Shimura Varieties*, Clay Math. Proc. 4 (2005), 265–378, Theorem 14.8 (p. 352) and its use on p. 354,
-Theorem 3.12 (pp. 291–292), Proposition 3.8 (p. 290), Theorem 6.8 (p. 319); P. Deligne, *Théorie de
-Hodge II*, Publ. Math. IHÉS 40 (1971), Rappel (4.4.3), p. 51.
-
 ## Milne §14, Def. 12.8
 
 J. S. Milne, *Introduction to Shimura varieties*, Clay Math. Proc. 4 (2005), §14, pp. 353–355 (the
@@ -221,6 +205,27 @@ height of §2.3, p. 351, and the normalization and the weakening on p. 352. The 
 Duke paper, §9, proof of Lemme 9.1, p. 2098. AI-read: three-lens adversarial readings of page
 images, 2026-11-27 and 2026-11-28 (docs/research/sga7-conrad-duke-readings-1128.md and
 docs/research/item-m-adversarial-readings.md); no person has read these pages.
+
+## von Kanel bound
+
+R. von Känel, *The effective Shafarevich conjecture for abelian varieties of $\mathrm{GL}_2$-type*,
+Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8, with the stable Faltings height of §2.1, p. 5, the
+curves, (4.1) and (4.2) on p. 8, and the proof on p. 9; read in the publisher's version of record
+(DOI 10.1017/fms.2021.29, CC BY 4.0). The proof rests on A. Javanpeykar, *Polynomial bounds for
+Arakelov invariants of Belyi curves*, Algebra Number Theory 8 (2014), Theorem 1.1.1, p. 90, the
+manuscript's citation, and on F. Diamond and J. Shurman, *A First Course in Modular Forms*, GTM 228,
+§3.9. AI-read: a three-lens adversarial reading of page images of the version of record, 2026-11-28
+(docs/research/vonkanel-lemma41-readings-1128.md); no person has read these pages.
+
+## Milne 14.8, Boutot–Carayol III 1.4
+
+J. S. Milne, *Introduction to Shimura varieties*, in *Harmonic Analysis, the Trace Formula, and
+Shimura Varieties*, Clay Math. Proc. 4 (2005), 265–378, Theorem 14.8 (p. 352) and its use on p. 354,
+Theorem 3.12 (pp. 291–292), Proposition 3.8 (p. 290), Theorem 6.8 (p. 319); P. Deligne, *Théorie de
+Hodge II*, Publ. Math. IHÉS 40 (1971), Rappel (4.4.3), p. 51; J.-F. Boutot, H. Carayol, Astérisque
+196–197 (1991), Ch. III, 1.1–1.4 (pp. 127–129); J. S. Milne, *Points on Shimura varieties mod p*,
+Proc. Sympos. Pure Math. 33, Part 2 (1979), 165–184, Lemma 1.1 and Theorem 1.2 (pp. 169–170), Remark
+1.4(b) and §2 (pp. 170–172).
 
 ## Fontaine Theorem 2
 

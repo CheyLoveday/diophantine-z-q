@@ -26,10 +26,10 @@ top degree along the zero section. By the constructibility statement of EGA IV (
 in Lean, every stable Faltings height in the sense above is such a height; the converse is not
 proved here.
 
-Of these four statements, two are published statements and two are consequences of published
+Of these four statements, three are published statements and one is a consequence of published
 theorems; none is proved here.
 
 - [Pazuki's comparison of the theta height with the Faltings height](pazuki-bound.md)
-- [Javanpeykar's bound for curves with a Belyi map](javanpeykar-bound.md)
 - [The isogeny theorem of Gaudron and Rémond](gaudron-remond-isogeny-bound.md)
 - [The lower bound for the Faltings height](bost-lower-bound.md)
+- [Von Känel's bound for the heights of modular Jacobians](javanpeykar-bound.md)

@@ -3,7 +3,7 @@ article_id: af_095c27de41c3a3a60de425ba
 declaration: def
 origin: cited
 statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves88.afConradThm514
+lean: HDec.HSyn.OpenResearchLeaves89.afConradThm514
 ---
 
 # Frobenius on the Tate module of Shimura's abelian variety
