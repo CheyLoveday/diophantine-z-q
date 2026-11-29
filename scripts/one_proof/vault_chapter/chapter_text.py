@@ -298,10 +298,10 @@ A. Grothendieck, *Éléments de géométrie algébrique IV, Étude locale des sc
 For every noetherian ring $R$ all of whose localizations at primes are integrally closed domains, and every abelian scheme $\mathcal A$ of relative dimension $2$ over $\operatorname{Spec}R$ with a ring homomorphism $\iota:\mathcal O\to\operatorname{End}(\mathcal A)$, there is a closed immersion of $\mathcal A$ into some $\mathbb P^N_R$ over $R$.
 """,
         caveat=r"""
-Raynaud prints, at the opening of Chapter XI of his Lecture Notes, that an abelian scheme over a normal base is projective over it, a theorem of Grothendieck proved in that chapter (Théorème XI 1.4); Chapter XII recalls it for an integral, geometrically unibranch base, which covers the noetherian normal case one component at a time. "Projectif" is read in the sense of EGA II (5.5.2); over the affine base it gives the closed immersion into $\mathbb P^N_R$ (EGA II (5.5.4)(ii)), and the other usual readings give the same (EGA II (5.5.3)(ii) and (5.5.4)(i)). The action of $\mathcal O$ plays no part. Restricted to affine opens of the moduli curve, it gives the projectivity of the universal false elliptic curve that the level-three construction uses, in place of the earlier argument through Buzzard's polarization. The page of Théorème XI 1.4 itself was not read.
+The project cites it to Théorème XI 1.4 of Raynaud's Lecture Notes, for abelian schemes over a normal base. No lawful copy of the volume has been read: the pages read earlier came from a copy that has been withdrawn. "Projectif" is read in the sense of EGA II (5.5.2); over the affine base it gives the closed immersion into $\mathbb P^N_R$ (EGA II (5.5.4)(ii)), and the other usual readings give the same (EGA II (5.5.3)(ii) and (5.5.4)(i)). The action of $\mathcal O$ plays no part. Restricted to affine opens of the moduli curve, it gives the projectivity of the universal false elliptic curve that the level-three construction uses, in place of the earlier argument through Buzzard's polarization.
 """,
         src=r"""
-M. Raynaud, *Faisceaux amples sur les schémas en groupes et les espaces homogènes*, Lecture Notes in Mathematics 119, Springer (1970), Chapter XI, §1, p. 159, and Chapter XII, p. 185, read in the publisher's preview; A. Grothendieck, EGA II, Publ. Math. IHÉS 8 (1961), (4.1.1), (5.1.1)–(5.1.2) and (5.5.1)–(5.5.6), pp. 71, 94 and 103–105; EGA IV₂, Publ. Math. IHÉS 24 (1965), (5.13.5), p. 133.
+M. Raynaud, *Faisceaux amples sur les schémas en groupes et les espaces homogènes*, Lecture Notes in Mathematics 119, Springer (1970), Chapter XI, §1, p. 159, and Chapter XII, p. 185, not read in a lawful copy (the publisher's preview read on 2026-11-27 is withdrawn); A. Grothendieck, EGA II, Publ. Math. IHÉS 8 (1961), (4.1.1), (5.1.1)–(5.1.2) and (5.5.1)–(5.5.6), pp. 71, 94 and 103–105; EGA IV₂, Publ. Math. IHÉS 24 (1965), (5.13.5), p. 133.
 """,
     ),
     'milneProp207At5': dict(
@@ -541,13 +541,15 @@ here.
         src=r"""
 R. von Känel, *The effective Shafarevich conjecture for abelian varieties of
 $\mathrm{GL}_2$-type*, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8, with the stable Faltings
-height of §2.1, p. 5, the curves, (4.1) and (4.2) on p. 8, and the proof on p. 9; read in the
-publisher's version of record (DOI 10.1017/fms.2021.29, CC BY 4.0). The proof rests on
+height of §2.1, p. 5, the curves, (4.1) and (4.2) on p. 8, and the proof on p. 9 (version of
+record, DOI 10.1017/fms.2021.29, CC BY 4.0). The proof rests on
 A. Javanpeykar, *Polynomial bounds for Arakelov invariants of Belyi curves*, Algebra Number Theory 8
 (2014), Theorem 1.1.1, p. 90, the manuscript's citation, and on F. Diamond and J. Shurman, *A First
 Course in Modular Forms*, GTM 228, §3.9. AI-read: a three-lens adversarial reading of page images of
-the version of record, 2026-11-28 (docs/research/vonkanel-lemma41-readings-1128.md); no person has
-read these pages.
+the version of record, 2026-11-28 (docs/research/vonkanel-lemma41-readings-1128.md); the copy read
+was fetched against the host's robots rule and is no longer cited, and since the article is openly
+licensed the strict count rests on its text until a lawful copy is found. No person has read these
+pages.
 """,
     ),
     'pazukiCor13Upper': dict(

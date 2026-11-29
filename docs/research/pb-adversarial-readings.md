@@ -28,8 +28,14 @@ Sources (legal copies; SHA-256):
 | Colmez, *Espaces vectoriels de dimension finie et représentations de de Rham*, Astérisque 319 (2008), 117–186 (numdam scan) | `91d47dedeae0d78d689af8a6cb4ad7a02c3ab04dcd70804b96083639033ccf03` |
 | Fontaine, *Le corps des périodes p-adiques*, Astérisque 223 (1994), Exp. II (numdam scan) | `74b6bfbaa3a5b5a1eb1f1cd33b0e49aaffa5bde1b8761a91f7cb51a550e9a46e` |
 | Fontaine, *Représentations p-adiques semi-stables*, Astérisque 223 (1994), Exp. III (numdam scan) | `ace926ffda578dacfe8a333c38d450235506ebe18f558ee9bfcb96dc6f70a8ec` |
-| Pan, arXiv:1901.07166v2 (PDF; LaTeX source `71e0f9f0…`) | `590171129d28a65749cf92b1f6099dbacaa90cc6698828f0a4dfd3da943f4824` |
+| Pan, arXiv:1901.07166v2 (PDF) | `590171129d28a65749cf92b1f6099dbacaa90cc6698828f0a4dfd3da943f4824` |
 | Berger, *Équations différentielles p-adiques et (φ,N)-modules filtrés*, Astérisque 319 (2008), 13–38 (for the volume's refereeing) | `4abd66268d63ca477a073cfead25800004a8574f24291097e5750af3c0d3ba90` |
+
+Custody (2026-11-29). The copies above were fetched again on 2026-11-29 from numdam and arxiv.org/pdf, with each
+host's robots.txt read first and the tools' own user agent; each matches its SHA-256 above, and the re-fetch is
+their recorded provenance. The LaTeX source of Pan's v2, which the first readings consulted with the PDF, came from
+an arXiv path that arXiv's robots rules disallow and is withdrawn; every quote recorded for `panThm104F` was
+checked again against the PDF's text layer, and all match.
 
 ## 2. `colmezThm01` (`PanBergerRefereed.ColmezThm01`)
 
@@ -81,7 +87,7 @@ The clauses:
   the sense of Fontaine, ρ is odd, i.e. det ρ(c) = −1 for any complex conjugation". Lean: `GaloisRep p 2`
   (continuous), `IsIrreducibleP` (irreducible over `ℚ̄_p`), `FinitelyRamified`, `IsOdd`: MATCH.
 * Theorem 1.0.4 (p. 5): "Let p be an odd prime and ρ be as in conjecture 1.0.1. Assume that ρ|Gal(Q̄_p/Q_p) has
-  distinct Hodge-Tate weights; If p = 3, …. Then ρ comes from a cuspidal eigenform up to twist." Lean: `5 ≤ p` (direct
+  distinct Hodge-Tate weights, • If p = 3, …. Then ρ comes from a cuspidal eigenform up to twist." Lean: `5 ≤ p` (direct
   instance; the `p = 3` condition is void), `LocalDistinctHTP` with the Hodge–Tate weight of the cyclotomic character
   `−1` ("Our convention for the Hodge-Tate weight of ε is −1", p. 7): MATCH.
 * "Potentially semi-stable in the sense of Fontaine": Fontaine, Exp. III, 5.6.1 (p. 166) defines it as potentially

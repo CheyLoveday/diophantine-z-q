@@ -516,6 +516,14 @@ Effect, if folded: `projectiveFalseEllipticCurve` (consequence) leaves; `egaIV17
 `Y3Buzzard.SmoothNormal.y3FullThreeRepZ30_of_printed_raynaud` of nine rows, each a printed statement or
 a direct instance of one.
 
+**Later (2026-11-29): the copy is withdrawn.** The preview pages read above (Ch. XI, SHA-256 3263d919…; Ch. XII,
+SHA-256 4d4926d5…) were fetched from a host whose robots rules disallow the AI agents. Under the source-access
+decision of 2026-11-29 they are no longer cited, and since LNM 119 is not openly licensed the row's rating reverts to
+GLUE in both counts until a lawful copy is read. A custody search found none: GDZ has no copy of the volume;
+Étesse, Ann. Sci. ENS 35 (2002), p. 599, cites XI 1.4 by number but applies it only over smooth bases of finite type
+over a field; Moret-Bailly, Astérisque 129 (numdam), II.3.3 and VI.3.1 suggest a derivation over a normal noetherian
+base that is not printed as such, and VI.3.1 itself cites Raynaud XI 1.13. The readings above stay as records.
+
 ## 12. Addendum: the Deligne row, units U14-U18
 
 The open row `Y3Hodge.DeligneCanonicalModelY3EveryPrint` (Shimura's Main Theorem I for Y₃, stated for every witness of
@@ -538,14 +546,33 @@ The row is proved in Lean from T2a, T2b and W-a; the moduli clauses from T2a, T2
 
 Sources read: Voight, the author's corrected edition v1.0.7u (SHA-256
 a9316b834dbd500c52cd3a981c3205c9f4145b217042b213d23f696aee84b0f0), pp. 796-811, which states that it differs from the
-printed edition (errata fixed, addenda, pages and numbering slightly different); the statements' quotations were taken
-from the Springer print (SHA-256 f6c56f6ca7b4bee139b88865a3cf045f899da59d0217618c4dc81daf19ef1ad4, read by the literature
-lane) and match this edition word for word for 43.6.12, 43.6.14, 43.6.27 and 43.6.28; in Ch. 43 the print's pages run
-about 14 higher;
+printed edition (errata fixed, addenda, pages and numbering slightly different), compared with the version of record
+(open access, CC BY-NC 4.0; SHA-256 f6c56f6ca7b4bee139b88865a3cf045f899da59d0217618c4dc81daf19ef1ad4), fetched on
+2026-11-29 from archive.org (item quaternion-algebras, uploaded by a private account, byte-identical to the publisher's
+file; archive.org's robots.txt allows the fetch); in Ch. 43 the print's pages run about 14 higher;
 Cornut-Vatsal, the EMS Press open-access copy (47ff862cffc6980c79a63ef041762397dcdf5b71155ce4d7d09d65e16507b109),
 pp. 263, 291-302; Boutot-Carayol, numdam's scan of the volume (2a9aa0b0a046cb37e4d6b6ccc06dfaa00f10d90223ac9d2cb94918d069295119),
 pp. 1-2, 45, 125-132. Lean read with kernel printouts of every constant used (`#print` with docstrings on the built
 world; SHA-256 b74221a0…586e and 42511a3e…5cc2) and a printout fixing the Artin map's normalization (913b1b0b…77ca).
+
+Comparison of the version of record with the author's edition (2026-11-29): every item below carries the same number
+and the same statement in both copies, typography aside. The version of record's series and copyright pages identify
+Graduate Texts in Mathematics 288 (Springer, 2021), ISBN 978-3-030-56692-0 (eBook ISBN 978-3-030-56694-4),
+DOI 10.1007/978-3-030-56694-4, open access under CC BY-NC 4.0.
+
+| Item | Version of record, page | Author's edition, page |
+| --- | --- | --- |
+| Theorem 43.4.6 | 810 | 796 |
+| 43.6.12 | 819 | 805 |
+| Main Theorem 43.6.14 | 819 | 805 |
+| Lemma 43.6.16 | 819 | 806 |
+| Remark 43.6.27 | 821 | 808 |
+| Proposition 43.6.28 | 822 | 808 |
+
+The one difference found lies outside the statements: the proof of Proposition 43.6.28 cites Exercise 7.6 in the version
+of record and Exercise 7.3 in the author's edition. The version-of-record locators of the T2a docstring
+(`DelignePrintShaped/Prints.lean`) match: the setting of §43.6 on p. 817, 43.6.12 and 43.6.14 on p. 819, the proof on
+pp. 819-823 with the injectivity argument on p. 823, Remark 43.6.27 on p. 821, Proposition 43.6.28 on p. 822.
 
 | Unit | Statement | Fidelity | Skeptic | Red team |
 | --- | --- | --- | --- | --- |
@@ -836,6 +863,12 @@ unpublished letter: "Dans le cas où F est le corps ℚ, la preuve du théorème
 d'un travail de Langlands [L.1]" (p. 412), with [L.1] Langlands, Modular forms and l-adic representations, Antwerp II,
 Lecture Notes in Math. 349 (1973), 361–500 (p. 468); Carayol's §§1–11 assume F ≠ ℚ ("Le corps F est supposé distinct
 de ℚ", p. 413). The rating does not change: LEAF in the strict count, GLUE in the strictest.
+
+Outline at F = ℚ (2026-11-29, three lenses). Read with the outline test of the same day, Carayol's proof of
+Corollaire 0.8 and of Théorème (A) at F = ℚ is an outline: it rests on Deligne's unpublished letter [D.2] and on
+modifications of its own arguments that it calls "faciles et toujours contenues dans [L.1]" (p. 419), with no
+locator in [L.1] beyond "à la fin de l'article" for the proposition of 11.4 (p. 451). The row's print is DDT, whose
+proof of (d) cites Théorème (A) precisely, so the strict rating stands; the outline belongs to the strictest residual.
 
 ### 14.4 Unit U29 (2026-11-29): the definition re-sourced
 
