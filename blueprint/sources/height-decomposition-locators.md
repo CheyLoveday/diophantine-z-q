@@ -219,12 +219,14 @@ person has read these pages.
 
 R. von Känel, *The effective Shafarevich conjecture for abelian varieties of $\mathrm{GL}_2$-type*,
 Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8, with the stable Faltings height of §2.1, p. 5, the
-curves, (4.1) and (4.2) on p. 8, and the proof on p. 9; read in the publisher's version of record
-(DOI 10.1017/fms.2021.29, CC BY 4.0). The proof rests on A. Javanpeykar, *Polynomial bounds for
-Arakelov invariants of Belyi curves*, Algebra Number Theory 8 (2014), Theorem 1.1.1, p. 90, the
-manuscript's citation, and on F. Diamond and J. Shurman, *A First Course in Modular Forms*, GTM 228,
-§3.9. AI-read: a three-lens adversarial reading of page images of the version of record, 2026-11-28
-(docs/research/vonkanel-lemma41-readings-1128.md); no person has read these pages.
+curves, (4.1) and (4.2) on p. 8, and the proof on p. 9 (version of record, DOI 10.1017/fms.2021.29,
+CC BY 4.0). The proof rests on A. Javanpeykar, *Polynomial bounds for Arakelov invariants of Belyi
+curves*, Algebra Number Theory 8 (2014), Theorem 1.1.1, p. 90, the manuscript's citation, and on F.
+Diamond and J. Shurman, *A First Course in Modular Forms*, GTM 228, §3.9. AI-read: a three-lens
+adversarial reading of page images of the version of record, 2026-11-28
+(docs/research/vonkanel-lemma41-readings-1128.md); the copy read was fetched against the host's
+robots rule and is no longer cited, and since the article is openly licensed the strict count rests
+on its text until a lawful copy is found. No person has read these pages.
 
 ## Milne 14.8, Boutot–Carayol III 1.4
 
