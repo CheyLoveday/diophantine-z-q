@@ -240,7 +240,7 @@ The Thm 42.3.2 candidate (the owner's permitted leaf), together with the reach b
 
 ## Count delta
 
-None. The count tracks Theorem 5.3 as `RestrictedConverseGenuine` (`docs/one-proof/OPEN.md:447-454`), and `JetchevKane` is no `docs/one-proof` row.
+None. The count tracks Theorem 5.3 as `RestrictedConverseGenuine` (the `hRC` entry of `docs/one-proof/OPEN.md`, cited by name: line numbers in that generated file move), and `JetchevKane` is no `docs/one-proof` row.
 
 ## Known issues
 
