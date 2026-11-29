@@ -3,8 +3,10 @@
 
 Three checks, each read-only unless --fix is given:
 
-1. Every name in a page's `lean:` frontmatter is a declaration or a structure field in a Lean file of the repository.
-   Pages that say their Lean is kept only at the tag `route-k-final` are skipped.
+1. Every Lean name in a page's annotation (blueprint/links/roadmap/<page>.jsonl, where autoform-bot reads a page's
+   facts since 0.8.0) is a declaration or a structure field in a Lean file of the repository. Pages that say their
+   Lean is kept only at the tag `route-k-final` are skipped. The check fails when it finds no name at all, and on a
+   page whose frontmatter holds anything but autoform-bot's settings, which autoform-bot no longer reads.
 2. The height-decomposition chapter is what scripts/one_proof/vault_chapter/gen.py writes from the current
    Lean and docs/one-proof/ records. The generator runs on a scratch copy; --fix runs it on this checkout.
 3. Every `RCLeaves.x`, `PreLeaves.x` or `PostLeaves.x` in a page names a field of that structure or a theorem
@@ -14,6 +16,7 @@ Exit status 1 when any check finds drift. Usage: python3 scripts/roadmap/check_c
 """
 import filecmp
 import glob
+import json
 import os
 import re
 import shutil
@@ -23,8 +26,11 @@ import tempfile
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 ROADMAP = os.path.join(ROOT, 'blueprint', 'roadmap')
+LINKS = os.path.join(ROOT, 'blueprint', 'links')
 KEYWORDS = 'theorem|lemma|def|abbrev|structure|class|inductive|instance|axiom|opaque'
 ROUTE_K_ONLY = ("not on this fork's main", 'Partly removed from the Lean development')
+# The frontmatter keys autoform-bot still reads (annotations.py SETTINGS); every other key is ignored since 0.8.0.
+SETTINGS = ('open_statements', 'tracks_lean', 'published', 'coverage_list_limit')
 
 
 def git_grep(pattern):
@@ -44,6 +50,35 @@ def pages():
             yield os.path.relpath(path, ROOT), f.read()
 
 
+def annotation_of(path):
+    """The annotation of the page *path* (relative to the root): blueprint/links/roadmap/<page>.jsonl."""
+    return os.path.join('blueprint', 'links', os.path.relpath(path, 'blueprint'))[:-len('.md')] + '.jsonl'
+
+
+def lean_names(path, bad):
+    """The project's Lean names of the page *path* (relative to the root): the ends of its annotation that name a
+    declaration and have no uri of their own, so belong to the project through the folder's _defaults.json. Mathlib
+    ends live in blueprint/links/mathlib/ and are not read here. A missing annotation or an unreadable line goes to
+    *bad*, and gives None."""
+    annotation = annotation_of(path)
+    if not os.path.exists(os.path.join(ROOT, annotation)):
+        bad.append(f'{path}: no annotation {annotation}')
+        return None
+    names = []
+    with open(os.path.join(ROOT, annotation), encoding='utf-8') as f:
+        for number, line in enumerate(f, 1):
+            if not line.strip():
+                continue
+            try:
+                ends = json.loads(line).get('object', [])
+            except (ValueError, AttributeError) as e:
+                bad.append(f'{annotation}:{number}: not a JSON record ({e})')
+                continue
+            names += [end['location']['declaration'] for end in ends
+                      if isinstance(end, dict) and 'uri' not in end and 'declaration' in (end.get('location') or {})]
+    return names
+
+
 def check_lean_names():
     decls = set()
     for line in git_grep(rf'({KEYWORDS})[[:space:]]+[^[:space:]]+'):
@@ -52,19 +87,31 @@ def check_lean_names():
             decls.add(m.group(2).split('.')[-1])
     fields = {m.group(1) for line in git_grep(r'^[[:space:]]+[A-Za-z_][A-Za-z0-9_\x27]*[[:space:]]*:')
               if (m := re.match(r"\s+([A-Za-z_][\w']*)\s*:", line))}
-    bad, checked = [], 0
+    bad, checked, read = [], 0, 0
+    seen = set()
     for path, text in pages():
-        lm = re.search(r'^lean:(.*?)(?=^\w+:|\Z)', frontmatter(text), re.M | re.S)
-        if not lm or any(marker in text for marker in ROUTE_K_ONLY):
+        unread = [k for k in re.findall(r'^([A-Za-z_]\w*)\s*:', frontmatter(text), re.M) if k not in SETTINGS]
+        if unread:
+            bad.append(f'{path}: frontmatter {", ".join(unread)} is not read by autoform-bot since 0.8.0; '
+                       '`autoform migrate links blueprint --write` moves it into blueprint/links/')
+        seen.add(annotation_of(path))
+        names = lean_names(path, bad)
+        if names is None:
             continue
-        for name in re.split(r'[,\s]+', lm.group(1).strip()):
-            if not name:
-                continue
+        read += 1
+        if any(marker in text for marker in ROUTE_K_ONLY):
+            continue
+        for name in names:
             checked += 1
             short = name.split('.')[-1]
             if short not in decls and short not in fields:
                 bad.append(f'{path}: lean name {name} is not declared in any Lean file')
-    return checked, bad
+    for annotation in sorted(glob.glob(os.path.join(LINKS, 'roadmap', '**', '*.jsonl'), recursive=True)):
+        if os.path.relpath(annotation, ROOT) not in seen:
+            bad.append(f'{os.path.relpath(annotation, ROOT)}: annotates no page of blueprint/roadmap/')
+    if not checked:
+        bad.append('blueprint/links/roadmap/: no Lean name in any annotation, so check 1 checked nothing')
+    return checked, read, bad
 
 
 def check_generated_chapter(fix):
@@ -119,10 +166,10 @@ def check_leaf_fields():
 
 def main():
     fix = '--fix' in sys.argv[1:]
-    checked, names = check_lean_names()
+    checked, read, names = check_lean_names()
     chapter = check_generated_chapter(fix)
     leaves = check_leaf_fields()
-    print(f'lean names: {checked} checked, {len(names)} unresolved')
+    print(f'lean names: {checked} checked from {read} annotations, {len(names)} findings')
     print(f'height-decomposition chapter: {"regenerated" if fix else f"{len(chapter)} files differ"}')
     print(f'leaf-field references: {len(leaves)} unknown')
     for found in (names, chapter, leaves):

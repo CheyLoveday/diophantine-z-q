@@ -3,12 +3,15 @@ docs/one-proof/kinds.tsv and chapter_text.py.
 
 Usage, from the repository root after each fold: python3 -I scripts/one_proof/vault_chapter/gen.py
 
-Keeps the article_id of every file it rewrites; a new file gets the ID autoform-bot would give it
-(a hash of its path and content). The top theorem is the one ZInQKernel/OneProof/Main.lean applies; its bundles and their fields are
+Each roadmap page's facts (its Lean name, kind, status, origin and article ID) go in its annotation,
+blueprint/links/roadmap/<page>.jsonl, written byte for byte as autoform-bot's `migrate links --write` writes them;
+the pages carry no frontmatter. Keeps the article ID of every page it rewrites, read from that annotation; a new page
+gets the ID autoform-bot would give it (a hash of its path and content). The top theorem is the one ZInQKernel/OneProof/Main.lean applies; its bundles and their fields are
 read from the Lean (and checked against open-statements.json once that is regenerated). Refuses to run when the H fields of
 open-statements.json differ from those in chapter_text.py or when the kinds do not add up.
 """
 import csv, hashlib, json, os, re, sys
+from urllib.parse import quote
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -100,17 +103,32 @@ def slugify(heading):
     return re.sub(r'[\s]+', '-', s)
 
 
+LINKS = os.path.join(vault, 'blueprint/links')
+
+
+def annotation_path(path):
+    """Where autoform-bot keeps the annotation of the page *path*: blueprint/links/<folder>/<rel>.jsonl."""
+    return os.path.join(LINKS, os.path.relpath(path, os.path.join(vault, 'blueprint')))[:-len('.md')] + '.jsonl'
+
+
 def old_id(path):
+    """The page's article ID: from its annotation, or, for a page without one, from its frontmatter (a checkout from
+    before the facts moved); None for a new page. An annotation without a readable ID stops the run, since None would
+    give the page a new ID."""
+    a = annotation_path(path)
+    if os.path.exists(a):
+        try:
+            with open(a, encoding='utf-8') as fh:
+                aid = json.loads(fh.readline()).get('id', '')
+        except (ValueError, AttributeError) as e:
+            sys.exit(f'{os.path.relpath(a, vault)}: not an annotation ({e})')
+        if not re.fullmatch(r'af_[0-9a-f]{24}', str(aid)):
+            sys.exit(f'{os.path.relpath(a, vault)}: no article ID')
+        return aid
     if not os.path.exists(path):
         return None
-    m = re.search(r'^article_id: (af_[0-9a-f]{24})$', open(path).read(), re.M)
+    m = re.search(r'^article_id: (af_[0-9a-f]{24})$', open(path, encoding='utf-8').read(), re.M)
     return m.group(1) if m else None
-
-
-def front(path, **kv):
-    aid = old_id(path)
-    lines = ['---'] + ([f'article_id: {aid}'] if aid else []) + [f'{k}: {v}' for k, v in kv.items()] + ['---', '']
-    return '\n'.join(lines)
 
 
 def _tokens(line):
@@ -196,13 +214,41 @@ def new_id(path, text):
     return f'af_{digest.hexdigest()[:24]}'
 
 
-def write(path, text):
+def annotate(path, text, facts, aid):
+    """Write the page's annotation, its only writer, once its ID is known (*aid*, or a new one from the page's
+    bytes), as autoform-bot's annotation_writer.encode and dumps write it (312ea6fc): one record, keys in its order,
+    the first Lean name with role states, and the status it reads back as these facts. The generator writes two
+    kinds only, so the status rule is spelled out for them."""
+    assert facts.get('declaration') in (None, 'def', 'theorem'), facts
+    a = annotation_path(path)
+    names = list(dict.fromkeys(re.findall(r'(?:«[^»]*(?:»|$)|[^\s,«])+', facts.get('lean', ''))))
+    uri = quote(os.path.relpath(path, os.path.dirname(a)).replace(os.sep, '/'))
+    rec = {'subject': [{'type': 'generic', 'uri': uri}],
+           'object': [{'location': {'declaration': n}, **({} if i else {'role': 'states'})} for i, n in enumerate(names)]}
+    if facts.get('statement') == 'formalized':
+        rec['status'] = 'formalized' if facts.get('proof') == 'formalized' or facts.get('declaration') == 'def' else 'stated'
+    if 'declaration' in facts:
+        rec['kind'] = facts['declaration']
+    rec['id'] = aid or new_id(path, text)
+    if 'origin' in facts:
+        rec['extensions'] = {'org.autoform': {'origin': facts['origin']}}
+    os.makedirs(os.path.dirname(a), exist_ok=True)
+    with open(a, 'wb') as fh:
+        fh.write((json.dumps(rec, ensure_ascii=False, allow_nan=False, separators=(', ', ': ')) + '\n').encode('utf-8'))
+    written.append(a)
+
+
+def write(path, text, **facts):
+    """Write a page, and for a roadmap page its annotation with *facts*, frontmatter keys to values."""
     os.makedirs(os.path.dirname(path), exist_ok=True)
-    if path.startswith(ROADMAP) and not re.search(r'^article_id: ', text, re.M):
-        text = text.replace('---\n', f'---\narticle_id: {new_id(path, text)}\n', 1)
-    with open(path, 'w') as fh:
-        fh.write(text.rstrip('\n') + '\n')
+    text = text.rstrip('\n') + '\n'
+    if path.startswith(ROADMAP + os.sep):
+        aid = old_id(path)  # read before the page is rewritten, for a page whose ID is still in its frontmatter
+    with open(path, 'w', encoding='utf-8') as fh:
+        fh.write(text)
     written.append(path)
+    if path.startswith(ROADMAP + os.sep):
+        annotate(path, text, facts, aid)
 
 
 group_fields = {g['dir']: [f for f in fields if LEAVES[f]['group'] == g['dir']] for g in GROUPS}
@@ -213,8 +259,7 @@ for f in fields:
     L = LEAVES[f]
     p = path_of(f)
     origin = 'bridged' if kind[f] == 'project glue' else 'cited'
-    body = [front(p, declaration='def', origin=origin, statement='formalized', lean=lean[f]), f"# {L['title']}", '',
-            para(L['statement']), '']
+    body = [f"# {L['title']}", '', para(L['statement']), '']
     tail = KIND_SENTENCE[kind[f]]
     if f in rated_glue:
         tail = ("It is a published theorem, but a review rated the form stated here glue rather than the printed "
@@ -231,7 +276,7 @@ for f in fields:
     body += ([f"- [{LEAVES[d]['title']}]({rel(d, p)})" for d in deps] if deps else ['None.']) + ['']
     src_rel = os.path.relpath(SRC, os.path.dirname(p))
     body += ['## Sources', '', f"- [{L['anchor']}]({src_rel}#{slugify(L['anchor'])})"]
-    write(p, '\n'.join(body))
+    write(p, '\n'.join(body), declaration='def', origin=origin, statement='formalized', lean=lean[f])
 
 # ---- group containers ----
 for g in groups:
@@ -242,7 +287,7 @@ for g in groups:
               'consequence': ('is a consequence of published theorems', 'are consequences of published theorems'),
               'composite': ('combines several published theorems', 'combine several published theorems')}
     present = [(k, ks.count(k)) for k in PHRASE if ks.count(k)]
-    body = [front(p), f"# {g['title']}", '', para(g['intro']), '']
+    body = [f"# {g['title']}", '', para(g['intro']), '']
     if len(fs) == 1:
         body += ['It is not proved here.', '']
     elif len(present) == 1:
@@ -279,8 +324,7 @@ nlit = len(fields) - len(glue)
 top = os.path.join(CH, 'minimal-height-from-leaves.md')
 glue_links = ', '.join(f"[{LEAVES[f]['title'].lower()}]({LEAVES[f]['slug']}.md)" for f in glue)
 group_links = ', '.join(f"[{g['title'][0].lower() + g['title'][1:] if not g['title'].startswith(('Shimura', 'Néron', 'Faltings', 'Galois')) else g['title']}]({g['dir']}/README.md)" for g in groups)
-body = [front(top, declaration='theorem', origin='bridged', statement='formalized', proof='formalized', lean=TOP_LEAN),
-        f'# The minimal height hypothesis from {w(len(fields))} statements', '',
+body = [f'# The minimal height hypothesis from {w(len(fields))} statements', '',
         para(f"""
 The [minimal height hypothesis](../multiplication/certificate/six-contact-min.md) follows from the {w(len(fields))} statements
 of this chapter taken together: {w(nlit) + ' statements' if glue else 'theorems'} from the literature, grouped by
@@ -303,11 +347,12 @@ height inequalities to the minimal height hypothesis.
         '## Proof depends on', '']
 body += [f"- [{LEAVES[f]['title']}]({rel(f, top)})" for f in fields]
 body += ['', '## Sources', '', f"- [The decomposition](../../sources/height-decomposition-locators.md#the-decomposition)"]
-write(top, '\n'.join(body))
+write(top, '\n'.join(body), declaration='theorem', origin='bridged', statement='formalized', proof='formalized',
+      lean=TOP_LEAN)
 
 # ---- chapter container ----
 readme = os.path.join(CH, 'README.md')
-body = [front(readme), '# The minimal height hypothesis from the literature', '',
+body = ['# The minimal height hypothesis from the literature', '',
         para(f"""
 This chapter proves the [minimal height hypothesis](../multiplication/certificate/six-contact-min.md) from {w(len(fields))}
 statements: {f'{w(nlit)} ' if glue else ''}theorems from the literature, some of them specialized, weakened or
@@ -374,14 +419,15 @@ else:
     lines.insert(next(i for i, ln in enumerate(lines) if ln.startswith('| Section 4, last step:')), row)
 open(cov, 'w').write('\n'.join(lines))
 
-# ---- articles of statements gone since the last run ----
+# ---- articles of statements gone since the last run, and their annotations ----
 removed = []
-for dirpath, _, files in os.walk(CH, topdown=False):
-    for name in files:
-        path = os.path.join(dirpath, name)
-        if name.endswith('.md') and path not in written:
-            os.remove(path)
-            removed.append(os.path.relpath(path, vault))
-    if not os.listdir(dirpath):
-        os.rmdir(dirpath)
+for folder, suffix in ((CH, '.md'), (os.path.dirname(annotation_path(os.path.join(CH, 'README.md'))), '.jsonl')):
+    for dirpath, _, files in os.walk(folder, topdown=False):
+        for name in files:
+            path = os.path.join(dirpath, name)
+            if name.endswith(suffix) and path not in written:
+                os.remove(path)
+                removed.append(os.path.relpath(path, vault))
+        if not os.listdir(dirpath):
+            os.rmdir(dirpath)
 print(f'{len(written)} files; kinds {count}; removed {removed}')

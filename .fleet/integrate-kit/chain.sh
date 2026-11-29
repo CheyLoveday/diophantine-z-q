@@ -13,7 +13,7 @@ export PATH="$HOME/bin:$HOME/.elan/bin:$HOME/.local/bin:$PATH"
 N="$1"; REF="$2"
 [ -n "$N" ] && [ -n "$REF" ] || { echo "usage: chain.sh N REF"; exit 2; }
 R=$HOME/dzq-runs; C=$HOME/dzq-check2; D=$R/w$N; OUT=$R/w$N-done
-AF="git+https://github.com/facebookresearch/autoform-bot.git@46b46d6defaa19c618341e05c4cc0d819072a03d"
+AF="git+https://github.com/facebookresearch/autoform-bot.git@312ea6fc4f96e53a84da5e0565debd85a64b623e"
 exec 9> "$R/chain.lock"
 flock -n 9 || { echo "another chain holds $R/chain.lock"; exit 1; }
 mkdir -p "$D"; rm -f "$OUT" "$OUT.tmp"

@@ -19,6 +19,9 @@ ROOT = sys.argv[1]
 ITEMS = json.load(open(sys.argv[2], encoding='utf-8'))
 LABELS = {x['label']: x for x in ITEMS}
 BP = os.path.join(ROOT, 'blueprint')
+# Lean commands that introduce data, so record no proof (autoform-bot's status.DEFINITION_DECLARATIONS).
+DEFINITIONS = {'abbrev', 'class', 'def', 'definition', 'inductive', 'instance', 'irreducible_def', 'opaque',
+               'structure'}
 
 
 def norm(s):
@@ -107,6 +110,28 @@ def parse_sources():
     return out
 
 
+def annotation_facts(path):
+    """The page's facts from its annotation, blueprint/links/<folder>/<page>.jsonl, as the frontmatter keys they
+    replace, read as autoform-bot reads them since 0.8.0; None for a page without one, whose facts (in a checkout from
+    before the move) are in its frontmatter."""
+    a = os.path.join(BP, 'links', os.path.relpath(path, BP))[:-len('.md')] + '.jsonl'
+    if not os.path.exists(a):
+        return None
+    with open(a, encoding='utf-8') as f:
+        rec = json.loads(f.readline())
+    names = [e['location']['declaration'] for e in rec.get('object', [])
+             if 'uri' not in e and 'declaration' in e.get('location', {})]
+    fm = {k: v for k, v in (('lean', ', '.join(names)), ('article_id', rec.get('id')), ('declaration', rec.get('kind')),
+                             ('origin', rec.get('extensions', {}).get('org.autoform', {}).get('origin'))) if v}
+    status = rec.get('status')
+    if status in ('formalized', 'stated', 'retracted'):
+        fm['statement'] = 'retracted' if status == 'retracted' else 'formalized'
+        command = (rec.get('kind') or '').split()[-1:]
+        if status == 'formalized' and not set(command) & (DEFINITIONS | {'axiom'}):
+            fm['proof'] = 'formalized'
+    return fm
+
+
 def parse_node(path):
     t = open(path, encoding='utf-8').read()
     fm = {}
@@ -116,6 +141,9 @@ def parse_node(path):
             if ':' in line:
                 k, v = line.split(':', 1)
                 fm[k.strip()] = v.strip()
+    facts = annotation_facts(path)
+    if facts is not None:
+        fm = facts
     title = re.search(r'^# (.+)$', t, re.M)
     links = []
     s = re.search(r'\n## Sources\n(.*?)(\n## |\Z)', t, re.S)
