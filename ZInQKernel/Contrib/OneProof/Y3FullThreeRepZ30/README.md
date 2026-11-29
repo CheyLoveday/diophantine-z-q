@@ -1,10 +1,15 @@
 # `y3FullThreeRepZ30` from eight printed statements
 
-`Y3Buzzard.y3FullThreeRepZ30_of_printed_min5`, in `../Y3FullThreeRepZ30.lean`, proves the open
-statement `Y3RouteA.Y3FullThreeRepZ30` from eight hypotheses. Its axioms are `propext`,
+`Y3Buzzard.y3FullThreeRepZ30_of_printed_min5`, in `../Y3FullThreeRepZ30.lean`, proves the formerly
+open statement `Y3RouteA.Y3FullThreeRepZ30` from eight hypotheses. Its axioms are `propext`,
 `Classical.choice` and `Quot.sound`. Each hypothesis is a `def ... : Prop` that states a printed
 theorem, or a short consequence of printed theorems, over the definitions in `BuzzardLeaves.lean`.
 This note quotes the prints and writes out the steps they do not contain, for the statement check.
+After the folds of `ZInQKernel/OneProof/H/TailZ109.lean` to `TailZ111.lean`, only `milneProp207At3`,
+`milneProp207At5` and `milneZeroPreservingHomLN` are fields of the frozen theorem as listed here:
+`GeomCard3` and `BuzzardFrameRepTorsor 5` are proved from Milne (`../BuzzardFrameRepTorsor5.lean`,
+field `milneTorsionCount : MilneRem84`), and `docs/one-proof/OPEN.md` lists the leaves that replaced
+the other three.
 
 ## The eight hypotheses
 
@@ -49,8 +54,10 @@ made on 26 November 2026. The quotations in the Lean docstrings were compared wi
 mechanically. The judgement that each print implies its Lean statement was made by AI readers: a
 primary reading, three or more independent readers per source, and three independent referees of
 steps B-1 to B-6, none of whom found a step wrong. No human has compared these statements with the
-prints. Under this repository's rules the published rows therefore enter unread, and the
-consequence rows enter pending review.
+prints. At the y3-fold-1126 fold (`ZInQKernel/OneProof/H/TailZ109.lean`) the four
+Milne rows that entered (`milneTorsionCount : MilneRem84` in place of `milneTorsionCount3`) were
+rated LEAF on the adversarial AI readings of `docs/research/y3-adversarial-readings.md`
+(`docs/one-proof/kinds.tsv`), and the three consequence rows that entered were rated GLUE.
 
 ## Definitions (`BuzzardLeaves.lean`)
 

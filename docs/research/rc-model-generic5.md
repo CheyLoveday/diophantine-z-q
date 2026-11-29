@@ -1,6 +1,6 @@
 # The integral Atkin–Lehner operator on the pinned model, and the stage-prime hypotheses
 
-**Retired frozen fields: none yet.** No field of the frozen target and no count changes. The hRC GLUE row (`docs/one-proof/OPEN.md:150`, section at `:461`) and its odd-side input `PreLeaves.odd_staged` (`ZInQKernel/Contrib/OneProof/RC/Wiring/Leaves.lean:305`) are unchanged. `PMWire.GoodRow` is the input `G` of `oddStagedOfGoodRows` (`RC/PMWire/Assembly.lean:120`, theorem at `:220`). Supplying one of its fields retires no frozen field by itself.
+**Retired frozen fields: none yet.** No field of the frozen target and no count changes. The hRC GLUE row (`docs/one-proof/OPEN.md`, section hRC: `docs/one-proof/OPEN.md#hrc`) and its odd-side input `PreLeaves.odd_staged` (`ZInQKernel/Contrib/OneProof/RC/Wiring/Leaves.lean:305`) are unchanged. `PMWire.GoodRow` is the input `G` of `oddStagedOfGoodRows` (`RC/PMWire/Assembly.lean:120`, theorem at `:220`). Supplying one of its fields retires no frozen field by itself.
 
 **No error verdict.** No false manuscript claim, failed computation or misread citation was found. No leaf was added or proposed.
 
@@ -17,14 +17,14 @@
 
 **Item 5: done**, in one commit to `docs/research/rc-model-generic4.md`.
 
-All 7 new modules are under `ZInQKernel/Contrib/OneProof/RC/ModelGeneric5/`. Each builds with `lake build`, with no `sorry` and no axiom declaration. Every `#print axioms` gives only `propext`, `Classical.choice`, `Quot.sound`, or a subset of these. `EcurveZ_disc` uses `propext` and `Quot.sound`; `isRadical_span_of_residue_reduced` uses no axioms.
+All 6 new Lean modules (StagePrimes, AtkinField, IntegralTransfer, RationalChart, Extension, ComplexPoints) are under `ZInQKernel/Contrib/OneProof/RC/ModelGeneric5/`. Each builds with `lake build`, with no `sorry` and no axiom declaration. Every `#print axioms` gives a subset of `propext`, `Classical.choice`, `Quot.sound`.
 
 ## What each result discharges
 
 | Result | Discharges |
 | --- | --- |
 | `goodRow_extension h₅ htame h₂` | field `extension` of `PMWire.GoodRow` for `M := Pinned.Y0Level h₅ htame h₂`, `source := ModelNeron.source h₅ htame h₂`. Instantiated at each stage prime, it supplies the `extension` field of every `G i` in `oddStagedOfGoodRows`. |
-| `eq_Wint_of_extendsAtkin` | identifies `GoodRow.W` (`Model.lean:93`, the `choose` of `extension`) with `Wint` for any GoodRow built on the pinned model and source. This is what `point_W` will be read against. |
+| `eq_Wint_of_extendsAtkin` | identifies `GoodRow.W` (`Model.lean:95`, the `choose` of `extension`) with `Wint` for any GoodRow built on the pinned model and source. This is what `point_W` will be read against. |
 | `stagePrime_five_le s i` | hypothesis `h₅ : 5 ≤ ell` of `ModelNeron.source` / `Pinned.Y0Level` at `ell := (s.q.stage i).p`. |
 | `stagePrime_not_dvd_tame s hN hB i` | hypothesis `htame : ¬ ell ∣ N * N.totient` at the same `ell`, for `N := StageKummer.level ℓ`, given `hB : (N * N.totient).primeFactors ⊆ s.B`. The future GoodRow wiring must build the Setup with this `B`. For `exists_detector_stages` sequences (over `stageExclusions ℓ Dw hstar B`) use `not_dvd_tame_of_not_mem_stageExclusions`. |
 | `two_le_level hN` | hypothesis `h₂ : 2 ≤ N` of `ModelNeron.source` at `N := StageKummer.level ℓ`, from `hN : 0 < StageKummer.level ℓ` (`Assembly.lean:114`). |
@@ -54,7 +54,7 @@ None of these is a hypothesis of `oddStagedOfGoodRows` itself. They are the inpu
 `RationalChart.lean` (item 2(a)–(c) on the generic fibre)
 - `ratToField h₂ : Y0RationalAlgebra h₂ →+* modularFunctionField N`. This is the actual comparison inside `ModelNeron.chartField`. Supporting results: `ratToField_J` (j ↦ jq) and `ratToField_isFractionRing`.
 - `isIntegral_jqN`; `isIntegral_pullback_ratToField`.
-- `atkinRat h₂ hQ`, a ring endomorphism of the pinned rational ring, with `ratToField_atkinRat : ratToField (atkinRat a) = pullback hQ (ratToField a)`. The ring is integrally closed (`Y0RationalAlgebra_normal`), finite over `ℚ[j]` (`Y0RationalJMap_finite`), and `pullback hQ` moves `j` to the root `j_Q` of the monic `Φ_Q(X, j)`.
+- `atkinRat h₂ hQ`, a ring endomorphism of the pinned rational ring, with `ratToField_atkinRat : ratToField (atkinRat a) = pullback hQ (ratToField a)`. The ring is integrally closed (the private `rationalAlgebra_isIntegrallyClosed`, `RC/ModelGeneric2/AffineComparison.lean:29`, opened at `RC/ModelGeneric5/RationalChart.lean:37` and used at `:142`), finite over `ℚ[j]` (`Y0RationalJMap_finite`), and `pullback hQ` moves `j` to the root `j_Q` of the monic `Φ_Q(X, j)`.
 - `genericMap_eq_chart`: the generic point of the pinned rational open is the generic point of the fixed curve.
 - `atkinRat_openImmersion : Spec(atkinRat) ≫ rationalOpenImmersion = rationalOpenImmersion ≫ (rationalAtkin hQ).hom`. The two sides are compared at the generic point (`exists_modelMap`); the source is reduced and the target separated. This is item 2(a): W_Q preserves the finite chart.
 
@@ -82,11 +82,11 @@ On normality (item 2(b)): the run does not need normality of the integral ring, 
 | `source` | supplied upstream | `ModelNeron.source` |
 | `E`, `groupE`, `neron`, `jE`, `properGenericE`, `geomIntGenericE` | supplied upstream | rc-model-neron (local Néron target) |
 | `readComplex`, `readComplex_eq` | open | target lane (rc-model-target) |
-| `point` | open | same-place comparison (hCM lane) |
+| `point` | open | the same-place lane (rc-same-place1) |
 | **`extension`** | **supplied (this run)** | `ModelGeneric5.goodRow_extension` |
-| `point_W` | open | input of `SamePlaceData`, owned by the same-place lane (the hCM lane); also needs the special-fibre action of `Wint` (item 4 here, not started) |
+| `point_W` | open | the point_W assembly (a small brief after rc-same-place1, SP2, rc-model-generic7 and rc-model-generic8): SP2 states the `SamePlaceData` assembly with `PointW` (rc-model-generic7's named Prop of this field) as a hypothesis, and the point_W assembly proves `PointW` and builds the final `sp`; it also needs the special-fibre action of `Wint` (rc-model-generic8's atkinLevel_moduli_special) |
 | `read`, `read_frob` | open | target lane |
-| `point_frob`, `frobenius_sq` | open | same-place comparison (hCM lane) |
+| `point_frob`, `frobenius_sq` | open | point_frob: SP2 (input: rc-model-generic7's naturality of Y0LevelPoints); frobenius_sq: the same-place lane (rc-same-place1) |
 
 Pinned-model parameters at each stage: `h₅`, `htame` (given `B`) and `h₂` (given `hN`) are supplied by this run. `htame` is owned by the GoodRow wiring for the choice of `B`.
 
@@ -94,18 +94,17 @@ Pinned-model parameters at each stage: `h₅`, `htame` (given `B`) and `h₂` (g
 
 | Item | Smallest faithful open statement | Reduces to |
 | --- | --- | --- |
-| 3a. Moduli operator | For `k` algebraically closed of characteristic 0 and `Q ∥ N`, the following is a well-defined map `σ_Q : PairClasses k N → PairClasses k N`. Send `[(E, C)]` to `[(E', g(E[Q] + C))]`. Here `C_Q = (N/Q)•C`, `E' = E.cyclicQuotientCurve C_Q Q` (the actual vendored Vélu composite), and `g` is a seam point map with `g.ker = C_Q` (`ModelGeneric4.exists_quotientSeam`). Two facts are needed. (i) `g(E[Q]+C)` is cyclic of order `N`. (ii) The class does not depend on `g` or on the representative. | (i): the vendored `card_torsion_of_isAlgClosed` gives `#E[Q] = Q²`; the rest is finite group theory. (ii): uniqueness of quotients, Silverman, *The Arithmetic of Elliptic Curves*, 2nd ed., 2009, III.4.11–4.12 (UNVERIFIED). This is missing from the tree. At complex points (ii) is not needed, since the lattice computation in 3b determines the class for every seam `g`. |
-| 3b. Complex comparison | `analyticCyclicPair (W_Q τ) = σ_Q (analyticCyclicPair τ)` for all τ. With `rationalPoints_atkinRat_complex` this gives item 3 at all complex points. | Three pieces. (1) The lift `g(u(z)) = u'(αz + c)` for any seam `g`; this is the argument of `ModelGeneric4.j_eq_analyticJN_of_seam`, which must be copied out of that proof. (2) The vendored `PeriodPair.exists_scale_lattice_subset_and_sublatticeIndex_eq_natCard_ker`. (3) The Atkin–Lehner matrix lattice identity `ℤτ + ℤ/Q ∼ ℤ W_Qτ + ℤ`, mapping `⟨τ/Q, 1/N⟩` to `⟨1/N⟩`, via `ModelGeneric4.analyticCyclicPair_eq_of_scale`. Background: Silverman 2009 VI.4.1, VI.3.6 (UNVERIFIED); Diamond–Shurman, *A First Course in Modular Forms*, 2005, §1.5 (UNVERIFIED). The moduli form is **ON THE SPOT (c)**: Ogg 1974 defines w_M analytically; Conrad 2007 has only quotient maps. |
-| 3c. All algebraically closed `k` of char. 0 | The 3b statement with `ℂ` replaced by any such `k`. | Vélu commutes with field embeddings (the vendored formulas). `rationalPoints` commutes with embeddings (generic4 `GenericSpecialization`, extended from `pairQuotientJ` to classes). A point factors through an algebraically closed subfield of countable transcendence degree, which embeds in `ℂ`. |
-| 4. Special fibre | For `k` algebraically closed of characteristic ℓ, `Wint` acts on `Y0Level(k) = PairClasses k N` by `σ_Q`. | The route: lift on the exact-order cover; smoothness from `universalExactOrder_finite_etale` (`RC/ModelLevels/LocalLevel.lean:50`); Hensel for smooth morphisms (EGA IV 18.5.17, UNVERIFIED) to `W(k)`; then 3c over an algebraic closure of `Frac W(k)`; then reduction of the Vélu quotient by the order-Q subgroup (Silverman VII.3.1, UNVERIFIED). Not started. |
-| `point_W` | `point (X.W q x) = point x ≫ special.map Wint`. | Needs item 4 and `point` (hCM lane). Not stated as supplied. |
+| 3 (char. 0), choice-free | For every algebraically closed `k` of characteristic 0, every prime `q` with `0 < N.factorization q`, `Q = q^(v_q N)` with `hQ := TauCeti.Nat.isExactDivisor_primePow`, every `x : Y0RationalAlgebra h₂ →ₐ[ℚ] k`, every pair `(E, C)` representing `rationalPoints h₂ x` (`E` elliptic over `k`, `C` cyclic of order `N`), and every seam `g : E.toAffine.Point →+ (E.cyclicQuotientCurve C_Q Q).toAffine.Point` (there are `ι`, `hι` with `FiniteAlong k ι` and `IsSeam ι hι g`, as `ModelGeneric4.exists_quotientSeam` produces) with `g.ker = C_Q`, where `C_Q = (N/Q) • C`: `rationalPoints h₂ (x.comp (atkinRatAlg h₂ hQ))` is the class of `(E.cyclicQuotientCurve C_Q Q, g(E[Q] + C))`. Independence of `g` and of the representative is a corollary (the left side involves no choice). Pieces: (a) `g(E[Q] + C)` is cyclic of order `N` for every group homomorphism `g` with `g.ker = C_Q`, over every algebraically closed `k` with `N` invertible; (b) the complex step, `analyticCyclicPair τ ↦ analyticCyclicPair (W_Q τ)`; (c) transfer from `ℂ` to every algebraically closed `k` of characteristic 0. Continued in rc-model-generic6. | (a): `card_torsionBy_eq_sq_of_isAlgClosed` for every `d ∣ Q` with `AddCommGroup.nonempty_zmod_prod_addEquiv_torsionBy_of_card_torsionBy_eq_sq`, then finite group theory. (b): the lift of a seam to `z ↦ αz` (from the proof of `ModelGeneric4.j_eq_analyticJN_of_seam`, which needs a point formula for the function-field isomorphism of a Weierstrass variable change), `PeriodPair.exists_scale_lattice_subset_and_sublatticeIndex_eq_natCard_ker`, and the Atkin–Lehner lattice identity through `ModelGeneric4.analyticCyclicPair_eq_of_scale`; background Silverman, *The Arithmetic of Elliptic Curves*, 2nd ed., 2009, VI.3.6, VI.4.1 (UNVERIFIED); Diamond–Shurman 2005 §1.5 (UNVERIFIED). (c): `rationalPoints`, the Vélu composite and seams commute with field embeddings; descent to a subfield embeddable in `ℂ`. Uniqueness of quotients is not needed. The moduli form is **ON THE SPOT (c)**: Ogg 1974 defines w_M analytically; Conrad 2007 has only quotient maps. |
+| 4 (char. ℓ), existential over separable seams | For every algebraically closed `k` of characteristic ℓ with `Algebra (LocalIntegers ell) k`, every `x : Y0LevelAlgebra h₅ htame h₂ →ₐ[LocalIntegers ell] k` and every pair `(E, C)` representing `Y0LevelPoints x`, there is a separable seam `g` (a characteristic-free `IsSeam ι hι g` with `FiniteAlong k ι` and `finrankAlong k ι = Q`) with `g.ker = C_Q` and `Y0LevelPoints (x.comp atkinLevelAlg)` equal to the class of `(E.cyclicQuotientCurve C_Q Q, g(E[Q] + C))`. Continued in rc-model-generic6. | A characteristic-free copy of the seam construction (the tree's `IsSeam` needs `[CharZero k]`); a computation lemma for `Y0LevelPoints` on the exact-order cover; the lift of a cover point to `W(k)` (the cover is finite étale over `ShortBase R`, `universalExactOrder_finite_etale`; Hensel for smooth morphisms, EGA IV 18.5.17, UNVERIFIED); item 3 over an algebraic closure of `Frac W(k)`; reduction of the Vélu quotient and of separable seams (Silverman VII.3.1, UNVERIFIED). |
+| Uniqueness in char. ℓ (a piece of point_W, not of item 4) | Two separable isogenies out of `E` with kernel `C_Q` differ by an isomorphism of their targets, over `k` algebraically closed of characteristic ℓ. | Silverman, *The Arithmetic of Elliptic Curves*, 2nd ed., 2009, III.4.11–4.12 (UNVERIFIED). Missing from the tree. Needed by the consumer of item 4, since the X.W side supplies its own Q-isogeny and the witness of item 4 is not named. |
+| `point_W` | `point (X.W q x) = point x ≫ special.map Wint`. | Owner: the point_W assembly. Inputs: the same-place lane's `point`, point form, φ lemma and `sigmaQ` (the moduli σ_Q that defines `X.W`); rc-model-generic7's `atkinLevelAlg` and `Wint` lemma; rc-model-generic8's `atkinLevel_moduli_special`; SP2's `X.W` comparison for every separable seam. Not stated as supplied. |
 
 ## What `Relations` needs (no Hecke item in this run)
 
 `Relations ap` (`RC/PMWire/Operators.lean:143–145`) has two parts: `hecke`, a `HeckePacket q x` for every good `q ∤ N ell` and supersingular `x`, and `eigen`, a `HeckeIdentity`. A `HeckePacket` (`Operators.lean:122`) consists of the following.
 - `B`, a smooth `Over (Spec R)`, with `source : B ⟶ G.M` and `q+1` maps `target j : B ⟶ G.M`. This is an integral good Hecke correspondence on the pinned model. Owner: a model lane; this run builds no correspondence object.
-- `lift : residueSource ⟶ special B` with `source_eq` and `target_eq` through `G.point`. Owner: the same-place lane (hCM), since both go through `point`.
-- `neighbour` and `divisor_eq : X.T q x = Σ neighbour`. Owner: the coarse-fibre (adelic/hCM) side.
+- `lift : residueSource ⟶ special B` with `source_eq` and `target_eq` through `G.point`. Owner: SP2, which states the point-dependent fields (`lift`, `source_eq`, `target_eq`) through `X.T`.
+- `neighbour` and `divisor_eq : X.T q x = Σ neighbour`. Owner: SP2, which states `divisor_eq` through `X.T`; `Relations.hecke` (`docs/research/rc-goodrow-wire.md:110`, `docs/research/rc-model-neron.md:82`) and `refs` (`docs/research/rc-goodrow-wire.md:113`) keep their owners.
 
 `eigen` is the generic-fibre identity `∏_j (target j ≫ πInt) = (source ≫ πInt)^{a_q}` on the generic fibre. Owner: the generic Hecke comparison (generic4 item 4, open) plus the intertwining of `T_q` with `[a_q]` on the elliptic quotient.
 
@@ -114,15 +113,15 @@ Pinned-model parameters at each stage: `h₅`, `htame` (given `B`) and `h₂` (g
 | Tier | Statement | Status |
 | --- | --- | --- |
 | Done | Integral `W` on the pinned model, extending `rationalW`; unique; involution; complex points read as matrix translates | this run |
-| Next | Moduli form at characteristic-0 points (3a–3c) | open, statements above |
-| Then | Moduli form on the special fibre (item 4) | open |
-| Downstream | `point_W` itself, against the hCM lane's `point` and the coarse fibre's `X.W` | open |
+| Next | Item 3 (char. 0) above: choice-free over seams, for every representative and every seam | open; continued in rc-model-generic6 |
+| Then | Item 4 (char. ℓ) above: existential over separable seams | open; continued in rc-model-generic6 |
+| Downstream | `point_W` itself: the point_W assembly, against the same-place lane's `point` and SP2's `X.W` comparison for every separable seam | open |
 
 ## Known issues
 
 - Inherited: the Milne locators at tex 1784–1788 do not state the normalized-newform and Hecke claims.
 - Inherited: Jetchev–Kane (arXiv v1; journal version unread), cited at tex 8468–8474, refers the class correspondence to Ribet 1990 Prop. 3.3. It does not print the Hecke, Atkin–Lehner or Frobenius compatibilities. Ribet's Prop. 3.3 and Rem. 3.5 are reported with proofs deferred (Milne 1979, Carayol 1986, Vignéras), so they are never sources; Ribet 1990 Prop. 3.6 is the citable converse. The level-N correspondence is being built in the hCM lane from Voight's maximal-level statements. All UNVERIFIED.
-- Katz–Mazur 1985 §2.4 (cited in the generic4 tiers) could not be checked and is marked UNVERIFIED there. For W_Q the citation is superseded by `extendsAtkin_Wint`.
+- Katz–Mazur 1985 §2.4 (cited in the generic4 tiers) could not be checked and is marked UNVERIFIED there. For GoodRow.extension the citation is no longer needed (`extendsAtkin_Wint`). The special-fibre action that point_W needs (item 4) is still open.
 - Technical: the synthesized `CommRing` instance on `Pinned.Y0LevelAlgebra` takes a path that does not unify cheaply with `Subalgebra.toSemiring`; the result is `whnf` timeouts at 10⁶ heartbeats. `Extension.lean` declares `levelCommRing := Subalgebra.toCommRing _` as a local instance of priority 2000. Downstream files that mix `levelToRat`/`atkinLevel` with `Pinned.Y0Level` should do the same.
 - Route deviation (allowed by the brief): item 2(a) uses the function-field route. This means integral closure over `ℚ[j]` of the actual pullback, plus the generic-point comparison. It does not use the closed-point/Jacobson route. It ties (a) to (c), as the brief noted.
 
@@ -131,9 +130,9 @@ Pinned-model parameters at each stage: `h₅`, `htame` (given `B`) and `h₂` (g
 | TeX lines | Verdict | Step |
 | --- | --- | --- |
 | 8366–8368 | OK | The stage place excludes two, all bad primes, the support of `D_w h_*` and any other finite set. In Lean, stage primes are odd, prime to `Δ(E_ℓ) = 2⁸3²ℓ⁶` (so `≥ 5`), and avoid the Setup's set `B`. `htame` follows once `B ⊇` primes of `N φ(N)`. |
-| 8476–8478 | gap filled | "The modular curve has good reduction": the Atkin–Lehner involution `W_{q^{v_q N}}` extends to the pinned smooth model, uniquely, as an involution (`extendsAtkin_Wint`, `eq_Wint_of_extendsAtkin`, `Wint_comp_self`). **ON THE SPOT (c)**: integral closure plus reduced special fibre. |
+| 8476–8478 | supporting | "The modular curve has good reduction": the smooth pinned model is from the levels lane; this run uses it as the source of `Wint`. |
 | 8478–8479 | unverified | "The good Hecke correspondences also extend": not touched (`Relations`, see above). |
-| 8487–8489 | supporting | `W_{p^e}`: the integral operator now exists on the pinned model and acts on complex points as the matrix translate. The eigenvalue identity and the moduli form on points (item 3) are not touched. |
-| 9101–9113 | unverified | (O.7): not touched; this run supplies inputs to `oddStagedOfGoodRows` only. |
-| (conductor) | OK | The level `N` of `E_ℓ` is at least 2 (`two_le_level`, from `hN`). |
+| 8487–8489 | gap filled (implicit step) | `W_{p^e}`: the tex uses the integral operator here without stating it. The Atkin–Lehner involution `W_{q^{v_q N}}` extends to the pinned smooth model, uniquely, as an involution (`extendsAtkin_Wint`, `eq_Wint_of_extendsAtkin`, `Wint_comp_self`); **ON THE SPOT (c)**: integral closure plus reduced special fibre. It acts on complex points as the matrix translate. The eigenvalue identity and the moduli form on points (item 3) are not touched. |
+| 9101–9113 | reduced to the listed inputs | (O.7) is derived in Lean from the listed inputs (oddStagedOfSamePlace); this run supplies GoodRow.extension and the stage-prime hypotheses. |
+| ON THE SPOT (c) (conductor; no tex locator) | OK | The level `N` of `E_ℓ` is at least 2 (`two_le_level`, from `hN`). |
 | 1784–1788 | unverified | Inherited citation scope. |

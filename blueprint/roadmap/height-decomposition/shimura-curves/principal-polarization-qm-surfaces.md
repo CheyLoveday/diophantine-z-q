@@ -3,7 +3,7 @@ article_id: af_3a56ef8aaf227d33127c6aef
 declaration: def
 origin: cited
 statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves87.boutotCarayolPolarizationPrint
+lean: HDec.HSyn.OpenResearchLeaves89.boutotCarayolPolarizationPrint
 ---
 
 # Complex QM abelian surfaces carry a compatible principal polarization
