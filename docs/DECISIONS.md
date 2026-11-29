@@ -47,6 +47,16 @@ that replaces an older one says so, and the older line stays.
   and the strictest count rests only on a lawfully obtained copy (first: `vonKanelLemma41Print`); if it is not
   openly licensed, the rating is re-based on lawful evidence or reverted (first: `carayolThmAFrob`'s definition,
   re-sourced to Pálfy).
+- 2026-11-29 (delegated): Precise citation. A statement printed without its own proof meets the proof condition of
+  the strict count when it cites a numbered result, or a section or page, of a refereed source ("[30], p. 498,
+  cor. 3"; "Carayol, Théorème (A)"); a citation of whole chapters of a book does not ("chapters V and VII of
+  [Si1]"), nor does a statement with no citation of its own. A citation covers what its sentence evidently cites; a
+  "more precisely" extends it to the precise form of that claim, not to further facts in the same remark (first:
+  Serre, Invent. Math. 15 (1972), §4.1, Remarque 2), where the finite-field point count is read from Tate's
+  Theorem 2 instead).
+- 2026-11-29 (delegated): Source access, scope. Robots rules govern the AI agents' retrieval of web content; they do
+  not govern the project's documented tools installing pinned software (elan per lean-toolchain, lake's cache per
+  lake-manifest, git, and the authenticated GitHub client on the project's own pull requests).
 - 2026-11-28 (delegated): Journal text. An author-posted copy counts as the copy read when it is the version of record
   or the author's final version, posted at or after acceptance, and the statement's number in the journal version is
   confirmed by an independent record of that version (the publisher's page or preview, Crossref, zbMATH or
