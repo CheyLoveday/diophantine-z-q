@@ -8,7 +8,7 @@
 
 **Piece of `SamePlaceData.point_W` supplied:** the action of `Wint` on geometric points of the special fibre in moduli terms. It holds at every algebraically closed `k` of characteristic `ell` with `#k ≤ 𝔠`, and at `ResidueAt (StageKummer.place s i)` by (f) (`mk_residueAt_le`, `RC/ModelGeneric8/Cardinal.lean:113`). With generic7's `Wint_left` (`Wint` is `Spec` of `atkinLevelAlg`), the point_W assembly turns this into the moduli form of `point x ≫ special.map Wint`. This is one input of `point_W`, not the field.
 
-All 12 new modules are under `ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/`: `ChangeSeam`, `Cardinal`, `Readings`, `Residue`, `R4`, `Descent`, `DescentGeneral`, `Classes`, `ResidueAtkin`, `Special`, `Interface` and `ResidueAt`. Each builds with `lake build`, with no `sorry` and no axiom declaration. Every printed theorem has axioms `[propext, Classical.choice, Quot.sound]` (build tails, each message kept whole: `scratch/rc-model-generic8/builds/*.tail`). The modules import neither `ZInQKernel.OneProof.Main` nor any file outside what the statements need.
+All 12 new modules are under `ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/`: `ChangeSeam`, `Cardinal`, `Readings`, `Residue`, `R4`, `Descent`, `DescentGeneral`, `Classes`, `ResidueAtkin`, `Special`, `Interface` and `ResidueAt`. Each builds with `lake build`, with no `sorry` and no axiom declaration. Every printed theorem has axioms `[propext, Classical.choice, Quot.sound]` (build tails, each message kept whole: `scratch/rc-model-generic8/builds/*.tail`). Since the hand-off review, every theorem has a print line: the 34 helpers that had none, among them the rfl lemmas `levelPointOfRat_apply`, `wittToA_coe` and `residueEquiv_symm_apply`, are printed at the end of their own modules, and each of the eight touched modules' rebuild block is kept whole in `scratch/rc-model-generic8/builds/*-fixup.tail`. The modules import neither `ZInQKernel.OneProof.Main` nor any file outside what the statements need.
 
 ## New definitions and theorems
 
@@ -70,7 +70,7 @@ All 12 new modules are under `ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/`: `C
 
 To prove `PointW` for the same-place lane's point map and build the final `sp`, the point_W assembly still needs:
 - the same-place lane's `point`, point form, φ lemma and `sigmaQ` (`X.W`). Owned by rc-same-place1/SP2; tier not assessed here.
-- the `X.W` comparison for every separable seam. Owned by SP2, which carries uniqueness of separable quotients up to isomorphism in characteristic ℓ (Silverman, The Arithmetic of Elliptic Curves, 2nd ed., 2009, III.4.11–4.12, UNVERIFIED).
+- the `X.W` comparison for every separable seam. Owned by SP2, which proves uniqueness of separable quotients up to isomorphism in characteristic ℓ by its own route, "Artin + degree Q" (ON THE SPOT (c); no leaf). Silverman, The Arithmetic of Elliptic Curves, 2nd ed., 2009, III.4.11-4.12 (UNVERIFIED), is a textbook route only, never a leaf.
 - generic7's `atkinLevelAlg` and `Wint_left`: closed (`RC/ModelGeneric7/Interface.lean:33, :70`).
 - this lane's special-fibre action: closed (`atkinLevel_moduli_special`).
 - for `sp`, SP2's `SamePlaceData` assembly with `PointW` as a hypothesis.

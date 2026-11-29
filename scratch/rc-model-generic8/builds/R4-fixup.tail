@@ -1,0 +1,32 @@
+⚠ [13591/13591] Built ZInQKernel.Contrib.OneProof.RC.ModelGeneric8.R4 (5.9s)
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/R4.lean:65:0: automatically included section variable(s) unused in theorem `ZInQ.Manuscript.RC.ModelGeneric8.isElliptic_map_subtype`:
+  [DecidableEq L]
+  [DecidableEq (ResidueField ↥A)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq L] [DecidableEq (ResidueField ↥A)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/R4.lean:73:0: automatically included section variable(s) unused in theorem `ZInQ.Manuscript.RC.ModelGeneric8.isElliptic_map_residue`:
+  [DecidableEq L]
+  [DecidableEq (ResidueField ↥A)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq L] [DecidableEq (ResidueField ↥A)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/R4.lean:78:0: automatically included section variable(s) unused in theorem `ZInQ.Manuscript.RC.ModelGeneric8.natCast_ne_zero_of_residue`:
+  [DecidableEq (ResidueField ↥A)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq (ResidueField ↥A)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/R4.lean:318:0: 'ZInQ.Manuscript.RC.ModelGeneric8.ptRel_reduceHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/R4.lean:319:0: 'ZInQ.Manuscript.RC.ModelGeneric8.step_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/R4.lean:320:0: 'ZInQ.Manuscript.RC.ModelGeneric8.formulaSeam_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/R4.lean:321:0: 'ZInQ.Manuscript.RC.ModelGeneric8.pointCast_rfl' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/R4.lean:322:0: 'ZInQ.Manuscript.RC.ModelGeneric8.isElliptic_map_subtype' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/R4.lean:323:0: 'ZInQ.Manuscript.RC.ModelGeneric8.isElliptic_map_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/R4.lean:324:0: 'ZInQ.Manuscript.RC.ModelGeneric8.natCast_ne_zero_of_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/R4.lean:325:0: 'ZInQ.Manuscript.RC.ModelGeneric8.finite_zmultiples_of_addOrderOf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (13591 jobs).

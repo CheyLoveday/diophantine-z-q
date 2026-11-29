@@ -14,7 +14,7 @@
 - **What compiles:** 12 modules under `ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/`, each `lake build` clean, no `sorry`, no axiom declaration. Item 1 (the reviewer's doc fixes (a)–(k), including the full axiom prints in `scratch/rc-model-generic7/builds/axioms-full.tail`) is commit fd515b585.
 - **What remains (for `point_W`, not this lane):**
   - the same-place lane's `point`, point form, φ lemma and `sigmaQ`;
-  - SP2's `X.W` comparison for every separable seam (uniqueness of separable quotients, Silverman III.4.11–4.12, UNVERIFIED);
+  - SP2's `X.W` comparison for every separable seam. Owned by SP2, which proves uniqueness of separable quotients up to isomorphism in characteristic ℓ by its own route, "Artin + degree Q" (ON THE SPOT (c); no leaf). Silverman, The Arithmetic of Elliptic Curves, 2nd ed., 2009, III.4.11-4.12 (UNVERIFIED), is a textbook route only, never a leaf.
   - SP2's `SamePlaceData` assembly;
   - the point_W assembly.
 - Report: `docs/research/rc-model-generic8.md`.

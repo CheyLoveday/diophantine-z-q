@@ -184,3 +184,6 @@ theorem Y0LevelPoints_residue_atkin (hcard : Cardinal.mk L = Cardinal.continuum)
 end ZInQ.Manuscript.RC.ModelGeneric8
 
 #print axioms ZInQ.Manuscript.RC.ModelGeneric8.Y0LevelPoints_residue_atkin
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.addOrderOf_reduceHom'
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.smulSubgroup_zmultiples
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.addOrderOf_div_nsmul

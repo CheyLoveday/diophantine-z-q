@@ -335,3 +335,9 @@ end ZInQ.Manuscript.RC.ModelGeneric8
 #print axioms ZInQ.Manuscript.RC.ModelGeneric8.coverPoint_coord
 #print axioms ZInQ.Manuscript.RC.ModelGeneric8.addOrderOf_reduceHom
 #print axioms ZInQ.Manuscript.RC.ModelGeneric8.Y0LevelPoints_residue
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.cover_surjective
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.subtypeAlg_injective
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.isShortNF_map
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.subtypeAlg_comp_codRestrictAlg
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.residueAlg_codRestrictAlg_apply
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.restrict_eq_of_reading

@@ -1,0 +1,15 @@
+⚠ [13602/13602] Built ZInQKernel.Contrib.OneProof.RC.ModelGeneric8.ResidueAtkin (7.0s)
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ResidueAtkin.lean:49:0: automatically included section variable(s) unused in theorem `ZInQ.Manuscript.RC.ModelGeneric8.addOrderOf_reduceHom'`:
+  [NeZero (n + 2)]
+  [CharZero L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero (n + 2)] [CharZero L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ResidueAtkin.lean:186:0: 'ZInQ.Manuscript.RC.ModelGeneric8.Y0LevelPoints_residue_atkin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ResidueAtkin.lean:187:0: 'ZInQ.Manuscript.RC.ModelGeneric8.addOrderOf_reduceHom'' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ResidueAtkin.lean:188:0: 'ZInQ.Manuscript.RC.ModelGeneric8.smulSubgroup_zmultiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ResidueAtkin.lean:189:0: 'ZInQ.Manuscript.RC.ModelGeneric8.addOrderOf_div_nsmul' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (13602 jobs).

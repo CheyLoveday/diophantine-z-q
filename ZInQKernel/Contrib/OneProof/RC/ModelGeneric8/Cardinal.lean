@@ -129,3 +129,4 @@ end ZInQ.Manuscript.RC.ModelGeneric8
 #print axioms ZInQ.Manuscript.RC.ModelGeneric8.charZero_liftField
 #print axioms ZInQ.Manuscript.RC.ModelGeneric8.countable_qbar
 #print axioms ZInQ.Manuscript.RC.ModelGeneric8.mk_residueAt_le
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.aleph0_le_mk_of_isAlgClosed

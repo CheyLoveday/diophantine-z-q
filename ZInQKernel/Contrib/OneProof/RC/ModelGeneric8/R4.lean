@@ -318,3 +318,8 @@ end ZInQ.Manuscript.RC.ModelGeneric8
 #print axioms ZInQ.Manuscript.RC.ModelGeneric8.ptRel_reduceHom
 #print axioms ZInQ.Manuscript.RC.ModelGeneric8.step_reduce
 #print axioms ZInQ.Manuscript.RC.ModelGeneric8.formulaSeam_reduce
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.pointCast_rfl
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.isElliptic_map_subtype
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.isElliptic_map_residue
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.natCast_ne_zero_of_residue
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.finite_zmultiples_of_addOrderOf

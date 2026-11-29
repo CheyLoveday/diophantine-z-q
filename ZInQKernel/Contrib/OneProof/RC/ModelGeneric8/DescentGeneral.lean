@@ -175,3 +175,7 @@ end ZInQ.Manuscript.RC.ModelGeneric8
 
 #print axioms ZInQ.Manuscript.RC.ModelGeneric8.reduceHom_changePoints
 #print axioms ZInQ.Manuscript.RC.ModelGeneric8.Y0LevelPoints_residue_of_model
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.variableChange_map_inv
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.ptRel_changePoints
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.addOrderOf_changePoints
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.mapAddSubgroup_zmultiples

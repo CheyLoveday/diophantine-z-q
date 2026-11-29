@@ -368,3 +368,14 @@ end ZInQ.Manuscript.RC.ModelGeneric8
 #print axioms ZInQ.Manuscript.RC.ModelGeneric8.isSeam_changePoints_of_variant
 #print axioms ZInQ.Manuscript.RC.ModelGeneric8.isSeam_changePoints_symm_of_variant
 #print axioms ZInQ.Manuscript.RC.ModelGeneric8.exists_seam_of_pairClasses_eq
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.mem_mapAddSubgroup
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.map_vcInvHom
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.finrankAlong_eq_one_of_surjective
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.finiteAlong_comp
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.mapAddSubgroup_torsionBy
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.mapAddSubgroup_atkinSum
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.mapAddSubgroup_smulSubgroup
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.seam_conj
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.ker_conj
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.map_conj
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.exists_seam_variableChange

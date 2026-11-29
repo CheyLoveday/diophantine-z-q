@@ -1,0 +1,172 @@
+⚠ [13590/13590] Built ZInQKernel.Contrib.OneProof.RC.ModelGeneric8.ChangeSeam (17s)
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:98:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:96:0: automatically included section variable(s) unused in theorem `ZInQ.Manuscript.RC.ModelGeneric8.finrankAlong_eq_one_of_surjective`:
+  [DecidableEq k]
+  [IsAlgClosed k]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq k] [IsAlgClosed k] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:121:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:122:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:123:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:124:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:150:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:151:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:152:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:153:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:178:0: automatically included section variable(s) unused in theorem `ZInQ.Manuscript.RC.ModelGeneric8.finiteAlong_comp`:
+  [DecidableEq k]
+  [IsAlgClosed k]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq k] [IsAlgClosed k] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:309:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:278:5: Variable name `hNk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hNk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:278:37: Variable name `hq` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hq
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:278:52: Variable name `he` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _he
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:278:65: Variable name `hQe` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hQe
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:278:83: Variable name `hQ` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hQ
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:279:5: Variable name `hcop` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hcop
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:291:7: Variable name `hE₂'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hE₂'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:297:7: Variable name `hg` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hg
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:364:0: 'ZInQ.Manuscript.RC.ModelGeneric8.vcInvHom_eq_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:365:0: 'ZInQ.Manuscript.RC.ModelGeneric8.cyclicQuotientCurve_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:366:0: 'ZInQ.Manuscript.RC.ModelGeneric8.isSeam_changePoints'' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:367:0: 'ZInQ.Manuscript.RC.ModelGeneric8.isSeam_changePoints_symm'' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:368:0: 'ZInQ.Manuscript.RC.ModelGeneric8.isSeam_changePoints_of_variant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:369:0: 'ZInQ.Manuscript.RC.ModelGeneric8.isSeam_changePoints_symm_of_variant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:370:0: 'ZInQ.Manuscript.RC.ModelGeneric8.exists_seam_of_pairClasses_eq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:371:0: 'ZInQ.Manuscript.RC.ModelGeneric8.mem_mapAddSubgroup' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:372:0: 'ZInQ.Manuscript.RC.ModelGeneric8.map_vcInvHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:373:0: 'ZInQ.Manuscript.RC.ModelGeneric8.finrankAlong_eq_one_of_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:374:0: 'ZInQ.Manuscript.RC.ModelGeneric8.finiteAlong_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:375:0: 'ZInQ.Manuscript.RC.ModelGeneric8.mapAddSubgroup_torsionBy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:376:0: 'ZInQ.Manuscript.RC.ModelGeneric8.mapAddSubgroup_atkinSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:377:0: 'ZInQ.Manuscript.RC.ModelGeneric8.mapAddSubgroup_smulSubgroup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:378:0: 'ZInQ.Manuscript.RC.ModelGeneric8.seam_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:379:0: 'ZInQ.Manuscript.RC.ModelGeneric8.ker_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:380:0: 'ZInQ.Manuscript.RC.ModelGeneric8.map_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ChangeSeam.lean:381:0: 'ZInQ.Manuscript.RC.ModelGeneric8.exists_seam_variableChange' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (13590 jobs).

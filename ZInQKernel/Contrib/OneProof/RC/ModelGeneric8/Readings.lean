@@ -130,3 +130,4 @@ end ZInQ.Manuscript.RC.ModelGeneric8
 #print axioms ZInQ.Manuscript.RC.ModelGeneric8.Y0LevelPoints_levelPointOfRat
 #print axioms ZInQ.Manuscript.RC.ModelGeneric8.levelPointOfRat_atkin
 #print axioms ZInQ.Manuscript.RC.ModelGeneric8.Y0LevelPoints_atkinLevel_formulaSeam
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.levelPointOfRat_apply

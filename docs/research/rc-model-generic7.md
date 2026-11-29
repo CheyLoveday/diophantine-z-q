@@ -110,7 +110,7 @@ Item 1 (the reviewer's doc fixes to the generic6 and generic5 reports, (a)–(n)
 
 The point_W assembly still needs, to prove `PointW` for the same-place lane's point map:
 - the same-place lane's `point`, point form, φ lemma and `sigmaQ` (`X.W`);
-- the `X.W` comparison for every separable seam (SP2, which carries uniqueness of separable quotients up to isomorphism in characteristic ℓ, Silverman III.4.11–4.12, UNVERIFIED);
+- the `X.W` comparison for every separable seam. Owned by SP2, which proves uniqueness of separable quotients up to isomorphism in characteristic ℓ by its own route, "Artin + degree Q" (ON THE SPOT (c); no leaf). Silverman, The Arithmetic of Elliptic Curves, 2nd ed., 2009, III.4.11-4.12 (UNVERIFIED), is a textbook route only, never a leaf.
 - generic8's special-fibre action `atkinLevel_moduli_special`.
 
 For `sp`, it also needs SP2's `SamePlaceData` assembly with `PointW` as a hypothesis. This lane needs no uniqueness, because the INTERFACE theorem is existential.

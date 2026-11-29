@@ -159,3 +159,6 @@ end ZInQ.Manuscript.RC.ModelGeneric8
 #print axioms ZInQ.Manuscript.RC.ModelGeneric8.residueMapA_bijective
 #print axioms ZInQ.Manuscript.RC.ModelGeneric8.residueEquiv
 #print axioms ZInQ.Manuscript.RC.ModelGeneric8.residueEquiv_residue
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.wittToA_coe
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.residueMapA_constantCoeff
+#print axioms ZInQ.Manuscript.RC.ModelGeneric8.residueEquiv_symm_apply
