@@ -363,7 +363,7 @@ This is Fowler's Proposition 2.7 as printed: the print takes $h(\Delta)$ to be t
 G. Fowler, *Some uniform effective results on André–Oort for sums of powers in $\mathbb C^n$*, Math. Proc. Cambridge Philos. Soc. 180 (2026), 607–641, Proposition 2.7, p. 615, with the class number defined on p. 613; the manuscript's citation (`diophantine_zq.tex`, lines 588–593).
 """,
     ),
-    'silverbergZarhinThm34': dict(
+    'silverbergZarhinThm34Printed': dict(
         group='neron-models', slug='semistable-reduction-theorem',
         title="Grothendieck's semistable reduction theorem",
         anchor='Semistable reduction theorem',
@@ -371,21 +371,30 @@ G. Fowler, *Some uniform effective results on André–Oort for sums of powers i
 The *semistable reduction statement* is the following assertion. Let $K$ be a field, $\mathcal O$ a
 valuation ring of $K$ that is a discrete valuation ring, and $A$ an abelian variety over $K$. Then
 there is a finite Galois extension $E$ of $K$ inside an algebraic closure of $K$ such that for every
-valuation ring $V$ of $E$ with $V\cap K=\mathcal O$, the base change $A_E$ has semistable reduction
-at $V$: some Néron model of $A_E$ over $V$ has a special fibre over the residue field whose identity
-component is an extension of an abelian variety by a torus, not necessarily split.
+valuation ring $V$ of $E$ with $V\cap K=\mathcal O$, every Néron model of $A_E$ over $V$ (a smooth,
+separated, quasi-compact group model with the Néron mapping property for smooth schemes) has a special
+fibre over the residue field whose identity component is an extension of an abelian variety by a
+torus, not necessarily split.
 """,
         caveat=r"""
-It is Theorem 3.4 of Silverberg and Zarhin, Grothendieck's semistable reduction theorem, which they
-prove by citing SGA 7 IX, Théorème 3.6. As stated here it also asserts that $A_E$ has a Néron model
-at each such $V$, which their notion of semistable reduction presupposes. That the valuation rings of
-$E$ over $\mathcal O$ are the localizations of the integral closure of $\mathcal O$ in $E$ at its
-maximal ideals is standard and not printed.
+It is Théorème 3.6 of SGA 7 IX for $S=\operatorname{Spec}\mathcal O$, with semistable reduction as in
+its Définition 3.4 and Proposition 3.2(i), read on the Néron model over each localization of the
+normalization of $\mathcal O$ in $E$ (§3.2.1, §3.4.0); Silverberg and Zarhin restate it as their
+Theorem 3.4. The statement takes the Néron model as given; that $A_E$ has a Néron model at each such
+$V$ is proved here, so the statement is equivalent to the form the proof uses. That the valuation rings
+of $E$ over $\mathcal O$ are the localizations of the integral closure of $\mathcal O$ in $E$ at its
+maximal ideals, and that a Néron model is unique up to unique isomorphism, are reading steps; the
+second is proved here. The definition of the Néron model (SGA 7 I, §1.1) was compared with Silverberg
+and Zarhin's (p. 405), not read in SGA 7.
 """,
         src=r"""
-A. Silverberg and Yu. G. Zarhin, *Semistable reduction and torsion subgroups of abelian varieties*,
-Ann. Inst. Fourier 45 (1995), 403–420, Theorem 3.4, pp. 405–406 (proof: SGA 7 I, Exposé IX,
-Théorème 3.6, p. 351), with semistable reduction as defined in §3, p. 405.
+A. Grothendieck, *Modèles de Néron et monodromie*, SGA 7 I, Exposé IX, Lecture Notes in Math. 288
+(1972), Théorème 3.6, p. 351, with Définition 3.4, p. 349, Proposition 3.2(i), p. 347, 3.2.1, p. 348,
+and 3.4.0, p. 349; restated in A. Silverberg and Yu. G. Zarhin, *Semistable reduction and torsion
+subgroups of abelian varieties*, Ann. Inst. Fourier 45 (1995), 403–420, Theorem 3.4, pp. 405–406.
+These SGA 7 pages were read by a human reader for the earlier statement (Deicyde/diophantine-z-q#14
+comment 7200201479); this statement is AI-read: a three-lens adversarial reading of the scans,
+2026-11-28 (docs/research/sga7-conrad-duke-readings-1128.md).
 """,
     ),
     'egaIV_9_7_7_OL': dict(
@@ -419,13 +428,13 @@ of page images of the numdam scans, 2026-11-27 (docs/research/item-m-adversarial
 person has read these pages.
 """,
     ),
-    'gaudronRemondSec9LowerGR1Weak': dict(
+    'gaudronRemondDuke163Bost': dict(
         group='heights', slug='bost-lower-bound',
         title='The lower bound for the Faltings height',
         anchor='Gaudron-Remond lower bound',
         statement=r"""
 The *lower bound statement* is the following assertion. Let $A$ be an abelian variety of dimension
-$g$ over a number field $K$. Then every height $h_F(A)$ of a semi-abelian model of $A$, in
+$g\ge1$ over a number field $K$. Then every height $h_F(A)$ of a semi-abelian model of $A$, in
 Faltings' normalization, satisfies $h_F(A)\ge-\tfrac32\,g$. Here such a height is a real number of
 the form
 $$h_F(A)=\frac1{[L:\mathbb Q]}\Bigl(\log\#\bigl(\omega/\mathcal O_L\eta\bigr)-\frac12\sum_{\tau:L\to\mathbb C}\log\|\eta\|_\tau^2\Bigr),$$
@@ -439,29 +448,32 @@ finite, and $\|\eta\|_\tau^2=2^{-g}\int_{A_\tau(\mathbb C)}|\eta\wedge\overline\
 over the complex manifold $A_\tau(\mathbb C)$.
 """,
         caveat=r"""
-Here, unlike the general case, the one further step is proved in Lean
-(`ZInQ.HeightModelM.gaudronRemondSec9LowerGR1Weak_of_GR1`): Gaudron and Rémond's Corollaire 8.4
-states $h(A)\ge-\frac g2\log(2\pi)$ for their height $h=h_F+\frac g2\log\pi$ of a semi-abelian
-model, that is $h_F(A)\ge-\frac g2\log(2\pi^2)$, and since $\frac12\log(2\pi^2)<\frac32$ this gives
-the statement, a weakening they make themselves on p. 352. That step is still an argument, so the
-statement is not the printed form and the strict count does not count it as published; the corollary itself over this height passed a three-lens AI reading, and the project
-declined to carry it instead, as it is stronger (ruling of 2026-11-24).
+Gaudron and Rémond state this inequality in the proof of the main theorems of *Polarisations et
+isogénies* (p. 2101), for the abelian variety of their introduction, any abelian variety of dimension
+$g\ge1$ over a number field (p. 2058), and attribute it to Bost; they use it again on pp. 2098 and 2102,
+and on p. 2098 they cite for it Corollaire 8.4 of their *Théorème des périodes et degrés minimaux
+d'isogénies*. That corollary states $h(A)\ge-\frac g2\log(2\pi)$ for their height $h=h_F+\frac g2\log\pi$
+of a semi-abelian model, that is $h_F(A)\ge-\frac g2\log(2\pi^2)$, and $\frac12\log(2\pi^2)<\frac32$, a
+weakening they make on p. 352. The statement is thus printed, and its proof is in the cited corollary;
+the strictest count does not count an attributed sentence as published. The case $g=0$, which the
+print leaves out, is proved here (the height is then $0$), so the statement is equivalent to the bound
+for every $g$, the form the proof uses.
 They print no formula for the normalized Arakelov degree, and the standard one is used here. The
 model is not required to be commutative; that it is, is proved in Lean, and so are the passage from
-stalks to global sections and one identity of wedges in the Hodge line; what remains a reading is
-that the stalk formula and the global sections used here are those of the sheaf of differentials,
-which Mathlib does not yet have. With the constructibility statement of EGA IV (9.7.7),
+stalks to global sections, one identity of wedges in the Hodge line, and the identification of the
+stalk formula and the global sections used here with those of the sheaf of relative differentials. With the constructibility statement of EGA IV (9.7.7),
 the statement implies the same bound for the stable Faltings heights of this section, built from
 Néron models, and this implication is proved in Lean; the converse is not proved here.
 """,
         src=r"""
-É. Gaudron and G. Rémond, *Théorème des périodes et degrés minimaux d'isogénies*, Comment. Math.
-Helv. 89 (2014), 343–403, Corollaire 8.4, p. 400, attributed there to Bost, with the height of §2.3,
-p. 351, and the normalization and the weakening on p. 352. The manuscript cites É. Gaudron and
-G. Rémond, *Polarisations et isogénies*, Duke Math. J. 163 (2014), 2057–2108, §9, proof of
-Lemme 9.1, p. 2098, which cites Corollaire 8.4. AI-read: a three-lens adversarial reading of page
-images of the journal file, 2026-11-27 (docs/research/item-m-adversarial-readings.md); no person has
-read these pages.
+É. Gaudron and G. Rémond, *Polarisations et isogénies*, Duke Math. J. 163 (2014), 2057–2108, §9,
+p. 2101, with the setting on p. 2058 and the same bound on pp. 2098 and 2102, read in Duke's version of
+record; the proof: É. Gaudron and G. Rémond, *Théorème des périodes et degrés minimaux d'isogénies*,
+Comment. Math. Helv. 89 (2014), 343–403, Corollaire 8.4, p. 400, attributed there to Bost, with the
+height of §2.3, p. 351, and the normalization and the weakening on p. 352. The manuscript cites the
+Duke paper, §9, proof of Lemme 9.1, p. 2098. AI-read: three-lens adversarial readings of page images,
+2026-11-27 and 2026-11-28 (docs/research/sga7-conrad-duke-readings-1128.md and
+docs/research/item-m-adversarial-readings.md); no person has read these pages.
 """,
     ),
     'gaudronRemondThm14GR1': dict(
@@ -483,9 +495,9 @@ $\kappa$. It was read in Duke's typeset version of record, as posted on the firs
 (its first-page footer gives the volume, issue and DOI, and its pages 2057–2108 match the journal's
 record), so the reading is against the journal text. Three steps of the height that the reading took
 as arguments, the commutativity of the model, the passage from stalks to global sections and one
-identity of wedges in the Hodge line, are now proved in Lean; what remains a reading is that the
-stalk formula and the global sections used here are those of the sheaf of differentials, which
-Mathlib does not yet have. The published rating still waits on the lead's confirmation. With the
+identity of wedges in the Hodge line, are now proved in Lean, and so is the
+identification of the stalk formula and the global sections used here with those of the sheaf of
+relative differentials. The published rating still waits on the lead's confirmation. With the
 constructibility statement of EGA IV (9.7.7), the statement implies the
 same theorem for the stable Faltings heights of this section, built from Néron models, and this
 implication is proved in Lean; the converse is not proved here.
@@ -642,18 +654,18 @@ It is Théorème 2 of Fontaine, which he credits to Tate and Raynaud and proves 
 J.-M. Fontaine, *Formes différentielles et modules de Tate des variétés abéliennes sur les corps locaux*, Invent. Math. 65 (1982), 379–409, Théorème 2 and its proof, p. 388, with the standing hypotheses in 0.1, p. 379, §1.1, p. 381, and §3, p. 387, and $T_p(X)$ as in 3.1, p. 388. AI-read: a three-lens adversarial reading of page images, 2026-11-26 (docs/research/tate-prints-adversarial-readings.md); no person has read these pages. For this step the manuscript's lemma on de Rham comparison and finite descent (`diophantine_zq.tex`, lines 10939–10973) cites Scholze's Corollary 1.8 and Milne's Theorem 12.1(a), and it states the Hodge numbers $2,2$ of $H^1_{\rm dR}(A/F)$ and the weights $0,0,-1,-1$ of the Tate module without a citation (lines 10996–10997). With Colmez's Théorème 5.2 this statement replaces the two citations, and Lean derives from the pair the de Rham property and the Hodge filtration of the dual of $V_pA$ that those lines use (`DeRhamScholze.TatePrints.vpDual_of_colmezFontaine`).
 """,
     ),
-    'afCharpolyDS965': dict(
+    'afConradThm514': dict(
         group='modular-galois', slug='shimura-af-frobenius',
         title="Frobenius on the Tate module of Shimura's abelian variety",
-        anchor='Diamond-Shurman 9.6.5 on Af',
+        anchor='Conrad 5.14 on Af',
         statement=r"""
-The *Frobenius statement on $A_f$* is the following assertion. Let $f\in S_2(\Gamma_1(N))$ be a newform with character $\chi$, $N\ge2$; let $X$, $P_0$ and $J$ be as in the [introduction](README.md), $T_p$ ($p$ prime) and $\langle d\rangle$ ($d\in(\mathbb Z/N)^\times$) Hecke operators on $J$ in the sense there, and $I_f$ the set of endomorphisms $h(T_p,\langle d\rangle)$ of $J$, for $h$ a polynomial with integer coefficients in noncommuting variables, one for each prime $p$ and each $d$, such that $h(a_p(f),\chi(d))=0$; a homomorphism $\phi$ from $J$ *kills $I_fJ$* when $\phi\circ u=0$ for every $u\in I_f$. Let $A$ be an abelian variety over $\mathbb Q$ with a surjective homomorphism $\pi:J\to A$ that kills $I_fJ$ and through which every homomorphism from $J$ to an abelian variety killing $I_fJ$ factors uniquely, and let $\theta:K_f\to\operatorname{End}^0(A)$ be a ring homomorphism such that, for every prime $p$, $\theta(a_p(f))$ is an endomorphism $e$ of $A$ with $\pi\circ T_p=e\circ\pi$, and, for every $d$, $\chi(d)$ lies in $K_f$ and $\theta(\chi(d))$ is an endomorphism $e$ of $A$ with $\pi\circ\langle d\rangle=e\circ\pi$. Suppose that $K_f$ is a number field. Let $\ell$ be a prime, $\lambda$ a place of $K_f$ above $\ell$ and $V_\lambda=K_{f,\lambda}\otimes_{\mathbb Q_\ell\otimes K_f}V_\ell(A)$, where $K_f$ acts on $V_\ell(A)$ through $\theta$, and suppose that $V_\lambda$ is finite-dimensional over $K_{f,\lambda}$. Then for every prime $p\nmid N\ell$, $\chi(p)$ lies in $K_f$ and every arithmetic Frobenius at $p$ acts on $V_\lambda$ with characteristic polynomial $x^2-a_p(f)x+\chi(p)\,p$ over $K_{f,\lambda}$.
+The *Frobenius statement on $A_f$* is the following assertion. Let $f\in S_2(\Gamma_1(N))$ be a newform with character $\chi$, $N\ge2$; let $X$, $P_0$ and $J$ be as in the [introduction](README.md), $T_p$ ($p$ prime) and $\langle d\rangle$ ($d\in(\mathbb Z/N)^\times$) Hecke operators on $J$ in the sense there, and $I_f$ the set of endomorphisms $h(T_p,\langle d\rangle)$ of $J$, for $h$ a polynomial with integer coefficients in noncommuting variables, one for each prime $p$ and each $d$, such that $h(a_p(f),\chi(d))=0$; a homomorphism $\phi$ from $J$ *kills $I_fJ$* when $\phi\circ u=0$ for every $u\in I_f$. Let $A$ be an abelian variety over $\mathbb Q$ with a surjective homomorphism $\pi:J\to A$ that kills $I_fJ$ and through which every homomorphism from $J$ to an abelian variety killing $I_fJ$ factors uniquely, and let $\theta:K_f\to\operatorname{End}^0(A)$ be a ring homomorphism such that, for every prime $p$, $\theta(a_p(f))$ is an endomorphism $e$ of $A$ with $\pi\circ T_p=e\circ\pi$, and, for every $d$, $\chi(d)$ lies in $K_f$ and $\theta(\chi(d))$ is an endomorphism $e$ of $A$ with $\pi\circ\langle d\rangle=e\circ\pi$. Suppose that $K_f$ is a number field, and let $\ell$ be a prime and $V_\ell(A)$ the rational Tate module of $A$, a module over $\mathbb Q_\ell\otimes_{\mathbb Q}K_f$ through $\theta$. Then $V_\ell(A)$ is free of rank $2$ over $\mathbb Q_\ell\otimes_{\mathbb Q}K_f$, and for every prime $p\nmid N\ell$, $\chi(p)$ lies in $K_f$ and every arithmetic Frobenius at $p$ acts on $V_\ell(A)$ with characteristic polynomial $X^2-(1\otimes a_p(f))X+1\otimes p\,\chi(p)$ over $\mathbb Q_\ell\otimes_{\mathbb Q}K_f$.
 """,
         caveat=r"""
-Diamond and Shurman's Theorem 9.6.5 asserts that there is a representation $\rho_{f,\lambda}$ in which Frobenius has this characteristic polynomial, and a paragraph after it, on the same page, identifies $\rho_{f,\lambda}$ for $k=2$ with the construction of their Section 9.5 on $V_\ell(A_f)$, which is $V_\lambda$. The statement asks for the polynomial on every $(A,\pi,\theta)$ with these properties of $A_f$, for newforms with $N\ge2$, and drops irreducibility and unramifiedness; that $K_f$ is a number field and that $V_\lambda$ is finite-dimensional are the print's presuppositions. A review rates it a consequence: the theorem is an existence statement, identified with $V_\lambda$ only in the text after it, and that the given Hecke operators and $I_f$ are Diamond and Shurman's rests on statements about the complex points and the Abel–Jacobi map of $X_1(N)$ that are not proved here. That $(A,\pi)$ is unique up to unique isomorphism, and $\theta$ determined by it, is proved here. A human reader has checked the theorem at $k=2$, the paragraph after it and Section 9.5 in a print copy of the corrected fourth printing (2016). Diamond and Shurman state the characteristic polynomial for $k=2$ without proof or citation, and Section 9.5 proves only that Frobenius satisfies it.
+It is Theorem 5.14 (Shimura) of Conrad's appendix to Ribet and Stein's lectures, without its first clause $\dim A_f=[K_f:\mathbb Q]$, asked of every $(A,\pi,\theta)$ with these properties of $A_f$. That $K_f$ is a number field is an input, which Conrad asserts, and his standing $N\ge5$ is no restriction, since $S_2(\Gamma_1(N))=0$ for $N<5$. Through the decomposition of $\mathbb Q_\ell\otimes_{\mathbb Q}K_f$ over the places of $K_f$ above $\ell$ and Mumford's theorem on torsion points, both proved here, the statement is equivalent to the form at each place $\lambda$ that the proof uses. That $(A,\pi)$ is unique up to unique isomorphism, and $\theta$ determined by it, is proved here; that the operators given in the sense of the introduction are Conrad's $(T_p)_*$ and $\langle d\rangle_*$ was checked by the readers on lattices, not proved here. Conrad omits the proofs of several compatibilities (his Theorem 5.1, and verifications he refers to his [18, Ch. 3]). The theorem was read in the authors' revised version of 2010 and checked against their version of April 2003, which agree; its number in the 2001 print is confirmed only by these two versions.
 """,
         src=r"""
-F. Diamond and J. Shurman, *A First Course in Modular Forms*, GTM 228, corrected fourth printing (2016), Theorem 9.6.5 and the paragraph after it, p. 404; Lemma 9.5.3, Theorem 9.5.4 and Exercise 9.5.2(a), in Section 9.5, pp. 397–402 (read by a human reader, Deicyde/diophantine-z-q#14 comment 7121091136); $A_f$ and the action of $K_f$, Definition 6.6.3 and Proposition 6.6.4 (AI-read).
+B. Conrad, *The Shimura construction in weight 2*, appendix to K. A. Ribet and W. A. Stein, *Lectures on Serre's conjectures*, in *Arithmetic Algebraic Geometry* (Park City, UT, 1999), IAS/Park City Math. Ser. 9, Amer. Math. Soc. (2001), 143–232, Theorem 5.14, with Definitions 5.6 and 5.13 and the standing $N\ge5$ (p. 63 of the appendix), read in the authors' revised version (2010), p. 73. AI-read: a three-lens adversarial reading, 2026-11-28 (docs/research/sga7-conrad-duke-readings-1128.md); no person has read these pages. The manuscript cites F. Diamond and J. Shurman, *A First Course in Modular Forms*, GTM 228, Theorem 9.6.5, p. 404, which states the polynomial for $k=2$ without proof (read by a human reader, Deicyde/diophantine-z-q#14 comment 7121091136).
 """,
     ),
     'carayolThmAFrob': dict(

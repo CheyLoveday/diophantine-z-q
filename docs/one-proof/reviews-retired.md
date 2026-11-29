@@ -65,3 +65,23 @@ boutotCarayolRepresentabilityPrint, milneShimuraFamilyPrint and milneCanonicalMo
 CM points now comes from Milne's PEL criterion (milneCanonicalModelPrint) instead of Cornut-Vatsal's Lemma 3.11. The
 reading of the old row stands as a record of Cornut-Vatsal's statement (docs/research/y3-adversarial-readings.md,
 section 12, unit U15); those of the new rows are section 13.
+
+Later (glue-leaves-1128, the rows of #223, #224 and #232): the rows of silverbergZarhinThm34, afCharpolyDS965 and
+gaudronRemondSec9LowerGR1Weak moved here.
+
+- **#223** replaces silverbergZarhinThm34 by silverbergZarhinThm34Printed: SGA 7 I, Exposé IX, Théorème 3.6, at
+  S = Spec O, with the Néron model taken as given. This is the restatement that the human readings of CheyLoveday
+  (c0534273, e9956cda) named as their follow-up. Lean proves it equivalent to the old field
+  (ZInQ.OneProof.SZ34Printed.silverbergZarhinThm34_iff_printed, with the existence of Néron models proved). The
+  earlier AI reading of the old statement (a728cb72) is kept with them.
+- **#224** replaces afCharpolyDS965 by afConradThm514: Theorem 5.14 of Conrad's appendix to Ribet and Stein's
+  lectures, without its dimension clause. Lean proves it equivalent to the old field
+  (AfTateLam.Conrad.afCharpolyDS965_iff_conrad). The human reading of Diamond and Shurman's print (zachbaugher,
+  7110be3e3), which rated that print a consequence, is kept as a record.
+- **#232** replaces gaudronRemondSec9LowerGR1Weak by gaudronRemondDuke163Bost: the inequality as printed on p. 2101
+  of Gaudron and Rémond's Duke paper, for g ≥ 1, with g = 0 proved. Lean proves it equivalent to the old field
+  (ZInQ.GRDuke163.gaudronRemondDuke163Bost_iff). The earlier AI reading (5cafadc3f) of GR1 Cor. 8.4 over the same
+  height stands as the reading of the proof that the Duke sentence cites.
+
+The readings of the old rows were of the old statements. The readings of the new rows are in
+docs/research/sga7-conrad-duke-readings-1128.md.
