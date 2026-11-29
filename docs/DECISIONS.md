@@ -57,6 +57,11 @@ that replaces an older one says so, and the older line stays.
 - 2026-11-29 (delegated): Source access, scope. Robots rules govern the AI agents' retrieval of web content; they do
   not govern the project's documented tools installing pinned software (elan per lean-toolchain, lake's cache per
   lake-manifest, git, and the authenticated GitHub client on the project's own pull requests).
+- 2026-11-29 (delegated): Journal text, citing records. A refereed paper that cites a statement by its number counts
+  as an independent record of that number in the journal version when its own copy read is its version of record or
+  its authors' final version posted at or after acceptance (the journal-text rule applied to the citing paper), its
+  version of record is confirmed by Crossref with the cited work among its deposited references, and it shares no
+  author with the cited paper (first: `bcdtThmAPrinted`).
 - 2026-11-28 (delegated): Journal text. An author-posted copy counts as the copy read when it is the version of record
   or the author's final version, posted at or after acceptance, and the statement's number in the journal version is
   confirmed by an independent record of that version (the publisher's page or preview, Crossref, zbMATH or
