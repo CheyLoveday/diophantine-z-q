@@ -19,11 +19,16 @@
 `GR1Rows.lean` restates the implications from the GR1 rows over `IsGR1StableHeightGlobal` to the
 bundle's fields. `Check.lean` prints the axioms.
 
-Remaining readings (not Lean theorems):
+Remaining readings (not Lean theorems in this directory):
 1. Mathlib has no sheaf of relative differentials. `stalkOmega s` is defined by the stalk formula
    `(e*Ω¹)_s = 𝒪_{S,s} ⊗_{𝒪_{𝒢,e(s)}} Ω[𝒪_{𝒢,e(s)}/𝓞_L]`, and `globalOmega` (elements that are
    sections near every point, `HeightModelM2`) stands in for `Γ(S, e*Ω¹)`. That these are the
-   stalk and the global sections of the sheaf `e*Ω¹_{𝒢/S}` is a reading.
+   stalk and the global sections of the sheaf `e*Ω¹_{𝒢/S}` is a reading here; `HeightModelM5`
+   proves it for the sheaf it builds from Mathlib's presheaf of relative differentials,
+   sheafification and pullback, whose `Ω¹` it proves isomorphic to the textbook `Ω_{X/S}` of Stacks
+   Tag 01UM (`relOmegaIsoStacksOmega`): `GG.pullStalkEquiv` for the stalk,
+   `genericGermPullOmega_injective` and `range_genericGermPullOmega` for the global sections.
 2. `smul_wedge_mem_detSec` shows that multiplying one factor of a wedge by a lift `x` of
    `c ∈ 𝒪_S(V)` stays in `detSec`. That this element is `c|_η · (v₁ ∧ ⋯ ∧ v_g)` in the Hodge line
-   (`𝒪_{S,η} ≅ L`, compatible with the action of `𝒪_{𝒢,ξ}` on `𝔪_ξ/𝔪_ξ²`) is not proved.
+   (`𝒪_{S,η} ≅ L`, compatible with the action of `𝒪_{𝒢,ξ}` on `𝔪_ξ/𝔪_ξ²`) is not proved here;
+   `HeightModelM4` proves it (`germEtaField_smul_wedge`, `hodgeAction_smul_wedge`).

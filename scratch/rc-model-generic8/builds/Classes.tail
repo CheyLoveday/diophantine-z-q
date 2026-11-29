@@ -1,0 +1,6 @@
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Classes.lean:148:0: 'ZInQ.Manuscript.RC.ModelGeneric8.exists_coverPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Classes.lean:149:0: 'ZInQ.Manuscript.RC.ModelGeneric8.quot_mk_eq_of_ptRel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Classes.lean:150:0: 'ZInQ.Manuscript.RC.ModelGeneric8.mem_map_iff_of_ptRel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Classes.lean:151:0: 'ZInQ.Manuscript.RC.ModelGeneric8.atkinSum_le_torsion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Classes.lean:152:0: 'ZInQ.Manuscript.RC.ModelGeneric8.map_atkinSum_reduceHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (13600 jobs).

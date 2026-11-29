@@ -1,0 +1,41 @@
+⚠ [13592/13592] Built ZInQKernel.Contrib.OneProof.RC.ModelGeneric8.Readings (6.2s)
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Readings.lean:56:0: automatically included section variable(s) unused in theorem `ZInQ.Manuscript.RC.ModelGeneric8.levelPointOfRat_apply`:
+  [DecidableEq K]
+  [IsAlgClosed K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq K] [IsAlgClosed K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Readings.lean:60:0: automatically included section variable(s) unused in theorem `ZInQ.Manuscript.RC.ModelGeneric8.levelPointOfRat_surjective`:
+  [DecidableEq K]
+  [IsAlgClosed K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq K] [IsAlgClosed K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Readings.lean:80:0: automatically included section variable(s) unused in theorem `ZInQ.Manuscript.RC.ModelGeneric8.levelPointOfRat_atkin`:
+  [DecidableEq K]
+  [IsAlgClosed K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq K] [IsAlgClosed K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Readings.lean:115:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Readings.lean:128:0: 'ZInQ.Manuscript.RC.ModelGeneric8.levelPointOfRat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Readings.lean:129:0: 'ZInQ.Manuscript.RC.ModelGeneric8.levelPointOfRat_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Readings.lean:130:0: 'ZInQ.Manuscript.RC.ModelGeneric8.Y0LevelPoints_levelPointOfRat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Readings.lean:131:0: 'ZInQ.Manuscript.RC.ModelGeneric8.levelPointOfRat_atkin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Readings.lean:132:0: 'ZInQ.Manuscript.RC.ModelGeneric8.Y0LevelPoints_atkinLevel_formulaSeam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Readings.lean:133:0: 'ZInQ.Manuscript.RC.ModelGeneric8.levelPointOfRat_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (13592 jobs).

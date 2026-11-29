@@ -1,0 +1,19 @@
+'ZInQ.Manuscript.RC.ModelGeneric7.rationalPoints_atkinRat_formulaSeam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ZInQ.Manuscript.RC.ModelGeneric7.atkinClass_independent_formulaSeam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ZInQ.Manuscript.RC.ModelGeneric7.exists_quotientSeam_of_formulaSeam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ZInQ.Manuscript.RC.ModelGeneric7.constantCoeff_comp_algebraMap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ZInQ.Manuscript.RC.ModelGeneric7.oddOrderSummingSet_reduceHom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ZInQ.Manuscript.RC.ModelGeneric7.Y0LevelPoints_comp_inclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ZInQ.Manuscript.RC.ModelGeneric7.pairClassesMap_apply_symm' depends on axioms: [propext, Classical.choice, Quot.sound]

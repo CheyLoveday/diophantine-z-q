@@ -3,32 +3,48 @@ article_id: af_9795dfc6482d108fba24362b
 declaration: def
 origin: cited
 statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves87.javanpeykarThm111An
+lean: HDec.HSyn.OpenResearchLeaves89.vonKanelLemma41Print
 ---
 
-# Javanpeykar's bound for curves with a Belyi map
+# Von Känel's bound for the heights of modular Jacobians
 
-The *Javanpeykar statement* is the following assertion. Let $\overline{\mathbb Q}$ be an algebraic
-closure of $\mathbb Q$ and $X$ an integral, projective, smooth proper geometrically connected curve
-over $\overline{\mathbb Q}$ of genus $g=\dim H^1(X,\mathcal O_X)\ge1$ that has a Belyi map, a finite
-morphism $X\to\mathbf P^1_{\overline{\mathbb Q}}$ unramified over
-$\mathbf P^1\setminus\{0,1,\infty\}$; let $\deg_B(X)$ be the least degree of a Belyi map of $X$. Let
-$W$ be an abelian variety over $\overline{\mathbb Q}$ that represents the degree-zero part of the
-Picard functor of $X$, with the group law given by the tensor product of line bundles. Then every
-stable Faltings height $h$ of $W$ satisfies $h\le13\cdot10^6\,g\,\deg_B(X)^5$; here a stable
-Faltings height of $W$ is a stable Faltings height, in the sense of the [introduction](README.md),
-of an abelian variety $V$ over a number field $L\subset\overline{\mathbb Q}$ whose base change to
-$\overline{\mathbb Q}$ is isomorphic to $W$.
+The *von Känel statement* is the following assertion. Let $N\ge1$ be an integer, $E_j$ a fixed
+Weierstrass model over $\mathbb Q(j)$ of the elliptic curve with $j$-invariant $j$, $x$ its
+$x$-coordinate and $P$ a point of order $N$ of $E_j$ over an algebraic closure of $\mathbb Q(j)$. A
+*model of $X_1(N)$* over $\mathbb Q$ is a proper smooth geometrically connected integral curve over
+$\mathbb Q$ whose function field is isomorphic to $\mathbb Q(j)(x(P))$; a *model of $X_0(N)$* is the
+same with $\mathbb Q(j)$ and the coefficients of $\prod_{0<k<N,\,kP\ne0}(T-x(kP))$ in place of
+$\mathbb Q(j)(x(P))$; and a *model of $X(N)$* over a number field $K$ is such a curve over $K$ whose
+function field is isomorphic to $\mathbb Q(j)(x(E_j[N]))$. Let $J$ be a Jacobian, with its
+Abel–Jacobi map at a rational point, of such a model, and $h$ a stable Faltings height of $J$, in
+the sense of the [introduction](README.md), with semistable reduction read on the fibres over an
+algebraic closure of the residue fields. Then $h\le7\cdot10^7(N\log N)^6$ for a model of $X_0(N)$,
+$h\le17\cdot10^3N^{12}$ for a model of $X_1(N)$, and $h\le17\cdot10^3N^{18}$ for a model of $X(N)$,
+where $\log$ is the natural logarithm.
 
-It is not printed in this form but follows from published theorems; reaching it from the print takes
-further theorems, which are not proved here. Javanpeykar's Theorem 1.1.1 bounds the Faltings height
-of the curve by its Belyi degree, and §2.3 of his paper identifies that height with the stable
-Faltings height of the Jacobian; the statement is the composite of the two, stated for the Jacobian.
-Semistability is that of the Néron model of the Jacobian, not the semistability of a model of the
-curve that the paper uses. Reaching it from the print also takes the fact that the height of a Néron
-model with semistable reduction everywhere does not depend on the number field or on the model
-(Faltings 1983; Deligne, Sém. Bourbaki 616), so that every stable height of $W$ in this sense is the
-stable Faltings height of the Jacobian. It is a hypothesis, not proved here.
+It is a published statement: the printed theorem, or a direct instance of it that needs no argument.
+Its reading against the print or its review is not complete, and until both are the project's strict
+count does not count it as published. It is Lemma 4.1 of von Känel's paper, all three bounds, with
+the stable height $h_F$ of its §2.1, built from the Néron model over a field where the abelian
+variety has semistable reduction, with the metric $(i/2)^g\int\alpha\wedge\overline\alpha$ and
+$h_F(0)=0$. The paper takes the curves over $\overline{\mathbb Q}$ and
+$J(\Gamma)=\operatorname{Pic}^0(X(\Gamma))$, and notes that the stable height makes
+$h_F(\operatorname{Pic}^0(X))$ well defined; the statement takes models over $\mathbb Q$, or over a
+number field for $X(N)$, characterized by their function fields, with the Albanese form of the
+Jacobian, which restricts when it applies and does not strengthen it. Von Känel proves the lemma
+from Javanpeykar's Theorem 1.1.1, the bound for curves with a Belyi map that this statement
+replaces, and the index and genus formulas of Diamond and Shurman, through his (4.2). His proof
+leaves two steps implicit: that Javanpeykar's height has the normalization of §2.1, which a reading
+of Javanpeykar's definitions confirms, and the arithmetic of the step for $J_0(N)$, which is proved
+in Lean from the formulas he cites. No lawful copy of the published version was found, and the only
+lawful text, a 2014 preprint, numbers the lemma 5.2 and lacks those details, so the strictest count
+does not count the statement as published. Javanpeykar's theorem thus implies the statement
+mathematically, which is not proved here; the statement covers only the three modular families and
+does not imply Javanpeykar's. The proof reads only the bound for models of $X_1(N)$: with the
+existence of Néron models, Faltings' invariance of the height of a semistable Néron model under
+extension of the base field and the semistable reduction theorem, it gives the bound
+$13\cdot10^6N^{12}$ for the stable Faltings height of a Jacobian of positive dimension that the
+proof uses, and that step is proved here. It is a hypothesis, not proved here.
 
 ## Depends on
 
@@ -36,4 +52,4 @@ None.
 
 ## Sources
 
-- [Javanpeykar bound](../../../sources/height-decomposition-locators.md#javanpeykar-bound)
+- [von Kanel bound](../../../sources/height-decomposition-locators.md#von-kanel-bound)

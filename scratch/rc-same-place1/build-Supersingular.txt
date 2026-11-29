@@ -1,0 +1,4 @@
+ZInQKernel/Contrib/OneProof/RC/SamePlace/Supersingular.lean:96:0: 'ZInQ.Manuscript.RC.SamePlace.torsionBy_eq_bot_congr' depends on axioms: [propext, Quot.sound]
+ZInQKernel/Contrib/OneProof/RC/SamePlace/Supersingular.lean:97:0: 'ZInQ.Manuscript.RC.SamePlace.isSupersingular_variableChange' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZInQKernel/Contrib/OneProof/RC/SamePlace/Supersingular.lean:98:0: 'ZInQ.Manuscript.RC.SamePlace.PairClasses.IsSupersingular' depends on axioms: [propext, Classical.choice, Quot.sound]
+ZInQKernel/Contrib/OneProof/RC/SamePlace/Supersingular.lean:99:0: 'ZInQ.Manuscript.RC.SamePlace.ssPoint' depends on axioms: [propext, Classical.choice, Quot.sound]

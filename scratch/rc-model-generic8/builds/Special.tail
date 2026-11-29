@@ -1,0 +1,6 @@
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Special.lean:296:0: 'ZInQ.Manuscript.RC.ModelGeneric8.atkinSum_map_ringEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Special.lean:297:0: 'ZInQ.Manuscript.RC.ModelGeneric8.pairClassesMap_atkinImage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Special.lean:298:0: 'ZInQ.Manuscript.RC.ModelGeneric8.atkinLevel_moduli_special_aux' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (15180 jobs).
