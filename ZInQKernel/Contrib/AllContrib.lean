@@ -3839,3 +3839,9 @@ import ZInQKernel.Contrib.OneProof.HRankV1.TraceConj
 import ZInQKernel.Contrib.OneProof.HRankV1.Coef
 import ZInQKernel.Contrib.OneProof.HRankV1.CompletionEmbedding
 import ZInQKernel.Contrib.OneProof.HRankV1.LocalMult
+import ZInQKernel.Contrib.OneProof.HRankTwist.UnramifiedSign
+import ZInQKernel.Contrib.OneProof.HRankTwist.UnramifiedChar
+import ZInQKernel.Contrib.OneProof.HRankTwist.UnramifiedCharLim
+import ZInQKernel.Contrib.OneProof.HRankTwist.LocalChi
+import ZInQKernel.Contrib.OneProof.HRankTwist.LocalChiFinite
+import ZInQKernel.Contrib.OneProof.HRankTwist.LocalChiGeneral
