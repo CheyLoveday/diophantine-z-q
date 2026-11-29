@@ -29,7 +29,7 @@ flowchart TD
 
 | Route | Lean | Proved in that Lean | Assumed |
 | --- | --- | --- | --- |
-| [Elliot's route](main/main-theorem.md) | this fork's main, `ZInQ.OneProof.frozenTarget` | the construction; Theorem 1.1 from the two inputs; the height input from the open statements of [the height decomposition](height-decomposition/README.md); pole completeness from three inputs | the open statements of the height decomposition: published theorems and consequences of published theorems, with their counts in the chapter's overview; Theorem 5.3, the manuscript's own theorem, reduced in Lean to cited results and one structure of remaining hypotheses; the Cassels–Tate pairing on the curves $E_\ell$, as Poonen and Stoll restate Cassels' theorem (glue until re-cited and read); Silverman's rank-one implication (AEC, Appendix C, Evidence 16.5.5) |
+| [Elliot's route](main/main-theorem.md) | this fork's main, `ZInQ.OneProof.frozenTarget` | the construction; Theorem 1.1 from the two inputs; the height input from the open statements of [the height decomposition](height-decomposition/README.md); pole completeness from Theorem 5.3, the Cassels–Tate pairing, eight printed theorems and Carayol's theorem | the open statements of the height decomposition: published theorems and consequences of published theorems, with their counts in the chapter's overview; Theorem 5.3, the manuscript's own theorem, reduced in Lean to cited results and one structure of remaining hypotheses; the Cassels–Tate pairing on the curves $E_\ell$, as Poonen and Stoll restate Cassels' theorem (glue until re-cited and read); eight printed theorems that give a point of infinite order on each curve $E_\ell$ of analytic rank one (Breuil–Conrad–Diamond–Taylor's Theorem A, Gross–Zagier's Theorem 7.3, and local statements of Darmon–Diamond–Taylor, Serre, Atkin–Lehner and Tate) |
 | [The congruent-number route](main/main-theorem-reading-a-gross-zagier.md) | the tag `route-k-final` (`ZInQ.Contrib.GaussFE.frozenTarget_of_sixContactMin_tyzThm35ReadingA_grossZagier`) | at that tag: the construction, for a variant of the pole polynomial; Theorem 1.1 from the minimal height hypothesis and the certified rank hypothesis; that hypothesis from the two statements on the right | the minimal height hypothesis, whole; Tian–Yuan–Zhang's Theorem 3.5(2) in reading A, a reading that no refereed text found by the project states (glue); the Gross–Zagier statement, a consequence of Gross–Zagier with an auxiliary field and modularity |
 
 [docs/one-proof/OPEN.md](https://github.com/Deicyde/diophantine-z-q/blob/main/docs/one-proof/OPEN.md)
@@ -48,8 +48,11 @@ project reaches an ineffective height estimate by another route
 polynomial, whose rational zeros put two points on curves $E_\ell:y^2=x(x-\ell)(x+3\ell)$, has a zero for
 every suitably prepared input. The manuscript derives it from its restricted converse theorem
 (Theorem 5.3) by a simultaneous 2-descent (Section 5.1), and so does the Lean:
-`ZInQ.Manuscript.PoleS12.SilvermanRank.poleCompleteness_of_rankOne`. `ZInQ.OneProof.frozenTarget` takes
-the three inputs of that derivation as its hypotheses `hRC`, `hCT` and `hRank`.
+`ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows`. Where the manuscript's Lemma 5.5 gives rank one,
+the Lean needs only a point of infinite order on each curve of analytic rank one, and proves it from eight
+printed theorems and Carayol's theorem on the conductor. `ZInQ.OneProof.frozenTarget` takes Theorem 5.3,
+the Cassels–Tate pairing and the eight printed theorems as its hypotheses `hRC`, `hCT` and
+`bcdtThmAPrinted` to `tate1974Thm2`; Carayol's theorem is an open statement of the height decomposition.
 
 **The congruent-number route to the pole input.** A variant of the pole polynomial, for the congruent
 number curves $C_\ell:y^2=x(x-\ell)(x+\ell)$, has pole completeness from the certified rank hypothesis,

@@ -16,9 +16,10 @@ gives a headline theorem.
 points on curves $E_\ell:y^2=x(x-\ell)(x+3\ell)$.
 - [Theorem 5.2 from Theorem 5.3](pole-completeness-from-5-3/README.md): a simultaneous 2-descent builds two
   curves $E_n$, $E_{n\theta}$ whose 2-Selmer groups have dimension $3$; Lemma 5.4 (from the Cassels–Tate
-  pairing) turns that into Selmer corank one, the restricted converse gives analytic rank one, and
-  Silverman's rank-one implication gives rank one. This derivation is proved in Lean from those three
-  inputs.
+  pairing) turns that into Selmer corank one, the restricted converse gives analytic rank one, and a
+  point of infinite order on each curve, proved from eight printed theorems and Carayol's theorem on the
+  conductor, gives the rational points. This derivation is proved in Lean from Theorem 5.3, the pairing
+  and those printed theorems.
 - [Theorem 5.3, the restricted converse](restricted-converse/README.md): the manuscript's own theorem, proved
   in its Sections 7–9 and Appendices E–G. The Lean reduces it to the results it cites and one structure of
   remaining hypotheses, which are not proved, so the main theorem still takes Theorem 5.3 as a hypothesis.
