@@ -85,3 +85,39 @@ gaudronRemondSec9LowerGR1Weak moved here.
 
 The readings of the old rows were of the old statements. The readings of the new rows are in
 docs/research/sga7-conrad-duke-readings-1128.md.
+
+Later (vonkanel-reroute-1128, the row of [#271](https://github.com/Deicyde/diophantine-z-q/pull/271)):
+javanpeykarThm111An left the open statements by a re-root, with no Lean proof of it. The new row vonKanelLemma41Print
+is Lemma 4.1 of von Känel, The effective Shafarevich conjecture for abelian varieties of GL2-type, Forum Math. Sigma 9
+(2021), e39, p. 8 ([DOI 10.1017/fms.2021.29](https://doi.org/10.1017/fms.2021.29)): the bounds for h_F(J_0(N)),
+h_F(J_1(N)) and h_F(J(N)) as printed (ZInQKernel/Contrib/OneProof/VonKanelJ1/Print.lean). The chain read Javanpeykar's
+Theorem 1.1.1 only at J = J_1(N), as G0Split.JavanpeykarJ1 in its one live consumer, CMBranch.nonCMBranch_of_u_y3c_nos
+(ZInQKernel/Contrib/OneProof/NOSNarrowChain.lean). The fold fills that term by VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F
+([#278](https://github.com/Deicyde/diophantine-z-q/pull/278)) from the new row, Néron-model existence,
+faltingsSemistableHeightBC and the semistable reduction theorem, through a copy of the chain of bundles that carried
+the old field (ZInQKernel/Contrib/OneProof/VonKanelReroute/). Von Känel derives his lemma from Javanpeykar's theorem, so the old row implies
+the new one mathematically, which is not proved in Lean; the new row covers only the three modular families and does
+not imply the old one, and the count does not change. javanpeykarThm111An had no row in reviews.tsv, so no row moves
+here; its rating in kinds.tsv (GLUE: the composite of Thm 1.1.1 with §2.3 ruled 11-17, its locators page-checked
+against arXiv v1 on 11-17 and against the journal version in
+[da1435307](https://github.com/Deicyde/diophantine-z-q/commit/da1435307e1507c64cf7c07a30a18f399c8f5c7a)) is retired with the field. The AI audit
+reading of Javanpeykar's statement under an earlier name (javanpeykarPrintedMapHF, e1b31749) stays above, and the
+statement check credited to alreadydone
+([#14, comment 6955406000](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-6955406000)) stays in
+the credits. The reading of the new row is in docs/research/vonkanel-lemma41-readings-1128.md.
+
+Later (moduli-hol-1129, [#280](https://github.com/Deicyde/diophantine-z-q/pull/280) and
+[#281](https://github.com/Deicyde/diophantine-z-q/pull/281)): the rows of milneShimuraFamilyPrint and
+boutotCarayolRepresentabilityPrint moved here, with the further reading of milneShimuraFamilyPrint against Milne,
+Points on Shimura varieties mod p, Proc. Sympos. Pure Math. 33, Part 2 (1979). The two fields left the open statements
+in a merge. The chain read them only together, in DelignePSMilne.holFamily_of_prints, and its conclusion is the new
+row moduliMapHolomorphic (DelignePSMilne.ModuliMapHolomorphic, ZInQKernel/Contrib/OneProof/DelignePrintShapedMilne/ModuliHol.lean):
+the moduli map of every fine moduli curve over Q is holomorphic. Lean proves the new row from the two old ones
+(DelignePSMilne.moduliMapHolomorphic_of_prints), and DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_hol proves
+Y3Hodge.DeligneCanonicalModelY3EveryPrint from it with voightQMComplexModuliPrint, boutotCarayolPolarizationPrint and
+milneCanonicalModelPrint, through a copy of the two bundles that carried the old fields
+(ZInQKernel/Contrib/OneProof/ModuliHolReroute/Chain1.lean). Neither old field follows from the new one, and the count
+falls by one. The readings of the old rows stand as records: Boutot-Carayol III 1.4 (section 13, unit U24, LEAF) is the
+print behind one of the two statements the new row follows from, and the derived steps of milneShimuraFamilyPrint
+(unit U22), with the steps that Milne's Corvallis paper leaves outlined, asserted or unprinted (section 15, unit U28),
+are the new row's flag (docs/research/y3-adversarial-readings.md).

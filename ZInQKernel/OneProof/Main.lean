@@ -1,4 +1,4 @@
-import ZInQKernel.OneProof.H.TailZ117
+import ZInQKernel.OneProof.H.TailZ118
 import ZInQKernel.MainGreenTao
 import ZInQKernel.Contrib.OneProof.DeRhamRange
 import ZInQKernel.Contrib.OneProof.PoleCompletenessFromRCGenuineFinal
@@ -343,6 +343,22 @@ and `gaudronRemondSec9LowerGR1Weak` by `gaudronRemondDuke163Bost` (Gaudron–Ré
 g = 0 proved; `ZInQ.GRDuke163.gaudronRemondDuke163Bost_iff`). `OpenResearchLeaves88` is the new generation and
 `HDec.HSyn.sixContactMin_of_open110` the new top (33 → 33 assumptions).
 
+vonkanel-modulihol-1129 (`TailZ118`, fork PRs #271, #278, #279, #280 and #281; `Contrib/OneProof/VonKanelJ1/`,
+`Contrib/OneProof/VonKanelReroute/`, `Contrib/OneProof/DelignePrintShapedMilne/ModuliHol.lean` and
+`Contrib/OneProof/ModuliHolReroute/`) makes two replacements. First, `javanpeykarThm111An` is replaced by
+`vonKanelLemma41Print` (von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1). The new row does not imply the old
+one, so the fold re-roots: `VonKanelReroute/Chain1` to `Chain9` copy the 52 bundles and 124 theorems that carry the
+field, with the field replaced, down to the consumer `CMBranch.nonCMBranch_of_u_y3c_nos`, which now reads
+`G0Split.JavanpeykarJ1` from `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F` (Néron-model existence,
+`faltingsSemistableHeightBC` and the semistable reduction theorem). Second, `milneShimuraFamilyPrint` and
+`boutotCarayolRepresentabilityPrint`, which the chain reads only together, in `DelignePSMilne.holFamily_of_prints`, are
+replaced by its conclusion `moduliMapHolomorphic` (`DelignePSMilne.ModuliMapHolomorphic`: the moduli map of every fine
+moduli curve over ℚ is holomorphic in τ), proved from them by `DelignePSMilne.moduliMapHolomorphic_of_prints`;
+`deligneCanonicalModelY3EveryPrint` is then filled by `DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_hol` through
+the copy chain `ModuliHolReroute/Chain1`, whose top `sixContactMin_of_open110_vk_h` this generation converts to.
+`OpenResearchLeaves89` is the new generation and `HDec.HSyn.sixContactMin_of_open111` the new top (33 → 32
+assumptions).
+
 The hypotheses of `frozenTarget` are therefore exactly the open statements. Discharging one means replacing a field or
 hypothesis by its proof; the theorem's statement then loses that hypothesis.
 -/
@@ -353,13 +369,13 @@ namespace ZInQ.OneProof
 its genuine Selmer condition, the Cassels–Tate pairing on the curves `E_ℓ`, and Silverman's rank-one forward
 implication (Appendix C, Evidence 16.5.5). Pole completeness (Theorem 5.2) uses only these last three inputs. -/
 theorem _root_.ZInQ.OneProof.frozenTarget
-    (r : HDec.HSyn.OpenResearchLeaves88) (t : HDec.HSyn.OpenTextbookLeaves18) (l : HDec.HSyn.OpenAddedLeaves31)
+    (r : HDec.HSyn.OpenResearchLeaves89) (t : HDec.HSyn.OpenTextbookLeaves18) (l : HDec.HSyn.OpenAddedLeaves31)
     (hRC : ZInQ.Manuscript.SelmerTwoPower.RestrictedConverseGenuine)
     (hCT : ZInQ.Manuscript.PoleS12.CasselsTatePairingCurves)
     (hRank : ZInQ.Manuscript.PoleS12.SilvermanRank.SilvermanAEC_C_16_5_5_RankOne) :
     ZInQ.FrozenTarget :=
   ZInQ.exists_bounded_integer_polynomial_defining_integers_of_sixContactMin_poleCompleteness
-    (HDec.HSyn.sixContactMin_of_open110 r t l)
+    (HDec.HSyn.sixContactMin_of_open111 r t l)
     (ZInQ.Manuscript.PoleS12.SilvermanRank.poleCompleteness_of_rankOne hRC hCT
       (ZInQ.Manuscript.PoleS12.SilvermanRank.rankOne_of_aec hRank))
 
