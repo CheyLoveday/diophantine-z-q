@@ -1,6 +1,6 @@
 # route-a-fold: r1univ-rigid folded into the single proof (route A for `R1univProps`); 60 fields, strict LEAF / GLUE 45 / 15 (was 44 / 15 of 59)
 
-Task route-a-fold, 2026-11-14. Base e38375b3 (wip/w62: fork main df98652a with leaf-fold10 inside OneProof, plus
+Task route-a-fold, 2026-11-14. Base e38375b3 (main after the 2026-11-14 integration: fork main df98652a with leaf-fold10 inside OneProof, plus
 the prune of `r3`, `serreTateThm2`, `t10`). `origin/wip/r1univ-rigid` was already merged into the base. New Lean:
 - `ZInQKernel/OneProof/H/TailZ16.lean` (32.6 KB): r1univ-rigid's `R1UnivRigid.lean`, verbatim below its imports;
 - `ZInQKernel/OneProof/H/TailZ17.lean` (15.7 KB): the four printed forms `LAb`, their `L_iff_ab`, the bundles

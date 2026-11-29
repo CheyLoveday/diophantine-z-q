@@ -15,13 +15,13 @@ may be printed in the strictly henselian form; the review's v1 rated `NeronLocal
 (`faltingsLemma5Printed`) stays LEAF, flagged unread: being unread is not a weaker reading. An earlier version of this note counted these
 as LEAF (50/11 here, 44/15 after the prune).
 
-Branch `wip/leaf-fold11`, on top of w62 (`e38375b3`, which has the prune of `r3`, `serreTateThm2`, `t10`).
+The leaf-fold11 work branch (merged into main as b5ff04741), on top of `e38375b3` (main after the 2026-11-14 integration, which has the prune of `r3`, `serreTateThm2`, `t10`).
 
 ## 1. The four steps
 
 | Step | Source | Fields removed | Fields added | Strict count |
 | --- | --- | --- | --- | --- |
-| prune (w62) | PruneScan | `r3` (comp), `t10` (c), `serreTateThm2` (c, pending) | — | 62, 40/22 → 59, 40/19 |
+| prune (merged in e38375b36) | PruneScan | `r3` (comp), `t10` (c), `serreTateThm2` (c, pending) | — | 62, 40/22 → 59, 40/19 |
 | genus-fold | genus-route | `genusX1Field` (comp) | — | 58, 40/18 |
 | route-a-fold | r1univ-rigid | — (four fields restated, kinds unchanged) | `mumfordRigidityCore` (LEAF) | 59, 41/18 |
 | cm24 (TailZ18) | cm24-value | `igusaCMValue24` (LEAF) | — | 58, 40/18 |
@@ -44,7 +44,7 @@ Branch `wip/leaf-fold11`, on top of w62 (`e38375b3`, which has the prune of `r3`
   fields by the six printed leaves. Reading risks (c-to-printed's report): BLR 1.2/4 may be printed with strict
   henselizations; the numbers of SGA 3 3.10 and Raynaud's bound are unconfirmed; Faltings' Lemma 5 was not read.
 
-## 2. frozenTarget's hypotheses, removed and added (since w62)
+## 2. frozenTarget's hypotheses, removed and added (since e38375b36)
 
 * Removed: `genusX1Field`, `igusaCMValue24`, `neronLocalizesDVR`, `faltingsLemma5BC`, `semistableNeronBaseChange`,
   and `r1r2`, `shimuraFamily`, `gonzalezRotgerCountX6`, `deligneComponentsY3Printed` in their `R1fpProps` forms.
@@ -54,7 +54,7 @@ Branch `wip/leaf-fold11`, on top of w62 (`e38375b3`, which has the prune of `r3`
 
 ## 3. Hash guard
 
-Compared with w62 by `scratch/one-proof/DumpCompact.lean` and `cmp_hashes.py`. Deleted constants are the removed
+Compared with e38375b36 by `scratch/one-proof/DumpCompact.lean` and `cmp_hashes.py`. Deleted constants are the removed
 fields' projections and the dead readers listed above; new constants are in `OneProof/Genus/*` and
 `TailZ16`-`TailZ19`; changed constants are the edited bundle structures with their generated auxiliaries, the
 conversions, TailD's `glueOutputs_of_leaves3`, `frozenTarget`, and the group below.
@@ -72,7 +72,7 @@ All VERIFIED on a project build host at the branch head:
 * `lake build +ZInQKernel.OneProof.Main`: passes (12913 jobs); `frozenTarget` axioms standard.
 * `scratch/one-proof/PruneScan.lean`: 0 unused fields. Top bundles `OpenResearchLeaves12` (32),
   `OpenTextbookLeaves10` (15), `OpenAddedLeaves11` (13), `OpenGlue7` (1): 61 fields.
-* DumpCompact against w62: 11811 → 12768 constants; 19 deleted (genus-fold's removed fields and dead readers
+* DumpCompact against e38375b36: 11811 → 12768 constants; 19 deleted (genus-fold's removed fields and dead readers
   with their auxiliaries, and one realized equation lemma); 976 new, all in `OneProof/Genus/*` and
   `TailZ16`-`TailZ19`; 175 changed (genus-fold's 174 of §3, and `frozenTarget`).
 * No `ZInQKernel/HDecomp` or `ZInQKernel/Contrib` file changed.

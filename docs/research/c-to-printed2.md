@@ -1,6 +1,6 @@
 # c-to-printed2: `eigenformHTNew`, `r17` and `t09SymmIsogenyExists` against their printed theorems
 
-Task c-to-printed2, 2026-11-14. Base e38375b3 (wip/w62, `frozenTarget` with 59 fields). Nothing under `ZInQKernel/` or
+Task c-to-printed2, 2026-11-14. Base e38375b3 (main after the 2026-11-14 integration, `frozenTarget` with 59 fields). Nothing under `ZInQKernel/` or
 `blueprint/` was edited. The Lean is in `scratch/c-to-printed2/`, and the results log is `log.md` there. This is model
 work with no human review.
 

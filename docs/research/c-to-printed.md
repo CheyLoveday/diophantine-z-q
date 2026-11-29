@@ -1,6 +1,6 @@
 # c-to-printed: four "consequence of one theorem" fields from printed-form leaves
 
-Task c-to-printed, 2026-11-14. Base e38375b3 (wip/w62). Two Lean files, neither with a `sorry` or an `axiom`:
+Task c-to-printed, 2026-11-14. Base e38375b3 (main after the 2026-11-14 integration). Two Lean files, neither with a `sorry` or an `axiom`:
 - `scratch/c-to-printed/CToPrinted.lean` imports `ZInQKernel.OneProof.H.TailZ14` and contains parts N, F and S.
 - `scratch/c-to-printed/Shimura.lean` imports `ZInQKernel.OneProof.H.TailU` and contains part H.
 

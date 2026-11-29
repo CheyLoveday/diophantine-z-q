@@ -1,6 +1,6 @@
 # sh-route: the three strict-henselization leaves of reduct-glue from one Néron leaf
 
-Task sh-route, 2026-11-14. Base e38375b3 (wip/w62). Lean: `scratch/sh-route/ShRoute.lean`. `mk.sh` assembles
+Task sh-route, 2026-11-14. Base e38375b3 (main after the 2026-11-14 integration). Lean: `scratch/sh-route/ShRoute.lean`. `mk.sh` assembles
 it from:
 - `Base.lean` + `Body.lean`, verbatim copies of `scratch/reduct-glue/{Base,Body}.lean` (`diff` is empty);
 - `Top.lean`, `CA1.lean`, `CA2.lean`, `CA3.lean`, `Final.lean` (namespace `ShRoute`).
