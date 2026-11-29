@@ -28,6 +28,7 @@ import ZInQKernel.Contrib.BrauerT14T15.Real
 import ZInQKernel.Contrib.BrauerT14T15.T15
 import ZInQKernel.Contrib.BrauerT14T15.WP3Bridge
 import ZInQKernel.Contrib.Chebotarev.Exists
+import ZInQKernel.Contrib.Chebotarev.FrobPlace
 import ZInQKernel.Contrib.Chebotarev.FrobeniusDense
 import ZInQKernel.Contrib.Chebotarev.FrobeniusDenseOfExists
 import ZInQKernel.Contrib.CurvesG.CurveSplit
