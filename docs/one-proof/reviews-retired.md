@@ -165,3 +165,10 @@ that Cassels's proof asserts (p. 105); the old statement (kernel the maximal div
 criterion at a finite level m; so the two are incomparable, and the count does not change. hCT's old rating in
 kinds.tsv (GLUE until read, #125) is replaced by the new rating. The reading of the new row is in
 docs/research/hct-cassels-iv-readings-1129.md.
+
+Later (raynaud copy withdrawn, 2026-11-29): the reviews row 9b926ade of raynaudLNM119Normal moved here verbatim.
+It read Raynaud, Lecture Notes in Math. 119 (1970), Ch. XI, p. 159, and Ch. XII, p. 185, in the publisher's free
+preview, which was fetched from a host whose robots rules disallow the AI agents. Under the source-access decision of
+2026-11-29 that copy is withdrawn; LNM 119 is not openly licensed, and no lawful copy was found (GDZ has no copy of
+the volume), so the row is GLUE in both counts until a lawful copy of Ch. XI is read. The reading itself
+(docs/research/y3-adversarial-readings.md, section 11, unit U13) stays as a record.
