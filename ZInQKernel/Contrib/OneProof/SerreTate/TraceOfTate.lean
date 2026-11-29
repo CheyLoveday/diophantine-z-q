@@ -5,8 +5,31 @@ import ZInQKernel.Contrib.TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Point.M
 /-!
 # Good reduction and the arithmetic Frobenius polynomial
 
-Prime-to-residue-characteristic torsion specializes bijectively and compatibly with Galois
-actions. This identifies the Tate-module Frobenius polynomials at a good prime.
+This file proves `traceB_serre1972Sec41Rem2_of_tateThm2 : TateThm2 → Serre1972Sec41Rem2`, both
+propositions from `ZInQKernel.Contrib.OneProof.HRankTwist.LocalPrints`: Tate's finite-field
+identity `det(1 − πX) = 1 − (Tr π)X + qX²` (Tate, Invent. Math. 23 (1974), display (28), p. 187)
+implies the good-prime clauses of Serre, Invent. Math. 15 (1972), §4.1, Remarques 2), p. 294,
+over `ℚ`.
+
+Fix `E/ℚ` with integral coefficients `a₁, …, a₆` whose reduction `Ẽ_p` over `ZMod p` is
+elliptic, a prime `ℓ ≠ p`, and a valuation subring `v` of `Qbar` lying over `p`.
+
+* The residue field of `v` is an algebraic closure of `ZMod p`, hence isomorphic to
+  `AlgebraicClosure (ZMod p)`; under this isomorphism the integral model of `E` at `v` reduces
+  to `Ẽ_p`.
+* Reduction is injective on `ℓⁿ`-torsion: a nonzero torsion point in its kernel would have a
+  non-integral `x`-coordinate, while `x` is a root of `ψ_n²`, whose leading coefficient is a
+  unit. Both `ℓⁿ`-torsion groups have `ℓ^(2n)` elements, so reduction induces a `ℤ_ℓ`-linear
+  bijection `T_ℓ(E) ≃ T_ℓ(Ẽ_p)`.
+* Inertia at `v` acts trivially on reductions, hence on `T_ℓ(E)`, so `ρ_ℓ` is unramified at `p`.
+  This clause does not use `TateThm2`.
+* An arithmetic Frobenius `σ` at `v` acts on the residue field as `x ↦ x^p`, so the bijection
+  intertwines `ρ_ℓ(σ)` with the action of `σ_p` on `T_ℓ(Ẽ_p)`. The reversed characteristic
+  polynomials therefore agree, and the third clause of `TateThm2` at `k = ZMod p` evaluates the
+  right-hand side.
+
+The minimality and good-reduction hypotheses of `Serre1972Sec41Rem2` are not used:
+ellipticity of `Ẽ_p`, an instance binder there, suffices.
 -/
 
 set_option autoImplicit false
@@ -465,7 +488,10 @@ private theorem traceB_specialize (A : WeierstrassCurve ℤ)
     fun σ hσ σp hσp b b' => traceB_frob_charpoly w e hV' hℓ' σ hσ σp hσp b b'⟩
 
 open ZInQ.Manuscript.PoleS12.HRankTwist.Local in
-/-- The finite-field Frobenius identity implies Serre's unramifiedness and polynomial formula. -/
+/-- Tate's finite-field Frobenius identity `TateThm2`, used only through its third clause at
+`k = ZMod p`, implies Serre's good-prime statement `Serre1972Sec41Rem2`. That statement says `ρ_ℓ`
+is unramified at `p` (this part is proved outright) and that
+`det(1 − T·ρ_ℓ(σ)) = 1 − Tr(σ_p | T_ℓ(Ẽ_p))·T + p·T²`. -/
 theorem traceB_serre1972Sec41Rem2_of_tateThm2 :
     ZInQ.Manuscript.PoleS12.HRankTwist.Local.TateThm2 →
     ZInQ.Manuscript.PoleS12.HRankTwist.Local.Serre1972Sec41Rem2 := by
