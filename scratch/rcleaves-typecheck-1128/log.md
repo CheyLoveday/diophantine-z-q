@@ -1,13 +1,14 @@
 # rcleaves-typecheck-1128 results log
 
-Base: main b8f901a1d106686d4d7fc9d7c84fbaf2ffadf442, branch wip/rcleaves-typecheck-1128.
+Base: main b8f901a1d106686d4d7fc9d7c84fbaf2ffadf442, the lane's work branch.
 
 ## Inputs
 
-All seven md5s match the brief:
+All seven md5s matched the brief. The other six inputs are kept; the plan copy is not, and its row is a citation:
 
 | file | md5 | status |
 |---|---|---|
+| appendix-plan-1128.md | 5cdd0944bc400feb73986c5c65b637c2 | OK; cited, the copy is no longer kept: this md5 is the roadmap desk's plan as this run read it, an earlier revision that names a host. The hygiene-clean revision to read is docs/research/appendix-plan-1128.md at 0a55d7ae4cf6b7f52634b2babafc1b86b6887274 on the fork's docs/gap-map-1129 branch (blob md5 eef9b520863249c1ca4ec3e2353d5edf), a later revision |
 | keys.md | 21fabf6aa11646eba97a75d72da1af47 | OK |
 | rc-steps.tsv | 2716cb44c70a51300256852aaa4a6132 | OK |
 | scan-report.md | f53e07d5e3ef87e80cab256650a4b873 | OK |
@@ -84,7 +85,7 @@ EXIT 0
 
 ## Checks
 
-Command for every check (from the worktree root): `LEAN_NUM_THREADS=4 systemd-run --user --scope -q -p CPUQuota=1600% -p MemoryMax=60G nice lake env lean FILE`, FILE in a scratch directory outside the repository (written below as `<scratch>/NAME`). Host load stayed below 10 and available memory above 150 GB before every run; no own Lean process was running.
+Command for every check (from the worktree root): `LEAN_NUM_THREADS=4 systemd-run --user --scope -q -p CPUQuota=1600% -p MemoryMax=60G nice lake env lean FILE`, FILE in a scratch directory outside the repository (written below as `<scratch>/NAME`). Host load stayed below 10 and available memory above 150 GB before every run; no own Lean process was running, except the first c03 run (see Rule breach). That run was started while build 10, which builds the AppE32Fixed.Fixed module that c03 imports, was still running; why that build had not finished is not recorded.
 
 ### c01_R1R2.lean
 
