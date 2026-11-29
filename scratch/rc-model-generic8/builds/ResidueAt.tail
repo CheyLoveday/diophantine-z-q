@@ -1,0 +1,6 @@
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ResidueAt.lean:73:0: 'ZInQ.Manuscript.RC.ModelGeneric8.residueAt_natCast_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ResidueAt.lean:74:0: 'ZInQ.Manuscript.RC.ModelGeneric8.residueAt_two_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ResidueAt.lean:75:0: 'ZInQ.Manuscript.RC.ModelGeneric8.atkinLevel_moduli_special_residueAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (15241 jobs).

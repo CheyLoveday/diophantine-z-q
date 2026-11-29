@@ -1,5 +1,5 @@
 ---
-article_id: af_7a94319979cab87e87e45ea9
+article_id: af_201d599dda90a8b3f9bae3a0
 ---
 
 # Abelian varieties
@@ -14,6 +14,12 @@ functions, and $G_K$ acts on it through its action on $\overline K$. The duality
 cohomology group and the Tate module carries the comparison theorems of $p$-adic Hodge theory, which
 are stated for cohomology, over to Tate modules.
 
-It is not proved here.
+All seven are published statements; none is proved here.
 
-- [The first ℓ-adic cohomology of an abelian variety is dual to its Tate module](tate-module-duality.md)
+- [Multiplication by 3 on an abelian scheme is finite étale](milne-multiplication-by-3.md)
+- [The n-torsion of an abelian surface has n⁴ points](milne-torsion-count.md)
+- [Endomorphisms agreeing on l-power torsion are equal](milne-tate-module-injectivity.md)
+- [Morphisms of abelian schemes fixing zero are homomorphisms](milne-zero-preserving-homomorphism.md)
+- [Abelian schemes over a normal base are projective](abelian-schemes-over-normal-bases-are-projective.md)
+- [Multiplication by 5 on an abelian scheme is finite étale](milne-multiplication-by-5.md)
+- [Every abelian variety is projective](abelian-varieties-are-projective.md)

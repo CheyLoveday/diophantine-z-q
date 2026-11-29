@@ -1,0 +1,7 @@
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Descent.lean:332:0: 'ZInQ.Manuscript.RC.ModelGeneric8.cover_algHom_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Descent.lean:333:0: 'ZInQ.Manuscript.RC.ModelGeneric8.cover_mem_of_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Descent.lean:334:0: 'ZInQ.Manuscript.RC.ModelGeneric8.coverPair_coverPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Descent.lean:335:0: 'ZInQ.Manuscript.RC.ModelGeneric8.coverPoint_coord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Descent.lean:336:0: 'ZInQ.Manuscript.RC.ModelGeneric8.addOrderOf_reduceHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Descent.lean:337:0: 'ZInQ.Manuscript.RC.ModelGeneric8.Y0LevelPoints_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (13595 jobs).

@@ -1,0 +1,4 @@
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/R4.lean:318:0: 'ZInQ.Manuscript.RC.ModelGeneric8.ptRel_reduceHom' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/R4.lean:319:0: 'ZInQ.Manuscript.RC.ModelGeneric8.step_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/R4.lean:320:0: 'ZInQ.Manuscript.RC.ModelGeneric8.formulaSeam_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (15169 jobs).
