@@ -110,6 +110,15 @@ that replaces an older one says so, and the older line stays.
   article's own licence allows redistribution, the archive's robots rules allow the fetch, and the file is the version
   of record or the accepted manuscript with its provenance recorded; an archive capture of a host whose robots rules
   disallow the agents does not count.
+- 2026-11-29 (delegated): Books, scope. The ISBN in the Books line is illustrative: a book published by a publisher
+  or in an edited series before ISBNs existed counts the same way (Serre, Abelian l-adic representations and elliptic
+  curves, W. A. Benjamin, 1968). A precise citation of a paper in a published proceedings volume, of any date, meets
+  the proof condition of the strict count; the strictest count needs that paper read in a lawful copy and the
+  statement proved there.
+- 2026-11-29 (delegated): Source access, agents and re-fetches. The AI agents fetch with their tools' own user agent,
+  never a browser's; a page served only to browsers, or a challenge page, is a refusal. A copy first fetched against
+  these rules stays citable when a fetch that follows them reproduces its bytes exactly, with that fetch as its
+  provenance; otherwise it is withdrawn.
 - 2026-11-28 (delegated): Journal text. An author-posted copy counts as the copy read when it is the version of record
   or the author's final version, posted at or after acceptance, and the statement's number in the journal version is
   confirmed by an independent record of that version (the publisher's page or preview, Crossref, zbMATH or
