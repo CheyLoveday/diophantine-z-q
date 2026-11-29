@@ -3827,3 +3827,5 @@ import ZInQKernel.Contrib.OneProof.PoleRCPointHyp
 import ZInQKernel.Contrib.OneProof.SilvermanPointHyp
 import ZInQKernel.Contrib.OneProof.HRankV1.Curve
 import ZInQKernel.Contrib.OneProof.HRankV1.LFunctionEuler
+import ZInQKernel.Contrib.OneProof.HRankTwist.Prints
+import ZInQKernel.Contrib.OneProof.HRankTwist.LocalPrints
