@@ -25,13 +25,16 @@ $E_\ell:y^2=x(x-\ell)(x+3\ell)$. The other route to the pole input is
 The derivation is formalized in `ZInQKernel/Contrib/PoleRC/`, `ZInQKernel/Contrib/OneProof/PoleS12/` and
 `ZInQKernel/Contrib/OneProof/PoleCompletenessFromRC*.lean`, with Lemma 5.4 in
 `ZInQKernel/Contrib/OneProof/SelmerCorankFam.lean` and `ZInQKernel/Contrib/OneProof/Lemma54FromCasselsTate.lean`,
-the Kummer identification in `ZInQKernel/Contrib/OneProof/KummerSelmerMProof.lean`, and the last step in
-`ZInQKernel/Contrib/OneProof/CasselsTatePairing.lean`. The theorem that
-`ZInQ.OneProof.frozenTarget` uses is `ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows`
-(`ZInQKernel/Contrib/OneProof/HRankV1/`, `ZInQKernel/Contrib/OneProof/HRankTwist/`). It leaves Theorem 5.3,
-the Cassels–Tate pairing on the curves $E_\ell$ and seven printed theorems, the hypotheses `hRC`, `hCT`
-and `bcdtThmAPrinted` to `tate1974Thm2`, and uses Carayol's theorem on the conductor, one of the open
-statements of the height decomposition. Three steps differ from the manuscript's text:
+the Kummer identification in `ZInQKernel/Contrib/OneProof/KummerSelmerMProof.lean`, and the last step, from
+the pairing in Poonen and Stoll's form, in `ZInQKernel/Contrib/OneProof/CasselsTatePS/Basic.lean`. The
+theorem that `ZInQ.OneProof.frozenTarget` uses is
+`ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV` (`ZInQKernel/Contrib/OneProof/CasselsIV/`,
+`ZInQKernel/Contrib/OneProof/HRankV1/`, `ZInQKernel/Contrib/OneProof/HRankTwist/`). It leaves Theorem 5.3,
+Cassels' Theorem 1.1 of 1962 and seven printed theorems, the hypotheses `hRC`, `hCT` and `bcdtThmAPrinted`
+to `tate1974Thm2`, and uses Carayol's theorem on the conductor, one of the open statements of the height
+decomposition. Four steps differ from the manuscript's text:
+- the manuscript cites the Cassels–Tate pairing through Poonen and Stoll; the Lean proof assumes Cassels'
+  Theorem 1.1 as printed and proves from it the form Poonen and Stoll print, which is all Lemma 5.4 uses;
 - the manuscript leaves the construction of $n$ to its supplementary files S11 and S12; the Lean proof
   follows S12;
 - the manuscript uses the finiteness of the Tate–Shafarevich group to conclude that its 2-part vanishes;
@@ -40,7 +43,8 @@ statements of the height decomposition. Three steps differ from the manuscript's
   only a point of infinite order, which it proves from modularity (Breuil–Conrad–Diamond–Taylor), Carayol's
   theorem, local statements of Darmon–Diamond–Taylor, Serre, Atkin–Lehner and Tate, and Gross–Zagier.
 
-- [The cited input: the Cassels–Tate pairing](cited-inputs.md)
+- [The cited input: Cassels' Theorem 1.1](cited-inputs.md)
+- [The Cassels–Tate pairing in Poonen and Stoll's form, from Cassels' Theorem 1.1](pairing-ps-form.md)
 - [The seven printed inputs for a point of infinite order](printed-rank-inputs.md)
 - [Serre's Frobenius polynomial at primes of good reduction, from Tate's theorem](serre-trace-from-tate.md)
 - [A point of infinite order from analytic rank one](point-of-infinite-order.md)

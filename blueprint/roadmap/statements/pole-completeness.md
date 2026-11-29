@@ -36,8 +36,8 @@ input $B$ as above, the descent works in four steps:
   point on each curve. Rescaled to abscissas $A$ and $Az^2$, those points give the witnesses.
 
 That derivation is formalized here (fork issue #83), with Lemma 5.4 proved from the Cassels–Tate
-pairing on the curves $E_\ell$ ([pole completeness from the restricted converse](../pole-completeness-from-5-3/README.md)). It leaves Theorem 5.3; that pairing, as Poonen and Stoll restate
-Cassels' theorem; and seven printed theorems (Breuil–Conrad–Diamond–Taylor's Theorem A, Gross–Zagier's
+pairing on the curves $E_\ell$ in the form Poonen and Stoll print ([pole completeness from the restricted converse](../pole-completeness-from-5-3/README.md)). It leaves Theorem 5.3; Cassels' Theorem 1.1 of
+1962 as printed, from which Lean proves that form; and seven printed theorems (Breuil–Conrad–Diamond–Taylor's Theorem A, Gross–Zagier's
 Theorem 7.3, and local statements of Darmon–Diamond–Taylor, Serre, Atkin–Lehner and Tate), with
 Carayol's theorem from the height decomposition. Theorem 5.3 is the manuscript's own theorem, proved in its Sections 7–9 and
 Appendices E–G ([the restricted converse](../restricted-converse/README.md)). The [pole obstruction](../multiplication/pole-obstruction.md),
