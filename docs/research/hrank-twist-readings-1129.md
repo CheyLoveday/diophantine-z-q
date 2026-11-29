@@ -339,6 +339,16 @@ and [W85] (§1).
   copy; [W85], Théorème 5, p. 236, recalls it without proof, "([W2] théorème 4)", and under ε(π, 1/2) = 1, so it is
   corroboration only. Verdicts: fidelity and skeptic CLOSES WITH CAVEATS; red team DOES NOT CLOSE. Rated as a
   strictest residual.
+- **Alternative routes (2026-11-29).** An alternative route for (i′) was read (three lenses, 2026-11-29):
+  Gross–Kohnen–Zagier, Math. Ann. 278 (1987), Ch. II §4, Corollary 1, p. 527, with Skoruppa–Zagier, Invent. Math. 94
+  (1988), Lemma 3.2, p. 139, and Theorem 5, p. 137. It matches GZ's conditions and is not circular, but it does not
+  close (i′): the proofs rest on works not read (GKZ's [12], [13], [20]; Skoruppa–Zagier's trace-formula inputs); GKZ
+  II §1 Proposition 2 is proved only when the discriminant is not a square while Corollary 1 uses Δ = D²; GKZ leaves
+  the weight-two case to the reader (p. 522); and Skoruppa–Zagier p. 143's exclusion of Eisenstein series fails as
+  printed in Jacobi weight two. For (ii′), Mazur–Swinnerton-Dyer, Invent. Math. 25 (1974), pp. 11–12, print the
+  relation without proof or attribution; Bertolini–Darmon, J. reine angew. Math. 412, Lemma 2.3, p. 66, attribute it to
+  Gross without a locator; Nekovář, Invent. Math. 107, Prop. 6.2, proves the analogue only for weight 2r ≥ 4. Residuals
+  unchanged.
 - **(ii′), the step from P_K to P.** Clause 1) does not use the period identity of p. 312: Theorem (2.1) (p. 311) with
   L_ε(f, 1) ≠ 0 gives ĥ(P_K) ≠ 0, so the identity leaves the residuals. What remains is the step from P_K to
   P = P_K + P̄_K ∈ E(ℚ). The relation P̄_K = P_K + (torsion), which gives P = 2P_K + (torsion) and ĥ(P) = 4ĥ(P_K) ≠ 0,
@@ -758,6 +768,17 @@ the reading argument in §6 read this route, which narrowed to the discriminant 
 GLUE: the cited material of MG was not read, and no lawful copy of MG was found, the definition of the Frobenius
 element (MG, p. I−7) included. [30] is now read, the passage from unit Δ to its good reduction is closed
 (#311), and the arithmetic sign itself is fixed by the printed pages above.
+
+**Later (2026-11-29): proved in Lean.** The row is no longer an assumption.
+`ZInQ.SerreTate.TraceB.traceB_serre1972Sec41Rem2_of_tateThm2` (`ZInQKernel/Contrib/OneProof/SerreTate/TraceOfTate.lean`,
+#320) proves it from R6a (`tate1974Thm2`, §10). Torsion of order prime to p is integral at any place v of ℚ̄ above p
+and reduces injectively (Tau Ceti's reduction lemmas), bijectively by counting, and compatibly with the Galois
+action. The residue field at v is an algebraic closure of 𝔽_p, on which an arithmetic Frobenius acts as σ_p.
+Intertwined maps have the same reversed characteristic polynomial, and R6a's display (28) at k = 𝔽_p gives that
+polynomial. Inertia above p acts trivially by the same reduction. The trace fold removes the binder from
+`frozenTarget` (39 → 38 open), and the readings above stand as records. Three lenses had also read, the same day, a
+reading argument from printed statements that avoids MG (Serre–Tate Theorem 1 and Lemma 2, [T74], Néron): two
+concurred and one narrowed it to the steps this proof supplies. The Lean proof supersedes it.
 
 ## 10. R6a · `tate1974Thm2` ([T74] Thm 2 and display (28))
 

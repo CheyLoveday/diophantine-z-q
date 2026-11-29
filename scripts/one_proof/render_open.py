@@ -86,7 +86,7 @@ COPIES = {'library-print', 'author-copy', 'scan'}
 EVIDENCE = {'HUMAN-READ', 'AI-READ'}
 # AI-READ rows recorded before the real-text rule of 2026-11-26 (field, first word of commit): they get a note
 # instead of a failure. Every other AI-READ row names the file it read (sha256 in edition) and quotes it.
-LEGACY_AI_READS = {('pazukiCor13Upper', 'e1b31749'), ('hRC', '181efe5b'), ('hCT', '181efe5b'),
+LEGACY_AI_READS = {('pazukiCor13Upper', 'e1b31749'), ('hRC', '181efe5b'),
                    ('silverbergZarhinThm34', 'a728cb72'),
                    ('gaudronRemondSec9LowerAnSS', '55cc29bd4')}
 SHA256_COPY = re.compile(r'sha256 [0-9a-f]{6,}')

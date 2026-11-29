@@ -6,6 +6,8 @@ import ZInQKernel.Contrib.OneProof.CasselsTatePairing
 import ZInQKernel.Contrib.RC53Assist.BCDTPrint.Descent
 import ZInQKernel.Contrib.OneProof.SilvermanRankOne
 import ZInQKernel.Contrib.OneProof.HRankV1.Assembly
+import ZInQKernel.Contrib.OneProof.SerreTate.TraceOfTate
+import ZInQKernel.Contrib.OneProof.CasselsIV.RowsFold
 
 /-!
 # The whole proof in one theorem
@@ -374,6 +376,22 @@ bundle's `carayolThmAFrob`, `HRankV1.poleCompleteness_of_rows` proves pole compl
 `PoleRC.PoleRCPointHyp`, a point of infinite order on each curve `E_ℓ` of analytic rank one, which suffices for
 the pole construction (#292). The eight inputs are root hypotheses outside the H part (32 → 39 assumptions).
 
+The trace fold (r6s-1129; `Contrib/OneProof/SerreTate/TraceOfTate.lean`, fork PR #320) removes the root argument
+`serre1972Sec41Rem2Trace` (Serre, Invent. Math. 15 (1972), §4.1, Remarques 2), the trace clause): the theorem
+`ZInQ.SerreTate.TraceB.traceB_serre1972Sec41Rem2_of_tateThm2` proves it from `tate1974Thm2` (Tate, Invent. Math.
+23 (1974), Theorem 2), through the reduction of prime-to-`p` torsion at a place of `ℚ̄` above `p`, which is
+injective, bijective by counting and compatible with Frobenius (39 → 38 assumptions).
+
+The Cassels IV re-root (hct-1129; the row `Contrib/OneProof/CasselsIV/Row.lean`, on main since 2026-11-26, and
+`Contrib/OneProof/CasselsIV/RowsFold.lean`, fork PR #306) re-cites the root argument `hCT` from Poonen and Stoll's
+report of Cassels's theorem (Ann. of Math.
+150 (1999), Introduction), which states it without proof, to Cassels, J. reine angew. Math. 211 (1962), Theorem
+1.1, p. 95, as printed: an alternating biadditive form on Ш with values in ℚ/ℤ and the one-direction `m`-criterion,
+for every elliptic curve over ℚ (`ZInQ.Manuscript.SelmerTwoPower.CasselsIVThm11Elliptic`). The binder keeps its
+name and its type changes; `HRankV1.poleCompleteness_of_rows_casselsIV` proves pole completeness from it through
+the form printed by Poonen and Stoll (`Contrib/OneProof/CasselsIV/Glue.lean`). The two statements are
+incomparable, so the count is unchanged (38 assumptions).
+
 The hypotheses of `frozenTarget` are therefore exactly the open statements. Discharging one means replacing a field or
 hypothesis by its proof; the theorem's statement then loses that hypothesis.
 -/
@@ -381,29 +399,30 @@ hypothesis by its proof; the theorem's statement then loses that hypothesis.
 namespace ZInQ.OneProof
 
 /-- **Theorem 1.1, from every statement still open:** the open H bundles, the manuscript's Theorem 5.3 over
-its genuine Selmer condition, the Cassels–Tate pairing on the curves `E_ℓ`, and eight printed inputs that, with the
-research bundle's `carayolThmAFrob`, give a point of infinite order on each curve `E_ℓ` of analytic rank one
-(Breuil–Conrad–Diamond–Taylor's Theorem A, Gross–Zagier's Theorem (7.3), Darmon–Diamond–Taylor's Proposition
-2.12(a) and Theorem 3.1, Serre's results of 1972 on inertia and on Frobenius traces, Atkin–Lehner's Theorem 3,
-Tate's Theorem 2 of 1974). Pole completeness (Theorem 5.2) uses Theorem 5.3, the Cassels–Tate pairing, the eight
-printed inputs and the research bundle's `carayolThmAFrob`. -/
+its genuine Selmer condition, Cassels's Theorem 1.1 of 1962 (a pairing on Ш and its `m`-criterion) for every
+elliptic curve over ℚ, and seven printed inputs that, with the research bundle's `carayolThmAFrob`, give a point of
+infinite order on each curve `E_ℓ` of analytic rank one (Breuil–Conrad–Diamond–Taylor's Theorem A, Gross–Zagier's
+Theorem (7.3), Darmon–Diamond–Taylor's Proposition 2.12(a) and Theorem 3.1, Serre's 1972 result on inertia,
+Atkin–Lehner's Theorem 3, Tate's Theorem 2 of 1974; Serre's 1972 trace formula is proved from Tate's theorem).
+Pole completeness (Theorem 5.2) uses Theorem 5.3, Cassels's theorem, the seven printed inputs and the research
+bundle's `carayolThmAFrob`. -/
 theorem _root_.ZInQ.OneProof.frozenTarget
     (r : HDec.HSyn.OpenResearchLeaves89) (t : HDec.HSyn.OpenTextbookLeaves18) (l : HDec.HSyn.OpenAddedLeaves31)
     (hRC : ZInQ.Manuscript.SelmerTwoPower.RestrictedConverseGenuine)
-    (hCT : ZInQ.Manuscript.PoleS12.CasselsTatePairingCurves)
+    (hCT : ZInQ.Manuscript.SelmerTwoPower.CasselsIVThm11Elliptic)
     (bcdtThmAPrinted : ZInQ.Manuscript.PoleS12.HRankTwist.BCDT.BCDTThmAPrinted)
     (gzThm73NonTorsionAtLevel : ZInQ.Manuscript.PoleS12.HRankTwist.GZThm73NonTorsionAtLevel)
     (ddtProp212a : ZInQ.Manuscript.PoleS12.HRankTwist.Local.DDTProp212a)
     (serre1972Sec56a : ZInQ.Manuscript.PoleS12.HRankTwist.Local.Serre1972Sec56a)
     (ddtThm31ae : ZInQ.Manuscript.PoleS12.HRankTwist.Local.DDTThm31ae)
     (alThm3 : ZInQ.Manuscript.PoleS12.HRankTwist.Local.ALThm3)
-    (serre1972Sec41Rem2Trace : ZInQ.Manuscript.PoleS12.HRankTwist.Local.Serre1972Sec41Rem2)
     (tate1974Thm2 : ZInQ.Manuscript.PoleS12.HRankTwist.Local.TateThm2) :
     ZInQ.FrozenTarget :=
   ZInQ.exists_bounded_integer_polynomial_defining_integers_of_sixContactMin_poleCompleteness
     (HDec.HSyn.sixContactMin_of_open111 r t l)
-    (ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows bcdtThmAPrinted gzThm73NonTorsionAtLevel
-      ddtProp212a serre1972Sec56a ddtThm31ae alThm3 serre1972Sec41Rem2Trace tate1974Thm2 r.carayolThmAFrob
+    (ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV bcdtThmAPrinted gzThm73NonTorsionAtLevel
+      ddtProp212a serre1972Sec56a ddtThm31ae alThm3
+      (ZInQ.SerreTate.TraceB.traceB_serre1972Sec41Rem2_of_tateThm2 tate1974Thm2) tate1974Thm2 r.carayolThmAFrob
       hRC hCT)
 
 end ZInQ.OneProof

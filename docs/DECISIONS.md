@@ -65,6 +65,32 @@ that replaces an older one says so, and the older line stays.
   its authors' final version posted at or after acceptance (the journal-text rule applied to the citing paper), its
   version of record is confirmed by Crossref with the cited work among its deposited references, and it shares no
   author with the cited paper (first: `bcdtThmAPrinted`).
+- 2026-11-29: `hCT` is re-cited from Poonen–Stoll's report of Cassels's theorem (Ann. of Math. (2) 150 (1999),
+  Introduction), which states it without proof (the maintainer, 2026-11-21,
+  [#125](https://github.com/Deicyde/diophantine-z-q/issues/125)), to Cassels, Arithmetic on curves of genus 1. IV,
+  J. reine angew. Math. 211 (1962), Theorem 1.1, p. 95, as printed: an alternating biadditive form on Ш with values in
+  Q/Z and the one-direction m-criterion, at k = ℚ for every elliptic curve over ℚ
+  (`SelmerTwoPower.CasselsIVThm11Elliptic`, `ZInQKernel/Contrib/OneProof/CasselsIV/Row.lean`, on main since
+  2026-11-26). The maintainer cleared the fold over the claim on `hCT` of 2026-11-20; the re-root and its rating are
+  delegated. The two statements are incomparable, so this is a re-root at the same count, not a swap to a stronger
+  statement (2026-11-24, 2026-11-26): the binder keeps its name, its type changes, and pole completeness comes from
+  `HRankV1.poleCompleteness_of_rows_casselsIV` ([#306](https://github.com/Deicyde/diophantine-z-q/pull/306)), which
+  reads the row through the form printed by Poonen–Stoll (`CasselsIV/Glue.lean`). Strict LEAF on a three-lens reading
+  of the GDZ scan, made on a draft with the same clauses and checked on the row as stated by a delta note, with every
+  quote checked by a fourth model family; strictest GLUE: Paper III and Lang–Tate not read, class field theory cited as
+  well known, the step from a prime q to every m implicit
+  ([docs/research/hct-cassels-iv-readings-1129.md](research/hct-cassels-iv-readings-1129.md)).
+- 2026-11-29 (delegated): Books. A book counts as a printed source for the results it proves when it was published
+  with an ISBN by a publisher or in an edited series, including an edition its author republished (Milne, Arithmetic
+  Duality Theorems, 2nd ed., BookSurge 2006; Roquette, Hamburger Math. Einzelschriften N.F. 1, 1970). It is read in a
+  lawful copy that identifies that edition (title page, ISBN, pagination), with any differences from the printed text
+  recorded, and citations inside it follow the precise-citation line above.
+- 2026-11-29 (delegated): Constructions in one print. A statement that posits objects satisfying several numbered
+  theorems of the one print that constructs them counts as a published statement, read as a direct instance, when
+  three lenses find each conjunct a direct instance or a weakening of its theorem, every conjunct about the same
+  constructed objects with the print's own normalizations (an identification between sections only where the print
+  states it), and nothing added beyond the print; the steps from it to the statement it replaces are proved in Lean.
+  A conjunct that needs another source's objects or a reader's normalization is a consequence step.
 - 2026-11-28 (delegated): Journal text. An author-posted copy counts as the copy read when it is the version of record
   or the author's final version, posted at or after acceptance, and the statement's number in the journal version is
   confirmed by an independent record of that version (the publisher's page or preview, Crossref, zbMATH or

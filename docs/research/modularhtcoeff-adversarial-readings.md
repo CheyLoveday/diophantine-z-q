@@ -158,3 +158,14 @@ cannot be joined without it.
 ## 8. Effect on the board
 
 None: the row stays GLUE (strict and strictest), with its flag recording the reading. The strict count does not change.
+
+## 9. Scout note (2026-11-29): Diamond, Flach and Guo
+
+Diamond, Flach and Guo, Ann. Sci. École Norm. Sup. (4) 37 (2004), 663–727 (read in the publisher's PDF on numdam)
+state both clauses for the motive M_f of a newform of weight k ≥ 2: the Hodge–Tate comparison with jumps 0 and k−1 is
+proved for ℓ ∤ Nk! through Faltings (1989), Theorems 2.6, 5.3 and 6.2 (pp. 668–669, 675–676, 683); the comparison at
+every λ rests on footnote 1, p. 684, citing the main theorem of Saito, Invent. Math. 129 (1997), which was not read
+(no lawful copy); the Frobenius clause, (17)–(18), p. 684, is attributed to Deligne without a numbered result. The
+route uses this row at ℓ = 5 for every level and every weight k ≥ 3, where ℓ ∤ Nk! covers only k ∈ {3, 4} with 5 ∤ N,
+so this print does not supply the row (2026-11-29). Faltings–Jordan appeared in Israel J. Math. 90 (1995) and was not
+read.
