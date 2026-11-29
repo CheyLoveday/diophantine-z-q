@@ -458,6 +458,10 @@ newforms, characters, diamond operators, conductors and the Galois, inertia and 
 
 **Conventions.** Arithmetic Frobenius; the homological Tate module 𝒯_ℓ(A_f) ⊗ ℚ_ℓ (p. 85); ε on the sub-line.
 
+**Numbering.** Thm 3.1 is read in the 2007 revision. Its number in the printed volume is confirmed by an independent
+refereed citation, as for row `carayolThmAFrob`: Wake and Wang-Erickson, *Adv. Math.* 380 (2021) 107543, cite
+"[DDT94, Thm. 3.1]" for clauses (a), (c), (e) and (f) (read in arXiv:1804.06400v3, p. 16; entry [DDT94], p. 48).
+
 **Rating.** LEAF in both readings: Thm 3.1 (a) and both sentences of (e) in the printed existence form, after the
 stated reading steps, with (v′) proved in Lean as
 `ZInQ.Manuscript.PoleS12.HRankTwist.LocalChiGeneral.DDTThm31ae_existsChi_forall` (#298). Before that proof the row

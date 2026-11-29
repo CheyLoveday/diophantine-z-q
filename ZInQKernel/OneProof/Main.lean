@@ -365,10 +365,10 @@ The rank fold (hrank-v1-1129; `Contrib/OneProof/PoleRCPointHyp.lean`, `Contrib/O
 the root argument `hRank`, Silverman's rank-one forward implication (Appendix C, Evidence 16.5.5), by eight printed
 inputs:
 `bcdtThmAPrinted` (Breuil, Conrad, Diamond and Taylor, J. Amer. Math. Soc. 14 (2001), Theorem A, with condition (2)
-of the Introduction), `gzThm73NonTorsionAtLevel` (Gross and Zagier, Invent. Math. 84 (1986), Theorem 7.3 of
+of the Introduction), `gzThm73NonTorsionAtLevel` (Gross and Zagier, Invent. Math. 84 (1986), Theorem (7.3) of
 Chapter I, proved in Chapter V), `ddtProp212a` and `ddtThm31ae` (Darmon, Diamond and Taylor, Current Developments
 in Mathematics 1995, Proposition 2.12(a) and Theorem 3.1(a), (e)), `serre1972Sec56a` and `serre1972Sec41Rem2Trace`
-(Serre, Invent. Math. 15 (1972), §5.6 a) and §4.1, Remarque 2)), `alThm3` (Atkin and Lehner, Math. Ann. 185
+(Serre, Invent. Math. 15 (1972), §5.6 a) and §4.1, Remarques 2)), `alThm3` (Atkin and Lehner, Math. Ann. 185
 (1970), Theorem 3) and `tate1974Thm2` (Tate, Invent. Math. 23 (1974), Theorem 2). From them and the research
 bundle's `carayolThmAFrob`, `HRankV1.poleCompleteness_of_rows` proves pole completeness through
 `PoleRC.PoleRCPointHyp`, a point of infinite order on each curve `E_ℓ` of analytic rank one, which suffices for
@@ -381,12 +381,12 @@ hypothesis by its proof; the theorem's statement then loses that hypothesis.
 namespace ZInQ.OneProof
 
 /-- **Theorem 1.1, from every statement still open:** the open H bundles, the manuscript's Theorem 5.3 over
-its genuine Selmer condition, the Cassels–Tate pairing on the curves `E_ℓ`, and eight printed inputs that give a
-point of infinite order on each curve `E_ℓ` of analytic rank one (Breuil–Conrad–Diamond–Taylor's Theorem A,
-Gross–Zagier's Theorem 7.3, Darmon–Diamond–Taylor's Proposition 2.12(a) and Theorem 3.1, Serre's results of 1972
-on inertia and on Frobenius traces, Atkin–Lehner's Theorem 3, Tate's Theorem 2 of 1974). Pole completeness
-(Theorem 5.2) uses Theorem 5.3, the Cassels–Tate pairing, the eight printed inputs and the research bundle's
-`carayolThmAFrob`. -/
+its genuine Selmer condition, the Cassels–Tate pairing on the curves `E_ℓ`, and eight printed inputs that, with the
+research bundle's `carayolThmAFrob`, give a point of infinite order on each curve `E_ℓ` of analytic rank one
+(Breuil–Conrad–Diamond–Taylor's Theorem A, Gross–Zagier's Theorem (7.3), Darmon–Diamond–Taylor's Proposition
+2.12(a) and Theorem 3.1, Serre's results of 1972 on inertia and on Frobenius traces, Atkin–Lehner's Theorem 3,
+Tate's Theorem 2 of 1974). Pole completeness (Theorem 5.2) uses Theorem 5.3, the Cassels–Tate pairing, the eight
+printed inputs and the research bundle's `carayolThmAFrob`. -/
 theorem _root_.ZInQ.OneProof.frozenTarget
     (r : HDec.HSyn.OpenResearchLeaves89) (t : HDec.HSyn.OpenTextbookLeaves18) (l : HDec.HSyn.OpenAddedLeaves31)
     (hRC : ZInQ.Manuscript.SelmerTwoPower.RestrictedConverseGenuine)
