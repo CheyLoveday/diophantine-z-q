@@ -15,12 +15,12 @@ removes it. See
 
 **29 hypotheses of the H part** (in the bundles `OpenAddedLeaves31`, `OpenResearchLeaves89`), plus three hypotheses outside the H part (`hRC`, `hCT`, `hRank`, from which Lean proves pole completeness, Theorem 5.2 of the 11/5 manuscript), listed at the end.
 
-* **Strict count: 21 published / 8 glue** (the strictest flagged reading; 25/4 without the four strictest-reading flags).
+* **Strict count: 22 published / 7 glue** (the strictest flagged reading; 26/3 without the four strictest-reading flags).
 * LEAF means a published, refereed theorem stated over genuine definitions in its printed form, or a direct
   instance of it (a special case that needs no argument). GLUE is everything else: a consequence of one theorem,
   a composite of several, project glue, or a leaf whose published form is still pending a reading (`kinds.tsv`,
   column `flag`).
-* By kind: consequence 4, published 25.
+* By kind: consequence 3, published 26.
 
 ## Kernel-wide readings
 
@@ -112,7 +112,7 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 
 * [`dsThm966Printed`](#dsthm966printed) (LEAF): Deligne-Serre, Thm 4.1 with (4.1.1), pp. 513-514: f != 0 of type (1, eps), eigenvector of T_p (p not dividing N) with eigenvalues a_p => rho : G_Q -> GL_2(C), unramified outside N, Tr rho(Frob_p) = a_p, det rho(Frob_p) = eps(p)
 * [`modularHTCoeff`](#modularhtcoeff) (GLUE): Hodge-Tate clause: G. Faltings, Hodge-Tate structures and modular forms, Math. Ann. 278 (1987), 133-149, Theorem 7, p. 149, with V_k and the semistable models of section 4 b), p. 144, Theorem 6, pp. 146-147, and section 4 e), pp. 148-149 (every level, weight >= 2); trace clause: A. J. Scholl, Motives for modular forms, Invent. Math. 100 (1990), 419-430, Theorem 1.2.4(i), p. 421, proof 4.2.0-4.2.2, pp. 428-429 (weight >= 3, every level), from P. Deligne, Formes modulaires et representations l-adiques, Sem. Bourbaki 355 (1969), Lect. Notes in Math. 179 (1971), 139-172, Theoreme 4.9, p. 167; all clauses for V_{F_lambda}(f), not all proved: K. Kato, Asterisque 295 (2004), 117-290, 8.3 (pp. 181-182), (9.2.2) and 9.4 (pp. 187-188), 11.3 (pp. 204-205), (13.13.1) (p. 233), 14.10 (p. 240); reports: R. Taylor, Galois representations, Ann. Fac. Sci. Toulouse Math. (6) 13 (2004), 73-119, Theorem 3.6, p. 101; Gee, Essent. Number Theory 1 (2022), Fact 4.20 (arXiv:2202.05818v2, p. 28); not read: T. Saito, Invent. Math. 129 (1997), 607-620 (no lawful open copy)
-* [`bergerSurveyF`](#bergersurveyf) (GLUE; pending-reading): Berger, Représentations p-adiques et équations différentielles, Invent. Math. 148 (2002), 219-284 (bibitem berger2002; theorem number UNVERIFIED, 0.6 or 0.7); definitions: Fontaine, Astérisque 223 (1994), Exp. III 1.8.5 pp. 134-135 and 5.6.1 p. 166, Exp. II 4.2.4-4.2.5 p. 86; corroborating: Colmez, Espaces vectoriels de dimension finie et représentations de de Rham, Astérisque 319 (2008), 117-186, Théorème 0.1 p. 118 (ColmezThm01 in Contrib/OneProof/PanBergerRefereed.lean, basis form); IsPstF (dimension form, BergerBst.IsAdmissible) over BstFOf in Contrib/OneProof/PanBergerFontaine.lean
+* [`bergerSurveyF`](#bergersurveyf) (LEAF): L. Berger, Représentations p-adiques et équations différentielles, Invent. Math. 148 (2002), 219-284 (DOI 10.1007/s002220100202), Théorème 0.7, p. 6 of the author's post-referee copy (Mai 2002), proved as Corollaire 5.22, p. 52, with §1.1 p. 8 and §1.2 pp. 10-11 (the manuscript's citation, tex 739-741, bibitem berger2002); its number in the journal confirmed by Diamond-Flach-Guo, Ann. Sci. ÉNS 37 (2004), p. 669, and Ohkubo, Algebra Number Theory 7 (2013), p. 1978; definitions: Fontaine, Astérisque 223 (1994), Exp. III 1.8.5 pp. 134-135 and 5.6.1 p. 166, Exp. II 4.2.4-4.2.5 p. 86; corroborating basis form: Colmez, Astérisque 319 (2008), 117-186, Théorème 0.1 p. 118 (ColmezThm01 in Contrib/OneProof/PanBergerRefereed.lean); IsPstF (dimension form, BergerBst.IsAdmissible) over BstFOf in Contrib/OneProof/PanBergerFontaine.lean
 * [`panThm104F`](#panthm104f) (LEAF): Pan, The Fontaine-Mazur conjecture in the residually reducible case, arXiv:1901.07166v2 (the version the manuscript cites; the version read), Thm 1.0.4 with Conj. 1.0.1, pp. 5 and 2; published J. Amer. Math. Soc. 35 (2022), 1031-1169 (DOI 10.1090/jams/991), where it is Theorem 1.0.4 (zbMATH Open, Zbl 1502.11062; journal pages not compared); Fontaine, Astérisque 223 (1994), Exp. II §3.1 p. 81 and §4.2 p. 86, Exp. III 1.8.5 pp. 134-135 and 5.6.1 p. 166; PanThm104F in Contrib/OneProof/PanBergerRefereed.lean (= PanDict.PanPrintedF)
 * [`fontaine1982HTAbVar`](#fontaine1982htabvar) (LEAF): Fontaine, Formes différentielles et modules de Tate des variétés abéliennes sur les corps locaux, Invent. Math. 65 (1982), 379-409, Théorème 2 (Tate, Raynaud) and its proof, p. 388 (standing hypotheses 0.1 p. 379, §1.1 p. 381, §3 p. 387; T_p(X), 3.1 p. 388); Fontaine1982HTAbVar in Contrib/OneProof/TatePrints/Rows.lean
 * [`milneThm71Projective`](#milnethm71projective) (LEAF): J. S. Milne, Abelian varieties, in G. Cornell, J. H. Silverman (eds.), Arithmetic Geometry (Storrs 1984), Springer 1986, 103-150, section 7, Theorem 7.1 (author's retyped edition, p. 10; definitions p. 2-3); EGA II, Publ. Math. IHES 8 (1961), (4.1.1), (4.1.3.1), pp. 71-72
@@ -123,7 +123,6 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 | hypothesis | bundle | kind | strict | flag class | label | tier | area | human reads | status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [`afConradThm514`](#afconradthm514) | research | published | GLUE | note, strictest |  |  | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | open |
-| [`bergerSurveyF`](#bergersurveyf) | research | consequence | GLUE | pending-reading | long-pole | T4 | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/231)) |
 | [`carayolThmAFrob`](#carayolthmafrob) | research | published | GLUE | note, strictest | long-pole | T4 | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-6998146928)) |
 | [`gaudronRemondDuke163Bost`](#gaudronremondduke163bost) | research | published | GLUE | note, strictest | long-pole | T4 | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
 | [`modularHTCoeff`](#modularhtcoeff) | research | consequence | GLUE | note | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open (last released by the project: #191 landed as additive code without a fold. Its premise `NewformGeometricComparison` is stronger than `ModularHTCoeff` (it fixes one of the row's two normalizations and adds algebraic coefficients...) |
@@ -133,6 +132,7 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 | [`colmez1992DeRhamAbVarModel`](#colmez1992derhamabvarmodel) | added | published | LEAF | note | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
 | [`fontaine1982HTAbVar`](#fontaine1982htabvar) | added | published | LEAF | note | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
 | [`milneThm71Projective`](#milnethm71projective) | added | published | LEAF | note | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
+| [`bergerSurveyF`](#bergersurveyf) | research | published | LEAF | note | long-pole | T4 | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/231)) |
 | [`boutotCarayolPolarizationPrint`](#boutotcarayolpolarizationprint) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`buzzardLemma22Full5`](#buzzardlemma22full5) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`buzzardXDV15Lit`](#buzzardxdv15lit) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
@@ -170,27 +170,6 @@ AfTateLam.Conrad.AfConradThm514
 ```
 
 > Conrad, The Shimura construction in weight 2, appendix to Ribet-Stein, Lectures on Serre's conjectures, IAS/Park City Math. Ser. 9 (2001), Theorem 5.14 (Shimura) without the clause dim A_f = [K_f:Q]: V_l(A_f) is free of rank 2 over Q_l ⊗ K_f, and Frobenius at p not dividing Nl has characteristic polynomial X^2 - (1 ⊗ a_p(f))X + 1 ⊗ p chi(p)
-
-### bergerSurveyF
-
-* Bundle field `HDec.HSyn.OpenResearchLeaves89.bergerSurveyF`; kind **consequence**, strict **GLUE**; flag: pending reading: Berger, Invent. Math. 148 (2002), the p-adic monodromy theorem (de Rham implies potentially semistable), the manuscript's citation (tex 739-741, bibitem berger2002); theorem number UNVERIFIED until a page read (earlier row: Theoreme 0.6 = Theoreme 5.19 of arXiv:math/0102179v3; pb-refereed-fold report: Theoreme 0.7); Berger states it for B_st = B_max[log [pi]] and asserts (§1.2) that his D_st is Fontaine's, so the Lean conclusion IsPstF (dimension form over BstFOf) is reached through Fontaine's definitions, Asterisque 223 (1994), Exp. III 1.8.5 pp. 134-135 (potentially B-admissible = B-admissible over a finite L, dimension form) and 5.6.1 p. 166, with B_st identified with its image in B_dR (Exp. II 4.2.4-4.2.5 p. 86; #194 range_bstEmb); corroborated by Colmez, Asterisque 319 (2008), Thm 0.1 p. 118, which prints the basis form and passed an adversarial AI reading 11-26 (docs/research/pb-adversarial-readings.md, three lenses, rated LEAF while it was the field) (Lean ColmezThm01 implies this field by bergerSurveyF_of_colmez; the converse needs the G_K-regularity of B_st, not proved in the tree); a swap to ColmezThm01 at the same count is declined (strictly stronger; fold rule, ruling 2026-11-26); Berger 2002 replaces the Brinon-Conrad notes (Thm 9.3.5 p. 148, unrefereed) as the source; the A_cris and B_st identification steps are proved in Lean by #194.
-* Source: Berger, Représentations p-adiques et équations différentielles, Invent. Math. 148 (2002), 219-284 (bibitem berger2002; theorem number UNVERIFIED, 0.6 or 0.7); definitions: Fontaine, Astérisque 223 (1994), Exp. III 1.8.5 pp. 134-135 and 5.6.1 p. 166, Exp. II 4.2.4-4.2.5 p. 86; corroborating: Colmez, Espaces vectoriels de dimension finie et représentations de de Rham, Astérisque 319 (2008), 117-186, Théorème 0.1 p. 118 (ColmezThm01 in Contrib/OneProof/PanBergerRefereed.lean, basis form); IsPstF (dimension form, BergerBst.IsAdmissible) over BstFOf in Contrib/OneProof/PanBergerFontaine.lean
-* packet [R7](#packet-r7); label long-pole (statement checks first; Lean only at Mathlib scale); tier T4 (model triage, unreviewed); discussion: [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37).
-* Human readings recorded: none.
-* Status: held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/231)).
-
-```lean
-HDec.PkgI4.PanDict.BergerSurveyF
-```
-
-> Berger's p-adic monodromy theorem, Invent. Math. 148 (2002), 219-284, as cited by the
-> manuscript (bibitem berger2002; Théorème 0.7 = Corollaire 5.22 in the author copy, Théorème 0.6 =
-> Théorème 5.19 of arXiv:math/0102179v3; journal locator UNVERIFIED): every de Rham representation
-> of G_{Q_p} is potentially semistable, here in Fontaine's dimension form over BstFOf (Astérisque
-> 223 (1994), Exp. III, 1.8.5 and 5.6.1; Exp. II, 4.2.4-4.2.5). Colmez, Astérisque 319 (2008),
-> Théorème 0.1, prints the basis form, which implies this field
-> (PanBergerRefereed.bergerSurveyF_of_colmez); the converse needs the G_K-regularity of B_st, which
-> is not proved, so ColmezThm01 is not a replacement at the same count.
 
 ### carayolThmAFrob
 
@@ -341,6 +320,27 @@ ZInQ.Contrib.ColmezProperModel.MilneThm71Projective
 ```
 
 > y3-printed, Milne, Abelian varieties, in Arithmetic Geometry (Storrs 1984), Springer 1986, Thm 7.1 (p. 10 of the author's retyped edition): every abelian variety over a field K has a closed immersion over K into P^N_Z x_{Spec Z} Spec K for some N. With the scheme-theoretic closure in P^N over O_F it gives a proper model of every abelian variety over a finite extension of Q_p (ZInQ.Contrib.ColmezProperModel.properModelExists_of_milne). One of the two rows that replace colmez1992DeRhamAbVar (ZInQ.Contrib.ColmezProperModel.colmez1992DeRhamAbVar_of_model_milne).
+
+### bergerSurveyF
+
+* Bundle field `HDec.HSyn.OpenResearchLeaves89.bergerSurveyF`; kind **published**, strict **LEAF**; flag: adversarial AI reading 11-27 (docs/research/berger-thm07-readings-1129.md; three independent lenses on three model families from page images of the author's post-referee copy, dated Mai 2002, article02.pdf on the author's institutional page, sha256 aada448ae1e8536e…, and of Fontaine, Astérisque 223, Exp. III): fidelity DIRECT INSTANCE, skeptic DIRECT INSTANCE, red team MATCHES AFTER STATED WEAKENINGS (K = Q_p and V = E^n, both specializations), no blocking item; re-checked 2026-11-29 against main f464db4e4: the row and its definitions (PanBergerFontaine, PanBergerPst, PanBergerDict, AxSenTate, PanBergerPrinted, BergerBst) are unchanged since the reading; Théorème 0.7, p. 6 ('Si V est une représentation de de Rham, alors V est potentiellement semi-stable'), proved as Corollaire 5.22, p. 52, from Théorèmes 5.19-5.20 and André's theorem, at K = Q_p (k = F_p, K = F, §1.1 p. 8); reading steps: Berger's B_st = B_max[log[pi]] read as Fontaine's B_st in B_dR through his 'le foncteur D_st est le même' (§1.2, p. 11), applied over each finite L with (B_st)^{G_L} = L_0 (Fontaine, Exp. III 5.6.1, p. 166), B_st identified with its image in B_dR (Exp. II 4.2.4-4.2.5, p. 86; #194 range_bstEmb), potential semistability in Fontaine's dimension form (Exp. III 1.8.5, pp. 134-135; 5.6.1, p. 166); journal numbering (ruling 2026-11-29 on author copies: met): two independent refereed records cite Théorème 0.7 of the Invent. Math. paper, Diamond-Flach-Guo, Ann. Sci. ÉNS 37 (2004), p. 669 ('[3, Theorem 0.7]'), and Ohkubo, Algebra Number Theory 7 (2013), p. 1978 ('[2002, Théorème 0.7]'), while arXiv math/0102179v3 numbers it Théorème 0.6 (= 5.19); corroborated by three published records whose numbering of neighbouring statements follows the author copy, not the preprint: Marmora, Doc. Math. 9 (2004), p. 422 ('[3, 5.20]'), Nakamura, Compositio Math. 145 (2009), p. 899 ('[Ber02, Proposition 5.24]'), and Berger's erratum, Astérisque 319 (2008), App. B, pp. 36-37 ('lemme 5.27', keyed to journal pp. 229 and 271); outlier: Kedlaya, Ann. of Math. 160 (2004), p. 181, cites '[Bg, Lemme V.14]', a number matching neither version; Crossref: Invent. Math. 148(2), published-print 2002-05-01; the journal pages were not compared (the Springer page and MathSciNet serve bot checks, not bypassed).
+* Source: L. Berger, Représentations p-adiques et équations différentielles, Invent. Math. 148 (2002), 219-284 (DOI 10.1007/s002220100202), Théorème 0.7, p. 6 of the author's post-referee copy (Mai 2002), proved as Corollaire 5.22, p. 52, with §1.1 p. 8 and §1.2 pp. 10-11 (the manuscript's citation, tex 739-741, bibitem berger2002); its number in the journal confirmed by Diamond-Flach-Guo, Ann. Sci. ÉNS 37 (2004), p. 669, and Ohkubo, Algebra Number Theory 7 (2013), p. 1978; definitions: Fontaine, Astérisque 223 (1994), Exp. III 1.8.5 pp. 134-135 and 5.6.1 p. 166, Exp. II 4.2.4-4.2.5 p. 86; corroborating basis form: Colmez, Astérisque 319 (2008), 117-186, Théorème 0.1 p. 118 (ColmezThm01 in Contrib/OneProof/PanBergerRefereed.lean); IsPstF (dimension form, BergerBst.IsAdmissible) over BstFOf in Contrib/OneProof/PanBergerFontaine.lean
+* packet [R7](#packet-r7); label long-pole (statement checks first; Lean only at Mathlib scale); tier T4 (model triage, unreviewed); discussion: [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37).
+* Human readings recorded: none.
+* Status: held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/231)).
+
+```lean
+HDec.PkgI4.PanDict.BergerSurveyF
+```
+
+> Berger's p-adic monodromy theorem, Invent. Math. 148 (2002), 219-284, as cited by the
+> manuscript (bibitem berger2002; Théorème 0.7 = Corollaire 5.22 in the author copy, Théorème 0.6 =
+> Théorème 5.19 of arXiv:math/0102179v3; journal locator UNVERIFIED): every de Rham representation
+> of G_{Q_p} is potentially semistable, here in Fontaine's dimension form over BstFOf (Astérisque
+> 223 (1994), Exp. III, 1.8.5 and 5.6.1; Exp. II, 4.2.4-4.2.5). Colmez, Astérisque 319 (2008),
+> Théorème 0.1, prints the basis form, which implies this field
+> (PanBergerRefereed.bergerSurveyF_of_colmez); the converse needs the G_K-regularity of B_st, which
+> is not proved, so ColmezThm01 is not a replacement at the same count.
 
 ### boutotCarayolPolarizationPrint
 
@@ -813,4 +813,4 @@ ZInQ.Manuscript.PoleS12.SilvermanRank.SilvermanAEC_C_16_5_5_RankOne
 | cmHeight62 | proof | Claude Code lanes, at Jack's request | yes | https://github.com/Deicyde/diophantine-z-q/pull/252 |
 
 
-<!-- render stamp: claims-free bd165e82f8ec8068, output fc5329f3b0772de2 -->
+<!-- render stamp: claims-free f8722b8e72696fb4, output 51d9b6b3276ae416 -->
