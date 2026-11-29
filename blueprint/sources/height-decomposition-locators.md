@@ -147,9 +147,10 @@ schémas (quatrième partie)*, Publ. Math. IHÉS 32 (1967), Proposition (17.5.7)
 ## Raynaud LNM 119 XI 1.4
 
 M. Raynaud, *Faisceaux amples sur les schémas en groupes et les espaces homogènes*, Lecture Notes in
-Mathematics 119, Springer (1970), Chapter XI, §1, p. 159, and Chapter XII, p. 185, read in the
-publisher's preview; A. Grothendieck, EGA II, Publ. Math. IHÉS 8 (1961), (4.1.1), (5.1.1)–(5.1.2)
-and (5.5.1)–(5.5.6), pp. 71, 94 and 103–105; EGA IV₂, Publ. Math. IHÉS 24 (1965), (5.13.5), p. 133.
+Mathematics 119, Springer (1970), Chapter XI, §1, p. 159, and Chapter XII, p. 185, not read in a
+lawful copy (the publisher's preview read on 2026-11-27 is withdrawn); A. Grothendieck, EGA II,
+Publ. Math. IHÉS 8 (1961), (4.1.1), (5.1.1)–(5.1.2) and (5.5.1)–(5.5.6), pp. 71, 94 and 103–105; EGA
+IV₂, Publ. Math. IHÉS 24 (1965), (5.13.5), p. 133.
 
 ## Milne Prop 20.7 at n = 5
 
