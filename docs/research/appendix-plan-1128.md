@@ -26,6 +26,13 @@ numbering: E.3 and E.4 (even_upper: (E.8) at 7775 via (3.2), and `ex:app-even-ph
 the companion's definition at 10282, 10292–10293, 10519–10521). A plan that follows only the appendices leaves
 §§4–9 (calibration, common_coordinate, clearing_model, base_zero, prim_regular, eq35) to a second pass.
 
+**Update 11-28.** Three later results are folded in, in place where they change a row and in "Fold of the scan and
+the type-check" at the end: the reviewer's scan of the step fields (scan report at 7e0de2e0c, base 4cf2d1088), which
+had no `RC/` oleans and so read every route in the source; an independent two-skeptic check of its two serious
+claims; and the type-check lane (docs/research/rcleaves-typecheck-1128.md at ea0b88157, base b8f901a1d), which
+elaborated those routes against oleans of the base tree. Marks from these: CHECKED (a check elaborated), OPEN (not
+derived, with the obstruction), UNCHECKED (read only). Departures 21–33 extend the first-pass numbering.
+
 **Headings** number the appendices' propositions, not the tex's subsections: E.1–E.4 are Appendix E's four
 propositions (subsections at 6832, 7613 and 7791 hold E.1–E.2, E.3 and E.4); F.1 is subsection 8224, F.2 spans
 subsections 8408 and 8623, F.3–F.4 is subsection 9101, F.5 is subsection 9446; G.1–G.8 follow the propositions of
@@ -39,10 +46,10 @@ subsections 9995–10862.
 | 2 | App E Prop 4 | `WaldspurgerNonvanishing` is labeled "PRINT + ELLIOT": Elliot's local construction (7837–7940, incl. the two-power order of ψ) is packed into the Waldspurger print | bundle into a print |
 | 3 | App E Prop 4 | `WaldspurgerCor2` omits (H1), which the tex derives from Waldspurger Prop. 2 (p. 377); its statement was taken from Purkait, arXiv:1208.4329, Cor. 5.2 (U) | step folded into a print |
 | 4 | App E Prop 4 | `RamseyAlgebraicModel` (R-conj) includes Elliot's theta-multiplication reduction (8090–8095) and flat base change (8064–8083) | bundle into a print |
-| 5 | App E/G | `even_upper`'s level N₀ is existential (N₀ = 0 makes the families constant); the tex uses the newform level | weakening of form |
-| 6 | App G.2 | `aux_factor` asks seeds only at prepared types; the tex prepares them "for every total type" (10131–10132, also 2360–2361). The Lean docstring says the text's version fails at negative types of root number −1 (U) | reroute; for Jack |
+| 5 | App E/G | `even_upper`'s level N₀ is existential (N₀ = 0 makes the families constant); the tex uses the newform level. Pinning N₀ is not neutral: at N₀ = 0 the cube clause becomes "every partitionable corank-zero d is a unit", stronger than the text there, while bullet 2 becomes weaker; pinned ⇒ current is CHECKED, current ⇒ pinned OPEN, and every `BinaryFamily 0` is constant (CHECKED) (Contrib/OneProof/RC/Wiring/EvenUpper3.lean:46–52, tex 1836–1837, 1864–1869, 10114–10125) | weakening of form; pinning is not weaker |
+| 6 | App G.2 | `aux_factor` asks seeds only at prepared types (`PreparedType`, Contrib/OneProof/RC/Wiring/AuxFactor3.lean:64, :95); the tex says "every (possible) total type" (2360–2366, 10131–10132). In context (2374 "every prepared total type", 10057–10058 "used for (3.3)", 10042–10046 and 10064: hk′ is a square at every place of 2Nh, root number +1) the text means the types in play, where the claim holds; read literally it fails at negative types of root number −1 (scan; the two-skeptic check found the arithmetic right and the sentences loosely quantified, not wrong). The Lean narrowing stays as a Lean restriction, because `aux_factor` quantifies over every h ≡ 1 mod 8 prime to S and leaves the class at 3 free. V | Lean restriction; loose quantifier in the tex, true as intended; not a manuscript correction |
 | 7 | App G.2 | `aux_factor` and `even_upper` can be discharged with unrelated symbols (`unitSym` is free); the tex uses the same prepared sources for both | bundle, decoupled |
-| 8 | App G.4 | `address` takes the ELLIOT-clause form `AddressDensityLeaf` (KSplitSeed, EvenReading, EvenFilter as clauses), not the proved route `AddressDensityLeafGenuineEven`; `KSplitSeed` is conclusion-shaped (Contrib/OneProof/RC/AddressGenuine/Assembly.lean:270–274) | bundle; a faithful route exists |
+| 8 | App G.4 | `address` takes the ELLIOT-clause form `AddressDensityLeaf` (KSplitSeed, EvenReading, EvenFilter as clauses), not the proved route `AddressDensityLeafGenuineEven`; `KSplitSeed` is conclusion-shaped (Contrib/OneProof/RC/AddressGenuine/Assembly.lean:270–274) | bundle; a faithful route exists but is not an equivalent swap: `AddressDensityLeaf` ⇏ `AddressDensityLeafGenuineEven` ((O1) the density models' `reading` pins `Rev`; (O2) m₁ coprime to k; (O3) `GenuineEvenSource` needs `WaldspurgerNonvanishing`, `WaldspurgerCor2`, `RamseyAlgebraicModel`, none in `Prints`). The bridge genuine ⇒ current is CHECKED; the converse was not attempted |
 | 9 | App F | `odd_staged`'s field is the (O.7) comparison itself (Contrib/OneProof/RC/Wiring/Leaves.lean:297–304); Cornut–Jetchev §§3.1–3.6, 4.9–4.10, Voight 14.6.7 and Jetchev–Kane enter as hypotheses per pair (i, D) | bundle, conclusion-shaped |
 | 10 | App F | every constructor of `OddStagedInstance` builds it for `withParamIndices a`, while `RCLeaves.data` is free | coupling |
 | 11 | App F.2 | Weil's rational invariance and cusp holomorphy (III Thm 6, II.30 Prop. 5, III.41 Thm 6) are one hypothesis `StageTernaryTransformation` | bundle |
@@ -56,7 +63,9 @@ subsections 9995–10862.
 | 19 | §4 | `modularHTCoeff`: the tex step "Comparing {0,−1} with the modular weights {0,1−k}" (762–764) is uncited; the Lean cites Deligne/Faltings/Saito/Kato/Gee | reroute of an uncited step |
 | 20 | App D "Forward finiteness" | `hRank` is Silverman AEC App. C 16.5.5; the tex (1092–1093) cites `\cite[Theorem A]{bcdt}` and `\cite[Theorem 1, pp.~4--5]{kolyvagin}`. A manuscript-shaped `KolyvaginThm1` exists (Contrib/OneProof/PoleS12/Leaves.lean:74) | reroute |
 
-Departures 6, 14 and 15 change what is cited and need Jack's acceptance or a decomposition back to the text.
+Departures 14 and 15 change what is cited and need Jack's acceptance or a decomposition back to the text. Departure 6
+needs neither (Lean restriction of a loosely quantified sentence). Departures 21–33, from the scan and the SamePlace
+lane, are in "Fold of the scan and the type-check" at the end.
 
 ## Appendix E (tex 6825–8205)
 
@@ -144,12 +153,17 @@ Departures 2–4.
 7. `WaldspurgerProp2H1`, `WaldspurgerCor2WithH1`, `waldspurgerCor2_of_H1`. Medium.
 8. Split `RamseyAlgebraicModel` into `RamseySpan` and `ramseyConj_of_theta`. Medium.
 9. Pin `N₀ := N₀ ℓ` (`CST.newformLevel`, Contrib/RC53Assist/EvenUpper/Faithful.lean:43) in `EvenUpperRC11Inputs`, or
-   consume `evenScalar32_of_kato_fixed` (Contrib/OneProof/RC/AppE32Fixed/Fixed.lean:28). Cheap.
+   consume `evenScalar32_of_kato_fixed` (Contrib/OneProof/RC/AppE32Fixed/Fixed.lean:28). The pin is stronger at the
+   same count (pinned ⇒ existential only; departure 5), so the 11-24 fold rule forbids it as a swap; owner's call.
+   `evenScalar32_of_kato_fixed` and `evenScalar32_of_kato_ecurve` (Contrib/OneProof/RC/GlueSweep/EvenKato.lean:31)
+   give bullet 2 from `KatoZetaLeaf`, `CMjInteger` (both outside `Prints`) and the open bundle `AppEFromKato`.
+   Cheap as a statement; not a fold gain. CHECKED: pinned ⇒ current, and both alternatives give bullet 2 from
+   their hypotheses; current ⇒ pinned OPEN.
 
 ## Appendix F (tex 8206–9980)
 
 Corrections to gap-map §1: `SamePlaceData` (Contrib/OneProof/RC/GoodRowWire/SamePlace.lean:36) and `oddStagedOfSamePlace`
-(Contrib/OneProof/RC/GoodRowWire/Assembly.lean:83) are on main; the unmerged `wip/rc-same-place1` adds the files that fill its four fields. The
+(Contrib/OneProof/RC/GoodRowWire/Assembly.lean:83) are on main; the unmerged SamePlace branch adds the files that fill its four fields. The
 F.x tags are Appendix G's; Appendix F's tags are O.x. From App F, `address` needs only the odd and even density
 models (Prop `ex:app-coefficient-rules`). `odd_staged` also covers 8409–9100 (its `ThetaSide`,
 Contrib/OneProof/RC/Visibility/Models.lean:187). `exists_detector_stages` is at Contrib/OneProof/RC/Stages/DetectorStages.lean:31.
@@ -219,13 +233,15 @@ A partial chain exists: `KSplitSeed.oddDensityModels_of_stage_fields` (Contrib/O
    (hS : SerreThm3) (a : ParamInputs W₀) (L₀) : ∃ L, Nonempty (StageKummer.Setup (genusInstance a) L)`, composing
    `exists_fixed_discriminants`, `exists_exactWitnessOn_Ecurve`, `exists_detector_stages`; missing: non-CM of
    E^(D_w) and CST nontorsion. Cheap.
-2. stage_support from `stageSupport_withPreparedStagesSeparated` at S' = S ∪ primes(h_*); check that
-   `withParamIndices a` agrees with `withPreparedStagesSeparated …` (U). Cheap.
+2. stage_support from `stageSupport_withPreparedStagesSeparated` at S' = S ∪ primes(h_*); the two updates
+   touch disjoint fields (`jgen`, `jrc` vs `S`, `hstar`, `prepared`, stages): install the separated support before
+   `ParamInputs` and add the stages after `withParamIndices` (by field reading, UNCHECKED). `hdisj` needs
+   S0 ℓ ⊆ primes(2N), a GLUE fact with no Lean lemma found. Cheap.
 3. `theorem admissibleOddSign_of_twist (hw : RootNumber (Ecurve ℓ) (-1)) (hp : AdmissiblePrepared D) :
    AdmissibleOddSign D` (8577–8588). Cheap.
 4. `VoightProp1467` and `reference_embedding_of_voight`. Cheap.
 5. Change `pre.odd_staged` to the inputs of `oddStagedOfSamePlace` (fixing data := `withParamIndices a`); merge
-   the SamePlace files of `wip/rc-same-place1`. Medium.
+   the files of the SamePlace branch. Medium.
 6. `JetchevKanePrint` → `PMAdelic.JetchevKane`; `reference_hCM_of_cj (hCJ : CornutJetchevThm31 P) (hκ) (hS36 :
    CJSignFibre P) (hS49 : CJReductionGeometric P)`. Medium.
 7. `oddConstituent_of_stage` (from `AppF.ThetaStage`, `ThetaCoeff.Lift`, `StageTernaryTransformation`,
@@ -243,7 +259,7 @@ quadratic reciprocity, Cauchy–Binet) or is a cross-reference.
 | prop (tex) | fields | Lean | how |
 |---|---|---|---|
 | G.1 `ex:app-five-prime` (10001–10053) | hlPrint | `exists_signed_prime` (Contrib/OneProof/RC/Nonvanishing/Realization.lean:207), `fivePrime` (Contrib/OneProof/RC/Nonvanishing/FivePrime.lean:99), `roughCompanion_nonvanishing` (Contrib/OneProof/RC/Nonvanishing/Companion.lean:190); print `HoffsteinLuoTheorem` | follows; proved. V |
-| G.2 `ex:app-rough-companion` (10056–10149), (F.1)–(F.3) | aux_factor, even_upper | leaf forms assume the seeds, (3.3a) at units and the cubes; `evenUpper33b_of_RC11Inputs` (Contrib/OneProof/RC/Wiring/EvenUpper3.lean:56); faithful route `auxFactorInputs_of_compatible_partition`, `rc11Inputs_of_sourceFamily`, `units33a_of_sourceFamily` (Contrib/OneProof/RC/EvenUpperCubes/Application.lean:180), not wired | bundled; departures 5–7. V |
+| G.2 `ex:app-rough-companion` (10056–10149), (F.1)–(F.3) | aux_factor, even_upper | leaf forms assume the seeds, (3.3a) at units and the cubes; `evenUpper33b_of_RC11Inputs` (Contrib/OneProof/RC/Wiring/EvenUpper3.lean:56); faithful route `auxFactorInputs_of_compatible_partition`, `rc11Inputs_of_sourceFamily`, `units33a_of_sourceFamily` (Contrib/OneProof/RC/EvenUpperCubes/Application.lean:180), not wired; `auxFactorInputs_of_compatible_partition` gives seeds exactly at `HasReference` types and needs `BudgetRealization` (open) and three prints outside `Prints` (composition and seed placement CHECKED; converse OPEN, obstruction `BudgetRealization`) | bundled; departures 5–7, 21. V |
 | G.3 `ex:app-odd-minimum` (10152–10256), (F.4)–(F.7) | (consumes odd_staged, eq35) | `genusLowerF4_proof`, `coarseF5_proof`, `oddMinimumF6_proof`, `UnitSymbolF7` (Contrib/CloudB3RC53/AppGEndpoints/OddMinimum.lean) | follows; proved. C_H undefined in the tex, filled as C_per + 2 (recorded). V |
 | G.4 `ex:app-nonempty-seeds` (10259–10506) | address | `FreshPrime`, `EvenReading`, `KSplitSeed` as ELLIOT clauses of `AddressDensityLeaf`; proved route `addressDensityLeaf_of_genuineEven`; `transported_lower_of_old_unit` (Contrib/OneProof/RC/KSplitSeed/Sieve.lean:126), `kSplitSeed_of_packets`, `MatchedPacket` (Contrib/OneProof/RC/KsplitHpacket/Packet.lean:94), `ksplit_seed` (Contrib/OneProof/RC/KSplit/Seed.lean:143) | bundled; departures 8, 13. Still ELLIOT inside `MatchedPacket`: H integrality, the trace identity, δ_B = δ_p, the Hecke formula at p′. V |
 | G.5 `ex:app-odd-stabilization` (10508–10552) | address | `odd_stabilization` (Contrib/OneProof/RC/Symbols/Stabilization.lean:162) | follows; proved. V |
@@ -254,26 +270,40 @@ quadratic reciprocity, Cauchy–Binet) or is a cross-reference.
 ### G: decomposition still needed
 
 1. Rewire `post.address` to `¬ W.OddEmptyUnit → AddressDensityLeafGenuineEven W` (theorem exists). Removes
-   FreshPrime, EvenFilter and EvenReading. Cheap.
+   FreshPrime, EvenFilter, EvenReading and the free `Rev`; adds `Sold`, `S`, `C`, `hk`, `G : GenuineEvenSource`,
+   m₁-primes ⊆ Sold, Sold ∤ k, three support inclusions and `C.Lstar = W.Lstar`. The bridge is genuine ⇒ current;
+   the converse is blocked by (O1)–(O3) (departure 8), so this is stronger or equal at the same count: an add-only
+   variant, or the owner's call. The bridge composition is CHECKED, given `CompanionLeaf W` and the branch.
 2. Rewire `pre.aux_factor` to `auxFactorInputs_of_compatible_partition` with an explicit `SourceFamily` and
-   `BudgetRealization`; seeds then come from `EvenSource.attained`, removing departure 6 if every total type is
-   covered. Cheap (rewire), but `BudgetRealization` is a recorded stop.
+   `BudgetRealization`; seeds then come from `EvenSource.attained`, at `HasReference` types only, which is enough
+   (departure 6). Cheap (rewire), but `BudgetRealization` is a recorded stop.
 3. One structure for the even side over a shared source family (departure 7):
    ```
    structure EvenSideLeaves {ℓ} (W : WData ℓ) (hS : SupportSpec W) : Prop where
      src : ∃ (C : Even.CentralNormalization (Ecurve ℓ)) (P : AuxInputs.SourceFamily W C),
        C.Lstar = W.Lstar ∧ (∀ τ h B, (P τ h).BudgetRealization hS B) ∧
        Even.AppEOutputs (Ecurve ℓ) (N₀ ℓ) C ∧
-       (∀ d, AuxInputs.partitionCertificate W hS (symbolFamily P hS) d → W.Partitionable d)
+       W.Partitionable = AuxInputs.partitionCertificate W hS (symbolFamily P hS)
    ```
-   consumed by `auxFactorInputs_of_compatible_partition` and `evenUpper33b_of_sourceFamily`; check the
-   `withPartitionCertificate_eq` composition (U). Medium.
+   consumed by `auxFactorInputs_of_compatible_partition` and `evenUpper33b_of_sourceFamily`. The last conjunct must
+   be an equality, CHECKED: both consumers conclude for `withPartitionCertificate W …`; `aux_factor` uses the
+   forward inclusion and `even_upper` the reverse one (`∀ d, W.Partitionable d → partitionCertificate … d`), which
+   alone suffices for `even_upper`. The forward-only form of the first draft does not elaborate (departure 21).
+   Medium.
 4. Replace `KSplitSeed` by packet inputs: `KSplitPacketInputs D G` (a subring O with odd denominators, the
    old-unit premises of `transported_lower_of_old_unit`, (O.11) integrality, a `MatchedPacket` at each split p)
    and `theorem kSplitSeed_of_packetInputs : KSplitPacketInputs D G → KSplitSeed W D (RevGen S G.r)` by
-   `kSplitSeed_of_packets`. The old source at d_k should be G.2's `EvenSource` of k's type (U). Medium.
+   `kSplitSeed_of_packets`; `KSplitPacketInputs D G` must bind `∃ (O : Subring ℂ) (B : ℕ)`, and is usable only
+   inside the item-1 genuine form. The old-source premise `hlow` follows from G.2's `EvenSource` of k's type only if
+   |k| is a unit of that source; the text chooses k as a unit (2598, 10260, 10312–10314), `CompanionLeaf` does not
+   (departures 22–23). Medium.
 5. Discharge `MatchedPacket`'s ELLIOT parts (Contrib/OneProof/RC/KsplitHpacket/Determinant.lean and the trace identity). Big.
 6. Optional: Selmer over K and the sum-and-difference identity (departure 13). Big.
+7. `companion`: full route in the tree, `exists_companion` (Contrib/CloudB3RC53/Companion/Leaf.lean:79) with
+   `companionLeaf_of` (:116); the support conjunct is data. Cheap for the route; medium to add the text's unit
+   condition on k (departure 23), which `address` needs at the same k. CHECKED for data with `kfin := k`, the
+   same h_* and primes(k) ⊆ `W.S`; since `exists_companion`'s k avoids its base support, `W.S` must be enlarged
+   after k is chosen.
 
 ## Appendix H (tex 10936–11007) and the height rows
 
@@ -333,8 +363,9 @@ Ranked across all appendices; items that recur under two framings (leaf form vs.
 All surfaced in this one pass except the SamePlace branch (11-27); a recency-corrected ranking does not move it.
 
 **Cheap**
-1. † G-1: rewire `post.address` to `AddressDensityLeafGenuineEven` (theorem exists).
-2. E-9: pin N₀ to the newform level in `even_upper`.
+1. G-7: `companion` from `exists_companion` and `companionLeaf_of` (route in the tree; unit-k condition medium).
+2. † G-1 and E-9 moved: G-1 is stronger or equal and E-9's pin is not weaker at the same count (converses OPEN),
+   so add-only variants or the owner's call.
 3. F-1, F-2: `setup_of_prints` and stage_support from `stageSupport_withPreparedStagesSeparated`.
 4. F-3, F-4: `admissibleOddSign_of_twist`; `VoightProp1467` with `reference_embedding_of_voight`.
 5. E-6 (print split): `WaldspurgerNonvanishingPrint` without the two-power clause.
@@ -343,7 +374,7 @@ All surfaced in this one pass except the SamePlace branch (11-27); a recency-cor
    adopted).
 
 **Medium**
-8. † G-2/G-3: `EvenSideLeaves` over one source family (aux_factor and even_upper together); decide departure 6.
+8. † G-2/G-3: `EvenSideLeaves` over one source family (aux_factor and even_upper together), with the equality conjunct.
 9. G-4: `KSplitPacketInputs` in place of `KSplitSeed`.
 10. F-5: `pre.odd_staged` as the inputs of `oddStagedOfSamePlace`; merge the SamePlace files.
 11. F-6: Jetchev–Kane and Cornut–Jetchev prints in place of `Reference.hCM`.
@@ -360,16 +391,18 @@ All surfaced in this one pass except the SamePlace branch (11-27); a recency-cor
 18. G-5: `MatchedPacket`'s ELLIOT parts; `BudgetRealization`.
 19. H-3: Scholze as printed (rigid-analytic geometry).
 
-**For Jack:** departure 6 (seeds at every total type vs. prepared types), departures 14–15 (Colmez/Milne
+**For Jack:** departures 14–15 (Colmez/Milne
 7.1/Fontaine in place of Scholze and an uncited step) and H-1's strict-count cost, departure 16 (Raynaud/EGA for
-uncited smooth projectivity in §4), and departure 20 (`hRank` vs. Kolyvagin with BCDT).
+uncited smooth projectivity in §4), departure 20 (`hRank` vs. Kolyvagin with BCDT), G-1 and E-9 (stronger at the same count), departure 23 (k
+not a unit of the even symbol) and departure 33 (`frobenius_sq` by an unprinted route). Departure 6 no longer needs
+a ruling.
 
 # Second pass: the six main-text fields (§§7.3, 8, 9)
 
 Same base, marks and format. Three readers took §8 (calibration, common_coordinate, base_zero), §7.3 with
 §9.1–9.4 (eq35, prim_regular) and §8.3–8.4 with §9.5–9.6 (clearing_model). They read the Lean at 4cf2d1088 with
-`git show`/`git grep`. The Lean cells are static readings. The reviewer's type-checked scan owns the Lean
-column for these fields, and its CHECKED/UNCHECKED marks settle any disagreement when it lands. Spot-checks:
+`git show`/`git grep`. The Lean cells are static readings. The reviewer's scan and type-check lane of these fields are
+folded in at the end, with their marks. Spot-checks:
 the two `CalibrationInputsP` structures (Contrib/OneProof/RC/Wiring/CalPointBlockZ.lean:398, Contrib/OneProof/RC/Wiring/CalibrationPrints.lean:405); tex 4345 "The
 conductor-one height formula" (uncited); Milne I.2.8 only at 4547; no Iwasawa citation; tex 3866 "permits $a=0$";
 `clearingInputsG3Q2_of_zero` (Contrib/OneProof/RC/Wiring/ClearingFullNonVacuity.lean:79); `PrimRegularityInputsILP` (Contrib/OneProof/RC/Wiring/InnerLimitAddressPin.lean:612);
@@ -387,15 +420,15 @@ tex 5070 `\cite[6.3.3--6.3.4]{nekovar}`; tex 4922–4923 restricts the base clau
 | S5 | common_coordinate | `CommonCoordinateInputsNF` (Contrib/OneProof/RC/Wiring/CommonCoordinate9.lean:39) is (4.7) plus ε_x = 1 on empty families plus u_prim ∈ F; `NaturalStep` and the coefficient datum `C : TateCoef` are existential, while the text fixes K = ℚ(√k) | conclusion-shaped |
 | S6 | common_coordinate | the unwired GenuineS route adds `MilneADT_I_2_8` and `IwasawaGenerators`; the tex cites Milne I.2.8 only at 4547 (§9.1) and Iwasawa nowhere | reroute of an uncited step if wired; for Jack |
 | S7 | common_coordinate | `exists_genuineFamilyMovingCharacter` (Contrib/CloudB3E1RingClass/CurveData.lean:157) takes all of `RCSteps D` but uses only `St.companion`, so as stated it cannot discharge a leaf without circularity | form |
-| S8 | base_zero | `BaseZeroCoreText` (Contrib/OneProof/RC/Wiring/BaseZeroText.lean): `CU` is a matrix window, `cz` is independent of z, `ψ` is an arbitrary chain map, `central` is abstract; for torsion P the core is the conclusion (Contrib/OneProof/RC/Wiring/Leaves.lean:562–573); the Smith/semicontinuity step (4354–4361) is bypassed (the two-term `Dm` is an input) | conclusion-shaped |
+| S8 | base_zero | `BaseZeroCoreText` (Contrib/OneProof/RC/Wiring/BaseZeroText.lean): `CU` is a matrix window, `cz` is independent of z, `ψ` is an arbitrary chain map, `central` is abstract; for torsion P the core is the conclusion (Contrib/OneProof/RC/Wiring/Leaves.lean:562–573); the Smith/semicontinuity step (4354–4361) is bypassed (the two-term `Dm` is an input) | conclusion-shaped `hprimId : IsTExpansion uprim (D.uPrim Fam 0)` (BaseZeroText.lean:133) is a definition, not conclusion-shaped: its regularity at (t) follows from `central`, `hu` and `SelmerCorankOneOverK` (`coord_regular` ∘ `hcentral_of_selmer`, CHECKED), so it adds only the interface identification of `D.uPrim Fam 0` with the t-expansion of `uprim`, as the text's "for the same coordinates" (4334–4335) |
 | S9 | base_zero | the uncited conductor-one height formula (4345) is supplied by `CSTThm11Split` (Cai–Shu–Tian 1.1, which the tex cites at 2428 and 8269) with a GLUE Artin factorization | reroute of an uncited step (benign) |
 | S10 | base_zero | `baseZeroInputsCST_of_leaf` (Contrib/OneProof/RC/BaseZeroAssembly/Assembly.lean:171) also consumes `HeightOneTarget` at x = 0, so base_zero depends on prim_regular, which the lemma does not need | coupling |
 | S11 | eq35 | eq35 picks `uprim` existentially and carries its own (4.6) at every rough companion (h, k′); `post.calibration` asks (4.6) again, only at (h_x, k) for `D.uPrim`. (4.6) at the varying companions is open inside eq35 | bundle; asked twice; for Jack |
 | S12 | eq35 | `RetainedOuterModels` (Contrib/RC53Assist/OuterRealization/RetainedClass.lean:450) are existential; `IsGenuineTwoTermModel` (:749) asks for some genuine Selmer datum not tied to the instance; each step's `SelmerNonquadStep` (Contrib/CloudB3RC53/SwitchInputs/Plug.lean:407) is met by finite models (Contrib/OneProof/RC/Wiring/Leaves.lean:355–362) | existential family |
 | S13 | eq35 | the (5.1) cap clause `T.nOf l ≤ eq51Cap ℓ A l.length` is never used ("the size bound is not used", Contrib/OneProof/RC/Wiring/GenuineEq35H.lean:88–92); the proved `residualRankCounts_genuine` (Contrib/CloudB3RC53/Mattuck/ResidualGenuine.lean:54) is not wired | dead clause |
-| S14 | eq35, prim_regular | both consumers read only u ∈ Λ[1/2]; given one genuine `[k →0 k]` fibre per 𝔭 each field is equivalent to that conclusion (Contrib/OneProof/RC/Wiring/Leaves.lean:135–140; `regularityInputsGPK_iff_of_unitFibre`); Φ is existential and each `model c` arbitrary | conclusion-shaped |
-| S15 | prim_regular | vacuity trap: tied to the finite-level modules, every fibre is zero (`regularityInputsActual_iff : … ↔ u = 0`); the text's complex (4979) is the Λ-adic inner limit of Lemma 9.1 at 𝔭. Faithful-pin variants exist and are unwired: `PrimRegularityInputsILP`, `Eq35InputsGenuineABoundedRP` (Contrib/OneProof/RC/Wiring/GenuineEq35ILP.lean:69), also `…ILG`, `…ILA` | trap; unwired variants |
-| S16 | prim_regular | the x = 0 clause asserts regularity at the base of every final family; the text asserts it only at "the unknown full-corank-one base" (4922–4923, 5196–5199) | scope; for Jack |
+| S14 | eq35, prim_regular | both consumers read only u ∈ Λ[1/2]; given one genuine `[k →0 k]` fibre per 𝔭 each field is equivalent to that conclusion (Contrib/OneProof/RC/Wiring/Leaves.lean:135–140; `regularityInputsGPK_iff_of_unitFibre`); Φ is existential and each `model c` arbitrary | conclusion-shaped CHECKED under `E` (the unformalized collapse condition): `RegularityInputsHPK u ↔ u ∈ Λ[1/2]`, `PrimRegularityInputsHPK ↔ PrimRegularityInputs`, `Eq35InputsGenuineABoundedR ↔ …RL` |
+| S15 | prim_regular | vacuity trap: tied to the finite-level modules, every fibre is zero (`regularityInputsActual_iff : … ↔ u = 0`); the text's complex (4979) is the Λ-adic inner limit of Lemma 9.1 at 𝔭. Faithful-pin variants exist and are unwired: `PrimRegularityInputsILP`, `Eq35InputsGenuineABoundedRP` (Contrib/OneProof/RC/Wiring/GenuineEq35ILP.lean:69), also `…ILG`, `…ILA` | trap; unwired variants Refined (CHECKED): the trap reaches any form tied to 2-power-torsion actual fibres, the current HPK form included (`regularityInputsHPKActual_iff`); the wired HPK field is not tied, and is target-shaped under `E`. ILP with u ≠ 0 needs H¹ of the finite fibre ≠ 0 at every odd height-one 𝔭 (CHECKED); whether ILP forces u = 0 is OPEN (missing: the Λ-adic fibre cohomology) |
+| S16 | prim_regular | the x = 0 clause asserts regularity at the base of every final family; the text asserts it only at "the unknown full-corank-one base" (4922–4923, 5196–5199) | scope; for Jack Resolved by R6, which the lead ruled in (below) |
 | S17 | eq35 | Nekovář 6.3.3–6.3.4 (4896, 5070) is never stated; U = U^⊥ enters per step as GLUE `LocalizationDualityInput` (Contrib/CloudB3RC53/SwitchInputs/ExactSequences.lean:336) or field `hU`; rank-two detection as `hdet`/`DetectingPrime`; the proved detection and Chebotarev pieces are unwired | bundle |
 | S18 | clearing_model | `clearingInputsG3_of_G3Q2` drops `below`, `lies`, `two`, `hqq`: the two-place data is inert; `hdet` is generic (d_q ≤ 4), so det Ā_q = t⁴/(1+t)² is never derived | bundle |
 | S19 | clearing_model | `Identification3.Mf`, `Δf` are free, so the family-Selmer clause holds for any complex; K is existential and `dK hK cE tK` are free naturals | conclusion-shaped |
@@ -497,12 +530,12 @@ base_zero
 - D3. Drop or document the `HeightOneTarget` use (S10). Cheap.
 
 eq35 and prim_regular
-- R1. `prim_regular : PrimRegularityInputsILP W.toRCData`, consumed by `primRegularityInputs_of_ILP` and `heightOneTarget_of_ILP` (Contrib/OneProof/RC/Wiring/InnerLimitAddressPin.lean:626, 630). Cheap; avoids the trap S15.
-- R2. `eq35 : Eq35InputsGenuineABoundedRP W`, consumed by `eq35Target_of_inputsARP`. Cheap.
+- R1. `prim_regular : PrimRegularityInputsILP W.toRCData`, consumed by `primRegularityInputs_of_ILP` and `heightOneTarget_of_ILP` (Contrib/OneProof/RC/Wiring/InnerLimitAddressPin.lean:626, 630). Consumers CHECKED; ILP ⇒ PRI and, under `E`, ILP ⇒ HPK CHECKED; HPK ⇒ ILP OPEN even under `E` (needs R10). At least as strong as the current field relative to `E`, so add-only, never a swap.
+- R2. `eq35 : Eq35InputsGenuineABoundedRP W`, consumed by `eq35Target_of_inputsARP`. As R1 through RL: RP ⇒ RL CHECKED, R ⇔ RL under `E`, RL ⇒ RP OPEN. Add-only, never a swap.
 - R3. One (4.6) for every ring instance, `Calib46At W uprimOf C₀`, with `post.calibration` its restriction to (h_x, k) (S11). Medium; Jack's call.
 - R4. `uprimOf i := (Dfin i).stage.u` from a `MovingRetainedLimit` of `AddressMovingFamily ℓ i.h W`. Medium.
 - R5. Drop the unused (5.1) cap (cheap) or derive it from `residualRankCounts_genuine` (medium).
-- R6. Add the full-corank-one hypothesis to the x = 0 clause (S16). Cheap.
+- R6. Add the full-corank-one hypothesis `SelmerCorankOneOverK ℓ D.kfin` to the x = 0 clause (S16). CHECKED weaker; base_zero closes, and `RCSteps.height_one` and `RCSteps.clearing` close once they take that premise, which the skeleton has where it uses them (Contrib/OneProof/RC/Skeleton/Skeleton.lean:152). The lead (11-28): "I've ruled R6 in, as the most faithful form (tex 4922-4923, 5196-5199); a lane will implement it." Cheap.
 - R7. State `Nekovar633_634` and prove `localizationDualityInput_of_nekovar`. Medium.
 - R8. `detectingPrimeExists_of_kernel` from the proved detection pieces plus the bridge to genuine cohomology. Medium to big.
 - R9. Outer models from the inner limit and (5.3), with homology-level steps. Big.
@@ -518,8 +551,10 @@ clearing_model
 
 ## Second pass: briefs, cheapest first
 
-**Cheap, pending a ruling:** R1 and R2 (rewire to the faithful-pin variants; consumers exist). `primRegularityInputs_of_ILP` reads as ILP ⇒ the current form, so R1 (and possibly R2) may be a strictly stronger hypothesis at the same count, which the 11-24 fold rule forbids unless the forms are equivalent; it waits on the type-checked scan's fold direction and Jack's ruling. **Cheap:** C2; C1 and B1 (after Jack on S3, S6);
-K1; R5-drop; R6; D3; C3; fix the doubled `CalibrationInputsP`/`CalibrationInputsR` names.
+**Add-only, not swaps:** R1 and R2 (the faithful-pin variants). The type-check lane found each at least as strong
+as the current field relative to `E`, with equivalence OPEN, so the 11-24 fold rule rules them out as swaps at the
+same count. **Cheap:** R6 (ruled in; a lane implements it); C2; C1 and B1 (after Jack on S3, S6);
+K1; R5-drop; D3; C3; fix the doubled `CalibrationInputsP`/`CalibrationInputsR` names.
 **Medium:** R3–R4 (one (4.6), shared u_prim); B2, B3; D1; C4; K2; K6 (port); R7; R5-derive.
 **Big:** R8–R10; B4–B6; D2; K3–K5; K6 (genuine class).
 
@@ -527,6 +562,57 @@ The inner-limit pin recurs under eq35, prim_regular and base_zero and under both
 it is the robust item. No recency correction applies (all from this pass).
 
 **For Jack (second pass):** S3 and S6 (citations the tex never prints, if the better-shaped routes are wired); S11
-((4.6) asked twice, once with a free u_prim); S16 (regularity at the base without full corank one); S22 (three
+((4.6) asked twice, once with a free u_prim); S22 (three
 Nekovář citations carry no weight in the deduction of (5.9)); S9 (Cai–Shu–Tian for an uncited step, likely
-acceptable).
+acceptable). S16 is resolved by R6 (the lead's ruling); S15's open question (does ILP force u = 0?) needs the
+Λ-adic fibre cohomology, which the tree lacks.
+
+# Fold of the scan and the type-check (11-28)
+
+Sources: the reviewer's scan of the `RCLeaves` step fields (report at 7e0de2e0c; read in the source, no `RC/`
+oleans), the integrator's two-skeptic check of its two serious claims, and the type-check lane
+(docs/research/rcleaves-typecheck-1128.md at ea0b88157, base b8f901a1d; checks with `lake env lean` against oleans
+of the base tree). `E` is the collapse condition of Contrib/OneProof/RC/Wiring/GenuineSwitchCollapse.lean:126: at every height-one
+𝔭 ≠ (2) of Λ, 2 ≠ 0 in k(𝔭) and some genuine Selmer datum over k(𝔭) is homotopy equivalent to [k →0 k]. It is
+unformalized, in neither the manuscript nor its citations, and refuted only for 2-power-torsion coefficients
+(Contrib/OneProof/RC/CoefModules/Collapse.lean:38–45); every "under `E`" result is conditional on it.
+
+## Departures 21–33
+
+Kept from the scan where they change what a discharge must supply; the second pass's S-rows they sharpen are named.
+Marks as in the update note.
+
+| # | where | departure | kind |
+|---|---|---|---|
+| 21 | G.2 / G-3 | the fused even-side leaf needs `W.Partitionable = partitionCertificate …` (equality): `aux_factor` uses the forward inclusion, `even_upper` the reverse one; the forward-only draft does not elaborate (Contrib/OneProof/RC/AuxInputs/Assembly.lean:142–147; Contrib/OneProof/RC/EvenUpperCubes/Application.lean:253–260; tex 2181–2185, 2296–2297). CHECKED | form of a planned leaf |
+| 22 | G.4 | the packet premise `hlow` (old unit) follows from G.2's even source only if \|k\| is a unit of the source of its type (Contrib/OneProof/RC/KsplitHpacket/Packet.lean:152; Contrib/OneProof/RC/AuxInputs/Source.lean:61–63; tex 10303–10314). UNCHECKED | coupling |
+| 23 | §7.6 / G.4 | `CompanionLeaf` omits "k is a unit of the separate even symbol" (tex 2596–2599, 10260, 10276, 10312–10314); `exists_companion`'s k comes from nonvanishing, and `address` needs the unit condition at the same k (Contrib/OneProof/RC/Wiring/CompanionLeaf.lean:25–29). The route itself is CHECKED | missing condition; for Jack |
+| 24 | §9.4, (3.5) | in `Eq35InputsGenuineABoundedR`, `uprim` is existential, not the instance's primitive coordinate, and `W.jrc` is free interface data, not the index valuation of P^rc (Contrib/OneProof/RC/Wiring/GenuineEq35R.lean:92; Contrib/OneProof/RC/Skeleton/Steps.lean:94; tex 4913, 3877–3892, 2411–2416). Sharpens S11–S12 | decoupled |
+| 25 | §9.4 | the regularity clauses equal Elliot's conclusion u ∈ Λ[1/2] (tex 5190–5194) only under `E` (Contrib/OneProof/RC/Wiring/GenuineSwitchPKNonVacuity.lean:265; tex 4976–5197). CHECKED; S14 | conclusion-shaped under `E` |
+| 26 | §8.5, (4.6) | the Ш and torsion orders, component numbers, pullbacks and periods are free numbers, so `hEdix`, `hA1`, `hcancel` hold by definition and the Edixhoven print is not exercised; `hmilne` takes dual torsion equal to torsion (Contrib/OneProof/RC/Wiring/CalibrationLeaf3.lean:105–182; tex 4038–4046, 4091–4138). UNCHECKED; sharpens S1, S4 | conclusion-shaped |
+| 27 | §8.5, (4.6) | the moving prime need not be prime, `amov` is not a_r, and c_E is chosen per model (Contrib/OneProof/RC/Wiring/CalibrationLeaf3.lean:189–205; tex 4066–4076). UNCHECKED; sharpens S2 | decoupled |
+| 28 | §8.5, base | `hprimId` (Contrib/OneProof/RC/Wiring/BaseZeroText.lean:133) is an interface identification, labelled (definition) at :76–77: its regularity content is redundant (`coord_regular` ∘ `hcentral_of_selmer` on the leaf's `central`, `hu` and `SelmerCorankOneOverK`, CHECKED), and what it adds is `D.uPrim Fam 0` = the t-expansion of `uprim`, the text's "for the same coordinates" (tex 4334–4335). Not on `frozenTarget`'s route. The scan's "conclusion-shaped" is refuted | definition |
+| 29 | §8.5, (4.7) | `hprim` asks u_prim regular at every address; Lemma `ex:arith-common-coordinate` does not claim it (overlap with `prim_regular`) (Contrib/OneProof/RC/Wiring/CommonCoordinate9.lean:39; tex 4153). UNCHECKED; sharpens S5 | scope |
+| 30 | §9.4, (5.1) | the size cap bounds the index `nOf`, weaker than the text's total-rank cap (Contrib/OneProof/RC/Wiring/GenuineEq35Pad.lean:864; Contrib/OneProof/RC/Wiring/GenuineEq35A.lean:55; tex 4453–4460, 4936–4938). UNCHECKED; with S13 the cap is also unused | weakening of form |
+| 31 | §9.4 | eq35's (4.6) conjunct takes an existential t with t_p ≤ 2 (weaker than the exact t_p) and is conditional on `uprim ∈ Λ[1/2]` (Contrib/OneProof/RC/Wiring/GenuineEq35R.lean:95–100; tex 3987–4141). UNCHECKED; sharpens S11 | weakening; asked twice |
+| 32 | §§9.5–9.6 | `BudgetInputsAt` uses abstract modules, not H^i(C_K); the deduction discards the two-place data; the family-Selmer clause holds for any complex (Contrib/OneProof/RC/Wiring/ClearingFull.lean:80; tex 5394–5430, 5456–5457, 5522–5543). UNCHECKED; S18–S20 | bundle |
+| 33 | App F.2 | `frobenius_sq`: the tex gets it by choosing each supersingular curve over 𝔽_{ℓ₀²} with scalar Frobenius, so the order-N cyclic subgroups are stable and the coarse moduli points are defined there (tex 8469–8473). The SamePlace branch's `frobenius_involutive` (Contrib/OneProof/RC/SamePlace/FrobeniusSquare.lean:130–137 at 9e4da0ed4, not on main) instead uses `J.classes.surjective` (J, GLUE), `O.frobenius` (ELLIOT) and the proved `uniformizer_involutive` (:71), whose docstring marks it "not printed". The lead kept the tex's direct moduli proof out of the second SamePlace lane | reroute of a step; for Jack |
+
+## Other results
+
+- **Departure 6** is a Lean restriction of a loosely quantified sentence, not a manuscript error (the summary row).
+  The scan's verdict "false as written" holds only under the widest literal reading; both skeptics found the text
+  true for the types hk′ can take (square at every place of 2Nh, root number +1, tex 10046).
+- **R1, R2:** add-only, never swaps (second-pass items). **R6:** ruled in by the lead; a lane implements it.
+- **Type-check lane, manuscript:** no errors found. Tex 4922–4923 and 4334–4336 OK (the Lean asks more at 4922, S16);
+  5196–5199 OK as a sketch; at 4368–4369 the regularity is CHECKED, the vanishing not rechecked.
+- **Scan, manuscript gaps filled:** "the Weil restriction has connected special fibre" (4128–4130) needs BLR 7.6/6,
+  which the tex does not cite; (5.5) → (3.5) at 5199–5201 needs v_𝒪 to be the Gauss valuation on Λ[1/2]
+  (in the tree: `valuationOfO_genuine`, Contrib/OneProof/RC/Rings/OValuation.lean:241); H⁰(D_c) = 0 is used without
+  statement at 5351–5372; "Proposition 7.8.8(ii)" (3483, 4616) against the bibitem's "Theorems … 7.8.8" (11126) is
+  unverified. No print was opened; every theorem number is as the manuscript cites it.
+- **Scan finding on the reviewer's step table:** its rows for `CalibrationInputsP` (78) resolve to the CalPoint
+  namesake (Contrib/OneProof/RC/Wiring/CalPointBlockZ.lean:398), a stronger upstream leaf; the field reduces through
+  the Wiring structure (Contrib/OneProof/RC/Wiring/CalibrationPrints.lean:405). The cheap rename brief above removes the ambiguity.
+- **Still open:** whether ILP forces u = 0 (S15); HPK ⇒ ILP and RL ⇒ RP (R10); the converses of G-2 and E-9;
+  the x = 0 use inside `clearingTarget_of_inputs` (not traced); `E` itself.
