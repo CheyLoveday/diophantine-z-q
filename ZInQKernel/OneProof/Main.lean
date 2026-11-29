@@ -15,17 +15,24 @@ import ZInQKernel.Contrib.OneProof.CasselsIV.RowsFold
 `ZInQ.OneProof.frozenTarget` derives the frozen target `ZInQ.FrozenTarget` from every statement that is still open on
 the development fork, and from nothing else: the open bundles of the H chain, the manuscript's Theorem 5.3 (the restricted
 converse, `ZInQ.Manuscript.SelmerTwoPower.RestrictedConverseGenuine`, `diophantine_zq.tex` lines 1005–1011, over the genuine
-`Sel_{2^∞}(E_ℓ/ℚ)`), the Cassels–Tate pairing on the curves `E_ℓ` of Theorem 5.3
-(`ZInQ.Manuscript.PoleS12.CasselsTatePairingCurves`, the printed input the manuscript cites for its Lemma 5.4 at
-`diophantine_zq.tex` L1079–1081; Lemma 5.4 itself is proved from it), and the forward rank-one implication from
-Silverman, *The Arithmetic of Elliptic Curves*, 2nd ed., Appendix C, Evidence 16.5.5, pp. 452–453.
+`Sel_{2^∞}(E_ℓ/ℚ)`), Cassels's Theorem 1.1 of 1962 for every elliptic curve over ℚ
+(`ZInQ.Manuscript.SelmerTwoPower.CasselsIVThm11Elliptic`: a pairing on Ш and its `m`-criterion; the manuscript cites
+the Cassels–Tate pairing for its Lemma 5.4 at `diophantine_zq.tex` L1079–1081, and Lemma 5.4 is proved from Cassels's
+theorem through the form printed by Poonen and Stoll), and seven printed inputs that, with the research bundle's
+`carayolThmAFrob`, give a point of infinite order on each curve `E_ℓ` of analytic rank one
+(Breuil–Conrad–Diamond–Taylor's Theorem A, Gross–Zagier's Theorem (7.3), Darmon–Diamond–Taylor's Proposition 2.12(a)
+and Theorem 3.1, Serre's 1972 result on inertia, Atkin–Lehner's Theorem 3, Tate's Theorem 2 of 1974; Serre's 1972
+trace formula is proved from Tate's theorem; the rank, trace and Cassels IV paragraphs below name them).
 Pole completeness PC (`ZInQ.PoleCompleteness`, Theorem 5.2, lines 1001–1004, for the manuscript's pole polynomial) is
-proved from these by the manuscript's descent (lines 1019–1121):
-`ZInQ.Manuscript.PoleS12.SilvermanRank.poleCompleteness_of_rankOne`
-(`Contrib/OneProof/SilvermanRankOne.lean`, fork issue #83), with Lemma 5.4
-(`Contrib/OneProof/SelmerCorankFam.lean`, `Contrib/OneProof/Lemma54FromCasselsTate.lean`),
-the matrix construction, the local images, the 2-descent, Mordell–Weil for `E_ℓ` and the Kummer identification
-`#Sel₂(E_ℓ/ℚ) = #SelM ℓ` proved.
+proved from these by `ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV`
+(`Contrib/OneProof/CasselsIV/RowsFold.lean`): `HRankV1.hRankV1Target_of_rows` gives the point of infinite order,
+`PoleRC.poleRCPointHyp_of_hRankV1Target` turns it into `PoleRC.PoleRCPointHyp`, and
+`SilvermanRank.poleCompleteness_of_pointHyp_casselsIV` runs the manuscript's descent (lines 1019–1121), the proof of
+`SilvermanRank.poleCompleteness_of_rankOne` (`Contrib/OneProof/SilvermanRankOne.lean`, fork issue #83) with that point
+in place of its rank-one input and Lemma 5.4 from Cassels's theorem (`CasselsIV/Glue.lean`,
+`CasselsTatePS/Basic.lean`), with Lemma 5.4 (`Contrib/OneProof/SelmerCorankFam.lean`,
+`Contrib/OneProof/Lemma54FromCasselsTate.lean`), the matrix construction, the local images, the 2-descent,
+Mordell–Weil for `E_ℓ` and the Kummer identification `#Sel₂(E_ℓ/ℚ) = #SelM ℓ` proved.
 It composes the compiled H chain with the headline
 `ZInQ.exists_bounded_integer_polynomial_defining_integers_of_sixContactMin_poleCompleteness`
 (`ZInQKernel/MainGreenTao.lean`: the assembly with route AP, Green–Tao in its dense form and Proposition D proved).
