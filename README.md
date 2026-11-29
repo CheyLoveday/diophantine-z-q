@@ -38,9 +38,10 @@ six-contact height estimate (the manuscript's Theorem 4.1). They differ in how t
 - **Elliot's route**, the proof on `main`, uses the manuscript's own pole polynomial, with
   curves y² = x(x − ℓ)(x + 3ℓ), and proves pole completeness from:
   - the manuscript's restricted converse theorem (Theorem 5.3);
-  - the Cassels–Tate pairing on the curves of Theorem 5.3 (Poonen–Stoll's statement of Cassels' theorem, the print
-    the manuscript cites for its Lemma 5.4; Lean proves Lemma 5.4 from it);
-  - eight printed theorems: Breuil–Conrad–Diamond–Taylor's Theorem A (modularity), Gross–Zagier's Theorem 7.3,
+  - Cassels' Theorem 1.1 of 1962 as printed, a pairing on Ш and its m-criterion. Lean proves from it the
+    Cassels–Tate pairing on the curves of Theorem 5.3 in the form Poonen and Stoll print, the print the manuscript
+    cites for its Lemma 5.4, and proves Lemma 5.4 from that;
+  - seven printed theorems: Breuil–Conrad–Diamond–Taylor's Theorem A (modularity), Gross–Zagier's Theorem 7.3,
     and local statements of Darmon–Diamond–Taylor, Serre, Atkin–Lehner and Tate. With Carayol's theorem on the
     conductor, one of the height estimate's open statements, they give a point of infinite order on each curve
     of analytic rank one, which is all the proof uses of Lemma 5.5.
