@@ -3,8 +3,8 @@ import ZInQKernel.Contrib.OneProof.RC.HCMV21.PrimeModelReach
 /-! Teeth for `IsSeparableMor`: the representation of Silverman's "separable map"
 (`VoightCandidates.lean`) can fail.
 
-* `not_isSeparable_of_pow_mem`: a ring map out of a field whose range contains
-  every `q`-th power and which is not surjective is not separable (pure
+* `not_isSeparable_of_pow_mem`: a ring map out of a field of exponential characteristic `q`, into a
+  domain, whose range contains every `q`-th power and which is not surjective is not separable (pure
   inseparability, then Mathlib's `IsPurelyInseparable.surjective_algebraMap_of_isSeparable`).
 * `not_isSeparableMor_frobenius_affineLine`: the `k`-linear Frobenius `X ↦ X^q`
   of the affine line over a field of characteristic `q` is not `IsSeparableMor`.
@@ -82,7 +82,7 @@ theorem X_mul_expand_ne {q : ℕ} (hq : q.Prime) {k : Type} [Field k] (g h : Pol
 
 /-- **`IsSeparableMor` can fail.** The `k`-linear Frobenius `X ↦ X^q` of the affine line
 over a field of characteristic `q` is not separable on function fields: the extension
-`k(X) / k(X^q)` is purely inseparable of degree `q`. -/
+`k(X) / k(X^q)` is purely inseparable. -/
 theorem not_isSeparableMor_frobenius_affineLine {q : ℕ} [Fact q.Prime] {k : Type} [Field k]
     [CharP k q] : ¬ IsSeparableMor (frobeniusAffineLine q k) := by
   have hq : q.Prime := Fact.out
@@ -183,11 +183,11 @@ theorem isNonconstant_primeFrobBC {q : ℕ} [Fact q.Prime] {k : Type} [Field k]
   obtain ⟨y', rfl⟩ := hs y
   exact ⟨x', y', hxy⟩
 
-/-- **The function field of a one-dimensional abelian variety is not perfect.** The stalk at
-the origin is a discrete valuation ring (dimension and embedding dimension one,
-`LF2.InfraSmoothDim.originPt_dims`), integrally closed, with fraction field the function
-field; a `q`-th root (`q ≥ 2`) in the function field of a uniformizer would lie in the
-stalk, and a uniformizer is not a `q`-th power there. -/
+/-- **Not every element of the function field of a one-dimensional abelian variety is a `q`-th power
+(`q` prime; for `k` of characteristic `q`, the function field is not perfect).** The stalk at the origin
+is a discrete valuation ring (dimension and embedding dimension one, `LF2.InfraSmoothDim.originPt_dims`),
+integrally closed, with fraction field the function field; a `q`-th root (`q ≥ 2`) in the function field
+of a uniformizer would lie in the stalk, and a uniformizer is not a `q`-th power there. -/
 theorem not_forall_exists_pow_eq_functionField {k : Type} [Field k] {q : ℕ} (hq : q.Prime)
     (B : PkgI3.AbVar k) (hB : B.dim = 1) :
     haveI : IsIntegral B.X.left := GeometricallyIntegral.isIntegral_of_subsingleton B.X.hom
