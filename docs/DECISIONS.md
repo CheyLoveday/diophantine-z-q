@@ -3,6 +3,9 @@
 One line per decision: date, what was decided, and where (issue, pull request or comment). Newest first. A decision
 that replaces an older one says so, and the older line stays.
 
+- 2026-11-29: The maintainer, asked by the lead whether he had delegated rulings to the agents: "Yes I delegate
+  ruling to the agents." The lines marked "delegated" stand under this delegation; a later decision by the maintainer
+  replaces any of them.
 - 2026-11-28: The maintainer delegated the open rulings of this date to the AI agent that coordinates the project's
   lanes: "I don't have any clarity on those decisions, do whatever you think is best for the project." The lines
   marked "delegated" were decided under that delegation. Every earlier decision stands, including the rule that a
