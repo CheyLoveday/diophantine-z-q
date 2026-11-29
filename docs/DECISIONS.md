@@ -28,6 +28,11 @@ that replaces an older one says so, and the older line stays.
 - 2026-11-28 (delegated): Scans served by GDZ and numdam are the publishers' authorized digitizations and count as lawful
   copies (copy: scan), as for Fontaine 1982; a third-party scan that neither the author nor the publisher hosts does
   not (`modularHTCoeff`; the Bloch–Kato citations behind Appendix E).
+- 2026-11-28 (delegated): A paper in a published proceedings volume (Proc. Sympos. Pure Math., like the Clay volume and
+  Astérisque that the maintainer ruled published on 2026-11-28) counts as published for the statements whose proof it
+  contains; statements it only outlines or asserts are argument steps. First considered: Milne, Points on Shimura
+  varieties mod p, Proc. Sympos. Pure Math. 33 (1979), which proves only the pointwise classification (Lemma 1.1,
+  Thm 1.2) behind `moduliMapHolomorphic`, so that row stays GLUE.
 - 2026-11-28 (delegated): Journal text. An author-posted copy counts as the copy read when it is the version of record
   or the author's final version, posted at or after acceptance, and the statement's number in the journal version is
   confirmed by an independent record of that version (the publisher's page or preview, Crossref, zbMATH or

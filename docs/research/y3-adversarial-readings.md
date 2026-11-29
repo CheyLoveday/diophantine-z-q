@@ -792,3 +792,110 @@ confirmed for the printed volumes (zbMATH 0877.11035 gives no theorem numbers; B
 of (d) (the conductor compatibility of the local Langlands correspondence; Casselman's `a(π_p) = v_p(N)`, which is not
 in DDT's bibliography; the Galois conductor against the Weil-Deligne conductor). A later publication citing "[DDT],
 Theorem 3.1" of the 1995 or 1997 printing clears the first residual.
+
+## 15. Addendum (2026-11-29): the family row against Milne's Corvallis paper, unit U28, and the merge into the moduli-map row
+
+The row `milneShimuraFamilyPrint` (M1; section 13, unit U22: a consequence) was read again, for a LEAF route, against
+J. S. Milne, *Points on Shimura varieties mod p*, Proc. Sympos. Pure Math. 33, Part 2, Amer. Math. Soc. (1979),
+165-184: the author-hosted scan of the version of record (SHA-256
+433f81b7abcfa699efedc0891024ba0f03c25f08302674e98fc8715187f07e9c; the p. 165 header reads "Proceedings of Symposia in
+Pure Mathematics Vol. 33 (1979), part 2, pp. 165-184"; printed page = PDF page + 164), pp. 165-173 and 183-184.
+Boutot-Carayol, Astérisque 196-197 (1991), Ch. III, pp. 125-130 (numdam's scan, SHA-256
+2a9aa0b0a046cb37e4d6b6ccc06dfaa00f10d90223ac9d2cb94918d069295119), which cites this paper as [Mi] for its 1.1-1.4, was
+read as companion. Decision of 2026-11-28 (delegated; docs/DECISIONS.md): a paper in a published proceedings volume
+counts as published for the statements whose proof it contains; clauses it only outlines or asserts are argument
+steps.
+
+Three rows were read:
+
+- (a) M1 as it stands;
+- (b) the conclusion of `DelignePSMilne.holFamily_of_prints`, now `DelignePSMilne.ModuliMapHolomorphic`: for every
+  fine moduli curve `(Y, Φ)` over ℚ (`Y3Fix.R1fpPropsAbP`), the moduli map `Ψ(·, g)` is holomorphic in τ
+  (`ShimuraSplit.IsHolFamily`);
+- (c) the smallest form of (b): one fine moduli curve with a holomorphic chart on ℍ and the right classes.
+
+| Unit | Row | Fidelity | Skeptic | Red team |
+| --- | --- | --- | --- | --- |
+| U28 (a) | `MilneShimuraFamilyPrint` | MISMATCH, NO | MISMATCH, NO | MISMATCH, NO |
+| U28 (b) | `ModuliMapHolomorphic` | MISMATCH, NO | MISMATCH, NO | MISMATCH, NO |
+| U28 (c) | one fine moduli curve with a holomorphic chart | MISMATCH, NO | MISMATCH, NO | MISMATCH, NO |
+
+### 15.1 What the paper proves
+
+Let `B` be the indefinite quaternion division algebra over ℚ of discriminant 6, `𝒪` a maximal order, and
+`K₃ ⊂ 𝒪̂^×` the kernel of reduction modulo 3. Milne proves the bijection between the complex double quotient
+`B^× \ (ℋ^± × (B ⊗ 𝔸_f)^×) / K₃` and the isomorphism classes of abelian surfaces with an `𝒪`-action and a full
+level-3 structure (Lemma 1.1 and Theorem 1.2, pp. 169-170). He gives the surface attached to `g` explicitly: its
+lattice is `g_f V(Ẑ) ∩ V(ℚ)`, its complex structure is `g_∞ h g_∞⁻¹`, and its level structure is multiplication by
+`g_f⁻¹`. With the action written as right multiplication by `g⁻¹`, the surface at a representative `(τ, u)` with
+`u ∈ 𝒪̂^×` is `ℂ²/ι(𝒪)(τ, 1)ᵀ`, and its level points are `ι(aw)(τ, 1)ᵀ/3` with `w ≡ u⁻¹ (mod 3)`; this agrees with
+`DelignePS.IsLevelPoint`. The conventions (the opposite algebra and the right action, which give
+`Θ(x) = (x⁻¹)^opp`; Milne's base point `h(i)` at `−i` in the tree's coordinates; `φ_g = g_f⁻¹` against
+`w ≡ u⁻¹`) are consistent with the tree; one reader checked them on `u = (1 + j)/2`, `γ = 3 + 2i`, where dropping the
+inverse or using `+i` fails.
+
+The analytic family over the quotient (Remark 1.4(b), pp. 170-171) is constructed in outline, and its algebraicity is
+asserted ("In fact 𝒜 → S_C is an algebraic family", p. 171). The proper smooth model over `ℤ[1/6]` and its
+identification with the analytic quotient after base change to ℂ (§2, p. 172) are asserted on the basis of Artin's
+representability criteria ("Artin's criteria may be checked"; an algebraic space, "almost certainly" a scheme;
+"S(C) = 𝒮(C) = S_C(C)"; "S_C → S × spec C which is an isomorphism"). The reference paragraphs (pp. 171, 173) are
+general pointers, not precise citations.
+
+### 15.2 Clause by clause
+
+Status: P proved; O outline or construction only; A asserted; U unprinted.
+
+| Clause (rows that need it) | Milne 1979 | Boutot-Carayol III |
+| --- | --- | --- |
+| `T` a proper smooth scheme of relative dimension 1 (a) | A (§2, p. 172; an algebraic space); relative dimension 1 U; smallness at `K₃` U | A (1.4, citing [Mi], [Bo]) |
+| the family an abelian scheme (a) | O (Rem. 1.4(b)); algebraicity A (p. 171) | A (Thm 1.1, "décrit dans [Mi] et [Gi]") |
+| the `𝒪`-action (a) | P on each fibre (proof of Thm 1.2); O/A on the family | A |
+| the level structure as global sections, at every geometric point (a) | P as a level-3 structure on complex fibres (p. 169); U as global sections at `K₃` (§2 defines it only étale-locally) | A (1.2(a), after [Bo]) |
+| `ψ` onto `T(ℂ)` (a) | P for the bijection of the double quotient with the classes (Thm 1.2); A for `T(ℂ) = S_C(ℂ)` (p. 172) | A (0.1) |
+| holomorphy, `IsHolFamily` (a), (b), (c) | U ("its usual complex structure", p. 171; no step identifying regular functions with holomorphic ones) | U |
+| the fibre at `ψ(z, g)` (a) | P pointwise (p. 170); O in the analytic family; A in the algebraic family; U as a scheme pullback | U |
+| the comparison with an arbitrary fine moduli curve (b), (c) | U | U |
+
+So none of the three rows is a LEAF through this paper. Narrowing in `g` (to `u ∈ 𝒪̂^×`, or one representative per
+component) does not help: `Sh_{K₃}` has two components, since `π₀ = ℤ₃^×/(1 + 3ℤ₃)`.
+
+### 15.3 The merge, and the steps that remain
+
+On the live path the chain reads M1 and `boutotCarayolRepresentabilityPrint` (T2c″) only together, in
+`holFamily_of_prints`, whose conclusion is (b). The fold replaces the two rows by (b), the field
+`moduliMapHolomorphic`. Lean proves it from the two (`DelignePSMilne.moduliMapHolomorphic_of_prints`), and proves
+`Y3Hodge.DeligneCanonicalModelY3EveryPrint` from it with T2a, T2c′ and M2
+(`DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_hol`). The new row is a consequence (GLUE): T2c″'s print
+(unit U24) stands behind one of the two statements it follows from, and M1's derived steps (unit U22) behind the other.
+The count falls by one. For (b) or (c) to become a LEAF, a further source or Lean must supply:
+
+1. algebraization: the analytic family of Rem. 1.4(b) is an abelian scheme over an algebraic curve;
+2. the model: a proper smooth fine moduli scheme, with `S_C ≅ S × Spec ℂ`;
+3. holomorphy compatibility: regular functions on the algebraic model are holomorphic for the quotient complex
+   structure (in the literature, Baily-Borel or GAGA);
+4. the level structure as global sections at `K₃`, at non-closed geometric points included;
+5. relative dimension 1 and smallness at `K₃` (torsion freeness is proved in Lean,
+   `DelignePSMilne.Freeness.stabilizer_trivial`);
+6. the convention bridge of 15.1 (consistent, but not printed).
+
+(b) and (c) need only steps 2 and 3 for one fine moduli curve; the comparison isomorphism (`compare_iso_P`) then
+transfers the holomorphic charts to every other one.
+
+A proof in Lean is not proportionate for this row. Mathlib has the upper half-plane as a complex manifold with the
+holomorphic Möbius action, quotient charts and proper discontinuity of arithmetic groups, genus-1 theta functions and
+the Weierstrass function, and group objects over schemes; it has no analytification of schemes, GAGA, classical
+topology on `X(ℂ)`, complex tori, Riemann forms, genus-2 theta functions, abelian schemes or quaternion orders. A
+route through analytification and GAGA is estimated at 60k-150k lines; one through theta coordinates at 20k-60k lines,
+with an auxiliary level 12 and a descent step, since theta-null embeddings want a level divisible by 4. Making
+`Γ \ ℍ` a Riemann surface on Mathlib's quotient charts is only about 0.5k-1.5k lines.
+
+Quote checks: 108 quotes from the print and the Lean files were checked by an independent checker on the page images;
+102 are verbatim, and the six slips are one symbol or one word each (`φ` for `ψ`, a dropped "may", plain letters for
+script `𝒜` and `𝒮`), none of them changing a finding. Not read: Shimura, Ann. of Math. 70 (1959) and 78 (1963) (no
+open copy); Deligne, Séminaire Bourbaki 389 (the comparison is asserted there); Kottwitz 1992 (no open copy reached);
+Boutot and Giraud, Publ. Math. Univ. Paris 7, 6 (no open copy). An earlier note that called a 1979 paper of Milne
+unrefereed concerned *Étude d'une classe d'isogénie* (Publ. Math. Univ. Paris 7, 1979, 73-81), which completes the
+mod-p theorem of §§5-6 of this paper, not the §§1-2 read here.
+
+Ratings: M1, (b) and (c) are not LEAFs through Milne 1979; M1 stays a consequence until the merge, and
+`moduliMapHolomorphic` enters as a consequence (GLUE), strict and strictest, with the named steps above.
