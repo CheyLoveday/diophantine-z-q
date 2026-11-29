@@ -808,6 +808,14 @@ the journal-text decision of 2026-11-28 this clears the first residual; the prin
 conductor exponents of section 2 (p. 54) is part of the reading, and the local Langlands characterization belongs to
 DDT's proof (p. 87, from Carayol's Théorème (A)), so the second residual stands.
 
+Correction (2026-11-29). The Lilienfeldt citation in the addendum above was read in a copy fetched from a
+host whose robots rules exclude our agent, and it is withdrawn. Lilienfeldt's only arXiv version
+(arXiv:2111.14727v1) has no citation of Theorem 3.1; it cites Lemma 1.46 of the 1995 article (p. 6,
+"[5, Lem. 1.46]", with [5] the 1995 article, p. 14). The citations of Lemma 4.17 and one of the citations of
+Lemma 4.11 rested on copies of the same kind and are withdrawn; Gee and Kisin, Forum Math. Pi 2 (2014) e1, read
+in arXiv:1208.3179v5, cite "Lemma 4.11 of [DDT97]" (p. 12), with [DDT97] the 1997 reprint (p. 41). The number
+of Theorem 3.1 now rests on Wake and Wang-Erickson.
+
 ### 14.4 Unit U29 (2026-11-29): the definition re-sourced
 
 The definition of "absolutely irreducible" in 14.2(B) was first read in Detinko-Flannery, *Computing in nilpotent matrix
