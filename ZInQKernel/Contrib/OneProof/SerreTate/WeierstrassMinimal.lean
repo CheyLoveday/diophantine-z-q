@@ -38,7 +38,8 @@ theorem weierstrass_valuation_algebraMap_eq_one_iff (r : R) :
   exact IsLocalRing.notMem_maximalIdeal
 
 /-- An integral Weierstrass model over the fraction field of a DVR whose discriminant has
-valuation `1` is minimal in Mathlib's sense: no integral model has a discriminant of smaller
+valuation `1` is minimal in Mathlib's sense: no integral model obtained by a change of
+variables over the fraction field has a discriminant of strictly larger (multiplicative)
 valuation. This identifies the classical good reduction condition (some integral equation with
 unit discriminant) with the minimality required by `WeierstrassCurve.HasGoodReduction`. -/
 theorem weierstrass_isMinimal_of_valuation_Δ_eq_one (W : WeierstrassCurve K) [IsIntegral R W]
