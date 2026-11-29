@@ -80,8 +80,7 @@ def InvModThree (u : BAQˣ) (w : O) : Prop :=
 
 /-- **The object `(ℂ²/Λ_τ, ι_τ, η_w)`**: `P` is uniformized `ι`-compatibly by `Λ_τ`, and its level points are
 `η(a) = Φu(ℓ_τ(a w)/3)`, `ℓ_τ(b) = ι(b)(τ, 1)ᵀ`, the `3`-torsion points of `ℂ²/Λ_τ` attached to `a ↦ a w`
-(Shimura, J. Math. Soc. Japan 13 (1961), Prop. 4.1: `α ↦ θ_z(α) t₀` is an isomorphism of `𝔬/𝔞` onto the
-`𝔞`-torsion `𝔤(𝔞, A_z)`, here with `𝔞 = 3𝔬` and `t₀ = (τ, 1)ᵀ/3`). -/
+(Shimura, J. Math. Soc. Japan 13 (1961), Prop. 4.1). -/
 def IsLevelTorusAt (P : QML3 ℂ) (τ : UpperHalfPlane) (w : O) : Prop :=
   ∃ Φu : (Fin 2 → ℂ) → CPts P.A (RingHom.id ℂ),
     IsUniformization (RingHom.id ℂ) (BPAnalytic.QM.qmLattice τ.im_pos.ne') Φu ∧ IotaCompatible P Φu ∧
