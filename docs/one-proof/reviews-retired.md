@@ -147,3 +147,21 @@ tate1974Thm2 (Tate, Invent. Math. 23 (1974), Theorem 2): ZInQ.SerreTate.TraceB.t
 place of Qbar above p (injective, bijective by counting, compatible with the Frobenius), so frozenTarget no longer
 takes it (39 → 38 open). The readings of the row (docs/research/hrank-twist-readings-1129.md, row R6S′) stand as
 records; its strictest residual, Serre's Abelian l-adic representations not read, no longer matters.
+
+Later (hct-cassels-iv fold, 2026-11-29): the reviews row 181efe5b of hCT, the AI audit reading of
+Poonen-Stoll's report of Cassels's theorem (Ann. of Math. (2) 150 (1999), Introduction), moved here verbatim.
+The statement changed to the printed form; Poonen–Stoll reports Cassels without proof (maintainer 11-21, #125).
+hCT now states Theorem 1.1 of Cassels, Arithmetic on curves of genus 1. IV. Proof of the Hauptvermutung, J. reine
+angew. Math. 211 (1962), p. 95, as printed, at k = ℚ for every elliptic curve over ℚ
+(SelmerTwoPower.CasselsIVThm11Elliptic, ZInQKernel/Contrib/OneProof/CasselsIV/Row.lean, on main since
+2026-11-26): an alternating biadditive form on Ш with values in Q/Z such that, for every m > 0, an element that
+pairs to zero with every element killed by m is divisible by m in Ш. The fold changes the type of frozenTarget's
+binder hCT and proves pole completeness through HRankV1.poleCompleteness_of_rows_casselsIV
+(ZInQKernel/Contrib/OneProof/CasselsIV/RowsFold.lean), which reads the row through
+ZInQKernel/Contrib/OneProof/CasselsIV/Glue.lean as the form printed by Poonen–Stoll
+(SelmerTwoPower.CasselsTatePairingPS). The new statement gives a kernel equal to Ч, the infinitely divisible
+elements of Ш, which is the maximal divisible subgroup only with the finiteness of the q-primary parts of Ш / Ч
+that Cassels's proof asserts (p. 105); the old statement (kernel the maximal divisible subgroup) does not give the
+criterion at a finite level m; so the two are incomparable, and the count does not change. hCT's old rating in
+kinds.tsv (GLUE until read, #125) is replaced by the new rating. The reading of the new row is in
+docs/research/hct-cassels-iv-readings-1129.md.

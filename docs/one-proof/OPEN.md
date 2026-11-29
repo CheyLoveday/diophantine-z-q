@@ -151,7 +151,7 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 | [`silverbergZarhinThm34Printed`](#silverbergzarhinthm34printed) | research | published | LEAF | note | good-first |  | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
 | [`voightQMComplexModuliPrint`](#voightqmcomplexmoduliprint) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`hRC`](#hrc) | frozenTarget | manuscript hypothesis | GLUE | note |  |  | [Deicyde #83](https://github.com/Deicyde/diophantine-z-q/issues/83) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/83)) |
-| [`hCT`](#hct) | frozenTarget | published | GLUE | note |  |  | [Deicyde #83](https://github.com/Deicyde/diophantine-z-q/issues/83) | 0 | held by [@mccorvie](https://github.com/mccorvie) ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-7031756860)) |
+| [`hCT`](#hct) | frozenTarget | published | GLUE | note, strictest |  |  | [Deicyde #83](https://github.com/Deicyde/diophantine-z-q/issues/83) | 0 | held by [@mccorvie](https://github.com/mccorvie) ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-7031756860)) |
 | [`bcdtThmAPrinted`](#bcdtthmaprinted) | frozenTarget | published | LEAF | note |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | open |
 | [`gzThm73NonTorsionAtLevel`](#gzthm73nontorsionatlevel) | frozenTarget | published | GLUE | note, strictest |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | open |
 | [`ddtProp212a`](#ddtprop212a) | frozenTarget | published | GLUE | note, strictest |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | open |
@@ -741,19 +741,19 @@ ZInQ.Manuscript.SelmerTwoPower.RestrictedConverseGenuine
 
 ### hCT
 
-* Argument `hCT` of `frozenTarget`; kind **published**, strict **GLUE**; flag: AI read (docs/research/cassels-tate-pairing.md, docs/research/lem54-ct-check.md); a direct instance of a report (provenance (b)): Poonen-Stoll restating Cassels' theorem without proof, existence form, specialized to the curves E_l; Milne ADT I.6.13(a) corroborates only; GLUE until read (Jack 11-21, #125: "Re-cite; glue until read"): the cited Poonen-Stoll sentence reports Cassels' theorem and does not prove it. Re-citing to a theorem that proves it: Cassels, 'Arithmetic on curves of genus 1, IV', J. reine angew. Math. 211 (1962), or Milne, Arithmetic Duality Theorems, I.6; locator UNVERIFIED. LEAF returns after the page read and a two-lens skeptic pass.
-* Source: Poonen-Stoll, The Cassels-Tate pairing on polarized abelian varieties, Ann. of Math. (2) 150 (1999), 1109-1149, Introduction, first paragraph, p. 2 of the author's version, p. 1110 of the journal (pagination from arXiv:math/9911267v1) (the author's version the bibliography links, math.mit.edu/~poonen/papers/sha.pdf; the cited version is the print): for an elliptic curve over a number field a pairing Sha x Sha -> Q/Z that is alternating and nondegenerate after dividing by the maximal divisible subgroup (Poonen-Stoll restating Cassels' theorem: a report, not a proof); cited at diophantine_zq.tex L1079-1081
+* Argument `hCT` of `frozenTarget`; kind **published**, strict **GLUE**; flag: strictest reading: Paper III of the series (Cassels, Arithmetic on curves of genus 1. III. The Tate-Šafarevič and Selmer groups, Proc. London Math. Soc. (3) 12 (1962), 259–296) was not read, including the sufficiency half of its Theorem 7.1, which IV restates as Lemma 6.2 (p. 108) and leaves to Paper III without reproducing it; footnote 26 (p. 105) backs the finiteness of Ш/qШ by 'see e. g. Lang-Tate (6)' (Amer. J. Math. 80 (1958)), without a locator, and Lang–Tate was not read; the class field theory inputs are cited as well known (pp. 96, 101, 106, 107, 108, 110); and the passage from the duality of Ц(q) for a prime q to the criterion for every m is the implicit step 'It now readily follows' (p. 105), which a Lean lemma could clear (rating 2026-11-29); adversarial AI reading 11-29 (docs/research/hct-cassels-iv-readings-1129.md; three independent lenses on three model families from page images of the GDZ scan of the printed journal, sha256 660a9e4fd00cd644…, and a quote check on a fourth family: 20 exact, 2 minor, 0 major): fidelity, skeptic and red team MATCHES AFTER STATED READING STEPS, no blocking finding, nothing stronger than the print; the skeptic's one MAJOR is of scope: the existential witness is not identified with Cassels's pairing, and the consumers use only the stated properties; a direct instance of Theorem 1.1, p. 95, whose enunciation is a one-direction m-criterion, at k = ℚ for every elliptic curve over ℚ; the lenses read a draft of the row with the same clauses (#302, superseded), and a fidelity delta note on the row as stated finds the three differences harmless: the codomain QZ is ℚ modulo ℤ by definition, η = m • H is the printed orientation, and the elliptic curves over ℚ are exactly Theorem 1.1's objects at k = ℚ (p. 97: a curve of genus 1 with a rational point 𝔬); reading steps: skew-symmetric is l(ξ, ξ) = 0, by stage (viii), p. 104 ('l(ξ, η) is skewsymmetric, i. e. l(ξ, ξ) = 0 for all ξ'); the form is biadditive (p. 101: 'bilinear in ξ, η'); a natural number is m > 0; 'naturally-defined' is dropped (a weakening); Ш is sha E, the everywhere locally trivial classes of continuous H¹ (p. 98 and fn. 12; p. 105); Q/Z is QZ, ℚ modulo ℤ (fn. 4); the group law is the divisor law of p. 97 with zero 𝔬; the roman gloss after the theorem (Ш / Ч in complete duality with itself) and the finiteness of Ц(q) in the proof are not stated; re-cited from Poonen-Stoll's report of Cassels's theorem without proof (maintainer 11-21, #125); the new statement and the replaced one (kernel the maximal divisible subgroup) are incomparable, both giving the form printed by Poonen–Stoll that pole completeness reads, so the count is unchanged.
+* Source: J. W. S. Cassels, Arithmetic on curves of genus 1. IV. Proof of the Hauptvermutung, J. reine angew. Math. 211 (1962), 95-112, Theorem 1.1, p. 95, the italic enunciation (a naturally-defined skew-symmetric form on Ш with values in Q/Z and the one-direction m-criterion), with skew-symmetric defined in stage (viii), p. 104, the form bilinear by §3, p. 101, Ш the everywhere locally trivial classes of continuous H¹ (p. 98 and fn. 12; §5, p. 105), Q/Z by fn. 4 and the group law of p. 97; read in the GDZ scan of the journal (PPN243919689_0211, LOG_0012); at k = ℚ for every elliptic curve over ℚ (SelmerTwoPower.CasselsIVThm11Elliptic); the manuscript cites Poonen-Stoll's report of this theorem at diophantine_zq.tex L1079-1081
 * discussion: [Deicyde #83](https://github.com/Deicyde/diophantine-z-q/issues/83).
 * Human readings recorded: none.
 * Status: held by [@mccorvie](https://github.com/mccorvie) ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-7031756860)).
 
 ```lean
-ZInQ.Manuscript.PoleS12.CasselsTatePairingCurves
+ZInQ.Manuscript.SelmerTwoPower.CasselsIVThm11Elliptic
 ```
 
-> **The Cassels–Tate pairing for the curves `E_ℓ`** (`SelmerTwoPower.CasselsTatePairing` at
-> `E_ℓ : y² = x(x − ℓ)(x + 3ℓ)` for positive squarefree `ℓ ≡ 11 (mod 12)`, the curves of Theorem 5.3 and
-> Lemma 5.4).
+> **Cassels (1962), Theorem 1.1, at `k = ℚ`, for every elliptic curve over `ℚ`**: the theorem
+> as printed, for every abelian variety of dimension 1 over the number field `ℚ`
+> (`CasselsIVThm11` at each `E` with `E.IsElliptic`).
 
 ### bcdtThmAPrinted
 
@@ -1170,4 +1170,4 @@ ZInQ.Manuscript.PoleS12.HRankTwist.Local.TateThm2
 | cmHeight62 | proof | Claude Code lanes, at Jack's request | yes | https://github.com/Deicyde/diophantine-z-q/pull/252 |
 
 
-<!-- render stamp: claims-free ccb0aee10ff6d6a5, output d2cb2d335344049c -->
+<!-- render stamp: claims-free 96074697ad1da3df, output 51775a40dc6c4b00 -->
