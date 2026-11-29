@@ -793,6 +793,18 @@ of (d) (the conductor compatibility of the local Langlands correspondence; Casse
 in DDT's bibliography; the Galois conductor against the Weil-Deligne conductor). A later publication citing "[DDT],
 Theorem 3.1" of the 1995 or 1997 printing clears the first residual.
 
+Addendum (2026-11-29). The number of Theorem 3.1 in the printed volume is now recorded independently. Lilienfeldt,
+Canad. Math. Bull. 66 (2023) 68-86, p. 75 (version of record), writes "[6, Theorem 3.1]" for the ℓ-adic Galois
+representation attached to a weight-2 eigenform, with [6] the Current Developments in Mathematics 1995 article
+(bibliography p. 86). Wake and Wang-Erickson, Adv. Math. 380 (2021) 107543, read in arXiv:1804.06400v3 (p. 16), write
+"For (1)-(3) and (4a) see, for example, [DDT94, Thm. 3.1]" for clauses (a), (c), (e) and (f), with [DDT94] the same
+article (bibliography p. 48). Citations of Lemmas 1.46, 4.11 and 4.17, Propositions 1.20 and 4.7, Theorem 1.22 and
+Theorem 2.47(b) by further independent papers agree with the 2007 revision's numbering, and none contradicts it. Under
+the journal-text decision of 2026-11-28 this clears the first residual; the printed pages were not compared. Clause
+(d) is printed as "The conductor N(ρ) is the prime-to-ℓ-part of N" (p. 86 of the revision). Its unfolding through the
+conductor exponents of section 2 (p. 54) is part of the reading, and the local Langlands characterization belongs to
+DDT's proof (p. 87, from Carayol's Théorème (A)), so the second residual stands.
+
 ## 15. Addendum (2026-11-29): the family row against Milne's Corvallis paper, unit U28, and the merge into the moduli-map row
 
 The row `milneShimuraFamilyPrint` (M1; section 13, unit U22: a consequence) was read again, for a LEAF route, against
