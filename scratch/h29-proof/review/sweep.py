@@ -1,5 +1,5 @@
 import sys
-sys.path.insert(0, '/home/jackmccarthy/dzq-wt/h29-proof/scratch/h29-proof')
+sys.path.insert(0, 'scratch/h29-proof')
 import genus_check as g
 def sqf(n):
     d=2

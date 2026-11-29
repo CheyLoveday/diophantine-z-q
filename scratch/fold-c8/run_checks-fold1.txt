@@ -1,9 +1,9 @@
 21343 constants hashed
 Traceback (most recent call last):
-  File "/home/jackmccarthy/dzq-wt/fold-c8/scratch/fold-c8/cmp_hashes.py", line 7, in <module>
+  File "scratch/fold-c8/cmp_hashes.py", line 7, in <module>
     a, b = load(sys.argv[1]), load(sys.argv[2])
            ^^^^^^^^^^^^^^^^^
-  File "/home/jackmccarthy/dzq-wt/fold-c8/scratch/fold-c8/cmp_hashes.py", line 6, in load
+  File "scratch/fold-c8/cmp_hashes.py", line 6, in load
     return {l.split()[0]: l.split(None, 1)[1] for l in open(d + f) if l.strip()}
                                                        ^^^^^^^^^^^
 FileNotFoundError: [Errno 2] No such file or directory: 'scratch/fold-b116/_a.txt'
