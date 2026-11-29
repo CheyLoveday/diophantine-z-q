@@ -27,7 +27,7 @@ and R2–R6a in `ZInQKernel/Contrib/OneProof/HRankTwist/LocalPrints.lean`.
 | row | strict | strictest | strictest residual |
 | --- | --- | --- | --- |
 | BCDT | LEAF | GLUE | the label "Theorem A", confirmed only by position and the adjacent "Theorem B"; the version of record not compared, including the copy's [Fa2] citation on p. 3, which the row does not use; possible missing proof corrections |
-| R1 | LEAF | GLUE | the auxiliary field K chosen by Waldspurger's theorem ([36], [37], not read); the period identity on p. 312, stated without proof or citation; the Atkin–Lehner–Li bridge from the library's newform to a newform at the primes dividing N |
+| R1 | LEAF | GLUE | (i′) the choice of K: Bump–Friedberg–Hoffstein's Theorem (ii), whose reduction to the sign −1 on p. 544 needs a repair not printed there, Waldspurger [37] having no lawful copy; (ii′) the step from P_K to P = P_K + P̄_K, through π∘w_N = π + T with T torsion, not printed; D𝕋, the identification of the Hecke correspondences (2.3) with the classical Hecke operators, asserted on pp. 230 and 306 without proof; the repair of the decomposition on p. 308 (§4). The newform match was closed, and the period identity of p. 312 left the residuals, on 2026-11-29 |
 | R2 | LEAF | GLUE | the number 2.12, supported for the 1995 printing only by neighbouring numbers that [DFG] cites |
 | R3 | LEAF | GLUE | Serre–Tate [30], § 2, to which the print cites the statement, not read |
 | R4 | LEAF | LEAF | none: (v′), the existence of the unramified character χ, is proved in Lean (#298) |
@@ -61,6 +61,8 @@ definitions use, and a third layer for two of its certification items (§3).
 | [AL] A. O. L. Atkin, J. Lehner, Hecke operators on Γ₀(m), *Math. Ann.* 185 (1970) 134–160 | scan of the printed journal | `18ca10d80324eeba53190fe06ebbfcd0a3d981e9a643e0e1b753b416b0ee1c91` | printed page = PDF page + 132 |
 | [T74] J. T. Tate, The arithmetic of elliptic curves, *Invent. Math.* 23 (1974) 179–206 | scan of the printed journal | `982250c8b3e2b5d6f3881e5ec9fcf74f5b8616cb44b594711f43dd7153d0eac8` | printed page = PDF page + 177 |
 | [T66] J. Tate, Endomorphisms of abelian varieties over finite fields, *Invent. Math.* 2 (1966) 134–144 | scan of the printed journal | `8c8b61872f6a4bad54cd3f7f3d04e2da5ef1bcead16977574b8c8f083ae7da66` | printed page = PDF page + 132 |
+| [BFH] D. Bump, S. Friedberg, J. Hoffstein, Nonvanishing theorems for L-functions of modular forms and their derivatives, *Invent. Math.* 102 (1990) 543–618 | scan of the printed journal (GDZ, PPN356556735_0102, LOG_0038) | `3a70bd2da3d68a6d8116efa64e1f7b19e946c5b21f8053e6fb04abc1b6f8357b` | printed page = PDF page + 541 |
+| [W85] J.-L. Waldspurger, Sur les valeurs de certaines fonctions L automorphes en leur centre de symétrie, *Compositio Math.* 54 (1985) 173–242 | the journal's PDF from numdam | `8617e704eceacf3ee5aa7c266b6f51db44b64e7d59622fc3a7de542e425a3158` | printed page = PDF page + 171 |
 
 [DFG] F. Diamond, M. Flach, L. Guo, *Ann. Sci. ÉNS* (4) 37 (2004) 663–727, was used only as evidence for the numbering
 of [DDT]. MG is Serre's McGill course, *Abelian l-adic representations and elliptic curves*, Benjamin 1968 ([S72]
@@ -257,11 +259,12 @@ E(ℚ) has a point of infinite order.
 
 **Reading steps (accepted by all three lenses).**
 1. **Newform.** The library's `Newform N 2` is a nonzero Γ₁(N) cusp form with nebentypus χ, a Hecke eigenvector at every
-   n prime to N, in the new subspace, and normalized (a₁ = 1). That it is also an eigenform at the primes dividing N,
-   and so a newform in the Atkin–Lehner sense of p. 229, is the classical Atkin–Lehner–Li bridge; the library file says
-   that it does not prove this. The skeptic calls this a reading step, not an extra mathematical case. The fidelity lens
-   adds that the row stays true even if the new-subspace condition were weaker: an f with these coefficients matches a
-   genuine newform of some level M dividing N, and Gross–Zagier apply at M. The conclusion concerns only E.
+   n prime to N, in the new subspace, and normalized (a₁ = 1). That it is also the normalized 𝕋-eigenform of p. 229 was
+   left as a reading step here; the follow-up readings below close it from Atkin–Lehner's printed statements, with no
+   input from Li, and name the one dictionary step D𝕋. The skeptic calls this a reading step, not an extra mathematical
+   case. The fidelity lens adds that the row stays true even if the new-subspace condition were weaker: an f with these
+   coefficients matches a genuine newform of some level M dividing N, and Gross–Zagier apply at M. The conclusion
+   concerns only E.
 2. **Trivial character.** The nebentypus χ = 1 puts f in S₂(Γ₀(N)), the setting of X₀(N) (pp. 229, 310). The "trivial
    character χ = 1" of p. 310 is the class-group character of §1 (p. 308), not a nebentypus. All three lenses agree.
 3. **L-series.** a_n(f) = a_n(E) for all n ≥ 1 is equivalent to p. 310's L(E, s) = L(f, s), by the uniqueness of
@@ -312,9 +315,91 @@ f | w_N = f, are left to the reader.
 **Not checked.** The contents of [36] and [37]; the library definitions of the new subspace and of the character spaces
 of cusp forms (two lenses); Mathlib's minimal models and reduction types; no Lean build.
 
+**Follow-up readings (2026-11-29).** Three further lenses (fidelity, skeptic, red team) read (i) and (ii), three read
+residual (iii), and two (skeptic, fidelity) the step on p. 308, from page images of the scan above and of [AL], [BFH]
+and [W85] (§1).
+- **(i′), the choice of K.** [BFH], Theorem (ii), p. 544: "There exists a quadratic field ℚ(√D) with D a fundamental
+  discriminant, and εD > 0, such that every prime in S splits in ℚ(√D), and L(k/2, f, χ_D) ≠ 0", for a newform f of
+  even weight k and trivial character on Γ₀(M) and a finite set S of primes containing those dividing M. With k = 2,
+  M = N and S = {2} ∪ {p | N} it meets GZ's conditions (D < 0 odd, prime to N and a square mod 4N, every p | N split;
+  pp. 227, 306, 309), the square by Hensel's lemma and the Chinese remainder theorem, and it is proved in that paper
+  (§9, p. 617) for the sign ε = +1. GZ's case is ε = −1, which [BFH] reduce to +1 on p. 544: "For if the sign in the
+  functional equation of f is negative, we may twist f by an odd quadratic character whose ramification is outside of
+  S to obtain a form the sign in whose functional equation is positive, and then apply the Theorem to the twisted form
+  (cf. Atkin and Li [1])." The reduction needs a repair not printed there: the preliminary twist must be split, not
+  only unramified, at every prime of S; the prime set must be enlarged by the primes dividing its conductor; and the
+  result must be carried back to D = D₁D₂ with matching L-series. The red team's example shows that the stated
+  condition does not suffice: for M = 37 and S = {2, 37}, the character of D₀ = −3 is ramified only at 3, outside S,
+  and the twist has sign +1, since (−3/37) = +1; but the Theorem applied to the twist with S′ = {2, 3, 37} gives
+  D₁ ≡ 1 (mod 8), so D = −3D₁ ≡ 5 (mod 8) and 2 ∈ S is inert in ℚ(√D). The reduction cites Atkin–Li [1]
+  (*Invent. Math.* 48 (1978)) without a locator. Waldspurger [37], published as *Forum Math.* 3 (1991), has no lawful
+  copy; [W85], Théorème 5, p. 236, recalls it without proof, "([W2] théorème 4)", and under ε(π, 1/2) = 1, so it is
+  corroboration only. Verdicts: fidelity and skeptic CLOSES WITH CAVEATS; red team DOES NOT CLOSE. Rated as a
+  strictest residual.
+- **(ii′), the step from P_K to P.** Clause 1) does not use the period identity of p. 312: Theorem (2.1) (p. 311) with
+  L_ε(f, 1) ≠ 0 gives ĥ(P_K) ≠ 0, so the identity leaves the residuals. What remains is the step from P_K to
+  P = P_K + P̄_K ∈ E(ℚ). The relation P̄_K = P_K + (torsion), which gives P = 2P_K + (torsion) and ĥ(P) = 4ĥ(P_K) ≠ 0,
+  follows from the printed actions of complex conjugation and w_N on Heegner pairs (Ch. II §1, pp. 235–236) and
+  f|w_N = f (p. 312) only through π∘w_N = π + T on E with T torsion (Manin–Drinfeld, pp. 232, 306), which is not
+  printed. Verdicts: fidelity and skeptic close (ii) for clause 1) with that sub-step; red team DOES NOT CLOSE. Rated
+  as a strictest residual, an implicit step.
+- **(iii), the newform match: closed as a reading step, on the standard of R5 (§8).** Gross–Zagier's "vector space of
+  new forms of weight 2 on Γ₀(N) [1, 34]" (p. 229) cites [1], Atkin–Lehner, and [34], Swinnerton-Dyer and Birch,
+  *Lect. Notes Math.* 476 (pp. 318–319), not Li; p. 267 defines the same space. At trivial character the bridge is
+  Atkin–Lehner's alone, and the name "Atkin–Lehner–Li bridge" is dropped. The steps are printed:
+  1. Gross–Zagier's new forms are [AL]'s C⁺(N) at [AL]'s weight k = 1. Weight k is classical weight 2k (p. 135); the
+     generators g₀(dz), with N₀ a proper divisor of N and d | N/N₀, span the C⁻(N) of p. 145, since f|B_d = f(dτ)
+     (Lemma 14, p. 141); the inner products (1.3) and (5.1) agree at k = 1.
+  2. The library's new space is the Petersson complement of the span of level raises from proper levels, which
+     contains C⁻(N) (spanned by the oldforms, Lemma 22, p. 146). So the library's newform of trivial character lies in
+     C⁺(N), as for R5, and by Lemma 21 (p. 146) and the normalization (4.1) it is an [AL] newform F.
+  3. The joint eigenspace of the T_p, p ∤ N, for F's eigenvalues in S₂(Γ₀(N)) is the line ℂF: the T_p preserve C⁻ and
+     C⁺ (p. 145), a C⁻-component would contradict Lemma 23 (p. 147), and a C⁺-component is a multiple of F by Lemmas 21
+     and 20 (p. 146).
+  4. Reading step D𝕋: the Hecke algebra 𝕋, generated by the correspondences T_m of (2.3) for all m ≥ 1 and commutative
+     (p. 227), acts on S₂(Γ₀(N)) through the differentials 2πi f(z) dz (pp. 230, 306), and T_p, p ∤ N, acts as [AL]'s
+     T_p (Lemma 14 at k = 1). Every element of 𝕋 then preserves ℂF, so F is a 𝕋-eigenform with a₁ = 1: the newform of
+     p. 229.
+
+  The lenses rejected the step's first wording: that the correspondences (2.3) give the U-operators at the primes
+  dividing N, and that Theorem 3 (i), (ii) makes f an eigenform for all of 𝕋. Neither is printed: 𝕋 is generated by
+  every T_m, composite m included, and [AL] p. 147 says only that "It would have been possible, following Hecke, to
+  define operators T_n for all n". The argument above needs neither. Verdicts: fidelity CLOSES AS A READING STEP with
+  step 4 in this form (BLOCKING only against the first wording; MAJOR: D𝕋); skeptic CLOSES AS A READING STEP (MAJOR:
+  the comparison of the action on the Jacobian with the action on forms); red team CLOSES AS A READING STEP (0
+  BLOCKING, 3 MAJOR, on the same comparison and the composite T_m).
+- **D𝕋, a new strictest residual.** The identification of Gross–Zagier's Hecke correspondences (2.3), acting on
+  2πi f(z) dz, with the classical Hecke operators on S₂(Γ₀(N)), with a_m(f) = a₁(T_m f), is asserted on pp. 230 and
+  306 without proof; p. 230 cites [13] for the action of 𝕋 on forms. Reading step 1 above already used it at the
+  primes not dividing N, and it cannot move to Lean, since the library has no Hecke algebra on the Jacobian. Sources
+  searched; each states it only, or proves it in a narrower setting:
+  - [DDT], §1.3, pp. 25, 28, 32: the prime case, the check unwritten; its cyclic T_n differs from GZ's (2.3) when
+    p² | m;
+  - Mazur, *Publ. Math. IHÉS* 47 (1977), II §6, pp. 88–89: prime level, ℓ ∤ N (numdam, sha256 c20c7e73be20d6cc…);
+  - Deligne–Serre, *Ann. Sci. ÉNS* (4) 7 (1974), §2.4, p. 511: by assertion (numdam, sha256 65b390f6d33e827e…);
+  - Ribet, *Invent. Math.* 100 (1990), pp. 444 and 466: full generality, citing Shimura's book, p. 183, of which no
+    lawful copy was found (GDZ, sha256 a728e292c62da74e…);
+  - Deligne, Formes modulaires et représentations l-adiques, *Séminaire Bourbaki* 1968/69, exp. 355, Prop. 3.18–3.19,
+    p. 158: SL₂(ℤ) only (numdam, sha256 19509c19b0cb056f…);
+  - Shimura, *J. Math. Soc. Japan* 10 (1958): not fetched, because the host's robots rules disallow our agent.
+- **The step on p. 308: on the path of clause 1), and in need of a repair.** (6.3) with the trivial class-group
+  character gives Theorem (2.1) (pp. 310–311), which p. 312 combines into clause 1). The proof of (6.3) on p. 308
+  extends f to a basis of S₂(Γ₀(N)) of newforms and real-coefficient oldforms, and writes c_χ as a sum of components
+  c_χ^{(j)} with T_m c_χ^{(j)} = a_m(f_j) c_χ^{(j)} for every m ≥ 1. That decomposition fails on the oldspace. At q | N
+  the operator U_q need not be semisimple there: the raises g(z), g(qz), g(q²z), g(q³z) of a level-M eigenform g, q ∤ M,
+  span a space on which U_q has the eigenvalue 0 twice and a one-dimensional kernel. And an arbitrary real-coefficient
+  oldform basis is not an eigenbasis even for the good T_m. (6.3) for the newform f still follows by projecting with
+  the good-operator idempotent ε_f, a real polynomial in good T_m that is the orthogonal projection onto ℂf: the perfect
+  pairing β(T, g) = a₁(Tg) (p. 306) represents T ↦ ⟨c_χ, T c_χ⟩ by a form F, multiplicity one ([AL] Lemmas 20, 21, 23)
+  gives ε_f, and the self-adjointness of the good T_m for the height pairing (self-dual correspondences, p. 227) gives
+  (F, f) = ĥ(c_{χ,f})(f, f). That self-adjointness is not proved on the page; the printed last step uses it too. Both
+  lenses: ON PATH, NEEDS REPAIR. By the decision of 2026-11-29 on repaired errors, the repair is a strictest residual
+  until it is printed (for instance in a later paper by Gross, Zhang, or Gross–Kohnen–Zagier redoing (6.3)) or proved
+  in Lean. The strict reading is unaffected.
+
 **Rating.** Strict LEAF: clause 1) in the form proved in Chap. V §2, after the stated reading steps, with its proof in
-the source. Strictest GLUE: the choice of K by Waldspurger's theorem ([36], [37], not read), the period identity on
-p. 312 (stated without proof or citation), and the Atkin–Lehner–Li bridge at the primes dividing N.
+the source. Strictest GLUE: (i′), (ii′), D𝕋 and the repair on p. 308; residual (iii) closed as a reading step
+(Atkin–Lehner Lemmas 20, 21, 23 with GZ pp. 227, 229, 267).
 
 ## 5. R2 · `ddtProp212a` ([DDT] Prop. 2.12 (a))
 
@@ -651,6 +736,9 @@ docstring's lowercase fraktur 𝔥 for the printed capital ℌ; the row's quotat
 transcriptions word for word on the scan; the one difference is in line numbering (p. 310, ll. 6–11 are ll. 5–10
 unless the "n ≥ 1" subscript is counted as a line).
 
+The quotations of [AL], [BFH], [W85] and [GZ] added on 2026-11-29 (§4) were checked against the page images by the
+lenses that read them and again by the drafter; no checker on a fourth model family has compared them.
+
 ## 13. What a later edition should change
 
 1. **BCDT.** Compare the text of the version of record with the copy read: Theorem A and its label, the
@@ -659,5 +747,7 @@ unless the "n ≥ 1" subscript is counted as a line).
 2. **R2.** The docstring's attribution of the 2007 revision to a named book edition is not shown on the copy's first
    page.
 3. **R6a.** Say that the factorisation in (28) is not stated, and record that the printed proof is a survey sketch.
-4. **R1.** Read Waldspurger's theorem as the proof cites it ([36], [37]), or find a printed source for the choice of K,
-   and a source for the period identity on p. 312.
+4. **R1.** (i′): a printed repair of [BFH]'s reduction on p. 544, or the reduction in Lean, with Atkin–Li [1] read at a
+   locator; or a lawful copy of Waldspurger [37]. (ii′): a printed proof of π∘w_N = π + T with T torsion, or a Lean
+   proof. D𝕋: a lawful copy of a source that proves it in GZ's generality, such as the page of Shimura's book that
+   Ribet cites. The step on p. 308: a printed repair, or a Lean proof.
