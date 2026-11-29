@@ -129,7 +129,7 @@ The lower bound −g log(2π) in Javanpeykar's Theorem 1.1.1 is a weaker constan
 - YMSC MathSciDoc has no record;
 - OpenAlex lists the publisher and DOAJ only (no repository full text);
 - CORE has a metadata record without full text; Europe PMC has none; Semantic Scholar gives the publisher URL only;
-- stopped by robots.txt or by the host: BASE (robots.txt disallows Meta-ExternalAgent), zenodo (403), HAL (proxy 503), OpenAIRE (503), ScienceDirect (403, for the author's 2024 paper).
+- stopped by robots.txt or by the host: BASE (robots.txt disallows our agent), zenodo (403), HAL (proxy 503), OpenAIRE (503), ScienceDirect (403, for the author's 2024 paper).
 
 **The only lawful text is arXiv 1310.7263v2** (23 March 2014, 75 pp., no journal reference, sha256 `2e6e88830180df251caee30a1838a292601c18fa4b912d092a4bee281c85dc93`), read through arxiv.org/abs and /pdf with the 15-second crawl delay. It precedes acceptance (the article was published on 19 May 2021). Compared with every quotation in the readings:
 - **matches:** the statement of Lemma 4.1, which is Lemma 5.2 there (p. 30), word for word; (4.1) = (5.10) and (4.2) = (5.11) (pp. 29–30); Javanpeykar's inequality, the model X(Γ) over Q̄, J(Γ) = Pic⁰(X(Γ)), the ramification sentence and "the stable Faltings height defined in Section 2" (pp. 29–30); the logarithm convention (p. 9); §2.1, with the metric (i/2)^g ∫ α∧ᾱ, the independence of L′, h_F(0) = 0, (2.2) and the shift h_F = h_B − (g/2) log π (pp. 10–11);

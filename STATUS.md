@@ -23,7 +23,7 @@ in the Glossary at the end):
 <!-- open-count:begin -->
 **29 hypotheses of the H part** (in the bundles `OpenAddedLeaves31`, `OpenResearchLeaves89`), plus three hypotheses outside the H part (`hRC`, `hCT`, `hRank`, from which Lean proves pole completeness, Theorem 5.2 of the 11/5 manuscript), listed at the end of docs/one-proof/OPEN.md.
 
-* **Strict count: 22 published / 7 glue** (the strictest flagged reading; 26/3 without the four strictest-reading flags).
+* **Strict count: 23 published / 6 glue** (the strictest flagged reading; 26/3 without the three strictest-reading flags).
 * By kind: consequence 3, published 26.
 * Generated from docs/one-proof/OPEN.md by scripts/one_proof/render_open.py.
 <!-- open-count:end -->

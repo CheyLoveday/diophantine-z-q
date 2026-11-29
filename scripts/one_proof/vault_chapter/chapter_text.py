@@ -427,8 +427,13 @@ of a semi-abelian model, that is $h_F(A)\ge-\frac g2\log(2\pi^2)$, and $\frac12\
 weakening they make on p. 352. The statement is thus printed, and its proof is in the cited corollary, which Gaudron and Rémond
 prove in the appendix of that paper from their Théorème 8.1, Bost's theorem, of which they give the
 first published proof. Its proof states one choice of theta coordinates too strongly; the repair, by
-a two-torsion translation, is a reader's and is not printed, so the strictest count does not count
-the statement as published. The case $g=0$, which the
+a two-torsion translation, is a reader's and is not printed. The bound is now read instead from
+Corollary (1.7) of de Jong and Shokrieh (*Faltings height and Néron–Tate height of a theta
+divisor*, Compositio Math. 158 (2022), p. 4), for principally polarized abelian varieties, applied to the
+principally polarized $Z(A)=A^4\times\hat A^4$ through Bost's reduction (Sém. Bourbaki exp. 795,
+p. 155, with (2.7) and Raynaud's Corollaire 2.1.3), the height of a semi-abelian model being
+independent of the model (p. 351 of the cited paper); so the appendix proof of the corollary, with its
+choice of theta coordinates, is no longer used. The case $g=0$, which the
 print leaves out, is proved here (the height is then $0$), so the statement is equivalent to the bound
 for every $g$, the form the proof uses.
 They print no formula for the normalized Arakelov degree, and the standard one is used here. The
@@ -444,10 +449,17 @@ p. 2101, with the setting on p. 2058 and the same bound on pp. 2098 and 2102, re
 record; the proof: É. Gaudron and G. Rémond, *Théorème des périodes et degrés minimaux d'isogénies*,
 Comment. Math. Helv. 89 (2014), 343–403, Corollaire 8.4, p. 400, attributed there to Bost, with the
 height of §2.3, p. 351, and the normalization and the weakening on p. 352. The manuscript cites the
-Duke paper, §9, proof of Lemme 9.1, p. 2098. AI-read: three-lens adversarial readings of page images,
-2026-11-27, 2026-11-28 and 2026-11-29, the last of the proof of Corollaire 8.4
-(docs/research/sga7-conrad-duke-readings-1128.md, docs/research/item-m-adversarial-readings.md and
-docs/research/gr1-cor84-proof-1129.md); no person has read these pages.
+Duke paper, §9, proof of Lemme 9.1, p. 2098. The bound as now read: R. de Jong and F. Shokrieh,
+*Faltings height and Néron–Tate height of a theta divisor*, Compositio Math. 158 (2022), 1–32,
+§1.3, Corollary, (1.7), p. 4, read in the version of record; J.-B. Bost, *Périodes et isogénies des
+variétés abéliennes sur les corps de nombres*, Sém. Bourbaki exp. 795, Astérisque 237 (1996),
+pp. 118–119 and 155; M. Raynaud, *Hauteurs et isogénies*, Astérisque 127 (1985), Corollaire 2.1.3,
+p. 207; P. Deligne, Sém. Bourbaki exp. 616, Astérisque 121–122 (1985), p. 27. AI-read: three-lens
+adversarial readings of page images, 2026-11-27, 2026-11-28 and 2026-11-29, the third of the proof of
+Corollaire 8.4 and the fourth of the chain above
+(docs/research/sga7-conrad-duke-readings-1128.md, docs/research/item-m-adversarial-readings.md,
+docs/research/gr1-cor84-proof-1129.md and docs/research/djs-bost-raynaud-lower-bound-1129.md); no person
+has read these pages.
 """,
     ),
     'gaudronRemondThm14GR1': dict(
