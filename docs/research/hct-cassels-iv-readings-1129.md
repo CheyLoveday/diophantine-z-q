@@ -200,6 +200,11 @@ to the row as stated, by the delta note (§2).
   clear it (DECISIONS, 2026-11-29: a step that a print's proof leaves implicit leaves the strictest residual once it is
   a Lean theorem).
 
+**Later (2026-11-29).** The fourth residual is closed: `ZInQ.CasselsIV.Readily.cassels_thm11_criterion`
+(`ZInQKernel/Contrib/OneProof/CasselsIV/ReadilyFollows.lean`, #324, landed in ec1668d8) proves the criterion for
+every m > 0 from Lemma 4.1 for every prime q (p. 104, the sufficiency direction), the finiteness of Ш / qШ
+(footnote 26) and skew-symmetry. The strictest rating stays GLUE on the first three residuals.
+
 The fidelity lens and the red team also note that the inference "Ш / qШ finite, hence Ц(q) finite" is terse; the red
 team checks that it holds for a torsion group. This concerns the proof, not the row.
 
@@ -252,7 +257,7 @@ does not depend on it, and it leaves the claim as it is.
 
 ## 12. What a later edition should change
 
-1. A Lean lemma for the step from a prime q to a general m (p. 105), which would clear that residual.
+1. A Lean lemma for the step from a prime q to a general m (p. 105), which would clear that residual (done: #324).
 2. A reading of Paper III, Theorem 7.1 (the sufficiency half) and Lemma 3.1, and of Lang–Tate's finiteness step, from
    lawful copies.
 3. The note in `cassels-tate-pairing.md` that Cassels 1962 was not read can point here.
@@ -267,3 +272,39 @@ does not depend on it, and it leaves the claim as it is.
      dropped, as the header says, "Theorem 1.1 as printed, without 'naturally-defined'" would be exact.
    - D4. The docstrings do not state the group-law step (viii) of §5, which the first fidelity reading asked for and
      the draft in #302 carried.
+
+## 13. Addendum (2026-11-29): residuals 1-3 against Milne's Arithmetic Duality Theorems, unit U31
+
+Residuals 1-3 of section 7 were read against J. S. Milne, *Arithmetic Duality Theorems*, second edition, BookSurge
+(2006), ISBN 1-4196-4274-X (first edition Academic Press 1986): the author's PDF on jmilne.org (ADTnot.pdf, SHA-256
+2c6195ec76a974f3f336c77cb71cc3845b018aad2d43136716b3477a3bc5fb31; its modification date is 2008-01-26, so it may carry
+corrections made after the 2006 print; printed page = PDF page − 8), Chapter I, section 6 (pp. 72-93) and section 9
+(pp. 117-120). Also read: C. D. Gonzalez-Aviles, *Brauer groups and Tate-Shafarevich groups*, J. Math. Sci. Univ.
+Tokyo 10 (2003), 391-419 (the journal's own PDF, SHA-256 f839d6ffb84120141cf1e4fd8ee40b7e7b9e349341e93a664d3fc029f10f9ff6),
+pp. 391, 407-409 and 411-419; and Poonen-Stoll (the authors' version, SHA-256
+3b9a619423358bc877fd2123b73a759157a728ec11e0f7b0aa48bd0333d7149a, not the journal's pagination), sections 3-5 and 12.
+Under the decision of 2026-11-29 on books, the second edition counts as printed for the results it proves. Three
+adversarial AI lenses on three model families read the page images against the four inputs of the Lean lemma for part
+4 (`ZInQ.CasselsIV.Readily.cassels_thm11_criterion`, pull request #324: an alternating biadditive pairing, torsion,
+Ш/qШ finite, and the prime-q criterion for elements of every order): fidelity and red team ROUTE DOES NOT CLEAR
+(BLOCKING), skeptic ROUTE CLEARS WITH CAVEATS (MAJOR).
+
+- **What carries over.** Remark 6.7 (p. 77) proves Ш(K, A)_m finite, which with standard arguments gives Ш/qШ finite
+  (residual 2); it rests on ADT I (4.15), which was not read. The class field theory inputs of residual 3 become precise
+  citations to ADT I, sections 3-4 (3.4-3.8, 4.10, 4.15, 4.18 and 4.21), which were not read. Either residual narrows
+  only on a three-lens confirmation that these statements are exactly what Cassels uses.
+- **What does not.** The prime-q criterion: Lemma 6.17 (p. 87) is stated for every element of Ш′, but its proof lifts
+  to H¹(G_S, A_{m²}) (p. 88), which exists only for elements killed by m, while the Lean lemma needs the criterion for
+  elements of every order. Corollary 9.6 (p. 120), used through Remark 6.18, applies Theorem 9.2 outside its
+  ℓ-solvability hypothesis when q ≥ 5 and leaves the other case unprinted ("The remaining case can be proved directly").
+  Theorem 6.13 (p. 82) with Ш/qШ finite would also give the criterion, but for the pairing (6.9), whose alternation is
+  not printed (next item); the skeptic also notes that the proof of 6.13 (a) presupposes a compatibility it does not
+  state.
+- **The pairing identification.** Alternation is proved for the homogeneous-space pairing (Remark 6.11, and Poonen-Stoll
+  Theorem 5 with c_λ = 0 for the polarization from the rational divisor (O)). ADT leaves its agreement with (6.9) to the
+  reader (p. 81). Gonzalez-Aviles's Appendix compares Milne's II.5.7 (a) pairing, not (6.9), with Poonen-Stoll's
+  Albanese-Picard pairing, and omits "some straightforward verifications" (p. 411). Poonen-Stoll's Appendix
+  (Propositions 31-34) compares its Weil-pairing definition, which is (6.9) up to sign, with the homogeneous-space
+  pairing, with steps left as "one checks".
+- **Rating unchanged:** strict LEAF, strictest GLUE. Residual 1 (Paper III, the sufficiency half of Theorem 7.1) stays
+  in any case.
