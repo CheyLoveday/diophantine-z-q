@@ -1,12 +1,3 @@
----
-article_id: af_80b23ccbd1db68dc81b335dd
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeFE.isLContinuation_of_deuring, ZInQ.Contrib.HeckeFE.HeckeContinuation5, ZInQ.Contrib.HeckeFE.heckeContinuation5_of_deuring, ZInQ.Contrib.HeckeFE.heckeContinuation5_of_literature
----
-
 # The continuation of $L(C_d,s)$ from Deuring's identity
 
 *Hecke's continuation for $d\equiv5\pmod8$* is the following assertion: for every squarefree

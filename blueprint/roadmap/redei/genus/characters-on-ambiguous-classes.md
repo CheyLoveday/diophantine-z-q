@@ -1,12 +1,3 @@
----
-article_id: af_e2651dd7d386b3d71b326565
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.chi_psi, ZInQ.RouteK.Redei.chi_ramIdeal, ZInQ.RouteK.Redei.chi_ramIdeal_self, ZInQ.RouteK.Redei.chi_prod_ramIdeal
----
-
 # The genus characters on the ambiguous classes
 
 Let $n$ be odd and squarefree, $q$ a prime dividing $n$ and $R$ the Rédei matrix of $n$. For every

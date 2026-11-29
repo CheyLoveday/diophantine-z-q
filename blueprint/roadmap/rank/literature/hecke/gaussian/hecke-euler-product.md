@@ -1,12 +1,3 @@
----
-article_id: af_69e89971700102d149656674
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeFE.heckeEulerPoly, ZInQ.Contrib.HeckeFE.HeckeEuler, ZInQ.Contrib.HeckeFE.heckeEuler_of_mult_primePow, ZInQ.Contrib.HeckeFE.heckeEuler_of_odd
----
-
 # The Euler product of $L(\psi_d,s)$
 
 For natural numbers $d$ and $p$, the *Hecke Euler polynomial* is the complex polynomial

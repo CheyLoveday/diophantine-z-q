@@ -1,12 +1,3 @@
----
-article_id: af_f3f093451a60b041ccd99dff
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.conj_apply, ZInQ.RouteK.Redei.card_gal, ZInQ.RouteK.Redei.omega_sq, ZInQ.RouteK.Redei.conj_omega, ZInQ.RouteK.Redei.conj_unique, ZInQ.RouteK.Redei.conj_conj, ZInQ.RouteK.Redei.conj_mul_self, ZInQ.RouteK.Redei.eq_one_or_eq_conj, ZInQ.RouteK.Redei.exists_conj_ne_one, ZInQ.RouteK.Redei.algebraMap_smul
----
-
 # The conjugation of $\mathbb Q(\sqrt{-n})$
 
 Let $n\ge1$ and let $K=\mathbb Q(\omega)=\mathbb Q[\omega]/(\omega^2+n)$, so that $\omega^2=-n$.

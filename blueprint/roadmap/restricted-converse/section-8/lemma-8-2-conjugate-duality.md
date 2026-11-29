@@ -1,12 +1,3 @@
----
-article_id: af_2c7df2b4f1966e16317d5e48
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.KummerMaps.conjActualSelmerDuality_of_prints, ZInQ.Manuscript.RC.KummerMaps.conjActualSelmerDuality
----
-
 # Lemma 8.2: conjugate coefficients and finite Selmer duality
 
 Assume printed results that are not inputs of the reduction of Theorem 5.3: Milne's local Tate duality

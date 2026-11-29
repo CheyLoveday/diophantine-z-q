@@ -1,12 +1,3 @@
----
-article_id: af_f2c4f6ab3f5a8b9f05afd085
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Visibility.ComparisonCore.O7, ZInQ.Manuscript.RC.Visibility.O7_of_inputs, ZInQ.Manuscript.RC.Visibility.ComparisonCore
----
-
 # Proposition F.3: the unaveraged theta comparison (O.7)
 
 Fix a stage of precision $M$ with detecting prime $\ell_0$, the coefficient ring $\mathcal O$,

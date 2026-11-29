@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/syntax/templates/log25-coefficients.md"}], "object": [{"location": {"declaration": "ZInQ.Syntax.log25Coeffs_spec"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_d4f033ec0307c6e0fd3757f3", "extensions": {"org.autoform": {"origin": "cited"}}}

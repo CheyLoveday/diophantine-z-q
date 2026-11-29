@@ -1,12 +1,3 @@
----
-article_id: af_8743eb8a6b5855c688075520
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Even.ConstituentOutput.E8, ZInQ.Manuscript.RC.Even.ConstituentOutput, ZInQ.Manuscript.RC.Even.E8_omega, ZInQ.Manuscript.RC.Even.E8_of_E7_K3
----
-
 # (E.8): the central calibration of the even scalar
 
 Assume the data of one corank-zero constituent with nonzero central value (`ConstituentOutput`, the

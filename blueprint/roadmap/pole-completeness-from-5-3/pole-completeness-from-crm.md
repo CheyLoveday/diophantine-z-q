@@ -1,12 +1,3 @@
----
-article_id: af_7c83104d95cef05687abbc90
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.PoleRC.poleCompleteness_of_crm
----
-
 # Theorem 5.2 from CR_M and the simultaneous construction
 
 $\mathrm{CR}_M$ and the simultaneous construction imply pole completeness, the manuscript's Theorem 5.2.

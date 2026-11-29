@@ -1,12 +1,3 @@
----
-article_id: af_d79c6463bdae4f4eba13dc5a
-declaration: lemma
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.goodSlopeAP_of_progression, ZInQ.Mult.contactPoly_pos_of_pos, ZInQ.Mult.contactPoly_pos_of_lt, ZInQ.Mult.mem_patternShifts_bounds
----
-
 # A slope with prime numerators satisfies field 2′
 
 Let $u,v\in\mathbb Z$ with $v>0$. Suppose that for each $b\in\mathcal C\cup\{1\}$ the number

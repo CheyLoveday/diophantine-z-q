@@ -1,12 +1,3 @@
----
-article_id: af_42be121b4f82460900f77cc2
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Density.card_gaussBad_le, ZInQ.Density.GaussBad, ZInQ.Density.mem_gaussBad_of_bad, ZInQ.Density.card_sqrt_neg_one_le, ZInQ.Density.mem_support_of_gaussBad, ZInQ.Density.card_support_primes_le_siftedSum
----
-
 # The count of primes $c^2+e^2$ with $\ell\mid c$ and $\ell\mid p+1$
 
 For a prime $\ell$ let $\mathrm{GB}_\ell$ be the set of primes $p=c^2+e^2$ ($c,e\in\mathbb Z$) with

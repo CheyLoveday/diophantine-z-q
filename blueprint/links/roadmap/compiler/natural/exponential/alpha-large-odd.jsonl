@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../../roadmap/compiler/natural/exponential/alpha-large-odd.md"}], "object": [{"location": {"declaration": "ZInQ.AlphaPower.alphaZ_large_odd"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_2cba4169bc3dc7a1dde3a9ae", "extensions": {"org.autoform": {"origin": "cited"}}}

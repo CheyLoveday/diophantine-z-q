@@ -1,11 +1,3 @@
----
-article_id: af_edcda516430851cd5bb2eeeb
-declaration: def
-origin: background
-statement: formalized
-lean: ZInQ.Contrib.HeckeFE.normFiber, ZInQ.Contrib.HeckeFE.mem_normFiber, ZInQ.Contrib.HeckeFE.gmul, ZInQ.Contrib.HeckeFE.toG, ZInQ.Contrib.HeckeFE.norm_toG, ZInQ.Contrib.HeckeFE.toG_gmul, ZInQ.Contrib.HeckeFE.toG_injective, ZInQ.Contrib.HeckeFE.toG_surj, ZInQ.Contrib.HeckeFE.gmul_mem_normFiber, ZInQ.Contrib.HeckeFE.unitsZ, ZInQ.Contrib.HeckeFE.card_unitsZ, ZInQ.Contrib.HeckeFE.normFiber_one, ZInQ.Contrib.HeckeFE.conjZ, ZInQ.Contrib.HeckeFE.toG_conjZ, ZInQ.Contrib.HeckeFE.unitsZ_props, ZInQ.Contrib.HeckeFE.norm_eq_one_cases, ZInQ.Contrib.HeckeFE.isUnit_of_norm_one, ZInQ.Contrib.HeckeFE.unit_mem_unitsZ, ZInQ.Contrib.HeckeFE.norm_unitsZ
----
-
 # Gaussian integers as pairs, norms and units
 
 A pair $(a,b)\in\mathbb Z^2$ stands for the Gaussian integer $a+bi\in\mathbb Z[i]$. The *product* of

@@ -1,12 +1,3 @@
----
-article_id: af_b76dd137efac4979aab4632c
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.certifiedRankSel_of_certifiedRank5b
----
-
 # CR₃^5b implies CR₃^Sel
 
 Assume the certified rank hypothesis in row-5b form CR₃^5b. Then the certified rank

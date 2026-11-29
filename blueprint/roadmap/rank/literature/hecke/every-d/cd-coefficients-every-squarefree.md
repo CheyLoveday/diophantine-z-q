@@ -1,12 +1,3 @@
----
-article_id: af_79d59a7e53f0730039078aa3
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeAll.LFunction_cd_apply_prime_pow', ZInQ.Contrib.HeckeAll.LFunction_cd_apply_prime', ZInQ.Contrib.HeckeAll.LFunction_cd_apply', ZInQ.Contrib.HeckeAll.LFunction_cd_apply_prime_eq_sub_card', ZInQ.Contrib.HeckeAll.LFunction_cd_apply_prime_of_dvd', ZInQ.Contrib.HeckeAll.LSeries_cd_eq'
----
-
 # $L(C_d,s)$ for every squarefree $d$
 
 Let $d$ be squarefree, odd or even; $a_n(C_d)$ are the Dirichlet coefficients of $L(C_d,s)$ as in

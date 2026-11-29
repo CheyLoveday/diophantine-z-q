@@ -1,12 +1,3 @@
----
-article_id: af_8c73b3ee48583dca36302529
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.GaussFE.card_cubic_eq, ZInQ.Contrib.GaussFE.sum_sq_comp, ZInQ.Contrib.GaussFE.sum_chi_sq_cubic, ZInQ.Contrib.GaussFE.jacobi_conj, ZInQ.Contrib.GaussFE.jacobi_mul_star
----
-
 # The point count of $y^2=x^3-x$ as a quartic Jacobi sum
 
 For multiplicative characters $\chi,\varphi$ of $\mathbb F_p$ with values in $\mathbb Z[i]$ (as in

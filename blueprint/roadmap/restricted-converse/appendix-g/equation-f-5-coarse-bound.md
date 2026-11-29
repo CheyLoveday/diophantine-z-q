@@ -1,12 +1,3 @@
----
-article_id: af_daef972a8378bf6ef9a0e555
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.CloudB3RC53.AppGEndpoints.coarseF5_proof, ZInQ.Contrib.CloudB3RC53.AppGEndpoints.CoarseF5, ZInQ.Manuscript.RC.Wiring.coarseF5_of_leaves
----
-
 # (F.5): the coarse lower bound on the odd coefficients
 
 Fix one stage, of precision $M$, with odd coefficients $a_M(D)$, and let "admissible" and "simple zero" be

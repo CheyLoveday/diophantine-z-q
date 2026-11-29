@@ -1,12 +1,3 @@
----
-article_id: af_88549e0188d4636b240bf6ea
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Density.abel_bound, ZInQ.Density.thetaS, ZInQ.Density.phiTerm, ZInQ.Density.PhiS, ZInQ.Density.abel_summation, ZInQ.Density.abel_partial_sum_le, ZInQ.Density.sum_one_div_rpow_le, ZInQ.Density.thetaS_le_log4, ZInQ.Density.thetaS_le_log_mul_card, ZInQ.Density.thetaS_le_of_eventually, ZInQ.Density.summable_phiTerm
----
-
 # Abel summation for $\Phi_S$
 
 For a set $S$ of natural numbers put $\theta_S(N)=\sum_{n\le N,\ n\in S}\log n$ and, for $x>1$,

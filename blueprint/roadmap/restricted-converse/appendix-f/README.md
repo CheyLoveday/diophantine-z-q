@@ -1,7 +1,3 @@
----
-article_id: af_646c91cf37e91550d742a3f3
----
-
 # Appendix F: the odd theta forms and their operators
 
 Appendix F builds the odd coefficient source used in the proof of

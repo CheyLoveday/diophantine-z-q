@@ -1,12 +1,3 @@
----
-article_id: af_ee1197a75800e7bc37f8ba63
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Uniform.exLimitsUniformLowerBound, ZInQ.Contrib.CloudB3RC53.SwitchInputs.switchDimsOfSES_proof, ZInQ.Manuscript.RC.Uniform.QuadraticCase.eval_tau_h_sq
----
-
 # Proposition 9.6: the uniform lower bound and height-one regularity
 
 Assume:

@@ -1,7 +1,3 @@
----
-article_id: af_ab547664771091c0d84f11bb
----
-
 # Character sums and $L$-values near $s=1$
 
 Throughout, $q\ge1$, $\chi$ is a Dirichlet character modulo $q$, $\chi_0$ the principal one,

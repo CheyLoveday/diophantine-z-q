@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/soundness/common-group.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.common_group"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_bf23c419353066e2df2a5d55", "extensions": {"org.autoform": {"origin": "bridged"}}}

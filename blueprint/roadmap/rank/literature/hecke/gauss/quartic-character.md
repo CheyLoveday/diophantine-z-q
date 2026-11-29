@@ -1,12 +1,3 @@
----
-article_id: af_60a29bd57c1f9b118446921f
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.GaussFE.gI, ZInQ.Contrib.GaussFE.gI_sq, ZInQ.Contrib.GaussFE.isPrimitiveRoot_gI, ZInQ.Contrib.GaussFE.pow_four_eq_one_cases, ZInQ.Contrib.GaussFE.twoTwoI, ZInQ.Contrib.GaussFE.unit_facts, ZInQ.Contrib.GaussFE.two_ne_zero_zmod, ZInQ.Contrib.GaussFE.exists_quartic, ZInQ.Contrib.GaussFE.chi_pow_four, ZInQ.Contrib.GaussFE.chi_apply_pow_four, ZInQ.Contrib.GaussFE.star_chi, ZInQ.Contrib.GaussFE.chi_pow_six, ZInQ.Contrib.GaussFE.chi_neg_one_sq, ZInQ.Contrib.GaussFE.chi_inv_apply, ZInQ.Contrib.GaussFE.chi_ne_one, ZInQ.Contrib.GaussFE.chi_sq_ne_one, ZInQ.Contrib.GaussFE.chi_cube_ne_one, ZInQ.Contrib.GaussFE.chi_inv, ZInQ.Contrib.GaussFE.chi_sq_inv, ZInQ.Contrib.GaussFE.quadraticChar_eq_chi_sq
----
-
 # Quartic characters of $\mathbb F_p$ with values in $\mathbb Z[i]$
 
 A *multiplicative character* of $\mathbb F_p$ with values in $\mathbb Z[i]$ is a map

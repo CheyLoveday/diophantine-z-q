@@ -1,12 +1,3 @@
----
-article_id: af_e5c4edb7505bfccc5f647a96
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Density.GaussSieve.selbergBoundingSum_ge_tau, ZInQ.Density.GaussSieve.prod_factors_sum_pow_mult, ZInQ.Density.GaussSieve.tauDiv, ZInQ.Density.GaussSieve.rSum, ZInQ.Density.GaussSieve.rSum_ge_log, ZInQ.Density.GaussSieve.hDiv, ZInQ.Density.GaussSieve.vDiv, ZInQ.Density.GaussSieve.hSum, ZInQ.Density.GaussSieve.rDiv_eq_hDiv_mul_vDiv, ZInQ.Density.GaussSieve.vSum_le_four, ZInQ.Density.GaussSieve.log_le_hSum, ZInQ.Density.GaussSieve.hSum_coprime_ge
----
-
 # A lower bound for the Selberg sum
 
 Let a Selberg sieve have level $w^2$ ($w\ge1$) and satisfy $g(q)\ge(1-1/q)^{-2}-1$ at the primes

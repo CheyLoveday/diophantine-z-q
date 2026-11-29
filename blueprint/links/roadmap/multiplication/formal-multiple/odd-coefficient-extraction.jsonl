@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/formal-multiple/odd-coefficient-extraction.md"}], "object": [{"location": {"declaration": "ZInQ.Size.padicValRat_coords_ge"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_151513ff830bae631d1b2d55", "extensions": {"org.autoform": {"origin": "bridged"}}}

@@ -1,12 +1,3 @@
----
-article_id: af_f021dde0131533284aa1445c
-declaration: lemma
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.canonHeight_R_pos, ZInQ.hx_lt_log_nine_of_multiple
----
-
 # A multiple of a small point
 
 1. $\widehat h(R)>0$; more precisely $8\widehat h(R)=2\widehat h([2]R)\ge\log41-\frac{\log392}{3}>0$.

@@ -1,12 +1,3 @@
----
-article_id: af_64179364c84d68b9c69d675b
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.Sec3.card_compat_acyc, ZInQ.RouteK.Rank5b.Sec3.eq_sigmaW
----
-
 # A forest has at most one compatible bijection
 
 Let $U,F,W$ be subsets of a finite set $V$, let $f$ be a forest on $U$ rooted at $F$, and let

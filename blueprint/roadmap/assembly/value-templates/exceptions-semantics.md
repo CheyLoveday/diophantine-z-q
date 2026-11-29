@@ -1,12 +1,3 @@
----
-article_id: af_3f186c028871880047a7d2e0
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Assembly.exceptions_rel_iff
----
-
 # Semantics of the exceptional values
 
 For all $N\in\mathbb Q^5$ and $t\in\mathbb Q$,

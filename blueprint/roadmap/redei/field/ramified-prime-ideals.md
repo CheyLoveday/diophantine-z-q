@@ -1,12 +1,3 @@
----
-article_id: af_0090dc69dc59a654c2e9bbc9
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.ramIdeal_spec, ZInQ.RouteK.Redei.mem_span_of_mul_self_mem, ZInQ.RouteK.Redei.ramified_of_dvd, ZInQ.RouteK.Redei.ramified_two, ZInQ.RouteK.Redei.ramIdeal_sq, ZInQ.RouteK.Redei.eq_ramIdeal_of_liesOver, ZInQ.RouteK.Redei.smul_ramIdeal
----
-
 # The primes of the discriminant ramify
 
 Let $n$ be odd and squarefree and $p\in T_n$. Then $\mathfrak p_p$ is maximal,

@@ -1,12 +1,3 @@
----
-article_id: af_c34c663c043a4442ece4196a
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Rings.halfToFracO_mem_range_iff, ZInQ.Manuscript.RC.Rings.two_pow_mul_mem_lambda_of_mem_O, ZInQ.Manuscript.RC.Rings.map_mem_range_map_iff, ZInQ.Manuscript.RC.AppE32Fixed.outerWitness_of_completed_coefficients, ZInQ.Manuscript.RC.Even.E5_coefficientwise
----
-
 # (E.5): the uniform clearing of the even scalar
 
 Assume nothing: the Lean theorems take no named input.

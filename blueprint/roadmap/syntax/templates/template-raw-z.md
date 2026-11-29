@@ -1,11 +1,3 @@
----
-article_id: af_635b4bfae544de66fca32b91
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Syntax.rawZTemplate, ZInQ.Syntax.rawZTemplate_rel_iff
----
-
 # The local parameter template
 
 The template $\mathtt{raw\_z}$ has $7$ parameters and $1$ witness ($8$ variables): the point

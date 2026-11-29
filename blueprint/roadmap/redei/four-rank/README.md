@@ -1,7 +1,3 @@
----
-article_id: af_56028f74cae204f0a3df0c0f
----
-
 # The 4-rank
 
 Let $n>1$ be odd and squarefree, $t=|T_n|$, and let $\chi:\mathrm{Cl}\to\mathbb F_2^{\{q\mid n\}}$ be

@@ -1,12 +1,3 @@
----
-article_id: af_d4f033ec0307c6e0fd3757f3
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Syntax.log25Coeffs_spec
----
-
 # The coefficients of the truncated logarithm
 
 The seven coefficients $(c_0,\dots,c_6)=(16575,-6630,11050,-25500,68250,-198900,612612)$ of the

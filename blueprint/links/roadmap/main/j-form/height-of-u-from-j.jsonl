@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/main/j-form/height-of-u-from-j.md"}], "object": [{"location": {"declaration": "ZInQ.JHeight.twelve_mul_ratHeight_le"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_6ef94691c5342bf7662d953f", "extensions": {"org.autoform": {"origin": "bridged"}}}

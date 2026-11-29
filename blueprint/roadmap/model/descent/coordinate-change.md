@@ -1,12 +1,3 @@
----
-article_id: af_c0a94b1459f7c9e2ebfd9c2f
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.curveC, ZInQ.theta, ZInQ.theta_some, ZInQ.curveC_two_torsion, ZInQ.two_nsmul_theta_eq_zero_iff, ZInQ.kummer_theta
----
-
 # The change of variables to $C$
 
 Let $\epsilon=1+s$, $\delta=3-s$ and $C=E_{-\delta^2}:y^2=x^3-\delta^2x$ over $K_0$. Then

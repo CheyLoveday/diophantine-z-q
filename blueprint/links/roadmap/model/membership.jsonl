@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/model/membership.md"}], "object": [{"location": {"declaration": "ZInQ.rel_member_iff"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_987059c28c264863daa0a483", "extensions": {"org.autoform": {"origin": "cited"}}}

@@ -1,11 +1,3 @@
----
-article_id: af_c8b49eabbe55128e11c3f65c
-declaration: def
-origin: cited
-statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves89.gaudronRemondDuke163Bost
----
-
 # The lower bound for the Faltings height
 
 The *lower bound statement* is the following assertion. Let $A$ be an abelian variety of dimension

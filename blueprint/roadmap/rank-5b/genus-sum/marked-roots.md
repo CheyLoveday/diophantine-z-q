@@ -1,12 +1,3 @@
----
-article_id: af_c9f3d88e94b5cc89db893959
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.Sec3.sum_marked_eq_roots, ZInQ.RouteK.Rank5b.Sec3.markE, ZInQ.RouteK.Rank5b.Sec3.prod_parts_inter
----
-
 # The root factors of a marked partition
 
 Let $y,z$ be bits on a finite set $V$, $f$ a forest on $V$ with root set $R$, and write

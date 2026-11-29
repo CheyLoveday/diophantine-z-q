@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/route-k/realization.md"}], "object": [{"location": {"declaration": "ZInQ.RouteK.selmerCertified_of_primeCfg"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_6474d83f09f1a7be5646d82b", "extensions": {"org.autoform": {"origin": "bridged"}}}

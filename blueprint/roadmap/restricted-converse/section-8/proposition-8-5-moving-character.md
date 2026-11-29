@@ -1,12 +1,3 @@
----
-article_id: af_727d0251398c03db61077d2c
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.CloudB3E1RingClass.moving_character_genuine
----
-
 # Proposition 8.5: one moving character for the whole active list
 
 Assume Serre's open image theorem (`SerreThm3`, PRINT), a printed result that is not an input of the

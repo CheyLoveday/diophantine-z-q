@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/curve/generator-curve.md"}], "object": [{"location": {"declaration": "ZInQ.genCurve"}, "role": "states"}, {"location": {"declaration": "ZInQ.genCurve_two_torsion"}}], "status": "formalized", "kind": "def", "id": "af_86ee84f1f3a5c8277b1c5ff7", "extensions": {"org.autoform": {"origin": "cited"}}}

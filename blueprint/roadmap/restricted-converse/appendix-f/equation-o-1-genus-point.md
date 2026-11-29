@@ -1,11 +1,3 @@
----
-article_id: af_cac96e31fa5a2d56f9c65ec2
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Manuscript.RC.Visibility.genusPoint, ZInQ.Contrib.CloudB3RC53.GenusOdd.heegnerSum, ZInQ.Contrib.CloudB3RC53.GenusOdd.HeegnerDatum
----
-
 # (O.1): the conductor-one point $P_D$
 
 Fix the genus partner $h_*<0$. For an admissible $D$ the field $K_D=\mathbb Q(\sqrt{Dh_*})$ is

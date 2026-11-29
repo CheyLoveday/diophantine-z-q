@@ -1,12 +1,3 @@
----
-article_id: af_a8b5a44c51df4e746696c7fa
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.exists_mk0_coprime, ZInQ.RouteK.Redei.not_dvd_absNorm_of_sup_span_eq_top
----
-
 # Every class has a representative of norm prime to $q$
 
 Let $n\ge1$, $\mathcal O$ the ring of integers of $\mathbb Q(\sqrt{-n})$ and $q$ a prime. Every

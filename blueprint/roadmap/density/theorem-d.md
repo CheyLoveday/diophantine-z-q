@@ -1,12 +1,3 @@
----
-article_id: af_d1a98506389da60945ad8096
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Density.goodPrimeDensity_of_uniformBadBound, ZInQ.Density.card_TL_le, ZInQ.Density.exists_L, ZInQ.Density.eventually_rpow_mul_log_le
----
-
 # Theorem D: the density statement from the uniform bound
 
 Assume the uniform bad-prime bound. Then the good slope primes have positive relative upper density

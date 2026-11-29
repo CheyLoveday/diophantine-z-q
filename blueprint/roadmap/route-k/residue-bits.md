@@ -1,11 +1,3 @@
----
-article_id: af_5f88c47c5a405c36b7c8d7cb
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.RouteK.legBit, ZInQ.RouteK.lamBit, ZInQ.RouteK.muBit, ZInQ.RouteK.signBit, ZInQ.RouteK.primesOf
----
-
 # Residue bits
 
 For a prime $p$ and an integer $a$, the *residue bit* $[a/p]\in\mathbb F_2$ is $0$ if $a$ is a

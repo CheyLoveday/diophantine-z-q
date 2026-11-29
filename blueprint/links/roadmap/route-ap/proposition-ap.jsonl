@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/route-ap/proposition-ap.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.slopeRepresentationAP_of_goodPrimeAP"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_0043ba08f65aae62fe95f838", "extensions": {"org.autoform": {"origin": "bridged"}}}

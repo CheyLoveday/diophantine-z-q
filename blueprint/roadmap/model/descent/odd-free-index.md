@@ -1,12 +1,3 @@
----
-article_id: af_82d6f6580fc55182e936b008
-declaration: lemma
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.odd_free_index
----
-
 # The free index of $R$ is odd
 
 Let $S\in C(K_0)$ be as in the rank-one theorem and write $R=(1+s,2s)=[m]S+T$ with

@@ -1,12 +1,3 @@
----
-article_id: af_b89f2bc94e8c196fd92d41d1
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Compiler.Packed.nonzero_indicator
----
-
 # The packed nonzero indicator
 
 Let $c>0$, $K=2^c$, $B=4K$, $F_q$, $D=(K-1)F_q$ be as in the masked-digit statement and

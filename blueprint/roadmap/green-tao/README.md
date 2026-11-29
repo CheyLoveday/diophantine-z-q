@@ -1,7 +1,3 @@
----
-article_id: af_e0cbb3ed73d777ef9d64fd12
----
-
 # Szemerédi's theorem in the primes (Green–Tao)
 
 Route AP replaces the twenty-two-prime pattern by long arithmetic progressions of good slope

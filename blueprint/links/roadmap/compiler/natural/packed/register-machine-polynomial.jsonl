@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../../roadmap/compiler/natural/packed/register-machine-polynomial.md"}], "object": [{"location": {"declaration": "ZInQ.Compiler.Packed.compiled_natRel_iff"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_5d3ffebecf5afff8345ff7cb", "extensions": {"org.autoform": {"origin": "cited"}}}

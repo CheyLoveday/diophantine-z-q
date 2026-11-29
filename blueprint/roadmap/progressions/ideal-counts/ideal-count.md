@@ -1,11 +1,3 @@
----
-article_id: af_455467c87f8064f2f0feb4a7
-declaration: def
-origin: background
-statement: formalized
-lean: ZInQ.Progressions.idealCount, ZInQ.Progressions.dedekindZeta_eq_LSeries_idealCount, ZInQ.Progressions.IdealCount.LSeriesSummable_idealCount
----
-
 # The ideal counting function
 
 Let $K$ be a number field with ring of integers $\mathcal O_K$. For $n\ge0$ let $a_K(n)$ be

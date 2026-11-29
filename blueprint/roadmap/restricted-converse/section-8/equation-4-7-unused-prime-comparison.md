@@ -1,12 +1,3 @@
----
-article_id: af_04ffb05ab611bbcc1f90da25
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Wiring.step47_of_naturalStep
----
-
 # (4.7): the unused-prime comparison
 
 Assume a triangular model over $F=\operatorname{Frac}\Lambda$ of one relaxation step at an unused odd prime

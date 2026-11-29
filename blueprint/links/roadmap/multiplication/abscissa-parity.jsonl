@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/multiplication/abscissa-parity.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.abscissa_val_even"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_85ec2598e01e79cfc3287e70", "extensions": {"org.autoform": {"origin": "bridged"}}}

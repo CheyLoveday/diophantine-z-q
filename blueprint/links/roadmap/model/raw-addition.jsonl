@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/model/raw-addition.md"}], "object": [{"location": {"declaration": "ZInQ.rel_rawAdd_iota"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_2f182a80de22918b605b23b5", "extensions": {"org.autoform": {"origin": "cited"}}}

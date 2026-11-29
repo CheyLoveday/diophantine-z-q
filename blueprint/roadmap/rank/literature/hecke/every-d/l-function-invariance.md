@@ -1,12 +1,3 @@
----
-article_id: af_5a9aaa3c573b1cb01e49d69c
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeAll.not_hasMultiplicativeReduction_smul, ZInQ.Contrib.HeckeAll.hj_smul, ZInQ.Contrib.HeckeAll.localPolynomial_eq_ite, ZInQ.Contrib.HeckeAll.localPolynomial_smul
----
-
 # The local polynomial is invariant under changes of variables when $j$ is integral
 
 Let $R$ be a discrete valuation ring with fraction field $K$ and valuation $v$, and $W$ a

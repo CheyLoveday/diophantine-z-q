@@ -1,7 +1,3 @@
----
-article_id: af_28f941d42cb102601355fd38
----
-
 # Row 5b of Smith's table
 
 Row 5b of Smith's Table 2 says that for squarefree $n\equiv5\pmod8$ the determinant of $M_{5b}$ is the

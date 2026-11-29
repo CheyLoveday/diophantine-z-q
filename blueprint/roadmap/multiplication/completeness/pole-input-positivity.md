@@ -1,12 +1,3 @@
----
-article_id: af_3d5bc95620f4cbe105bdc460
-declaration: lemma
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.pole_input_small
----
-
 # Positivity and smallness of the pole input
 
 Let $R_0\in\mathbb Q$ with $R_0>0$, $\ell\in\mathbb Q\setminus\{0\}$, and fix $C_{gj}\in K_0$

@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/route-ap/slope-representation-ap.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.SlopeRepresentationAP"}, "role": "states"}], "status": "formalized", "kind": "def", "id": "af_c735e73119bb2ed22d88f61b", "extensions": {"org.autoform": {"origin": "bridged"}}}

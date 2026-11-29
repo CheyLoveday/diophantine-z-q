@@ -1,12 +1,3 @@
----
-article_id: af_8912c09f488ff95b18acda3a
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.Sec3.w1_eq, ZInQ.RouteK.Rank5b.Sec3.w7_eq, ZInQ.RouteK.Rank5b.Sec3.w3_eq, ZInQ.RouteK.Rank5b.Sec3.w7, ZInQ.RouteK.Rank5b.Sec3.w3, ZInQ.RouteK.Rank5b.Sec3.w1, ZInQ.RouteK.Rank5b.Sec3.treeY, ZInQ.RouteK.Rank5b.Sec3.blockH, ZInQ.RouteK.Rank5b.Sec3.sum_blockH, ZInQ.RouteK.Rank5b.Sec3.treeY_single, ZInQ.RouteK.Rank5b.Sec3.sum_kappa_eq_allF, ZInQ.RouteK.Rank5b.Sec3.sum_powerset_card_one, ZInQ.RouteK.Rank5b.Sec3.sum_powerset_card_eq, ZInQ.RouteK.Rank5b.Sec3.sum_offDiag_eq, ZInQ.RouteK.Rank5b.Sec3.sum_offDiag_eq_erase, ZInQ.RouteK.Rank5b.Sec3.zmod2_cases
----
-
 # Block weights as forest sums
 
 Let $a,y,z$ be bits on a finite set $V$ that satisfy reciprocity, and let $B\subseteq V$. Let

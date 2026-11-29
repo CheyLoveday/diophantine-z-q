@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/local/logarithm-nonvanishing.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.log25_z_ne_zero"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_1fde17c0f717ebc5031205d6", "extensions": {"org.autoform": {"origin": "bridged"}}}

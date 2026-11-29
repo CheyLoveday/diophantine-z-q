@@ -1,11 +1,3 @@
----
-article_id: af_09e902abf5497930d0b6421d
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.SixContactEstimate
----
-
 # The six-contact height estimate
 
 Let $\mathcal C=\{0,-15,-20,-24,-30,-60\}$. For a finite set $S$ of primes containing

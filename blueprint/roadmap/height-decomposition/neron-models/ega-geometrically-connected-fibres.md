@@ -1,11 +1,3 @@
----
-article_id: af_8e3831f30bd24cc15d990643
-declaration: def
-origin: cited
-statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves89.egaIV_9_7_7_OL
----
-
 # The locus of geometrically connected fibres
 
 The *constructibility statement* is the following assertion. Let $L$ be a number field,

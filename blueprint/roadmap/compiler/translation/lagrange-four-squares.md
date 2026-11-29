@@ -1,12 +1,3 @@
----
-article_id: af_1c33d93dc5c1b83fd43ca980
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Translation.four_squares
----
-
 # Lagrange's four-square theorem
 
 For every natural number $n$ there are natural numbers $a_0,a_1,a_2,a_3$ with

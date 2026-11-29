@@ -1,12 +1,3 @@
----
-article_id: af_a5a84518db63b1f5d63fe70b
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Compiler.Packed.packed_masks
----
-
 # Digits of masked histories
 
 Let $c>0$, $K=2^c$, $B=4K$, $q\in\mathbb N$, $T=B^q$, and let $F,D\in\mathbb N$ satisfy

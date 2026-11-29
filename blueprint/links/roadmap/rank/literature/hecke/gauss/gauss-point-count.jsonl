@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../../../roadmap/rank/literature/hecke/gauss/gauss-point-count.md"}], "object": [{"location": {"declaration": "ZInQ.Contrib.HeckeFE.GaussPointCount"}, "role": "states"}], "status": "formalized", "kind": "def", "id": "af_8b98924559f296a33e4f932f", "extensions": {"org.autoform": {"origin": "cited"}}}

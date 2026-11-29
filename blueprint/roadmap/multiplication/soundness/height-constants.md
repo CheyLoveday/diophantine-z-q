@@ -1,12 +1,3 @@
----
-article_id: af_015126792f69c15745677c4b
-declaration: lemma
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.heightB0, ZInQ.Mult.heightB0_lt_ten, ZInQ.Mult.one_lt_log_41_sub
----
-
 # Explicit height constants
 
 1. $B_0:=4\log3+\tfrac32\log2+2\log(1+\sqrt2)+\tfrac13\log676<10$.

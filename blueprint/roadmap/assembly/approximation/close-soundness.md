@@ -1,12 +1,3 @@
----
-article_id: af_851f7522e171d8ed1b5ad5a0
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Assembly.close_sound
----
-
 # Soundness of Close
 
 Assume the six-contact estimate, pole completeness and the twenty-two-prime

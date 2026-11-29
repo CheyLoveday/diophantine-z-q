@@ -1,12 +1,3 @@
----
-article_id: af_04c6f9fa0fb007bf6f3af069
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Compiler.NodeCheck.HaltingAddMulCheck, ZInQ.Compiler.NodeCheck.haltingAddMulCheck, ZInQ.Compiler.Universal.HaltingNodeCheck, ZInQ.Compiler.NodeCheck.haltingNodeCheck, ZInQ.Compiler.NodeCheck.haltingNodeCheck_of_addMul, ZInQ.Compiler.Universal.haltingCircuit_nodeStats
----
-
 # Exact node statistics of the halting circuit
 
 The node list of the universal halting circuit $\mathcal H$ has exactly $125{,}307$ additions

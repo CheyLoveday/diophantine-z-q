@@ -1,11 +1,3 @@
----
-article_id: af_8c346f471c1d8c65360ceeef
-declaration: def
-origin: cited
-statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves89.milneThm125Pts
----
-
 # Endomorphisms agreeing on l-power torsion are equal
 
 Let $k$ be an algebraically closed field, $\mathcal A$ an abelian surface over $k$ with a ring

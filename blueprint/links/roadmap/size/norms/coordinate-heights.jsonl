@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/size/norms/coordinate-heights.md"}], "object": [{"location": {"declaration": "ZInQ.Size.iota_coord_height"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_8e91cd3347a520216f16e82e", "extensions": {"org.autoform": {"origin": "cited"}}}

@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/rank/certified-rank-of-rk.md"}], "object": [{"location": {"declaration": "ZInQ.RouteK.Rank.certifiedRank_of_certifiedRankRk"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_c51db40665d14fe5b0898b9a", "extensions": {"org.autoform": {"origin": "bridged"}}}

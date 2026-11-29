@@ -1,7 +1,3 @@
----
-article_id: af_207cabe760d305727aac8c90
----
-
 # Section 9: the two limits and determinant transfer
 
 Section 9 gives two parts of the proof of [Theorem 5.3](../restricted-converse.md): the varying-companion

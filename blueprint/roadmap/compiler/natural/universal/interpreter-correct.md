@@ -1,12 +1,3 @@
----
-article_id: af_a2cb0a59a5bbc0318db98e86
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Compiler.Universal.interpreter_accepts_iff
----
-
 # Correctness of the universal interpreter
 
 For all $e,n\in\mathbb N$:

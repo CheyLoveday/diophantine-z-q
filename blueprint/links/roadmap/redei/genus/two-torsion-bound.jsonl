@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/redei/genus/two-torsion-bound.md"}], "object": [{"location": {"declaration": "ZInQ.RouteK.Redei.card_ker_sq_le"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_4370256ecd82cb5f244f7666", "extensions": {"org.autoform": {"origin": "bridged"}}}

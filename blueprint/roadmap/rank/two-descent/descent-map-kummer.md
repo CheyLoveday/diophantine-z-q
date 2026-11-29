@@ -1,12 +1,3 @@
----
-article_id: af_733e695433cc05b6359a1992
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank.delta_eq_sqc_kummer, ZInQ.RouteK.Rank.kummer_fst_ne_zero, ZInQ.RouteK.Rank.kummer_snd_ne_zero
----
-
 # The descent map is the Kummer map of the coverings
 
 Let $K$ be a field with $2\ne0$ and $d\in K^\times$, and let

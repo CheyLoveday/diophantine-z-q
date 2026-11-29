@@ -1,12 +1,3 @@
----
-article_id: af_21cb7e7e6c0f16fb2fd2db0a
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Density.primesRelUpperDensityPos_of_dirichlet
----
-
 # Dirichlet density gives relative upper density
 
 Let $S$ be a set of natural numbers, and let $\eta>0$ and $K$ be reals with

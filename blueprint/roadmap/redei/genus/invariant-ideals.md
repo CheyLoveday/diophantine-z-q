@@ -1,12 +1,3 @@
----
-article_id: af_7e470611094c7ff7e7dfd39d
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.mem_range_psi_of_conj_eq, ZInQ.RouteK.Redei.ambig_exists_dvd, ZInQ.RouteK.Redei.ambig_two_mem_ramSet
----
-
 # Classes of invariant ideals are ambiguous
 
 Let $n$ be odd and squarefree, $\sigma$ the nontrivial automorphism of $\mathbb Q(\sqrt{-n})$ and

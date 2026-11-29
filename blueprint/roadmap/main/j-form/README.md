@@ -1,7 +1,3 @@
----
-article_id: af_ed2c7c4f0b22d1949d72c934
----
-
 # The height hypothesis in its $j$-form
 
 The proof of the six-contact estimate passes through the Hauptmodul value

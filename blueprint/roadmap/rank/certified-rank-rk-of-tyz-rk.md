@@ -1,12 +1,3 @@
----
-article_id: af_6c58b48f45670fbca0d6e4c7
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank.certifiedRankRk_of_certifiedRankTYZRk
----
-
 # CR₃^TYZ,Rk implies CR₃^Rk
 
 The hypothesis CR₃^TYZ,Rk implies CR₃^Rk.

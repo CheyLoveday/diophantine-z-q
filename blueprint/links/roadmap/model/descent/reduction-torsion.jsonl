@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/model/descent/reduction-torsion.md"}], "object": [{"location": {"declaration": "ZInQ.red_add"}, "role": "states"}, {"location": {"declaration": "ZInQ.eq_zero_of_red_eq_zero"}}], "status": "formalized", "kind": "theorem", "id": "af_b99001b3797d8c162877e025", "extensions": {"org.autoform": {"origin": "background"}}}

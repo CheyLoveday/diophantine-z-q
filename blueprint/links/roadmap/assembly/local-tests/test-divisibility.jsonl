@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/assembly/local-tests/test-divisibility.md"}], "object": [{"location": {"declaration": "ZInQ.Assembly.test_dvd"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_d44ff761404b44e08d384f68", "extensions": {"org.autoform": {"origin": "cited"}}}

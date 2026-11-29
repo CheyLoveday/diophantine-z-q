@@ -1,7 +1,3 @@
----
-article_id: af_d38993d579aa24520aa860cc
----
-
 # An ineffective height estimate through von Känel's bound
 
 [nasqret/z-in-q-lean](https://github.com/nasqret/z-in-q-lean) is a separate Lean project on the same theorem,

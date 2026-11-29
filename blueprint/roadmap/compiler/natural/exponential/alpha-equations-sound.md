@@ -1,12 +1,3 @@
----
-article_id: af_0ea487f5ad964c14627b7c25
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.AlphaPower.alphaEqns_sound
----
-
 # Soundness of the alpha formula
 
 For all natural numbers $X,b,N$: if $\mathrm{Alpha}(X,b,N)$ holds then $b>3$ and

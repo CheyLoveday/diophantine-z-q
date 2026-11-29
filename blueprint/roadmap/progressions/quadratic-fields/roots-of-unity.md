@@ -1,12 +1,3 @@
----
-article_id: af_4072501e0104210161b82c54
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Progressions.Qsqrt.torsionOrder_le_six, ZInQ.Progressions.torsionOrder_le_six_of_finrank_eq_two, ZInQ.Progressions.le_six_of_totient_le_two
----
-
 # Roots of unity in a quadratic field
 
 Let $K$ be a number field of degree $2$, for example $K=\mathbb Q(\sqrt d)$ with $d$ an integer

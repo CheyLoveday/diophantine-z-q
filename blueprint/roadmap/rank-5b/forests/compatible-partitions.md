@@ -1,12 +1,3 @@
----
-article_id: af_2c86e0e0fe0bfd67cf558526
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.Sec3.card_setA, ZInQ.RouteK.Rank5b.Sec3.Resp, ZInQ.RouteK.Rank5b.Sec3.part_iterate, ZInQ.RouteK.Rank5b.Sec3.part_root, ZInQ.RouteK.Rank5b.Sec3.mem_part_iff_root, ZInQ.RouteK.Rank5b.Sec3.root_mem_rootsOf, ZInQ.RouteK.Rank5b.Sec3.root_eq_self, ZInQ.RouteK.Rank5b.Sec3.setA, ZInQ.RouteK.Rank5b.Sec3.bS
----
-
 # Set partitions compatible with a forest
 
 Let $f$ be a forest on a finite set $V$, with root map $r$ and set of roots $R$ (its fixed points);

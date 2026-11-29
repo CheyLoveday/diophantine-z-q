@@ -1,11 +1,3 @@
----
-article_id: af_6385092d64ac688111cfe743
-declaration: def
-origin: cited
-statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves89.milneProp207At3
----
-
 # Multiplication by 3 on an abelian scheme is finite étale
 
 For every scheme $S$ over $\mathbb Z[1/30]$ and every abelian scheme $\mathcal A$ of relative

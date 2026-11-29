@@ -1,11 +1,3 @@
----
-article_id: af_d2ff03c36320c9d4adfb775e
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.RouteK.Rank5b.Sec3.redeiG, ZInQ.RouteK.Rank5b.Sec3.kappa, ZInQ.RouteK.Rank5b.Sec3.Recip, ZInQ.RouteK.Rank5b.gBit
----
-
 # Rédei's $g$ from the bits
 
 Let $V$ be a finite set with bits $a_{ij}\in\mathbb F_2$ ($i,j\in V$) and $y_i,z_i\in\mathbb F_2$

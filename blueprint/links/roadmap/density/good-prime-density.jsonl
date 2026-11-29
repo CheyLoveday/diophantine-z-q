@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/density/good-prime-density.md"}], "object": [{"location": {"declaration": "ZInQ.GoodPrimeDensity"}, "role": "states"}], "status": "formalized", "kind": "def", "id": "af_29abbfd2fa0578234d0d8337", "extensions": {"org.autoform": {"origin": "bridged"}}}

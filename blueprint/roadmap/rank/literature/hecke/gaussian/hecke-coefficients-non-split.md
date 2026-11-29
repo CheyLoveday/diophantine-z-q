@@ -1,12 +1,3 @@
----
-article_id: af_4fae51cd3c41dd67776b0ae9
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeFE.heckeCoeff_two_pow, ZInQ.Contrib.HeckeFE.heckeCoeff_pow_of_dvd, ZInQ.Contrib.HeckeFE.heckeCoeff_prime_of_dvd, ZInQ.Contrib.HeckeFE.heckeCoeff_inert
----
-
 # The Hecke coefficients at the primes that do not split
 
 Let $\lambda_d(n)$ be the [Hecke coefficients](hecke-coefficients.md).

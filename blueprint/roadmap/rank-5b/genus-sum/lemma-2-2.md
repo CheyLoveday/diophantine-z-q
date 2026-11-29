@@ -1,12 +1,3 @@
----
-article_id: af_54e095f634bcf554fe3b23f1
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.Sec3.kappa_add_kappa, ZInQ.RouteK.Rank5b.Sec3.kappa_eq_kappa, ZInQ.RouteK.Rank5b.Sec3.colSum_lapl, ZInQ.RouteK.Rank5b.Sec3.colSum, ZInQ.RouteK.Rank5b.Sec3.pmin_lapl_offdiag, ZInQ.RouteK.Rank5b.Sec3.kappa_eq_forests, ZInQ.RouteK.Rank5b.Sec3.isTransv_pair, ZInQ.RouteK.Rank5b.Sec3.kappa_eq_pmin
----
-
 # The cofactors of the Laplacian (Lemma 2.2)
 
 Let $a$ be bits on a finite set $V$, let $B\subseteq V$, and let $c_v=\sum_{u\in B}(L_B)_{uv}$ be the

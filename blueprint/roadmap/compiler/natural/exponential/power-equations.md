@@ -1,11 +1,3 @@
----
-article_id: af_94ef7a6085b4f93bd757c8e6
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.AlphaPower.PowEqns
----
-
 # The power formula
 
 For natural numbers $P,Q,R$, the *power formula* $\mathrm{Pow}(P,Q,R)$ is the disjunction of

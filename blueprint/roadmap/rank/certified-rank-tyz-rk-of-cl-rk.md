@@ -1,12 +1,3 @@
----
-article_id: af_eaec6c44ec66c40079c070d8
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.certifiedRankTYZRk_of_certifiedRankTYZClRk, ZInQ.RouteK.Redei.certifiedRankTYZRk_of_oddGClStatement
----
-
 # CR₃^TYZ_Cl,Rk implies CR₃^TYZ,Rk
 
 The hypothesis CR₃^TYZ_Cl,Rk implies CR₃^TYZ,Rk: if every squarefree positive $d\equiv5\pmod8$ with

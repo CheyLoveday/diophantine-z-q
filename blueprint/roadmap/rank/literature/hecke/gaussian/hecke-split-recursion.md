@@ -1,12 +1,3 @@
----
-article_id: af_ff49080ebb824f9a3de82ab5
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeFE.HeckePrimePowSplit, ZInQ.Contrib.HeckeFE.heckePrimePowSplit, ZInQ.Contrib.HeckeFE.HeckePrimePow, ZInQ.Contrib.HeckeFE.heckePrimePow_of_split
----
-
 # The Hecke relation at prime powers
 
 Let $d$ be a natural number and $\lambda_d$ the [Hecke coefficients](hecke-coefficients.md).

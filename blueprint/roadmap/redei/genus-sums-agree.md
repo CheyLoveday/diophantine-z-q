@@ -1,12 +1,3 @@
----
-article_id: af_8b9b8626f2736c4c06330576
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.T5bCl_eq_T5b', ZInQ.RouteK.Rank5b.T5bCl_eq_T5b
----
-
 # The genus sum of class numbers is the genus sum of Rédei bits
 
 Let $d$ be odd and squarefree. Then

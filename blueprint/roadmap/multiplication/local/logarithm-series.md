@@ -1,12 +1,3 @@
----
-article_id: af_386c166797b3bc6c814dbce0
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.uSeries_eq, ZInQ.Mult.invDiffSeries_ode, ZInQ.Mult.coeff_formalLog_genE
----
-
 # The formal logarithm of $E$ is a binomial series
 
 For the generator curve $E:y^2=x^3-d^2x$ ($A=-d^2$, $d=75-53s$), with $z=-x/y$:

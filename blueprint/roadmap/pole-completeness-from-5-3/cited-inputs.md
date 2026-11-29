@@ -1,11 +1,3 @@
----
-article_id: af_da5f38b69bfe3d6aee9db599
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Manuscript.SelmerTwoPower.CasselsIVThm11Elliptic, ZInQ.Manuscript.SelmerTwoPower.CasselsIVThm11
----
-
 # The cited input: Cassels' Theorem 1.1
 
 Write $E_\ell:y^2=x(x-\ell)(x+3\ell)$. Besides Theorem 5.3 and a point of infinite order on each curve, the

@@ -1,11 +1,3 @@
----
-article_id: af_a0ae73f7c6e778d1cb6682ec
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.RouteK.Rank5b.gCl, ZInQ.RouteK.Rank5b.QNeg, ZInQ.RouteK.Rank5b.QNeg.factNotIsSquare, ZInQ.RouteK.Rank5b.QNeg.numberField
----
-
 # The genus class number
 
 For a natural number $n$ let $\mathbb Q(\sqrt{-n})$ be the quadratic algebra

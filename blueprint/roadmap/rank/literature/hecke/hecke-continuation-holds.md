@@ -1,12 +1,3 @@
----
-article_id: af_ac32eba3c4e55b2d64468602
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.heckeContinuation, ZInQ.Contrib.heckeContinuation_of_gaussPointCount, ZInQ.Contrib.heckeContinuation_functionalEquation5_of_gaussPointCount
----
-
 # Hecke's continuation holds
 
 1. [Gauss's point count](gauss/gauss-point-count.md) implies

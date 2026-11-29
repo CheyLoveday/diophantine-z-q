@@ -1,11 +1,3 @@
----
-article_id: af_07b61cae8c50eaaa6ef18746
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.PoleCompleteness, ZInQ.polePoly, ZInQ.PoleSoluble, ZInQ.poleS0
----
-
 # Pole completeness
 
 For $B\in\mathbb Q$ and witnesses $b_0,\ldots,b_5,e,z,r_1,r_2,w\in\mathbb Q$ put

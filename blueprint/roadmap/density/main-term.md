@@ -1,12 +1,3 @@
----
-article_id: af_1bd828f44c272f8fab347e55
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Density.phi_CL_lower, ZInQ.Density.summable_vonMangoldt_div_rpow
----
-
 # The main term: the Dirichlet series of $C_L$
 
 For a set $S$ of natural numbers and real $x>1$ put $\Phi_S(x)=\sum_{n\in S}(\log n)/n^x$. For every

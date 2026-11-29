@@ -1,12 +1,3 @@
----
-article_id: af_ce3c30d97ae1262bb24c3776
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank.delta_eq_one_iff, ZInQ.RouteK.Rank.deltaHom_ker_eq, ZInQ.RouteK.Rank.not_isSquare_two_rat, ZInQ.RouteK.Rank.rat_two_ne_zero, ZInQ.RouteK.Rank.rat_d_ne_zero
----
-
 # The kernel of the descent map over the rationals
 
 Let $d$ be a positive integer. For $P\in C_d(\mathbb Q)$,

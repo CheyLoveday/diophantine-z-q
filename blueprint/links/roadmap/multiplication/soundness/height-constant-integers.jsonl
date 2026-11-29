@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/soundness/height-constant-integers.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.height_constants_int"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_568e8584779f54fac930a6ab", "extensions": {"org.autoform": {"origin": "bridged"}}}

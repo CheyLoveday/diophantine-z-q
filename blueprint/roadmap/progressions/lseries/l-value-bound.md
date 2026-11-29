@@ -1,12 +1,3 @@
----
-article_id: af_00cb29ee2a96209295abbc9f
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Progressions.norm_LFunction_le, ZInQ.Progressions.norm_LFunction_le_of_one_lt, ZInQ.Progressions.norm_LFunction_one_le, ZInQ.Progressions.sum_norm_char_div_cpow_le, ZInQ.Progressions.LFunction_one_le_of_forall_one_lt
----
-
 # A bound for $L(\sigma,\chi)$ near $1$
 
 Let $q\ge1$, let $\chi$ be a nonprincipal Dirichlet character modulo $q$, and let $L(s,\chi)$

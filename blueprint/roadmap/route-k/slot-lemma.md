@@ -1,12 +1,3 @@
----
-article_id: af_4c043865e6c0472162a6da42
-declaration: lemma
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.exists_prime_slot, ZInQ.RouteK.exists_prime_slot_bits
----
-
 # The slot lemma
 
 Let $S$ be a finite set of odd primes with signs $\varepsilon_p\in\{\pm1\}$ ($p\in S$), let $a$

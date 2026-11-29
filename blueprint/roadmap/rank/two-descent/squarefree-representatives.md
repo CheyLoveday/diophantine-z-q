@@ -1,11 +1,3 @@
----
-article_id: af_58c1c55a4c56a997a6d9dadf
-declaration: def
-origin: background
-statement: formalized
-lean: ZInQ.RouteK.Rank.sqfRep, ZInQ.RouteK.Rank.sqfRep_squarefree, ZInQ.RouteK.Rank.sqc_sqfRep, ZInQ.RouteK.Rank.sqfRep_ne_zero, ZInQ.RouteK.Rank.sqfRep_injective, ZInQ.RouteK.Rank.exists_squarefree_sqc_class, ZInQ.RouteK.Rank.exists_squarefree_sqc, ZInQ.RouteK.Rank.exists_squarefree_sqc_int, ZInQ.RouteK.Rank.sqEq_sqfRep
----
-
 # Squarefree representatives of rational square classes
 
 Every nonzero integer, and every nonzero rational number, has the square class of a squarefree

@@ -1,11 +1,3 @@
----
-article_id: af_483a20b96430ad2a299bf085
-declaration: def
-origin: cited
-statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves89.milneCanonicalModelPrint
----
-
 # A model on which Galois acts as on the moduli objects is canonical
 
 For every proper smooth curve $M$ over $\mathbb Q$ with a uniformization $\psi$ of $M(\mathbb C)$ by

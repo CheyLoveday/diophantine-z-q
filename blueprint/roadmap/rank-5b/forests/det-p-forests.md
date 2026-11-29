@@ -1,12 +1,3 @@
----
-article_id: af_5437e80e0ce471523d91b094
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.Sec3.det_Pmat, ZInQ.RouteK.Rank5b.Sec3.Pmat, ZInQ.RouteK.Rank5b.Sec3.card_eq_of_isTransv, ZInQ.RouteK.Rank5b.Sec3.sum_transv, ZInQ.RouteK.Rank5b.Sec3.sum_powerset_sum
----
-
 # The determinant of $P(c,d)$ as a forest sum
 
 Let $a$ be bits on a finite set $V$, $L=L_V$ their Laplacian, and $c,d\in\mathbb F_2^V$, with

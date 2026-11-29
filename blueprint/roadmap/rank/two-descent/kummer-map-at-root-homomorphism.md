@@ -1,12 +1,3 @@
----
-article_id: af_1791c5f472904e967cc025eb
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank.kummerAt_add, ZInQ.RouteK.Rank.kummerAtHom, ZInQ.RouteK.Rank.kummerAt_neg, ZInQ.RouteK.Rank.kummerAt_root_ne_zero, ZInQ.RouteK.Rank.add_tRootPt_x, ZInQ.RouteK.Rank.kummerAt_add_tRootPt, ZInQ.RouteK.Rank.mul_addX_sub_eq
----
-
 # The Kummer map at a root is a homomorphism
 
 Let $K$ be a field with $2\ne0$, let $b\in K^\times$, and let $e\in K$ be a root of $x^3+bx$. Then

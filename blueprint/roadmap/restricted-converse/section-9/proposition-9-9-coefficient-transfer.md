@@ -1,12 +1,3 @@
----
-article_id: af_45ac59bf4014bb2c454ed7b4
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Boolean.missingAddressNode, ZInQ.Contrib.CloudB3RC53.MissingAddressNode, ZInQ.Manuscript.RC.Boolean.coefficient_transfer, ZInQ.Manuscript.RC.Boolean.difference_estimate, ZInQ.Manuscript.RC.Boolean.missingAddressNode_gt
----
-
 # Proposition 9.9: finite coefficient transfer
 
 Assume, as hypotheses of the theorem, the inequalities $M>c_{\det}$, $M>B+2c_{\det}$ and

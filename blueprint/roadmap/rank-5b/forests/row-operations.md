@@ -1,12 +1,3 @@
----
-article_id: af_b3410f5f52da6a8ac84cdc02
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.Sec3.pmin_expand_row, ZInQ.RouteK.Rank5b.Sec3.pmin_updateRow_sum, ZInQ.RouteK.Rank5b.Sec3.pmin_updateRow_add, ZInQ.RouteK.Rank5b.Sec3.pmin_eq_zero_of_row_eq
----
-
 # Row operations on minors over $\mathbb F_2$
 
 Let $V$ be a finite set, $M$ a $V\times V$ matrix over $\mathbb F_2$, $R,C\subseteq V$, and let

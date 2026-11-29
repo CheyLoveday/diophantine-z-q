@@ -1,12 +1,3 @@
----
-article_id: af_e138ccfd67060a15d34203cb
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.goodPrimeAP_of_greenTaoDense
----
-
 # 22P_AP from Green–Tao and Proposition D
 
 Assume Szemerédi's theorem in the primes (every set of primes of positive relative upper density

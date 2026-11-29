@@ -1,12 +1,3 @@
----
-article_id: af_2a5124708aae5ffef3d413e4
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.PoleS12.casselsTatePairingCurvesPS_of_casselsIV, ZInQ.Manuscript.SelmerTwoPower.casselsTatePairingPS_of_casselsIV, ZInQ.Manuscript.PoleS12.CasselsTatePairingCurvesPS, ZInQ.Manuscript.SelmerTwoPower.CasselsTatePairingPS
----
-
 # The Cassels–Tate pairing in Poonen and Stoll's form, from Cassels' Theorem 1.1
 
 Assume [Cassels' Theorem 1.1](cited-inputs.md). Let $\ell$ be a positive squarefree integer with

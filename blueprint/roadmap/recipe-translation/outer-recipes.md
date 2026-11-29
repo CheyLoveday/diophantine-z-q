@@ -1,11 +1,3 @@
----
-article_id: af_1d325a779752858862833df4
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Syntax.closeRecipe, ZInQ.Syntax.mainRecipe, ZInQ.Syntax.valueUnionRecipe, ZInQ.Syntax.valueRecipe, ZInQ.Syntax.integersRecipe
----
-
 # The outer composition recipes
 
 Five composition recipes assemble the ordinary-value relation; each is built with one

@@ -1,11 +1,3 @@
----
-article_id: af_d6739f06268bd37f40432af4
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.RouteK.Selmer.Cov, ZInQ.RouteK.Selmer.Loc, ZInQ.RouteK.Selmer.SqEq, ZInQ.RouteK.Selmer.SqEq.refl, ZInQ.RouteK.Selmer.SqEq.symm, ZInQ.RouteK.Selmer.SqEq.trans, ZInQ.RouteK.Selmer.SqEq.mul, ZInQ.RouteK.Selmer.sqEq_iff_isSquare_mul
----
-
 # The 2-coverings of a congruent number curve
 
 Let $K$ be a field and $d,a,b\in K$. The *2-covering* of $C_d:y^2=x^3-d^2x$ attached to $(a,b)$

@@ -1,12 +1,3 @@
----
-article_id: af_f3af5db39f93c4e0e72fefa1
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Even.CentralLengthInput.E7, ZInQ.Manuscript.RC.Even.CentralLengthInput, ZInQ.Manuscript.RC.Even.E7_of_lengths
----
-
 # (E.7): the central valuation before the local terms
 
 Assume the exact sequences of the central calibration at one corank-zero constituent, with their

@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/progressions/lseries/complex-lower-bound.md"}], "object": [{"location": {"declaration": "ZInQ.Progressions.norm_LFunction_one_ge_of_sq_ne_one"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_b9c9b6d9b611b2069c5cf24c", "extensions": {"org.autoform": {"origin": "background"}}}

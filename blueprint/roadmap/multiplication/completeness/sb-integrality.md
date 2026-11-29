@@ -1,12 +1,3 @@
----
-article_id: af_2bcee6844345efa5d9d63278
-declaration: lemma
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.tests_integral_old
----
-
 # Integrality of the tests at the old primes
 
 Let $n_1,n_2,n_3\in\mathbb Z$ and $h\in\mathbb Z$

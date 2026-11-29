@@ -1,7 +1,3 @@
----
-article_id: af_be201c52caf2a875ae3c6986
----
-
 # Ambiguous classes and genus characters
 
 This section is the genus theory of $K=\mathbb Q(\sqrt{-n})$, in the notation of the chapter:

@@ -1,12 +1,3 @@
----
-article_id: af_693910cd64a837201872eb1d
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.KSplit.app_nonempty_seed, ZInQ.Manuscript.RC.KSplit.NoSeedTraceData.cong_eight, ZInQ.Manuscript.RC.Wiring.ksplitCongruence_of_traceData, ZInQ.Manuscript.RC.KSplit.dphi_expansion, ZInQ.Manuscript.RC.KSplit.thetaMul_sub_self_inTwoO, ZInQ.Manuscript.RC.KSplit.G4a_of_improved_bound, ZInQ.Manuscript.RC.KSplit.G4b_of_shell, ZInQ.Manuscript.RC.KSplit.transport_lower_bound
----
-
 # Proposition G.4: the nonempty $K$-split seed, (G.4a)–(G.4d)
 
 Let $\ell>0$ be squarefree with $\ell\equiv11\pmod{12}$, let $k$ be odd and squarefree with a prime

@@ -1,7 +1,3 @@
----
-article_id: af_c1605d3922671d7aec32be48
----
-
 # Pole completeness from the restricted converse
 
 This chapter belongs to Elliot's route to the pole input. Section 5.1 of the manuscript derives

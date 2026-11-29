@@ -1,12 +1,3 @@
----
-article_id: af_ad256a291ee0bbf3ce207f51
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Density.sum_card_badSet_large_le, ZInQ.Density.BadSetOf, ZInQ.Density.latticePts, ZInQ.Density.card_latticePts_le, ZInQ.Density.card_badSet_le_latticePts, ZInQ.Density.card_badSet_le, ZInQ.Density.sum_card_latticePts_le, ZInQ.Density.sum_inv_sq_le_of_gt
----
-
 # The primes bad at a large $\ell$
 
 For every prime $\ell$ and every $N$,

@@ -1,7 +1,3 @@
----
-article_id: af_3ff0d28b75c33ee21c5018c8
----
-
 # From the Rédei matrix to Rédei's bits
 
 For an odd number $d$ and a nonempty set $B$ of its primes, the Rédei matrix of $d_B$ is the

@@ -1,12 +1,3 @@
----
-article_id: af_38d0094a627fbd5bd12b0d7a
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Density.pointCount_eq, ZInQ.Density.jac, ZInQ.Density.jac_sq_mul, ZInQ.Density.jac_zero, ZInQ.Density.sum_quadraticChar_shift_mul, ZInQ.Density.sum_quadraticChar_shift_mul_self, ZInQ.Density.jac_eq_cubicCharSum, ZInQ.Density.card_mod_two_eq_card_fixed
----
-
 # Character sums for the curves $y^2=x^3+ax$
 
 Let $p$ be an odd prime, $\chi$ the quadratic character of $\mathbb F_p$, and for $a\in\mathbb F_p$

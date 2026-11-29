@@ -1,12 +1,3 @@
----
-article_id: af_5761acda607c06e6a2c8830e
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.Sec3.genusSum5b_eq_forest, ZInQ.RouteK.Rank5b.Sec3.markH, ZInQ.RouteK.Rank5b.Sec3.markW_eq, ZInQ.RouteK.Rank5b.Sec3.rootsOf_restrict, ZInQ.RouteK.Rank5b.Sec3.prod_markH_restrict, ZInQ.RouteK.Rank5b.Sec3.even_card_roots, ZInQ.RouteK.Rank5b.Sec3.sum_compat_marked
----
-
 # The genus sum as a forest sum
 
 Let $a,y,z$ be bits on a finite set $V$ that satisfy reciprocity, with $y(V)=0$. Then

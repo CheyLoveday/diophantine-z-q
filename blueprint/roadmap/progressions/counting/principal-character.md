@@ -1,12 +1,3 @@
----
-article_id: af_196a7d0bc107ac1eb0ad0837
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Progressions.log_div_sub_le_re_twistedSum_one_sub, ZInQ.Progressions.twistedSum_one_eq, ZInQ.Progressions.sum_nonunit_vonMangoldt_div_le_log
----
-
 # The principal character
 
 Let $q\ge1$ and let $1\le y\le x$ be real. Then

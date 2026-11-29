@@ -1,7 +1,3 @@
----
-article_id: af_b47d87e0687b086aa9b06a94
----
-
 # The restricted converse (Theorem 5.3)
 
 This chapter belongs to Elliot's route to the pole input. For a positive squarefree $\ell$ write

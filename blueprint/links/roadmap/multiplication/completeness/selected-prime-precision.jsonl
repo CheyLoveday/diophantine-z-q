@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/completeness/selected-prime-precision.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.tests_precision_selected"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_fa1b877a814d1f44d00860a6", "extensions": {"org.autoform": {"origin": "bridged"}}}

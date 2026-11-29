@@ -1,12 +1,3 @@
----
-article_id: af_1d54d5a58795ae4f9efb72ed
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank.certifiedRankTYZ_of_certifiedRankTYZRk
----
-
 # CR₃^TYZ from CR₃^TYZ,Rk
 
 > **Partly removed from the Lean development.** Some Lean declarations of this page were removed from this fork's main with the congruent-number route (fork issue #77; they are at the tag `route-k-final`): `ZInQ.RouteK.Rank.certifiedRankTYZ_of_certifiedRankTYZRk'`. The page belongs to the congruent-number route; [Elliot's route](../main/main-theorem.md) is the other route to the same theorem.

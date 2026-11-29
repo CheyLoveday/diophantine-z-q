@@ -1,12 +1,3 @@
----
-article_id: af_5a63633a89df04f85427aa08
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Selmer.cov_iff_loc
----
-
 # The x-form of a covering
 
 Let $K$ be a field and $d,a,b\in K$ with $a,b\ne0$. Then the 2-covering $D_{a,b}$ of $C_d$ is

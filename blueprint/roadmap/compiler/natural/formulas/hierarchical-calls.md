@@ -1,12 +1,3 @@
----
-article_id: af_ea81bd9a2a023d05a58dca6e
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Compiler.Natural.toCircuit_item1, ZInQ.Compiler.Natural.toCircuit_natRel_iff, ZInQ.Compiler.Natural.toCircuit_natRel_iff_of_mspec, ZInQ.Compiler.Natural.toCircuit_andM_natRel_iff, ZInQ.Compiler.Natural.toCircuit_wellScoped, ZInQ.Compiler.Natural.toCircuit_poly
----
-
 # Circuits of hierarchical constructions
 
 Let a natural construction with $k$ inputs in hierarchical mode end with formula $\varphi$

@@ -1,11 +1,3 @@
----
-article_id: af_2d2281466e57d370cab30691
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.canonHeight
----
-
 # The canonical height on $C(K_0)$
 
 For $T\in C(K_0)$ the canonical height $\widehat h(T)$ is defined by

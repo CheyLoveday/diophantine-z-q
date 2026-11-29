@@ -1,12 +1,3 @@
----
-article_id: af_9515e2649a11e19dea7ae106
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Selmer.loc_real_iff, ZInQ.RouteK.Selmer.loc_real_iff_int
----
-
 # Local solubility at the real place
 
 Let $d>0$ and $a,b\ne0$ be real numbers. Then the covering $D_{a,b}$ of $C_d$ is soluble over

@@ -1,7 +1,3 @@
----
-article_id: af_43f79d37b581d6b3a0dda067
----
-
 # The statements of the main theorem
 
 This chapter states the target and the inputs that the [main theorem](../main/README.md) is assembled from.

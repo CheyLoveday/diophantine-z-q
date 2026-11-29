@@ -1,11 +1,3 @@
----
-article_id: af_05345694b5393db6bfc8d09c
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.RouteK.Config.IsSol, ZInQ.RouteK.Config.sols, ZInQ.RouteK.Unknowns, ZInQ.RouteK.Unknowns.first, ZInQ.RouteK.Config.monsky, ZInQ.RouteK.Config.E1, ZInQ.RouteK.Config.E2, ZInQ.RouteK.twoAdicRows, ZInQ.RouteK.Config.D, ZInQ.RouteK.dot
----
-
 # The Selmer system of a configuration
 
 Let $\mathcal C$ be a configuration on $S$. The *Selmer system* $\Sigma(\mathcal C)$ has the

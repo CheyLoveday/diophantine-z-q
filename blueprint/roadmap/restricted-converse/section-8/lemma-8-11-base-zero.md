@@ -1,12 +1,3 @@
----
-article_id: af_e71ff3e7bc043aee61761d57
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Wiring.baseZeroTarget_of_LF, ZInQ.Manuscript.RC.Wiring.BaseZeroTarget
----
-
 # Lemma 8.11: the base has zero coordinate if the derivative vanishes
 
 Assume [the cited results](../printed-results.md) (the conductor-one height formula of Cai, Shu and Tian)

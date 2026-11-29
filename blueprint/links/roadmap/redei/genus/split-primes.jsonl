@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/redei/genus/split-primes.md"}], "object": [{"location": {"declaration": "ZInQ.RouteK.Redei.exists_absNorm_eq_of_isSquare"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_517b72bb2aa877d83ed4c2b0", "extensions": {"org.autoform": {"origin": "bridged"}}}

@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/model/heights/duplication-height-bounds.md"}], "object": [{"location": {"declaration": "ZInQ.hx_two_smul_bounds"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_46e2e02d9175f335f680763a", "extensions": {"org.autoform": {"origin": "cited"}}}

@@ -1,12 +1,3 @@
----
-article_id: af_2dc0f828534b9cfa7c8927b7
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Density.deltaL_ge, ZInQ.Density.QL, ZInQ.Density.modSet, ZInQ.Density.ML, ZInQ.Density.ML_eq, ZInQ.Density.crt, ZInQ.Density.cond, ZInQ.Density.AL, ZInQ.Density.card_AL, ZInQ.Density.totient_ML, ZInQ.Density.deltaL, ZInQ.Density.deltaL_eq, ZInQ.Density.isUnit_of_mem_AL, ZInQ.Density.CL, ZInQ.Density.mem_CL
----
-
 # The residue set $A_L$ and the primes $C_L$
 
 For $L\ge1$ let $Q_L$ be the set of primes $\ell$ with $5\le\ell\le L$ and $\ell\equiv1\pmod4$, and

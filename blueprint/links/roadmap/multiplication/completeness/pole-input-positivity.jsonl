@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/completeness/pole-input-positivity.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.pole_input_small"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_3d5bc95620f4cbe105bdc460", "extensions": {"org.autoform": {"origin": "bridged"}}}

@@ -1,12 +1,3 @@
----
-article_id: af_50b4fc418dbd73ea73a890cf
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Selmer.loc_padic_good_iff, ZInQ.RouteK.Selmer.loc_padic_good_even, ZInQ.RouteK.Selmer.loc_padic_good_of_units
----
-
 # Local solubility at odd primes not dividing d
 
 Let $p$ be an odd prime, $d$ a natural number with $p\nmid d$, and $a,b$ integers.

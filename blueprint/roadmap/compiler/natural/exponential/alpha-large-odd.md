@@ -1,12 +1,3 @@
----
-article_id: af_2cba4169bc3dc7a1dde3a9ae
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.AlphaPower.alphaZ_large_odd
----
-
 # Odd alpha values are unbounded
 
 Let $b>3$ and $a\in\mathbb N$. There is $k>0$ such that $u=\alpha_b(k)$ is odd and $u>2a$;

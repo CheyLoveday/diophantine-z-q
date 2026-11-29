@@ -1,12 +1,3 @@
----
-article_id: af_fd3bf20ee595365676439363
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeFE.CdFourier, ZInQ.Contrib.HeckeFE.cdFourier_of_oddGauss
----
-
 # The Fourier identity for $\omega_d$
 
 Let $\omega_d$ be the finite part of the [Hecke character](../gaussian/hecke-character.md) on

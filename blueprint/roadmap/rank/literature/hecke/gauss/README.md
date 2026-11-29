@@ -1,7 +1,3 @@
----
-article_id: af_f7839fae50b08b4f384080bf
----
-
 # Gauss's point count on $y^2=x^3-x$
 
 For a prime $p\equiv1\pmod4$, the number of solutions of $y^2=x^3-x$ over $\mathbb F_p$ is

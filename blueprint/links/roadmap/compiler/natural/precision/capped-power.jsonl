@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../../roadmap/compiler/natural/precision/capped-power.md"}], "object": [{"location": {"declaration": "ZInQ.Compiler.Precision.cappedArithmetic"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_9167b2d205b1fb00057ec7ea", "extensions": {"org.autoform": {"origin": "cited"}}}

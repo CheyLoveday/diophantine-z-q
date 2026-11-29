@@ -1,7 +1,3 @@
----
-article_id: af_732f9f5ed699c2a2810ef5c6
----
-
 # The outer recipes and their translation
 
 This chapter assembles the specified polynomial $P_*$ from the recipes of the specification and the

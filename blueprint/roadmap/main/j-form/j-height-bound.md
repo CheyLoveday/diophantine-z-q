@@ -1,11 +1,3 @@
----
-article_id: af_df88386e87dd78513b1a2952
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.JHeight.heightX, ZInQ.JHeight.JHeightBound
----
-
 # The $j$-form of the height hypothesis
 
 Let $\mathcal C$, $D$, $E_0$, $Q_R=R^{RE_0}$ and $C_{\rm cm}$ be as in the six-contact height

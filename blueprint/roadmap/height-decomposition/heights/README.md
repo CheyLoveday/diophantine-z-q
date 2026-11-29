@@ -1,7 +1,3 @@
----
-article_id: af_69c5c0d9102417c980cb9c28
----
-
 # Faltings 1983 and Faltings heights
 
 Let $K$ be a number field with absolute Galois group $G_K$, $A$ an abelian variety of dimension $g$

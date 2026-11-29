@@ -1,12 +1,3 @@
----
-article_id: af_fe72b2de76c3a7574c525947
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Wiring.evenUpper33b_of_RC11Inputs, ZInQ.Manuscript.RC.Wiring.EvenUpper33b, ZInQ.Manuscript.RC.Wiring.EvenUpperRC11Inputs
----
-
 # Proposition 7.13: the partitionable even upper bound (3.3b)
 
 Assume [the cited results](../printed-results.md) and the field `PreLeaves.even_upper` of [the remaining

@@ -1,12 +1,3 @@
----
-article_id: af_e30be41e56a6c26ccfce30c1
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Limits.ex_limits_outer_evaluation_5_2
----
-
 # (5.2): the evaluation identities
 
 There are no inputs beyond the data: a complex $C^0\to C^1\to C^2$ over a commutative ring, and a

@@ -1,12 +1,3 @@
----
-article_id: af_2dd1949250529505605e9374
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.redeiB_sum_entry, ZInQ.RouteK.Redei.redeiB_entry_eq_lapl
----
-
 # The Rédei matrix of $\mathbb Q(\sqrt{-d_B})$ in the bits
 
 Let $d$ be odd, $B$ a set of primes of $d$, $R$ the Rédei matrix of $d_B$, and $L_B$ the Laplacian

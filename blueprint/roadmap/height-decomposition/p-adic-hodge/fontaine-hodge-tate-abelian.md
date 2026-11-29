@@ -1,11 +1,3 @@
----
-article_id: af_2f0b2ecb3bf06eff5e1da42f
-declaration: def
-origin: cited
-statement: formalized
-lean: HDec.HSyn.OpenAddedLeaves31.fontaine1982HTAbVar
----
-
 # The Hodge–Tate theorem of Tate and Raynaud for abelian varieties
 
 The *Hodge–Tate statement* is the following assertion. Let $F$ be a finite extension of

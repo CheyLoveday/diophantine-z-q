@@ -1,11 +1,3 @@
----
-article_id: af_6199850ac174ea8ef03b093e
-declaration: def
-origin: background
-statement: formalized
-lean: ZInQ.Contrib.HeckeFE.unitOf, ZInQ.Contrib.HeckeFE.unitG, ZInQ.Contrib.HeckeFE.unitOf_eq_unitG, ZInQ.Contrib.HeckeFE.unitG_mul, ZInQ.Contrib.HeckeFE.unitOf_eq_zero_of_even, ZInQ.Contrib.HeckeAll.unitG_eq_zero_of_two_mul, ZInQ.Contrib.GaussFE.unitOf_primary
----
-
 # The primary unit of a Gaussian integer modulo 4
 
 For $(a,b)\in(\mathbb Z/4)^2$ the *primary unit* $u(a,b)\in\{0,\pm1,\pm i\}$ is given by the table

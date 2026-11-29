@@ -1,9 +1,3 @@
----
-article_id: af_57f9026e2107fde5a87ce794
-declaration: theorem
-origin: background
----
-
 # Point counts by the quadratic character
 
 > **The congruent-number route.** This page belongs to the congruent-number route to pole completeness, through Tian–Yuan–Zhang and Gross–Zagier. [Elliot's route](../../../main/main-theorem.md) is the other route to the same theorem. This page's Lean declarations are not on this fork's main (fork issue #77); the route's Lean is kept at the tag `route-k-final` and pinned upstream in elliotglazer/diophantine-z-q.

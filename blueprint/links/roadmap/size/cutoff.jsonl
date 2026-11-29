@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/size/cutoff.md"}], "object": [{"location": {"declaration": "ZInQ.Size.literal_cutoff"}, "role": "states"}, {"location": {"declaration": "ZInQ.Size.formal_multiple_succeeds"}}], "status": "formalized", "kind": "theorem", "id": "af_82d475d89100a55547a93a2b", "extensions": {"org.autoform": {"origin": "cited"}}}

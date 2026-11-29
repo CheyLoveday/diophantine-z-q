@@ -1,12 +1,3 @@
----
-article_id: af_80b1706d933142637d725534
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeFE.literature_hecke_fe_of_mult_split_gaussPointCount, ZInQ.Contrib.HeckeFE.literature_hecke_fe_of_gaussPointCount
----
-
 # Hecke's continuation for $d\equiv5\pmod8$ and the functional equation from Gauss's point count
 
 1. Suppose that, for every squarefree $d\equiv5\pmod8$, the Hecke coefficients are

@@ -1,12 +1,3 @@
----
-article_id: af_942eca1d1fd14af5abf9e6a7
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeFE.twistedL, ZInQ.Contrib.HeckeFE.blockEquiv, ZInQ.Contrib.HeckeFE.blockEquiv_apply, ZInQ.Contrib.HeckeFE.gz_block, ZInQ.Contrib.HeckeFE.gq_block, ZInQ.Contrib.HeckeFE.summable_twisted, ZInQ.Contrib.HeckeFE.twistedL_eq, ZInQ.Contrib.HeckeFE.twistedL_continuation, ZInQ.Contrib.HeckeFE.LSeries_eq_twistedL
----
-
 # Periodic twists of the lattice series and their continuation
 
 Let $M\ge1$ be a natural number and $c:(\mathbb Z/M)^2\to\mathbb C$ any function. Write a point

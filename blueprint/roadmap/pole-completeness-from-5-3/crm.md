@@ -1,12 +1,3 @@
----
-article_id: af_6db59bd7b65d9889031f009f
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.PoleRC.crm_of_restrictedConverse_proved_pt, ZInQ.Manuscript.PoleRC.CRM, ZInQ.Manuscript.PoleRC.PoleRCPointHyp
----
-
 # CR_M from Theorem 5.3, Lemma 5.4 and a point of infinite order
 
 $\mathrm{CR}_M$ is the statement: for every positive squarefree $\ell\equiv11\pmod{12}$, if the explicit

@@ -1,12 +1,3 @@
----
-article_id: af_8aaf1a22d4b77e78aed64094
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Symbols.finite_realization
----
-
 # Lemma 7.7: finite realization
 
 Let $m>0$ be even, let $P$ be a finite set of primes prime to $m$ (the old vertices), and let $X$ be a

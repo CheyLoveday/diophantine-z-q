@@ -1,12 +1,3 @@
----
-article_id: af_8cdce5281bc30c5c15ab28b2
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeFE.card_cd_affine_eq, ZInQ.Contrib.HeckeFE.sum_quadraticChar_twist, ZInQ.Contrib.HeckeFE.gaussSplit_of_one, ZInQ.Contrib.HeckeFE.gaussSplit_one_of_pointCount
----
-
 # The split primes for $C_d$ from the curve $y^2=x^3-x$
 
 For a prime $p$, $\left(\frac{\cdot}{p}\right)$ is the quadratic character of $\mathbb F_p$ (with

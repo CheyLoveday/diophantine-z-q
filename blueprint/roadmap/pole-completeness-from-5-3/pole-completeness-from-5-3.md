@@ -1,12 +1,3 @@
----
-article_id: af_d6f273f9b995f5e9f4b210c0
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV, ZInQ.Manuscript.PoleS12.SilvermanRank.poleCompleteness_of_pointHyp_casselsIV
----
-
 # Theorem 5.2 from Theorem 5.3
 
 Assume Theorem 5.3, [Cassels' Theorem 1.1](cited-inputs.md),

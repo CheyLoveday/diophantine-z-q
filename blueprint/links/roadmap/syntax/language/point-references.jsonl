@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/syntax/language/point-references.md"}], "object": [{"location": {"declaration": "ZInQ.Syntax.pointRef"}, "role": "states"}, {"location": {"declaration": "ZInQ.Syntax.generatorConstraints"}}], "status": "formalized", "kind": "def", "id": "af_98571fa7c1951b6d39aa53da", "extensions": {"org.autoform": {"origin": "cited"}}}

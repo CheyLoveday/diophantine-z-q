@@ -1,12 +1,3 @@
----
-article_id: af_9733bddb620eedb72f165079
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Progressions.norm_sum_mul_antitone_le, ZInQ.Progressions.norm_sum_Ioc_char_div_cpow_le, ZInQ.Progressions.norm_sum_Ioc_char_div_cpow_le_two_mul, ZInQ.Progressions.norm_sum_Ioc_char_log_div_cpow_le, ZInQ.Progressions.norm_sum_Ioc_char_log_div_cpow_le_two_mul, ZInQ.Progressions.norm_LFunction_sub_sum_le, ZInQ.Progressions.norm_tail_le, ZInQ.Progressions.norm_LSeries_logMul_sub_sum_le, ZInQ.Progressions.norm_tail_log_le
----
-
 # Tails of the twisted harmonic sums
 
 Let $q\ge1$ and let $\chi$ be a nonprincipal Dirichlet character modulo $q$. For all integers

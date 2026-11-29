@@ -1,11 +1,3 @@
----
-article_id: af_ac7f07c4998dd7227b235173
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Literature.RootNumberVanishing
----
-
 # Vanishing at the centre for $d\equiv5\pmod8$
 
 *Vanishing at the centre* is the following assertion. For every natural number $d$ with

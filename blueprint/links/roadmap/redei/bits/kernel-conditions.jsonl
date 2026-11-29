@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/redei/bits/kernel-conditions.md"}], "object": [{"location": {"declaration": "ZInQ.RouteK.Redei.redeiB_kernel_iff"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_af71ec8b6402e3bfe9544571", "extensions": {"org.autoform": {"origin": "bridged"}}}

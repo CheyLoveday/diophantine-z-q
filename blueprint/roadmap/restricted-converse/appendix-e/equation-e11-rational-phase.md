@@ -1,12 +1,3 @@
----
-article_id: af_ab3f718c58ed103aa809bfce
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.HalfIntegral.evenPhaseData_Ecurve, ZInQ.Manuscript.RC.Even.EvenPhaseData.E11, ZInQ.Manuscript.RC.Even.EvenPhaseData.minimum_sieved, ZInQ.Manuscript.RC.Even.EvenPhaseData, ZInQ.Manuscript.RC.AppE.evenPhaseData_of_prints
----
-
 # (E.11): the actual even form and its rational phase
 
 Assume Waldspurger's nonvanishing theorem together with the manuscript's local construction of a form

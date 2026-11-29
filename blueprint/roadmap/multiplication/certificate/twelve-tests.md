@@ -1,11 +1,3 @@
----
-article_id: af_37201bee3678c1995776dedf
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Mult.invX, ZInQ.Mult.zOf, ZInQ.Mult.Lam, ZInQ.Mult.testValues, ZInQ.Mult.testValues_eq
----
-
 # The twelve local tests
 
 Let $h,z_1,z_2,z_3,c_0,c_1,c_2,c_3\in\mathbb Z$ with $h\ne0$ and $h\ne c_0$. Put

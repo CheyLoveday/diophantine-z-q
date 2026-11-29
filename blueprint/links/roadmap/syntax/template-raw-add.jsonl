@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/syntax/template-raw-add.md"}], "object": [{"location": {"declaration": "ZInQ.Syntax.rawAddTemplate"}, "role": "states"}, {"location": {"declaration": "ZInQ.Syntax.rawAddTemplate_rel_iff"}}], "status": "formalized", "kind": "def", "id": "af_67ee9f551814beef54b38198", "extensions": {"org.autoform": {"origin": "cited"}}}

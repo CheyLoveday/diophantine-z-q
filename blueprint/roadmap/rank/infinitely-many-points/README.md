@@ -1,7 +1,3 @@
----
-article_id: af_53e71d1b0ac9008955103b28
----
-
 # The rank hypotheses as infinitely many rational points
 
 The positive-rank hypotheses CR₃^Rk, CR₃^TYZ,Rk, CR₃^TYZ_Cl,Rk and CR₃^DL,Rk conclude that a curve

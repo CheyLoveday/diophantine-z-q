@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/redei/redei-formula.md"}], "object": [{"location": {"declaration": "ZInQ.RouteK.Redei.redeiFormula"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_a7ef048d21dda4cff0b7a2de", "extensions": {"org.autoform": {"origin": "cited"}}}

@@ -1,12 +1,3 @@
----
-article_id: af_39e6d819d4d5f52d355e53cc
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.AddressGenuine.GaloisTraceModel.rulesUpTo_of_model, ZInQ.Manuscript.RC.AddressGenuine.coefficientRules_of_galois, ZInQ.Manuscript.RC.AddressGenuine.oddReadings_of_galois
----
-
 # Proposition F.5: the arithmetic realization of the coefficient rules
 
 Fix type data for primes (types read from residue classes, with sign coordinate $(p-1)/2\bmod2$), a

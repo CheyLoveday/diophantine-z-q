@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/assembly/value-templates/six-local-tests.md"}], "object": [{"location": {"declaration": "ZInQ.Assembly.Test"}, "role": "states"}, {"location": {"declaration": "ZInQ.Assembly.test_iff"}}], "status": "formalized", "kind": "def", "id": "af_b0daad8c7392a63e44c272db", "extensions": {"org.autoform": {"origin": "cited"}}}

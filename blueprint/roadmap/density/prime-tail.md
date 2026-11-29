@@ -1,12 +1,3 @@
----
-article_id: af_f41c88693d5caf730a097f9a
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Density.sum_inv_sq_le_of_primes_gt, ZInQ.Density.prime_tail, ZInQ.Density.sum_log_div_sq_le
----
-
 # The prime tail $\sum_{\ell>L}\ell^{-2}$
 
 For $L\ge2$ and every finite set $F$ of primes greater than $L$,

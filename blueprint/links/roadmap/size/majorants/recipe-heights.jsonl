@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/size/majorants/recipe-heights.md"}], "object": [{"location": {"declaration": "ZInQ.Size.recipe_heights"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_d0e912d16601dc066c2d89a6", "extensions": {"org.autoform": {"origin": "cited"}}}

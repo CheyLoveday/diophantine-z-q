@@ -1,12 +1,3 @@
----
-article_id: af_009cb01e3f509bfbfcdf0e67
-declaration: lemma
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.k0_identities, ZInQ.K0.totallyPositive_iff, ZInQ.k0_signs
----
-
 # Explicit identities in $K_0$
 
 With $s^2=2$, $\epsilon=1+s$, $\delta=3-s$ and $d=75-53s$, the following closed statements hold

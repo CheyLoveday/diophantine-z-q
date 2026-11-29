@@ -1,12 +1,3 @@
----
-article_id: af_d6e80d8f8fecb84fa0b32f92
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.GlueSweep.Ana.fivePrime_four_of_prints, ZInQ.Manuscript.RC.Nonvanishing.fivePrime_four, ZInQ.Manuscript.RC.GlueSweep.Ana.fivePrime_of_mem_integral
----
-
 # Proposition G.1: nonvanishing with at most five primes
 
 Assume the theorem of Hoffstein and Luo over newforms (the field `RCLeaves.hlPrint` of [the remaining

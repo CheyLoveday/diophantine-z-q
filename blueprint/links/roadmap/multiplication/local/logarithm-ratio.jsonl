@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/local/logarithm-ratio.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.ellLog_ratio"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_f3a82a28bda02069dfcbcf6c", "extensions": {"org.autoform": {"origin": "bridged"}}}

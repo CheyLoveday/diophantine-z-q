@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/route-k/slot-lemma.md"}], "object": [{"location": {"declaration": "ZInQ.RouteK.exists_prime_slot"}, "role": "states"}, {"location": {"declaration": "ZInQ.RouteK.exists_prime_slot_bits"}}], "status": "formalized", "kind": "lemma", "id": "af_4c043865e6c0472162a6da42", "extensions": {"org.autoform": {"origin": "bridged"}}}

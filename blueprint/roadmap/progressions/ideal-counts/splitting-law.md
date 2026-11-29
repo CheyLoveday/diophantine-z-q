@@ -1,12 +1,3 @@
----
-article_id: af_70c61a80fd63807e9c41e9ae
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Progressions.localEps_eq_legendreSym, ZInQ.Progressions.idealCount_prime_eq_legendreSym, ZInQ.Progressions.idealCount_prime_pow_eq_legendreSym, ZInQ.Progressions.IdealCount.idealCount_prime_eq_card_ringHom, ZInQ.Progressions.IdealCount.card_ringHom_eq_card_sqrt
----
-
 # The splitting law in $\mathbb Q(\sqrt d)$
 
 Let $K$ be a number field of degree $2$ and $d$ an integer that is not a square, such that

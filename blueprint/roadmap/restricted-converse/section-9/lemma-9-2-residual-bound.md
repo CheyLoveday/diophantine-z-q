@@ -1,12 +1,3 @@
----
-article_id: af_3ebc56590748296774071a2b
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.GlueSweep.Lim.ex_limits_residual_bound_final_lim, ZInQ.Manuscript.RC.GlueSweep.Lim.card_primeSetT_le_lim, ZInQ.Manuscript.RC.GlueSweep.Lim.card_places_add_ram_le_lim
----
-
 # Lemma 9.2: the reduced generic residual rank bound
 
 Assume four specializations of statements of Milne's *Arithmetic Duality Theorems* (PRINT), each read

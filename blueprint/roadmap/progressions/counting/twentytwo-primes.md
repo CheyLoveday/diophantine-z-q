@@ -1,12 +1,3 @@
----
-article_id: af_610b61cb31c5ec6a071c67ce
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Progressions.twentytwo_primes_of_twisted_bound, ZInQ.Progressions.twentytwo_primes_of_LFunction_lower_bound, ZInQ.Progressions.classSum_sub_ge, ZInQ.Progressions.sum_Ioc_classSum_le
----
-
 # Twenty-two primes from a twisted sum bound
 
 Let $q\ge3$ and $B\ge1$ be such that

@@ -1,12 +1,3 @@
----
-article_id: af_0801523fc56d54ae362f2d73
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Wiring.restrictedConverseGenuine_of_leaves
----
-
 # Theorem 5.3 from the cited results and the remaining hypotheses
 
 [The cited results](printed-results.md) and [the remaining hypotheses](remaining-hypotheses.md) imply

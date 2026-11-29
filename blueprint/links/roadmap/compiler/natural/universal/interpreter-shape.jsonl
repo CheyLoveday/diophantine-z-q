@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../../roadmap/compiler/natural/universal/interpreter-shape.md"}], "object": [{"location": {"declaration": "ZInQ.Compiler.Universal.interpreter_shape"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_a945a7f11fab24d207628760", "extensions": {"org.autoform": {"origin": "cited"}}}

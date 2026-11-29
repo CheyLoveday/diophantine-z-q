@@ -1,12 +1,3 @@
----
-article_id: af_931dc516fbf1a47b26d3762d
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Progressions.dedekindZeta_residue_ge, ZInQ.Progressions.log_golden_pos, ZInQ.Progressions.log_golden_lt_one
----
-
 # A lower bound for the residue of $\zeta_K$
 
 Let $d$ be an integer that is not the square of a rational number, $K=\mathbb Q(\sqrt d)$, and

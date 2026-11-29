@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/redei/genus/two-torsion.md"}], "object": [{"location": {"declaration": "ZInQ.RouteK.Redei.range_psi"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_e728f46695ae264ca2683c0b", "extensions": {"org.autoform": {"origin": "bridged"}}}

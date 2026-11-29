@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/recipe-translation/translation-soundness.md"}], "object": [{"location": {"declaration": "ZInQ.Translation.translate_sound"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_a4a51f1480d6d4e45b1adbe5", "extensions": {"org.autoform": {"origin": "cited"}}}

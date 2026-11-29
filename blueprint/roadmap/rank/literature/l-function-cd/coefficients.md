@@ -1,12 +1,3 @@
----
-article_id: af_0d90618f18c521de6389829f
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Literature.isMultiplicative_LFunction, ZInQ.Literature.LFunction_cd_apply
----
-
 # Every coefficient of $L(C_d,s)$
 
 With $a_n(E)$ the coefficients of $L(E,s)$ as in

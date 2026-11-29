@@ -1,11 +1,3 @@
----
-article_id: af_f2d81192cc842ffdc7021864
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Literature.completedL, ZInQ.Literature.FunctionalEquation5
----
-
 # The functional equation of $L(C_d,s)$ on the strip $0<\operatorname{Re}s<2$
 
 For a natural number $N$, a function $F:\mathbb C\to\mathbb C$ and a complex number $s$, the

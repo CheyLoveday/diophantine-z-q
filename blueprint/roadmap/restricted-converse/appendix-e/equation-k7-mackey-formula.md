@@ -1,12 +1,3 @@
----
-article_id: af_44677eb4d39b8933fd495f59
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.SelmerComplex.MackeyData.homologyMap_corCochains_comp_resCochains, ZInQ.Manuscript.RC.SelmerComplex.MackeyData.exists_of_finiteIndex, ZInQ.Manuscript.RC.SelmerComplex.res_cor_eq_zero_of_forall_conj
----
-
 # (K7): the Mackey formula for restriction of a corestriction
 
 Assume nothing: the Lean theorems take no named input.

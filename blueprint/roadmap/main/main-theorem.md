@@ -1,12 +1,3 @@
----
-article_id: af_85e6d577c7de0fa238d647e3
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.exists_bounded_integer_polynomial_defining_integers_of_sixContactMin_poleCompleteness
----
-
 # The main theorem by Elliot's route
 
 Assume the minimal height hypothesis and pole completeness. Then the target statement holds: some

@@ -1,12 +1,3 @@
----
-article_id: af_af48125e8f15fd2be2c39f83
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Compiler.Universal.runs_clear, ZInQ.Compiler.Universal.compile_correct_in, ZInQ.Compiler.Universal.runs_copyBlock, ZInQ.Compiler.Universal.runs_addBlock, ZInQ.Compiler.Universal.runs_doubleBlock, ZInQ.Compiler.Universal.runs_divModBlock
----
-
 # Arithmetic blocks of the interpreter
 
 The universal interpreter is assembled from primitive-program blocks, each with an entry

@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/main/main-theorem.md"}], "object": [{"location": {"declaration": "ZInQ.exists_bounded_integer_polynomial_defining_integers_of_sixContactMin_poleCompleteness"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_85e6d577c7de0fa238d647e3", "extensions": {"org.autoform": {"origin": "bridged"}}}

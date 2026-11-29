@@ -1,12 +1,3 @@
----
-article_id: af_8448b21c4b00ef65c1744e6c
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.Sec3.pmin_lapl_eq_sum_maps, ZInQ.RouteK.Rank5b.Sec3.compat, ZInQ.RouteK.Rank5b.Sec3.mem_compat
----
-
 # Expanding the diagonal of a Laplacian
 
 Let $a$ be bits on a finite set $V$, let $U\subseteq V$ with Laplacian $L_U$, and let

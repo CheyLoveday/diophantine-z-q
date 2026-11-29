@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/assembly/local-tests/test-completeness.md"}], "object": [{"location": {"declaration": "ZInQ.Assembly.test_complete"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_3cc8c949ef82de16f68343e5", "extensions": {"org.autoform": {"origin": "cited"}}}

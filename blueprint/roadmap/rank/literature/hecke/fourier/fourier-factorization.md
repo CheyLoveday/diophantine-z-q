@@ -1,12 +1,3 @@
----
-article_id: af_5ed949bb0ec0822d252f03c3
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeFE.g2Sum, ZInQ.Contrib.HeckeFE.oddSum, ZInQ.Contrib.HeckeFE.crt_injective, ZInQ.Contrib.HeckeFE.sum_crt, ZInQ.Contrib.HeckeFE.cexp_two_pi_I_int_mul, ZInQ.Contrib.HeckeFE.cexp_shift, ZInQ.Contrib.HeckeFE.intCast_emod_eq, ZInQ.Contrib.HeckeFE.fourierHat_cd_eq
----
-
 # The Fourier transform of $\omega_d$ splits into a 2-part and an odd part
 
 For $\nu\in\mathbb Z^2$ and a natural number $d$ define the *2-part* and the *odd part*

@@ -1,12 +1,3 @@
----
-article_id: af_e728f46695ae264ca2683c0b
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.range_psi
----
-
 # The ambiguous classes fill $\mathrm{Cl}[2]$
 
 Let $n$ be odd and squarefree and $\mathrm{Cl}$ the class group of the ring of integers of

@@ -1,12 +1,3 @@
----
-article_id: af_a7d3247a1721c2fdc44956a2
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Progressions.dedekindZeta_eq_riemannZeta_mul_LSeries_mul_prod, ZInQ.Progressions.dedekindZeta_eq_riemannZeta_mul_LSeries_mul_prod_of_legendreSym, ZInQ.Progressions.dedekindZeta_eq_mul_prod_of_localEps_eq, ZInQ.Progressions.IdealCount.hasProd_dedekindZeta
----
-
 # The factorization of $\zeta_K$
 
 Let $K$ be a number field of degree $2$, with $\varepsilon_p=a_K(p)-1$, let $q\ge1$, and let

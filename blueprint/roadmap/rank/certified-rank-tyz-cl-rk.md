@@ -1,11 +1,3 @@
----
-article_id: af_14de3402fad9780ec021699d
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.RouteK.Rank.CertifiedRankTYZClRk
----
-
 # The class-number hypothesis in positive-rank form
 
 The hypothesis CR₃^TYZ_Cl,Rk is the following assertion. Let $d$ be a squarefree positive integer

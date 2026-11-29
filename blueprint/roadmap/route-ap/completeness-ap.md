@@ -1,12 +1,3 @@
----
-article_id: af_98f7f4277ba89db8a533f9d6
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.multiply_complete_AP, ZInQ.Mult.slopes_of_int_AP, ZInQ.Mult.completeness_core_AP
----
-
 # Completeness of the multiplication template under field 2′
 
 Assume pole completeness and the slope representation under field 2′. For all $a,b\in\mathbb Z$,

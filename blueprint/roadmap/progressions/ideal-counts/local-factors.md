@@ -1,12 +1,3 @@
----
-article_id: af_8d805a936f9ffd67196f4d85
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Progressions.localEps, ZInQ.Progressions.localEps_mem, ZInQ.Progressions.idealCount_prime_pow, ZInQ.Progressions.exists_localFactor, ZInQ.Progressions.eq_localEps_of_idealCount_prime_pow, ZInQ.Progressions.idealCount_prime_pow_cases, ZInQ.Progressions.IdealCount.tsum_term_idealCount_prime_pow, ZInQ.Progressions.IdealCount.norm_localEps_le_one
----
-
 # Ideal counts at prime powers in a quadratic field
 
 Let $K$ be a number field of degree $2$ and $p$ a prime. Put $\varepsilon_p=a_K(p)-1$. Then

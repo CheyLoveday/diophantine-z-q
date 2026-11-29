@@ -1,12 +1,3 @@
----
-article_id: af_ff8d06cb95cda44e44c2a4bd
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Config.Partner.bijOn, ZInQ.RouteK.Config.Partner, ZInQ.RouteK.Config.erase, ZInQ.RouteK.Config.Partner.isSol_iff, ZInQ.RouteK.Config.Partner.solsEquiv, ZInQ.RouteK.Config.Partner.solsEquiv_symm_apply, ZInQ.RouteK.Config.Partner.card_sols, ZInQ.RouteK.Config.Partners, ZInQ.RouteK.Config.restrictLeft, ZInQ.RouteK.Config.Partners.isSol_iff, ZInQ.RouteK.Config.Partners.bijOn, ZInQ.RouteK.Config.Partners.card_sols
----
-
 # The partner lemma
 
 Let $\mathcal C$ be a configuration on $S$, let $r\in S$ be a glue prime ($c_r=1$), and let

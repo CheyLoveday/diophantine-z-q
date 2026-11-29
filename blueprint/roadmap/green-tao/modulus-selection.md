@@ -1,12 +1,3 @@
----
-article_id: af_181d4d375eb36f52e97b453c
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.GreenTaoDense.exists_prime_modulus_of_frequently_window, ZInQ.GreenTaoDense.exists_prime_scale_near, ZInQ.GreenTaoDense.card_window_le_card_quarter
----
-
 # Choosing the prime modulus
 
 Let $A$ be a set of natural numbers and $c_1>0$ such that

@@ -1,12 +1,3 @@
----
-article_id: af_3300e9c744df987b4cd001c8
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Literature.factNatGenerator, ZInQ.Literature.natGenerator_injective, ZInQ.Literature.exists_natGenerator_eq, ZInQ.Literature.northcott_natCard_residueField, ZInQ.Literature.ePadic, ZInQ.Literature.isUnit_intCast_iff, ZInQ.Literature.irreducible_natGenerator, ZInQ.Literature.maximalIdeal_eq_span, ZInQ.Literature.intCast_mem_maximalIdeal_pow_iff, ZInQ.Literature.natCast_mem_maximalIdeal_iff, ZInQ.Literature.residueEquiv, ZInQ.Literature.natCard_residueField
----
-
 # The places of $\mathbb Q$ and their completions
 
 A *finite place* $v$ of $\mathbb Q$ is a nonzero prime ideal of the ring of integers of

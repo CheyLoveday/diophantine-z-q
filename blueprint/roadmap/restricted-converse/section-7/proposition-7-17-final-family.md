@@ -1,12 +1,3 @@
----
-article_id: af_717b3fcd958db37e0f795da0
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Wiring.finalFamilyTarget_of, ZInQ.Manuscript.RC.Wiring.FinalFamilyTarget, ZInQ.Manuscript.RC.RCData.FinalFamilyAt
----
-
 # Proposition 7.17: one family for the two coefficient tests (3.9)
 
 Work with the interface data of [the remaining hypotheses](../remaining-hypotheses.md): the fixed

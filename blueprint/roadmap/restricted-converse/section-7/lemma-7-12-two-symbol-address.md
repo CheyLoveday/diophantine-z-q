@@ -1,12 +1,3 @@
----
-article_id: af_91b0b02411929769390cfde9
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Symbols.two_symbol_address
----
-
 # Lemma 7.12: two symbols on one address family
 
 Assume that $A_1$ and $A_2$ satisfy [the coefficient rules](lemma-7-6-coefficient-rules.md). Let

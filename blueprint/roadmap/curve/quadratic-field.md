@@ -1,11 +1,3 @@
----
-article_id: af_700260cec8870badbab91b60
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.K0, ZInQ.sqrt2, ZInQ.epsilon, ZInQ.delta, ZInQ.Zs
----
-
 # The field $K_0=\mathbb Q(\sqrt2)$
 
 Let $K_0=\mathbb Q(s)$ with $s^2=2$. Every element of $K_0$ is uniquely $u+vs$ with

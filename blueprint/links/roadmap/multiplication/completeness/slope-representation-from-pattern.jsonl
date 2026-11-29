@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/completeness/slope-representation-from-pattern.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.slopeRepresentation_of_fixedPrimePattern"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_4d2eb3a3ad4049b1c0d518d3", "extensions": {"org.autoform": {"origin": "bridged"}}}

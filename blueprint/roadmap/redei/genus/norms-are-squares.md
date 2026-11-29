@@ -1,12 +1,3 @@
----
-article_id: af_f8d08735ebb8c5676736f41b
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.isSquare_normZ_mod, ZInQ.RouteK.Redei.legBit_absNorm_span
----
-
 # Norms are squares modulo the primes of $n$
 
 Let $n\ge1$ be squarefree, $\mathcal O$ the ring of integers of $\mathbb Q(\sqrt{-n})$ and $q$ a

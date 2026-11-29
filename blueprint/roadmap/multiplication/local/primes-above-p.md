@@ -1,12 +1,3 @@
----
-article_id: af_6118f908eb3b95de3c300ea7
-declaration: lemma
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.primeR_split, ZInQ.Mult.primeP_inert, ZInQ.Mult.vp_ratCast, ZInQ.Mult.vp_star, ZInQ.Mult.vp_trace_ge
----
-
 # The primes of $\mathbb Z[\sqrt2]$ above an odd prime
 
 Let $p$ be an odd prime and $\sigma$ the conjugation $s\mapsto-s$ of $K_0$.

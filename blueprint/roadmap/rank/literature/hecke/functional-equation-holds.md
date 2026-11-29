@@ -1,12 +1,3 @@
----
-article_id: af_f2f311ced8f2038a4e9bb2fc
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.functionalEquation5, ZInQ.Contrib.GaussFE.literature_hecke_fe
----
-
 # The functional equation holds
 
 1. [Hecke's continuation for $d\equiv5\pmod8$](continuation-of-deuring.md) and

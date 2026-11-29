@@ -1,11 +1,3 @@
----
-article_id: af_9b28fae8f795e65f3a05f542
-declaration: def
-origin: background
-statement: formalized
-lean: ZInQ.Contrib.HeckeFE.gaussFEPair, ZInQ.Contrib.HeckeFE.isStrong_gaussFEPair, ZInQ.Contrib.HeckeFE.gaussLambda, ZInQ.Contrib.HeckeFE.gaussLambdaDual, ZInQ.Contrib.HeckeFE.mellinConvergent_gaussTheta, ZInQ.Contrib.HeckeFE.differentiable_gaussLambda, ZInQ.Contrib.HeckeFE.differentiable_gaussLambdaDual, ZInQ.Contrib.HeckeFE.gaussLambda_two_sub
----
-
 # The completed lattice functions and their functional equation
 
 For $a,b\in\mathbb R/\mathbb Z$ let $\theta_{a,b}$ and $\theta^*_{a,b}$ be the

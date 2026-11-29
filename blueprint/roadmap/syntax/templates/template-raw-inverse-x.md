@@ -1,11 +1,3 @@
----
-article_id: af_0cf9066cfeedfeb11ad119c7
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Syntax.rawInverseXTemplate, ZInQ.Syntax.rawInverseXTemplate_rel_iff
----
-
 # The inverse abscissa template
 
 The template $\mathtt{raw\_inverse\_x}$ has $7$ parameters and no witnesses: the point

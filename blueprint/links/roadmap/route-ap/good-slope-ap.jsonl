@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/route-ap/good-slope-ap.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.GoodSlopeAP"}, "role": "states"}, {"location": {"declaration": "ZInQ.Mult.OldBounds"}}], "status": "formalized", "kind": "structure", "id": "af_b9a22f7edc26632919f81c4e", "extensions": {"org.autoform": {"origin": "bridged"}}}

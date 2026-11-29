@@ -1,12 +1,3 @@
----
-article_id: af_7780cbcd8ca0c689a37fef93
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.O12.o12_charZero, ZInQ.Manuscript.RC.Odd.O12_diag, ZInQ.Manuscript.RC.O12.LocalBlocks
----
-
 # (O.12): the inertia identity at a ramified prime
 
 Fix a finite set $U$ and a natural number $p$; the manuscript's $U$ is a set of good primes and

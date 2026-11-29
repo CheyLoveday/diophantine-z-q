@@ -1,11 +1,3 @@
----
-article_id: af_b9a22f7edc26632919f81c4e
-declaration: structure
-origin: bridged
-statement: formalized
-lean: ZInQ.Mult.GoodSlopeAP, ZInQ.Mult.OldBounds
----
-
 # Slopes with poles at the old primes: field 2′
 
 For a real $B_0$, say that $t\in\mathbb Q$ satisfies *conditions 1, 2′, 3, 4 for $B_0$* if it

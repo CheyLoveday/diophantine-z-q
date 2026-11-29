@@ -1,11 +1,3 @@
----
-article_id: af_992a403e0ad362f5f8ed0ae8
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Syntax.templateLibrary, ZInQ.Syntax.templateLibrary_witnesses, ZInQ.Syntax.templateLibrary_wf
----
-
 # The template library
 
 The template library is the list of $23$ templates, in this order (index: name):

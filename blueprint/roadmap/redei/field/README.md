@@ -1,7 +1,3 @@
----
-article_id: af_ad255769dee55ca26b4508e8
----
-
 # The field $\mathbb Q(\sqrt{-n})$ and its primes
 
 As in the rest of the chapter, $n\ge1$ is an integer and $K=\mathbb Q(\omega)$ with

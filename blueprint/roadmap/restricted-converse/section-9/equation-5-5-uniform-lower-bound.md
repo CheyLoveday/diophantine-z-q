@@ -1,12 +1,3 @@
----
-article_id: af_d4a54d42e27c947b6b5ecdfd
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Uniform.uniform_lower_bound_of_switchProcess, ZInQ.Manuscript.RC.Wiring.eq55_of_inputsAR
----
-
 # (5.5): the uniform lower bound
 
 Assume, for every sequence of instances, an outer switching process along the fixed nonprincipal

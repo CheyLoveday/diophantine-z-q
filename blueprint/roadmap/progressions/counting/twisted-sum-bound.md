@@ -1,12 +1,3 @@
----
-article_id: af_4242ba899937af50d65010fc
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Progressions.norm_LFunction_one_mul_norm_twistedSum_le_explicit, ZInQ.Progressions.norm_twistedSum_le, ZInQ.Progressions.norm_LFunction_one_mul_norm_twistedSum_le, ZInQ.Progressions.norm_LFunction_one_mul_norm_twistedSum_le_of, ZInQ.Progressions.logSum_eq_sum, ZInQ.Progressions.logSum, ZInQ.Progressions.recipSum
----
-
 # The twisted sum and $L(1,\chi)$
 
 Let $q\ge1$, let $\chi$ be a nonprincipal Dirichlet character modulo $q$, put $M=\log q+3$,

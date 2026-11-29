@@ -1,12 +1,3 @@
----
-article_id: af_8c222c641f587ec6b38a1557
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.CloudB3RC53.PairedFunctional.pairedFunctionalSelmer_proof, ZInQ.Contrib.CloudB3RC53.PairedFunctional.PairedFunctionalSelmer, ZInQ.Contrib.CloudB3RC53.PairedFunctional.pairedFunctionalHeightOne_proof, ZInQ.Contrib.CloudB3RC53.PairedFunctional.PairedFunctionalHeightOne
----
-
 # Proposition 8.6: the paired functional and its integral representatives
 
 Assume, over a commutative ring $S$, Selmer complexes $C_U$ and $C_{U'}$ as cones of a global

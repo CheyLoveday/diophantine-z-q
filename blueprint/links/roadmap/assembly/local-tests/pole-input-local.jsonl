@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/assembly/local-tests/pole-input-local.md"}], "object": [{"location": {"declaration": "ZInQ.Assembly.poleInput_local"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_796856202c2f11ddd07876f4", "extensions": {"org.autoform": {"origin": "bridged"}}}

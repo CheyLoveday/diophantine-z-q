@@ -1,7 +1,3 @@
----
-article_id: af_46c02c4700d75a9a7b35704d
----
-
 # Ideal counts in quadratic fields
 
 The Dedekind zeta function is the Dirichlet series of the number $a_K(n)$ of ideals of norm

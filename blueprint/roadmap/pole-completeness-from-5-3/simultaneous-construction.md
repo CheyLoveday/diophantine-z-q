@@ -1,12 +1,3 @@
----
-article_id: af_69935b0fbbad060da4a03217
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.PoleS12.simultaneousConstruction, ZInQ.Manuscript.PoleRC.SimultaneousConstruction
----
-
 # The simultaneous construction
 
 Let $\beta$ and $\theta$ be positive squarefree integers with $\beta\equiv17$ and $\theta\equiv1\pmod{24}$,

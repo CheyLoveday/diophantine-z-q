@@ -1,12 +1,3 @@
----
-article_id: af_77b1cb4a9058703bba40f431
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.range_sq_eq_ker_chi, ZInQ.RouteK.Redei.range_sq_eq_ker_genusMap_and_card, ZInQ.RouteK.Redei.range_sq_le_ker_genusMap, ZInQ.RouteK.Redei.mem_ker_genusMap, ZInQ.RouteK.Redei.fourRank_sq_eq_one, ZInQ.RouteK.Redei.fourRank_eq_of_mul_eq
----
-
 # The principal genus theorem
 
 Let $n>1$ be odd and squarefree, $\mathrm{Cl}$ the class group of $\mathbb Q(\sqrt{-n})$ and

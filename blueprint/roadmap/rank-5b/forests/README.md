@@ -1,7 +1,3 @@
----
-article_id: af_14a015b9a406181359ff3cb7
----
-
 # Forests and minors over $\mathbb F_2$
 
 Over $\mathbb F_2$ a determinant is a permanent, and the minors of the Laplacian of a family of

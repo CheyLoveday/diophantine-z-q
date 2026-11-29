@@ -1,7 +1,3 @@
----
-article_id: af_a19a0d9b2e9e5df639a79112
----
-
 # Mordell–Weil by two-isogeny descent
 
 For a positive integer $n$ let $C_n:y^2=x^3-n^2x$ and $C'_n:y^2=x^3+4n^2x$ over $\mathbb Q$. When

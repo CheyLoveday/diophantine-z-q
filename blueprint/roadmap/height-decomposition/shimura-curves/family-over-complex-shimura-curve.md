@@ -1,11 +1,3 @@
----
-article_id: af_3ff1aab671ea18a5f43ec95a
-declaration: def
-origin: cited
-statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves89.moduliMapHolomorphic
----
-
 # The moduli map of the level-three Shimura curve is holomorphic
 
 Let $Y$ be a proper smooth curve over $\mathbb Q$ whose points with values in every field

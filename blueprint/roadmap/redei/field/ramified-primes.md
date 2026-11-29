@@ -1,11 +1,3 @@
----
-article_id: af_724e95612af722e472b92e2b
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.RouteK.Redei.ramSet, ZInQ.RouteK.Redei.ramIdeal, ZInQ.RouteK.Redei.exists_maximal_liesOver, ZInQ.RouteK.Redei.ramIdeal_isMaximal, ZInQ.RouteK.Redei.ramIdeal_liesOver, ZInQ.RouteK.Redei.prime_of_mem_ramSet, ZInQ.RouteK.Redei.ramIdeal_ne_bot, ZInQ.RouteK.Redei.ramIdeal_mem, ZInQ.RouteK.Redei.mem_ramSet_of_mem_primeFactors
----
-
 # The ramified primes and the ideals $\mathfrak p_p$
 
 For a natural number $n$, let $T_n$ be the set of prime factors of $n$ (empty for $n=0$) if

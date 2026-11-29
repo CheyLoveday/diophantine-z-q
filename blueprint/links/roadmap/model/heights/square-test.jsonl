@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/model/heights/square-test.md"}], "object": [{"location": {"declaration": "ZInQ.SqTest"}, "role": "states"}, {"location": {"declaration": "ZInQ.isSquare_iff_sqTest"}}], "status": "formalized", "kind": "lemma", "id": "af_d84360a4d58732e4ebd5b5e4", "extensions": {"org.autoform": {"origin": "cited"}}}

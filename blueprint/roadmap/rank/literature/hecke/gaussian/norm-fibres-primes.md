@@ -1,12 +1,3 @@
----
-article_id: af_140e72f88911a3e974166de0
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeFE.normFiber_eq_empty_of_mod_four_eq_three, ZInQ.Contrib.HeckeFE.dvd_of_dvd_sq_add_sq, ZInQ.Contrib.HeckeFE.normFiber_inert, ZInQ.Contrib.HeckeFE.prime_of_norm_prime, ZInQ.Contrib.HeckeFE.sum_mul_bij
----
-
 # Gaussian integers whose norm is a prime power
 
 Notation of [Gaussian integers as pairs](norm-fibres.md): $A_n$ is the set of Gaussian integers of

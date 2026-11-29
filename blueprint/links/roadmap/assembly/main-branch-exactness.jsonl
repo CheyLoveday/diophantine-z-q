@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/assembly/main-branch-exactness.md"}], "object": [{"location": {"declaration": "ZInQ.Assembly.main_branch_eq"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_c2eabc7d6216274a29a6698f", "extensions": {"org.autoform": {"origin": "bridged"}}}

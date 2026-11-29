@@ -1,12 +1,3 @@
----
-article_id: af_34ed177435c29bed1eb37a06
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Symbols.minSeed_bits_irrelevant, ZInQ.Manuscript.RC.Symbols.partitionable_terminalNonzero, ZInQ.Manuscript.RC.Symbols.partitionable_of_anchors
----
-
 # Lemma 7.9: minimum seeds and contraction certificates
 
 Assume that $A$ satisfies [the coefficient rules](lemma-7-6-coefficient-rules.md).

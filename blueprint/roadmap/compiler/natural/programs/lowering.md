@@ -1,11 +1,3 @@
----
-article_id: af_1f273c6614739f889af6af77
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Compiler.IR.assignB, ZInQ.Compiler.IR.ltTest, ZInQ.Compiler.IR.eqTest, ZInQ.Compiler.IR.code, ZInQ.Compiler.IR.Stmt.len, ZInQ.Compiler.IR.code_length, ZInQ.Compiler.IR.cleanup, ZInQ.Compiler.IR.lower, ZInQ.Compiler.IR.lower_length, ZInQ.Compiler.IR.lower_valid
----
-
 # Lowering to primitive programs
 
 For a program $S$ of the ideal register language with register bound $\rho_S$, the

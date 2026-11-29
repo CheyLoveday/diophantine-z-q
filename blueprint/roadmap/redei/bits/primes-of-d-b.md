@@ -1,12 +1,3 @@
----
-article_id: af_1193d25d896b045fb266ea4f
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.redeiB_primeFactors, ZInQ.RouteK.Redei.redeiB_prime, ZInQ.RouteK.Redei.redeiB_ne_two, ZInQ.RouteK.Redei.redeiB_mem_primeFactors, ZInQ.RouteK.Redei.redeiB_mem_primeFactors_iff, ZInQ.RouteK.Redei.redeiB_two_not_mem, ZInQ.RouteK.Redei.redeiB_odd, ZInQ.RouteK.Redei.redeiB_squarefree, ZInQ.RouteK.Redei.redeiB_mem_ramSet, ZInQ.RouteK.Redei.redeiB_two_mem_ramSet_iff, ZInQ.RouteK.Redei.redeiB_mem_ramSet_cases, ZInQ.RouteK.Redei.redeiB_mod4_iff, ZInQ.RouteK.Redei.redeiB_one_lt, ZInQ.RouteK.Redei.redeiB_div_eq
----
-
 # The primes of $d_B$
 
 Let $d$ be a natural number, $B$ a set of primes of $d$ and $d_B=\prod_{p\in B}p$. Then:

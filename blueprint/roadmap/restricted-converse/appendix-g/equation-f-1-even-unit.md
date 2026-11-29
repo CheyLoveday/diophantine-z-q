@@ -1,12 +1,3 @@
----
-article_id: af_b24820f406b17f8219d58197
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.CloudB3RC53.AuxFactor.F1_unit
----
-
 # (F.1): the central value at a unit of the normalized even symbol
 
 Fix one even source with coefficients $a(D)$ and sign $\sigma$. Assume two outputs of Appendix E for it,

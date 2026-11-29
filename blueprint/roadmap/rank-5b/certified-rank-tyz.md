@@ -1,11 +1,3 @@
----
-article_id: af_110e5f3790aa6b1889d190ba
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.RouteK.Rank5b.CertifiedRankTYZ
----
-
 # The certified rank hypothesis in Tian–Yuan–Zhang form
 
 The hypothesis CR₃^TYZ is the following assertion. Let $n$ be squarefree with $n\equiv5\pmod8$. If

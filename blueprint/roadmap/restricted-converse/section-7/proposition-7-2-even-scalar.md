@@ -1,12 +1,3 @@
----
-article_id: af_8adc9088e26a303a67bf21de
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.GlueSweep.Even.evenScalar32_of_kato_ecurve, ZInQ.Manuscript.RC.Even.evenScalar32_of_appE, ZInQ.Manuscript.RC.Even.EvenScalar32, ZInQ.Manuscript.RC.Even.unusedFactor_central
----
-
 # Proposition 7.2: the fixed-form even scalar (3.2)
 
 Assume Kato's construction of zeta elements for elliptic curves without complex multiplication

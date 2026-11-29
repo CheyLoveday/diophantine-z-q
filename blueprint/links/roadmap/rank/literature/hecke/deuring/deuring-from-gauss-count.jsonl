@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../../../roadmap/rank/literature/hecke/deuring/deuring-from-gauss-count.md"}], "object": [{"location": {"declaration": "ZInQ.Contrib.HeckeFE.deuringCd_of_gaussPointCount"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_044722ac04f49508c41fb306", "extensions": {"org.autoform": {"origin": "cited"}}}

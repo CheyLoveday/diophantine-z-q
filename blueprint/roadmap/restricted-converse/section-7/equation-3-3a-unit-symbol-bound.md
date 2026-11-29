@@ -1,12 +1,3 @@
----
-article_id: af_28f41b9fa3fb115f2fd5c463
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.CloudB3RC53.EvenUpper.h33a_of_F1, ZInQ.Contrib.CloudB3RC53.EvenUpper.UnitMin
----
-
 # (3.3a): the bound at a unit of the even symbol
 
 Assume two outputs of Appendix E for the coefficients $a(D)$ of the even source (ELLIOT, named inputs, not

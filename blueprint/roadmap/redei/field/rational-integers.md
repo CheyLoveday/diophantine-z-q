@@ -1,12 +1,3 @@
----
-article_id: af_0f0a0eed165af3f84e639c3a
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.exists_int_of_coe_eq_algebraMap, ZInQ.RouteK.Redei.intCast_injective, ZInQ.RouteK.Redei.intCast_dvd_intCast_iff, ZInQ.RouteK.Redei.isUnit_intCast_iff, ZInQ.RouteK.Redei.rat_unit_eq, ZInQ.RouteK.Redei.natCast_dvd_natCast_iff, ZInQ.RouteK.Redei.span_natCast_eq_span_natCast_iff
----
-
 # Rational integers in the ring of integers
 
 Let $n\ge1$ and let $\mathcal O$ be the ring of integers of $K=\mathbb Q(\sqrt{-n})$. Then

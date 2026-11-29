@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/height-decomposition/abelian-varieties/abelian-varieties-are-projective.md"}], "object": [{"location": {"declaration": "HDec.HSyn.OpenAddedLeaves31.milneThm71Projective"}, "role": "states"}], "status": "formalized", "kind": "def", "id": "af_8a21aad21aec22642dee01dc", "extensions": {"org.autoform": {"origin": "cited"}}}

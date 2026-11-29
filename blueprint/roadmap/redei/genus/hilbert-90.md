@@ -1,12 +1,3 @@
----
-article_id: af_9a0e6f0f11d17e71286a9b49
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.ambig_hilbert90, ZInQ.RouteK.Redei.ambig_normZ_eq, ZInQ.RouteK.Redei.ambig_smul_smul, ZInQ.RouteK.Redei.ambig_smul_span, ZInQ.RouteK.Redei.ambig_smul_ne_zero
----
-
 # Hilbert 90 for ideals
 
 Let $n\ge1$, $\mathcal O$ the ring of integers of $K=\mathbb Q(\sqrt{-n})$ and $\sigma$ the

@@ -1,12 +1,3 @@
----
-article_id: af_4b04c2da6839c89acb231ca0
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.CloudB3RC53.AuxFactor.F2_bound
----
-
 # (F.2): the even upper bound at a parameter of corank zero
 
 Fix one even source with coefficients $a(D)$, and call $x$ a unit if $a(x)\ne0$ and

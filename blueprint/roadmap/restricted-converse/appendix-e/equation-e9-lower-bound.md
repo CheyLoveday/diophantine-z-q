@@ -1,12 +1,3 @@
----
-article_id: af_1e0e0658146106997fb754e8
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.GlueSweep.Even.evenLowerBound_of_kato_ecurve, ZInQ.Manuscript.RC.GlueSweep.Even.evenLowerBound_of_appE_of_prints, ZInQ.Manuscript.RC.Even.evenLowerBound_of_evenScalar32, ZInQ.Manuscript.RC.Even.EvenLowerBound
----
-
 # (E.9): the lower bound for $v_2L_*$
 
 Assume [the cited results](../printed-results.md); Kato's construction of zeta elements for elliptic

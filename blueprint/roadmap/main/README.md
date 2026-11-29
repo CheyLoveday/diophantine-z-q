@@ -1,7 +1,3 @@
----
-article_id: af_bd6481b675c042d993b6365d
----
-
 # The main theorem and its hypotheses
 
 Throughout, $K_0=\mathbb Q(s)$ with $s^2=2$, $d=75-53s$, and $E:y^2=x^3-d^2x$ over $K_0$.

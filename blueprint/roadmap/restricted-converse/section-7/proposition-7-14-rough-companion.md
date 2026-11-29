@@ -1,12 +1,3 @@
----
-article_id: af_94b43598cb3fd56b7ddcdfd8
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Nonvanishing.roughCompanion, ZInQ.Manuscript.RC.Wiring.f3Target_of, ZInQ.Manuscript.RC.Wiring.F3Target
----
-
 # Proposition 7.14: a bounded companion in the prepared filter (3.3)
 
 Let $E/\mathbb Q$ be an elliptic curve and $S$ a finite set of primes containing $2$ and the primes of

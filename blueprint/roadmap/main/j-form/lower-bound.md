@@ -1,12 +1,3 @@
----
-article_id: af_b2390a628b3dabdf837a7887
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.JHeight.abs_monomial_le, ZInQ.JHeight.lower_bound
----
-
 # A lower bound for the larger of $57600F_h^2$ and $G_h^6$
 
 Let $F_h$ and $G_h$ be the binary forms of the Hauptmodul value. If $a,b,m$ are integers with

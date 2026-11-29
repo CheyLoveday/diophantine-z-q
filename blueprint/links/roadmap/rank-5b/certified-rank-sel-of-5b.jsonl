@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/rank-5b/certified-rank-sel-of-5b.md"}], "object": [{"location": {"declaration": "ZInQ.RouteK.Rank5b.certifiedRankSel_of_certifiedRank5b"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_b76dd137efac4979aab4632c", "extensions": {"org.autoform": {"origin": "bridged"}}}

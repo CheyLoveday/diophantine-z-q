@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/soundness/tests-to-congruence.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.tests_to_congruence"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_4920ef18243f471dccec8ce1", "extensions": {"org.autoform": {"origin": "bridged"}}}

@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/syntax/language/existential-lifting.md"}], "object": [{"location": {"declaration": "ZInQ.Syntax.Formula.exists_blocks_iff"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_2124904da9c211bdaff0b2b9", "extensions": {"org.autoform": {"origin": "cited"}}}

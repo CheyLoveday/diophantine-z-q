@@ -1,12 +1,3 @@
----
-article_id: af_935f4af5ebe1b4d3a0dffb79
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank.loc_of_mem_sel2_of_infinite_order, ZInQ.RouteK.Rank.card_quotient_two_eq_ncard_range_selRep, ZInQ.RouteK.Rank.repPair, ZInQ.RouteK.Rank.repPair_injective
----
-
 # Positive rank and a Selmer group of order eight give every Selmer class (RK9)
 
 Let $d$ be a positive integer. Suppose that $C_d(\mathbb Q)$ is finitely generated, that it has a

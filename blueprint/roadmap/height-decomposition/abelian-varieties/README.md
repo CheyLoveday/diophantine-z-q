@@ -1,7 +1,3 @@
----
-article_id: af_201d599dda90a8b3f9bae3a0
----
-
 # Abelian varieties
 
 Let $K$ be a field, $\overline K$ an algebraic closure of $K$ and

@@ -1,11 +1,3 @@
----
-article_id: af_8a21aad21aec22642dee01dc
-declaration: def
-origin: cited
-statement: formalized
-lean: HDec.HSyn.OpenAddedLeaves31.milneThm71Projective
----
-
 # Every abelian variety is projective
 
 For every field $K$ and every abelian variety $A$ over $K$ there are $N$ and a closed immersion

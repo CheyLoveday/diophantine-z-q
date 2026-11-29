@@ -1,12 +1,3 @@
----
-article_id: af_d585ac97013b490771184168
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Wiring.exists_unitSeed_of_ksplit, ZInQ.Manuscript.RC.KSplit.not_appGCongruence
----
-
 # Lemma 7.16: the nonempty $K$-split seed
 
 Let $\ell>0$ be squarefree with $\ell\equiv11\pmod{12}$, let $k$ be odd and squarefree with a prime

@@ -1,12 +1,3 @@
----
-article_id: af_086a0d5e5de6965f66691b9e
-declaration: lemma
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.theta_props, ZInQ.RouteK.theta1, ZInQ.RouteK.theta2, ZInQ.RouteK.theta2_isCoprime, ZInQ.RouteK.theta3, ZInQ.RouteK.theta4
----
-
 # The properties (θ1)–(θ4)
 
 Let $B$ be admissible, $m$ a signed divisor of $2730$, $\beta=\mathrm{sqf}(mB)$ and

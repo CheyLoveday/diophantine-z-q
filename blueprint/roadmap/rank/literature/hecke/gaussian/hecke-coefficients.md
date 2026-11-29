@@ -1,11 +1,3 @@
----
-article_id: af_6689ba4a10b187daf549bed6
-declaration: def
-origin: background
-statement: formalized
-lean: ZInQ.Contrib.HeckeFE.heckeCoeff, ZInQ.Contrib.HeckeFE.heckeCoeff_eq_sum_psi, ZInQ.Contrib.HeckeFE.heckeCoeff_zero, ZInQ.Contrib.HeckeFE.heckeCoeff_one, ZInQ.Contrib.HeckeFE.heckeCoeff_prime_twist
----
-
 # The coefficients of the Hecke L-series $L(\psi_d,s)$
 
 For natural numbers $d$ and $n$ the *Hecke coefficient* is

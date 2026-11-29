@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/progressions/quadratic-fields/imaginary-regulator.md"}], "object": [{"location": {"declaration": "ZInQ.Progressions.Qsqrt.regulator_of_neg"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_35191227637cf52e54f17182", "extensions": {"org.autoform": {"origin": "background"}}}

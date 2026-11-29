@@ -1,11 +1,3 @@
----
-article_id: af_e8e8162e3cfc1f5d821f3ae1
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.FixedPrimePattern
----
-
 # The twenty-two-prime pattern
 
 Let $P_s$ be the product of the primes at most $324$ and $W=4P_s$. Let $\mathcal H$ consist

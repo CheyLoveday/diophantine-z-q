@@ -1,12 +1,3 @@
----
-article_id: af_2dc1ab7dd5bcbe0a8e959008
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeFE.sum_quadraticChar_cd_eq_zero, ZInQ.Contrib.HeckeFE.card_cd_affine_of_mod_four_eq_three, ZInQ.Contrib.HeckeFE.cdCoeff_prime_of_mod_four_eq_three, ZInQ.Contrib.HeckeFE.deuring_prime_of_mod_four_eq_three, ZInQ.Contrib.HeckeFE.deuring_prime_of_dvd, ZInQ.Contrib.HeckeFE.deuring_two
----
-
 # Deuring's identity at the primes $2$, $p\mid d$ and $p\equiv3\pmod4$
 
 Let $c_d(n)$ be the coefficients of [the standard Euler product](../../l-function-cd/l-series.md),

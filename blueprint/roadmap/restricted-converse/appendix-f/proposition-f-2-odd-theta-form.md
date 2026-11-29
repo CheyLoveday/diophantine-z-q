@@ -1,12 +1,3 @@
----
-article_id: af_a8cd968ca5c42148436ea880
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.AppF.ThetaStage.oddStageCore, ZInQ.Manuscript.RC.AppF.ThetaStage.recAt, ZInQ.Manuscript.RC.AppF.ThetaStage.H, ZInQ.Manuscript.RC.Odd.OddStageCore
----
-
 # Proposition F.2: the odd theta form and its recurrence, with (O.3)–(O.6)
 
 Fix an actual stage of precision $M\ge2$ with detecting prime $\ell_0$, the definite quaternion algebra

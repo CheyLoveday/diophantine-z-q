@@ -1,12 +1,3 @@
----
-article_id: af_29ea2ec96abbaf4cb3142d8b
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Literature.not_dvd_two_mul_pow_six, ZInQ.Literature.isMinimal_cdLocal, ZInQ.Literature.hasGoodReduction_cdLocal, ZInQ.Literature.hasAdditiveReduction_cdLocal, ZInQ.Literature.natCard_point_reduction_cdLocal
----
-
 # Minimality and reduction type of $C_d$ at each prime
 
 Let $v$ be a finite place of $\mathbb Q$ with prime $p=p_v$, and $C_{d,v}$ the

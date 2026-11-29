@@ -1,7 +1,3 @@
----
-article_id: af_34f41ef8124f802ebe64ab54
----
-
 # The L-series of the congruent number curves, computed
 
 Most literature statements of this section are about the L-series $L(C_d,s)$, defined by the recipe

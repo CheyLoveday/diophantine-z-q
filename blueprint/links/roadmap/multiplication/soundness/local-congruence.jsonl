@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/soundness/local-congruence.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.local_congruence"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_6916b8dfc1aa12a1a25d2c7a", "extensions": {"org.autoform": {"origin": "cited"}}}

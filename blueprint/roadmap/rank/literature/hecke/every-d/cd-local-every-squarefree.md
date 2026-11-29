@@ -1,12 +1,3 @@
----
-article_id: af_a1d5c246d45242cd4e17f4cb
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeAll.isMinimal_cdLocal', ZInQ.Contrib.HeckeAll.hasAdditiveReduction_cdLocal', ZInQ.Contrib.HeckeAll.localPolynomial_cdLocal_of_dvd', ZInQ.Contrib.HeckeAll.localPolynomial_cdLocal_eq'
----
-
 # The local factors of $C_d$ for every squarefree $d$
 
 Let $v$ be a finite place of $\mathbb Q$ with prime $p=p_v$, $C_{d,v}$

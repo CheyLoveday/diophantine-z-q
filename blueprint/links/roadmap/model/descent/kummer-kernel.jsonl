@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/model/descent/kummer-kernel.md"}], "object": [{"location": {"declaration": "ZInQ.Descent.kummer_eq_one_iff"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_96861fc3f38369c439db79a4", "extensions": {"org.autoform": {"origin": "background"}}}

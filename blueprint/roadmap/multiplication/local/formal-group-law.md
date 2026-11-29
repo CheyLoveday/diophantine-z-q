@@ -1,12 +1,3 @@
----
-article_id: af_65f979c554aa55af4bc44249
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.omegaSeries_hasSum, ZInQ.Mult.formalAdd, ZInQ.Mult.formalGroupLaw_exists, ZInQ.Mult.hasSum_formalAdd
----
-
 # The formal group law of $y^2=x^3+Ax$
 
 Let $K$ be a field of characteristic $0$, complete with respect to a discrete valuation $v$

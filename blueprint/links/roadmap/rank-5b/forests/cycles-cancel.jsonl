@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/rank-5b/forests/cycles-cancel.md"}], "object": [{"location": {"declaration": "ZInQ.RouteK.Rank5b.Sec3.card_compat_even"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_e51d769c404e3b817b7fc6c9", "extensions": {"org.autoform": {"origin": "background"}}}

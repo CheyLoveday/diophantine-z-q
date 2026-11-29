@@ -1,12 +1,3 @@
----
-article_id: af_35191227637cf52e54f17182
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Progressions.Qsqrt.regulator_of_neg
----
-
 # The regulator of an imaginary quadratic field
 
 Let $d<0$ be an integer (so $d$ is not the square of a rational number) and

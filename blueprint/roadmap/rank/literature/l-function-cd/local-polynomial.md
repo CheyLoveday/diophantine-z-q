@@ -1,12 +1,3 @@
----
-article_id: af_103219095807f3ad77bc6f10
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Literature.vK_minimal_Δ, ZInQ.Literature.vK_minimal_c₄, ZInQ.Literature.localPolynomial_of_hasAdditiveReduction, ZInQ.Literature.natCard_point_reduction_minimal, ZInQ.Literature.localPolynomial_of_hasGoodReduction
----
-
 # The local polynomial from any minimal equation
 
 Let $R$, $\mathfrak m$, $\kappa$, $K$ and $v$ be as in

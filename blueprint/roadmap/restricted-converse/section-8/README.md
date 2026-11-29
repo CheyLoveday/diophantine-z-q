@@ -1,7 +1,3 @@
----
-article_id: af_4c90f4845f75b4de32374ca4
----
-
 # Section 8: actual classes, local conditions and central comparison
 
 Section 8 builds the arithmetic objects behind the coordinates that the determinant argument of

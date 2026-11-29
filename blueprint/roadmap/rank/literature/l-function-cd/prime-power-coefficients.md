@@ -1,12 +1,3 @@
----
-article_id: af_7bee51f55a4c60cd04c942ec
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Literature.LFunction_cd_apply_prime_pow
----
-
 # The coefficients of $L(C_d,s)$ at prime powers
 
 For a Weierstrass equation $E$ over $\mathbb Q$, write $a_n(E)$ for the coefficients of the

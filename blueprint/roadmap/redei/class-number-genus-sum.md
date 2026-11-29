@@ -1,11 +1,3 @@
----
-article_id: af_450b0d71d54939e58a8ff955
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.RouteK.Rank5b.T5bCl, ZInQ.RouteK.Rank5b.neZero_dProd
----
-
 # The genus sum of class numbers
 
 For a natural number $d$ and a set $B$ of primes of $d$, the product $d_B=\prod_{p\in B}p$ is a

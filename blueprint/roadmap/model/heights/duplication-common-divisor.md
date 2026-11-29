@@ -1,12 +1,3 @@
----
-article_id: af_4e6dae43a04efa9a961a8460
-declaration: lemma
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.duplication_common_divisor
----
-
 # The common divisor of the duplication forms
 
 Let $a,b\in\mathbb Z[s]$ be coprime and let $g$ be a greatest common divisor of $F_2(a,b)$ and

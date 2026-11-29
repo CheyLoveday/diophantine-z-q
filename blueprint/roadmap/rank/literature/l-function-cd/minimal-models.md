@@ -1,12 +1,3 @@
----
-article_id: af_d0988a1038d1d1b4a9d85b90
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Literature.isMinimal_baseChange_of_notMem, ZInQ.Literature.vK_u_eq_one, ZInQ.Literature.exists_reduction_variableChange
----
-
 # Minimal Weierstrass equations over a discrete valuation ring
 
 Let $R$ be a discrete valuation ring with maximal ideal $\mathfrak m$, residue field $\kappa$ and

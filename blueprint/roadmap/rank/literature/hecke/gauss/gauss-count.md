@@ -1,12 +1,3 @@
----
-article_id: af_79461458a9d2b4fde3230b25
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.GaussFE.gauss_jacobi
----
-
 # Gauss's theorem on the points of $y^2=x^3-x$
 
 Let $p\equiv1\pmod4$ be prime. There are integers $A,B$ with

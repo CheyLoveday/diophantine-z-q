@@ -1,11 +1,3 @@
----
-article_id: af_31d43031b0df878483ebd899
-declaration: def
-origin: cited
-statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves89.panThm104F
----
-
 # Pan's Fontaine–Mazur theorem
 
 The *Fontaine–Mazur statement* is the following assertion. Let $p\ge5$ be a prime,

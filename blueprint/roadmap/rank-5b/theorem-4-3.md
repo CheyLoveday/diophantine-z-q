@@ -1,12 +1,3 @@
----
-article_id: af_2840d1b42cede9e4039aa3b0
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.det_M5b_eq_dot, ZInQ.RouteK.Rank5b.Config.det_M5bc_eq, ZInQ.RouteK.Rank5b.Config.ofKer_zero, ZInQ.RouteK.Rank5b.Config.uadd_tors_zero_zero
----
-
 # The rule of row 5b (Theorem 4.3)
 
 Let $n>0$ be squarefree with $n\equiv5\pmod8$ and $|\mathrm{Sel}_2(C_n)|=8$. Let

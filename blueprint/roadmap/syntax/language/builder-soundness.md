@@ -1,12 +1,3 @@
----
-article_id: af_70d383dd7b7f4dcc6764ed10
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Syntax.Build.Allocates, ZInQ.Syntax.Build.Allocates.bind, ZInQ.Syntax.Build.template_construction
----
-
 # Template construction from formulas
 
 Call a construction *allocating* if, run from any counter and list of global equations, it

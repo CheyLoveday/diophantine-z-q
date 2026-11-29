@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../../roadmap/compiler/natural/exponential/power-equations-correct.md"}], "object": [{"location": {"declaration": "ZInQ.AlphaPower.powEqns_iff"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_59e30837b7f41c26e293c453", "extensions": {"org.autoform": {"origin": "cited"}}}

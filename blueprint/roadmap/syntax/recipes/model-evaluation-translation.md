@@ -1,11 +1,3 @@
----
-article_id: af_b8d81f819529166f35f5a6cb
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Syntax.translate, ZInQ.Syntax.translate_variableCount
----
-
 # Translation of a natural circuit into a model-evaluation recipe
 
 **Natural circuits.** A natural circuit has $k$ inputs, a list of explicit variables

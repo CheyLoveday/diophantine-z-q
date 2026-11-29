@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/selmer/kummer-map.md"}], "object": [{"location": {"declaration": "ZInQ.RouteK.Selmer.loc_iff_kummer"}, "role": "states"}, {"location": {"declaration": "ZInQ.RouteK.Selmer.kummer"}}], "status": "formalized", "kind": "theorem", "id": "af_5a85853b22f77ca5668151d7", "extensions": {"org.autoform": {"origin": "bridged"}}}

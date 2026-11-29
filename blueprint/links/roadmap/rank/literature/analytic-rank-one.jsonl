@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/rank/literature/analytic-rank-one.md"}], "object": [{"location": {"declaration": "ZInQ.Literature.analyticOrder_eq_one"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_e1f9458e005305102bbe0f3d", "extensions": {"org.autoform": {"origin": "bridged"}}}

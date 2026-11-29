@@ -1,11 +1,3 @@
----
-article_id: af_c338169afee3640bc4661d06
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.RouteK.sqf, ZInQ.RouteK.betaOf, ZInQ.RouteK.thetaOf, ZInQ.RouteK.Admissible, ZInQ.RouteK.sqfInt, ZInQ.RouteK.sqfNat, ZInQ.RouteK.sqf_spec, ZInQ.RouteK.sqf_eq_of_eq_mul_sq, ZInQ.RouteK.poleCompleteness_iff_admissible
----
-
 # Admissible inputs, the squarefree part, $\beta$ and $\theta$
 
 A rational $B$ is *admissible* if its reduced denominator is a square, $0<B<1/2$, and

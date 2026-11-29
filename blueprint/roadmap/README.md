@@ -1,5 +1,4 @@
 ---
-article_id: af_c6be9f76e8285425161078ad
 open_statements: allowed
 ---
 

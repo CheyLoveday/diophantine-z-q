@@ -1,11 +1,3 @@
----
-article_id: af_e6eb235dc67654fd2297b3aa
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.RouteK.Redei.redeiEntry
----
-
 # The Rédei matrix
 
 Let $n$ be a natural number and $T_n$ its set of ramified primes: the primes of $n$, together with

@@ -1,12 +1,3 @@
----
-article_id: af_3739d10d41a3ecaa7a257092
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeAll.isMinimal_baseChange_of_c₄, ZInQ.Contrib.HeckeAll.mem_maximalIdeal_iff_dvd, ZInQ.Contrib.HeckeAll.two_ne_zero_Rv, ZInQ.Contrib.HeckeAll.c₄_two_adic, ZInQ.Contrib.HeckeAll.isMinimal_cdLocal_two
----
-
 # Minimality of $C_d$ at $2$ for even squarefree $d$
 
 Notation of [the places of $\mathbb Q$](../../l-function-cd/completion.md) and

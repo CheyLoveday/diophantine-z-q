@@ -1,12 +1,3 @@
----
-article_id: af_a01dd9e54973f7b6bfda563d
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Config.Gluing.bijOn, ZInQ.RouteK.Config.Gluing, ZInQ.RouteK.Config.glue, ZInQ.RouteK.Config.glueMap, ZInQ.RouteK.Config.glueLift, ZInQ.RouteK.Config.Gluing.solsEquiv, ZInQ.RouteK.Config.Gluing.solsEquiv_symm_apply, ZInQ.RouteK.Config.Gluing.card_sols, ZInQ.RouteK.Config.glue_prodClass
----
-
 # The gluing lemma
 
 Let $\mathcal C$ be a configuration on $S=S'\sqcup\{g\}\sqcup G\sqcup R$, where

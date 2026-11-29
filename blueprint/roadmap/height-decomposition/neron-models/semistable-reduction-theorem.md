@@ -1,11 +1,3 @@
----
-article_id: af_70dd910be7c9583b5f9744da
-declaration: def
-origin: cited
-statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves89.silverbergZarhinThm34Printed
----
-
 # Grothendieck's semistable reduction theorem
 
 The *semistable reduction statement* is the following assertion. Let $K$ be a field, $\mathcal O$ a

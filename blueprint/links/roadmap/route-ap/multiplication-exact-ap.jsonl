@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/route-ap/multiplication-exact-ap.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.multiplication_exact_AP"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_b151a7b9eaa5551d199767a1", "extensions": {"org.autoform": {"origin": "bridged"}}}

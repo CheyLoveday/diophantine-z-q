@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/green-tao/primes.md"}], "object": [{"location": {"declaration": "ZInQ.greenTao_primes"}, "role": "states"}, {"location": {"declaration": "Submission.green_tao"}}], "status": "formalized", "kind": "theorem", "id": "af_dfb09b8d14338f0fea503569", "extensions": {"org.autoform": {"origin": "background"}}}

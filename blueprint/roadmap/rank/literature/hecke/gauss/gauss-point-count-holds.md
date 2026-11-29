@@ -1,12 +1,3 @@
----
-article_id: af_1cf1c055d5f15c3611c7e72a
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.GaussFE.psiPair, ZInQ.Contrib.GaussFE.psiPair_neg, ZInQ.Contrib.GaussFE.psiPair_conj, ZInQ.Contrib.GaussFE.psiPair_primary, ZInQ.Contrib.GaussFE.gaussPointCount
----
-
 # Gauss's point count holds
 
 For a Gaussian integer $\alpha$ let $P(\alpha)=\psi_1(\alpha)+\psi_1(\bar\alpha)$, with $\psi_1$ the

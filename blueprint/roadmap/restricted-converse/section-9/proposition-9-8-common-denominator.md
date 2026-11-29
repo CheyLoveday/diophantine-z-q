@@ -1,12 +1,3 @@
----
-article_id: af_6a1db53b0369bc5f061f39b2
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Wiring.clearingTarget_of_G3Q2, ZInQ.Manuscript.RC.Wiring.ClearingTarget, ZInQ.Manuscript.RC.Determinant.valuation_f0, ZInQ.Manuscript.RC.Determinant.f_pole
----
-
 # Proposition 9.8: a common denominator for the corrected coordinate
 
 Assume:

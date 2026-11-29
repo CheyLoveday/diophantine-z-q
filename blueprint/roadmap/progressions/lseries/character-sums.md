@@ -1,12 +1,3 @@
----
-article_id: af_ca6bea651737dd1cd52ef8ad
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Progressions.norm_sum_char_le, ZInQ.Progressions.norm_sum_Ico_char_le, ZInQ.Progressions.norm_sum_Ioc_char_le, ZInQ.Progressions.sum_Ico_char_period_eq_zero
----
-
 # Character sums are bounded by the modulus
 
 Let $q\ge1$ and let $\chi$ be a nonprincipal Dirichlet character modulo $q$. For every real

@@ -1,12 +1,3 @@
----
-article_id: af_bd374af12e6ae28ded882942
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.PoleS12.lemma54At_of_casselsTatePairingPS, ZInQ.Manuscript.PoleRC.Lemma54At
----
-
 # Lemma 5.4 from the Cassels–Tate pairing
 
 Assume the Cassels–Tate pairing on the curves $E_\ell:y^2=x(x-\ell)(x+3\ell)$, in the form Poonen and Stoll

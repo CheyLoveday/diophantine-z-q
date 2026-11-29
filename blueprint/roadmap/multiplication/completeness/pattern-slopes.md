@@ -1,12 +1,3 @@
----
-article_id: af_889d4242784987bdf424039d
-declaration: lemma
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.pattern_slopes
----
-
 # Slopes of an integer from the prime pattern
 
 Assume the twenty-two-prime pattern. For every $A\in\mathbb Z$ and every real $B_0$ there are

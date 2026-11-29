@@ -1,12 +1,3 @@
----
-article_id: af_554cdaa7ab0b215c3420ae52
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.normZ_eq_mul_conj, ZInQ.RouteK.Redei.isIntegral_omega, ZInQ.RouteK.Redei.omegaO, ZInQ.RouteK.Redei.algebraMap_omegaO, ZInQ.RouteK.Redei.coe_omegaO, ZInQ.RouteK.Redei.omegaO_sq, ZInQ.RouteK.Redei.conj_omegaO, ZInQ.RouteK.Redei.theta_eq, ZInQ.RouteK.Redei.isIntegral_theta, ZInQ.RouteK.Redei.thetaO, ZInQ.RouteK.Redei.algebraMap_thetaO, ZInQ.RouteK.Redei.two_mul_thetaO, ZInQ.RouteK.Redei.algNorm_eq, ZInQ.RouteK.Redei.norm_eq_mul_conj, ZInQ.RouteK.Redei.norm_nonneg, ZInQ.RouteK.Redei.algNorm_coe, ZInQ.RouteK.Redei.normZ_nonneg, ZInQ.RouteK.Redei.finrank_int, ZInQ.RouteK.Redei.normZ_intCast, ZInQ.RouteK.Redei.normZ_natCast, ZInQ.RouteK.Redei.normZ_omega, ZInQ.RouteK.Redei.normZ_one_add_omega
----
-
 # Integers and norms of $\mathbb Q(\sqrt{-n})$
 
 Let $n\ge1$, $K=\mathbb Q(\omega)$ with $\omega^2=-n$, $\mathcal O$ its ring of integers and

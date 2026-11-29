@@ -1,12 +1,3 @@
----
-article_id: af_b8a61101c47bb3496be32ee4
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank.delta_add, ZInQ.RouteK.Rank.deltaHom, ZInQ.RouteK.Rank.deltaHom_apply, ZInQ.RouteK.Rank.delta_two_nsmul
----
-
 # The complete 2-descent map is a homomorphism
 
 Let $K$ be a field with $2\ne0$ and $d\in K^\times$. Then $\delta_d(P+Q)=\delta_d(P)\,\delta_d(Q)$

@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/soundness/soundness.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.multiply_sound"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_2459ec66a3941590bbc825e6", "extensions": {"org.autoform": {"origin": "bridged"}}}

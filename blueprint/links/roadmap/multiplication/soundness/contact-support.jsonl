@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/soundness/contact-support.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.slope_height_le"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_43506cf4e50d1d519ba33af3", "extensions": {"org.autoform": {"origin": "bridged"}}}

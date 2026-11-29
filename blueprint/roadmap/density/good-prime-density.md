@@ -1,11 +1,3 @@
----
-article_id: af_29abbfd2fa0578234d0d8337
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.GoodPrimeDensity
----
-
 # The density statement for good slope primes
 
 Let $G$ be the set of good slope primes. The *density statement* is the assertion that $G$ has

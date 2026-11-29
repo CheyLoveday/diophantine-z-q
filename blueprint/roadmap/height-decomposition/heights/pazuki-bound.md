@@ -1,11 +1,3 @@
----
-article_id: af_347612b60d11e0f53cbbd819
-declaration: def
-origin: cited
-statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves89.pazukiCor13Upper
----
-
 # Pazuki's comparison of the theta height with the Faltings height
 
 The *Pazuki statement* is the following assertion. Let $A$ be an abelian surface over a number field

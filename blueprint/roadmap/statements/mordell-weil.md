@@ -1,11 +1,3 @@
----
-article_id: af_c9a57f060708aa8c89f14eb6
-declaration: def
-origin: background
-statement: formalized
-lean: ZInQ.MordellWeilE
----
-
 # Mordell–Weil for the generator curve
 
 The group $E(K_0)$ of $K_0$-rational points of $E:y^2=x^3-d^2x$, with $K_0=\mathbb Q(\sqrt2)$

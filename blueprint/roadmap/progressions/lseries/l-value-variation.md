@@ -1,12 +1,3 @@
----
-article_id: af_a3dd016a0e9c90e1e4566039
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Progressions.norm_LFunction_sub_one_le, ZInQ.Progressions.continuous_LFunction_ofReal
----
-
 # Variation of $L(\sigma,\chi)$ near $1$
 
 Let $q\ge1$, let $\chi$ be a nonprincipal Dirichlet character modulo $q$, and put

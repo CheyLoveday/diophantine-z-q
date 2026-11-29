@@ -1,12 +1,3 @@
----
-article_id: af_41be80ab1753669afb599a09
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Selmer.exists_xi, ZInQ.RouteK.Selmer.sum_quadraticChar_mul_sub, ZInQ.RouteK.Selmer.cubicCharSum, ZInQ.RouteK.Selmer.cubicCharSum_one_sq_le, ZInQ.RouteK.Selmer.cubicCharSum_sq_le, ZInQ.RouteK.Selmer.fibreCard, ZInQ.RouteK.Selmer.eight_mul_fibreCard_ge, ZInQ.RouteK.Selmer.exists_xi_of_card, ZInQ.RouteK.Selmer.xiCheckPrime, ZInQ.RouteK.Selmer.xiCheck_small
----
-
 # A residue witness for the coverings over a finite field
 
 Let $p$ be an odd prime and $d,a,b$ nonzero elements of $\mathbb F_p$. Then either $a$ and $b$ are

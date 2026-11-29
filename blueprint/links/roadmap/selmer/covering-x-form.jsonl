@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/selmer/covering-x-form.md"}], "object": [{"location": {"declaration": "ZInQ.RouteK.Selmer.cov_iff_loc"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_5a63633a89df04f85427aa08", "extensions": {"org.autoform": {"origin": "bridged"}}}

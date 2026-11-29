@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/soundness/finite-box.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.finite_box"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_5cc5a7d088841f393cccbc20", "extensions": {"org.autoform": {"origin": "cited"}}}

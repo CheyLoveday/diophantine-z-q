@@ -1,12 +1,3 @@
----
-article_id: af_da12d4dc3fbbb86f5fa951b7
-declaration: lemma
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Size.exists_reduction_multiple
----
-
 # Reduction orders of $P_0$
 
 For every integer $N\ge1$ there is an integer $m_0$ with $1\le m_0\le N^6$ such that for

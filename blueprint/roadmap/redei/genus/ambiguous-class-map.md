@@ -1,11 +1,3 @@
----
-article_id: af_e54a738bb73d11278fd67388
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.RouteK.Redei.psi, ZInQ.RouteK.Redei.ambigClass, ZInQ.RouteK.Redei.ambigClass_sq, ZInQ.RouteK.Redei.ambig_pow_val_add, ZInQ.RouteK.Redei.psi_apply, ZInQ.RouteK.Redei.psi_sq
----
-
 # The ambiguous class map $\psi$
 
 Let $n\ge1$ and let $\mathrm{Cl}$ be the class group of the ring of integers $\mathcal O$ of

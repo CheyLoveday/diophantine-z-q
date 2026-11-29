@@ -1,12 +1,3 @@
----
-article_id: af_cafc48b64ed84b1228a8d762
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Density.GaussSieve.abs_card_box_dvd_sub_le, ZInQ.Density.GaussSieve.box, ZInQ.Density.GaussSieve.gaussFZ, ZInQ.Density.GaussSieve.abs_card_Ico_cast_eq_sub_le
----
-
 # Counting a box with a divisibility condition
 
 Let $\ell,b$ be integers, $F(U,V)=(\ell U)^2+(b+\ell V)^2$, $d\ge1$, and let $\rho(d)$ be the number of

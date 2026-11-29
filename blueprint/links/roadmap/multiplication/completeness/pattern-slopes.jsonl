@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/completeness/pattern-slopes.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.pattern_slopes"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_889d4242784987bdf424039d", "extensions": {"org.autoform": {"origin": "bridged"}}}

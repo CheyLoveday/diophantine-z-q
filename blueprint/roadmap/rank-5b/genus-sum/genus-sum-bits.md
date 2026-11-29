@@ -1,12 +1,3 @@
----
-article_id: af_c22b2cde441d558c7563f946
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.T5b_eq_genusSum5b, ZInQ.RouteK.Rank5b.yBit_eq_lam8, ZInQ.RouteK.Rank5b.zBit_eq_mu8, ZInQ.RouteK.Rank5b.dProd_mem_oddClasses, ZInQ.RouteK.Rank5b.sum_yBit_eq, ZInQ.RouteK.Rank5b.sum_zBit_eq, ZInQ.RouteK.Rank5b.natMod8_eq_iff_cast, ZInQ.RouteK.Rank5b.dProd_class_iff, ZInQ.RouteK.Rank5b.admissible5bNat_iff
----
-
 # The genus sum of an odd number from its bits
 
 Let $n$ be odd with set of primes $P$ and bits $a_{pq}$, $y_p$, $z_p$, and let $B\subseteq P$. Then

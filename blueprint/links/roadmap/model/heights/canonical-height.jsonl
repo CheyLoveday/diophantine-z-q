@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/model/heights/canonical-height.md"}], "object": [{"location": {"declaration": "ZInQ.canonHeight"}, "role": "states"}], "status": "formalized", "kind": "def", "id": "af_2d2281466e57d370cab30691", "extensions": {"org.autoform": {"origin": "cited"}}}

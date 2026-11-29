@@ -1,12 +1,3 @@
----
-article_id: af_679fc04247a01012f9eed426
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.Sec3.redeiG_eq_kappa, ZInQ.RouteK.Rank5b.Sec3.sum_y_kappa, ZInQ.RouteK.Rank5b.Sec3.sum_z_kappa, ZInQ.RouteK.Rank5b.Sec3.sum_z_kappa_of_y_zero
----
-
 # Rédei's $g$ through the cofactors (2.1), (2.2)
 
 Let $a,y,z$ be bits on a finite set $V$ and $B\subseteq V$.

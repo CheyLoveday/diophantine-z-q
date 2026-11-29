@@ -1,11 +1,3 @@
----
-article_id: af_f7d75f9670b327ccf5726c0c
-declaration: def
-origin: cited
-statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves89.fowlerProp27PrintCanonical
----
-
 # Fowler's bound for discriminants of bounded class number
 
 The *Fowler statement* is the following assertion. Let $\Delta<0$ be an integer with $\Delta\equiv0$

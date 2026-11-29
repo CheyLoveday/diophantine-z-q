@@ -1,12 +1,3 @@
----
-article_id: af_2f869f448416e81630918759
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Compiler.Precision.saturatedArithmetic
----
-
 # Saturated arithmetic
 
 For $L\in\mathbb N$ let $\sigma_L(x)=\min(x,L+1)$ on $\mathbb N$. For all natural $x,y,n$:

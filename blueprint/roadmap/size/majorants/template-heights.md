@@ -1,12 +1,3 @@
----
-article_id: af_9b95d8a52f57c305c07cc12d
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Size.templateHeightTable, ZInQ.Size.LibraryAdmissible, ZInQ.Size.templateLibrary_maj
----
-
 # Template heights
 
 Let $B\ge2^{20}$, and suppose that the constructors satisfy the uniform bounds at $B$, that

@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/certificate/slope-semantics.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.slope_rel_iff"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_fca6e1326ab5141b86fdd02f", "extensions": {"org.autoform": {"origin": "bridged"}}}

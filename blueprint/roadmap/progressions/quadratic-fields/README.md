@@ -1,7 +1,3 @@
----
-article_id: af_f45080dc72aa3e7d32c33db7
----
-
 # Quadratic fields
 
 For an integer $d$ that is not the square of a rational number (for instance a squarefree

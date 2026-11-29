@@ -1,11 +1,3 @@
----
-article_id: af_6c0a48a65b771e88d1586ffc
-declaration: def
-origin: background
-statement: formalized
-lean: ZInQ.Literature.cdEulerPoly, ZInQ.Literature.cdEulerPoly_coeff_zero
----
-
 # The Euler polynomial of $C_d$ at $p$
 
 For natural numbers $d$ and $p$, the *Euler polynomial* of $C_d$ at $p$ is the polynomial with

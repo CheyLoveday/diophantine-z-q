@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/soundness/box-inequality.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.box_inequality"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_4e7474540df5310d4643573e", "extensions": {"org.autoform": {"origin": "bridged"}}}

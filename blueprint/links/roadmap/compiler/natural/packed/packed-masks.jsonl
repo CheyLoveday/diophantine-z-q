@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../../roadmap/compiler/natural/packed/packed-masks.md"}], "object": [{"location": {"declaration": "ZInQ.Compiler.Packed.packed_masks"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_a5a84518db63b1f5d63fe70b", "extensions": {"org.autoform": {"origin": "cited"}}}

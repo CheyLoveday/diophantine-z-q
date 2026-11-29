@@ -1,11 +1,3 @@
----
-article_id: af_9795dfc6482d108fba24362b
-declaration: def
-origin: cited
-statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves89.vonKanelLemma41Print
----
-
 # Von Känel's bound for the heights of modular Jacobians
 
 The *von Känel statement* is the following assertion. Let $N\ge1$ be an integer, $E_j$ a fixed

@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/syntax/templates/template-pole.md"}], "object": [{"location": {"declaration": "ZInQ.Syntax.poleTemplate"}, "role": "states"}, {"location": {"declaration": "ZInQ.Syntax.poleTemplate_poly"}}], "status": "formalized", "kind": "def", "id": "af_807a9c14cc628cad3c69ae7a", "extensions": {"org.autoform": {"origin": "cited"}}}

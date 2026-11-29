@@ -1,12 +1,3 @@
----
-article_id: af_62faee49c615a5b49d3742b8
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank.card_ker_two_nsmul_eq_four, ZInQ.RouteK.Rank.ker_two_nsmul_eq, ZInQ.RouteK.Rank.delta_root_neg_d
----
-
 # The two-torsion of a congruent number curve
 
 Let $K$ be a field with $2\ne0$ and $d\in K^\times$. The points $P\in C_d(K)$ with $2P=O$ are

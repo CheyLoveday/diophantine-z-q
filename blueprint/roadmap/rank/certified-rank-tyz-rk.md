@@ -1,11 +1,3 @@
----
-article_id: af_413101c7c48f788cedb3c6d9
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.RouteK.Rank.CertifiedRankTYZRk
----
-
 # The Tian–Yuan–Zhang hypothesis in positive-rank form
 
 The hypothesis CR₃^TYZ,Rk is the following assertion. Let $d$ be a squarefree positive integer with

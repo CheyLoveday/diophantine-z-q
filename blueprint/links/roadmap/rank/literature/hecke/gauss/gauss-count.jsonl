@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../../../roadmap/rank/literature/hecke/gauss/gauss-count.md"}], "object": [{"location": {"declaration": "ZInQ.Contrib.GaussFE.gauss_jacobi"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_79461458a9d2b4fde3230b25", "extensions": {"org.autoform": {"origin": "cited"}}}

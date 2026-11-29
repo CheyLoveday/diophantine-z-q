@@ -1,12 +1,3 @@
----
-article_id: af_8296dc8c36f0a8f8d424af83
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.CloudB3RC53.rootNumberNode_proof, ZInQ.Contrib.CloudB3RC53.RootNumberNode
----
-
 # The opening reduction: root number $-1$
 
 Assume [the cited results](printed-results.md). Let $\ell\equiv11\pmod{12}$ be positive and squarefree,

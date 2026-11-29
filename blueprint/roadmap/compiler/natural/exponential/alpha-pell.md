@@ -1,12 +1,3 @@
----
-article_id: af_41accc1f091097e574203c6c
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.AlphaPower.alphaZ_pell_unordered, ZInQ.AlphaPower.alphaZ_pell_ordered, ZInQ.AlphaPower.alphaZ_pell_converse
----
-
 # Natural solutions of the alpha Pell equation
 
 1. (Unordered) Let $b>2$ and $x,y\in\mathbb N$ with $x^2+y^2=1+bxy$. Then there is

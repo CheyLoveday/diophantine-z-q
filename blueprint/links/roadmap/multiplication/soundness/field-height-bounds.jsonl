@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/soundness/field-height-bounds.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.field_height_bounds"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_c6f0b214ab1f42a429e679b4", "extensions": {"org.autoform": {"origin": "bridged"}}}

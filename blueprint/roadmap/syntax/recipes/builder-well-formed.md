@@ -1,12 +1,3 @@
----
-article_id: af_8ec1e84ea39a69fedee17d32
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Syntax.Formula.InScope, ZInQ.Syntax.ExPoly.WitnessScope, ZInQ.Syntax.ExPoly.WitnessScope.rel_iff, ZInQ.Syntax.ExPoly.WitnessScope.wf, ZInQ.Syntax.Build.Facts.witnessScope, ZInQ.Syntax.templateLibrary_witnessScope, ZInQ.Syntax.CompositionRecipe.witnessScope_of, ZInQ.Syntax.closeRecipe_callBlocks_disjoint, ZInQ.Syntax.mainRecipe_callBlocks_disjoint, ZInQ.Syntax.valueUnionRecipe_callBlocks_disjoint, ZInQ.Syntax.valueRecipe_callBlocks_disjoint, ZInQ.Syntax.integersRecipe_callBlocks_disjoint, ZInQ.Syntax.translate_witnessScope, ZInQ.Syntax.specLib_witnessScope, ZInQ.Syntax.specLib_precisionCircuit_witnessScope
----
-
 # Witness scope of constructed templates and recipes
 
 Call an existential polynomial $\tau$ with $p$ parameters and $v$ variables *in scope* if

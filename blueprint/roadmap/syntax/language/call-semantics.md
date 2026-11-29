@@ -1,12 +1,3 @@
----
-article_id: af_88b2d6278b5909f1494d674d
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Syntax.ev_callPoly, ZInQ.Syntax.ExPoly.exists_blockUpdate_call_iff
----
-
 # Evaluation of a template call
 
 Let $\tau$ be a template or recipe with $p$ parameters, $v$ variables and $m=v-p$

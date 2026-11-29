@@ -1,12 +1,3 @@
----
-article_id: af_a5500dafd0c12cf6ec06a85e
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.sel2_ncard_eq_four_mul, ZInQ.RouteK.Rank5b.sel2HEquivKer, ZInQ.RouteK.Rank5b.sel2HEquivKer_apply, ZInQ.RouteK.Rank5b.sel2_ncard_eq_card_sols, ZInQ.RouteK.Rank5b.sel2_eq_image
----
-
 # The 2-Selmer group and the kernel of $M_1$ (Lemma 4.1)
 
 Let $n>0$ be squarefree with $n\equiv5\pmod8$. To a tuple $(a_0,a_1,b_0,b_1,u,v)$ over the

@@ -1,12 +1,3 @@
----
-article_id: af_d68923104b2873d3c6b1d6ba
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.det_M5b_eq_one, ZInQ.RouteK.Rank5b.natAbs_classInt_zero, ZInQ.RouteK.Rank5b.lam8_prod_pow
----
-
 # A first coordinate congruent to 7 forces $\det M_{5b}=1$ (Corollary 4.4)
 
 Let $n>0$ be squarefree with $n\equiv5\pmod8$ and $|\mathrm{Sel}_2(C_n)|=8$. If some

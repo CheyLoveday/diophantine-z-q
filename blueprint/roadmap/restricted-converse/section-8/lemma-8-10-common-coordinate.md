@@ -1,12 +1,3 @@
----
-article_id: af_b57b34473e2290b993a8988e
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Wiring.commonCoordinateTarget_of_NF, ZInQ.Manuscript.RC.Wiring.CommonCoordinateTarget, ZInQ.Manuscript.RC.Wiring.CommonCoordinateTrianglesL.corrected_eq
----
-
 # Lemma 8.10: unused primes and one corrected coordinate
 
 Assume the field `PostLeaves.common_coordinate` of [the remaining hypotheses](../remaining-hypotheses.md)

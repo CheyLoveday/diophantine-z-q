@@ -1,12 +1,3 @@
----
-article_id: af_81043d4eb49aa37d2b6e2ff2
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.slopeRepresentationAP_of_slopeRepresentation, ZInQ.Mult.GoodSlope.goodSlopeAP
----
-
 # The slope representation implies its form under field 2′
 
 The slope representation implies the slope representation under field 2′.

@@ -1,7 +1,3 @@
----
-article_id: af_230a0d438afb5f9cc0cbd43d
----
-
 # The minimal height hypothesis from the literature
 
 This chapter proves the

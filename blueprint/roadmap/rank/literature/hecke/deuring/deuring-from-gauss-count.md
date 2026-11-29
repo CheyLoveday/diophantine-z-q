@@ -1,12 +1,3 @@
----
-article_id: af_044722ac04f49508c41fb306
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeFE.deuringCd_of_gaussPointCount
----
-
 # Deuring's identity for $d\equiv1\pmod4$ from Gauss's point count
 
 If [Gauss's point count](../gauss/gauss-point-count.md) holds, then

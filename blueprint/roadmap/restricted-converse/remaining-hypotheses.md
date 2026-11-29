@@ -1,11 +1,3 @@
----
-article_id: af_dc151131341c0ee3cad47e0a
-declaration: structure
-origin: bridged
-statement: formalized
-lean: ZInQ.Manuscript.RC.Wiring.RCLeaves
----
-
 # The remaining hypotheses
 
 Every hypothesis of the Lean proof of Theorem 5.3 that remains beyond [the cited results](printed-results.md)

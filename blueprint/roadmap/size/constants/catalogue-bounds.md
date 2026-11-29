@@ -1,12 +1,3 @@
----
-article_id: af_38e5d07a33c1516033681ac3
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Size.catalogue_bounds
----
-
 # The catalogue below the progression cutoff
 
 Assume the catalogue bound. Let $W=4P_s$ and $X=2^{W^8}$. For every residue $r$ with

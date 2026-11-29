@@ -1,12 +1,3 @@
----
-article_id: af_3ce179df4db6974f13ae2b42
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Progressions.classSum, ZInQ.Progressions.twistedSum, ZInQ.Progressions.classSum_eq_sum_twistedSum, ZInQ.Progressions.classSum_sub_eq, ZInQ.Progressions.dirichletCharacter_apply_inv_of_isUnit
----
-
 # Detecting a residue class by characters
 
 Let $q\ge1$ and let $a$ be a unit modulo $q$, with inverse $a^{-1}$ modulo $q$. For real $x$

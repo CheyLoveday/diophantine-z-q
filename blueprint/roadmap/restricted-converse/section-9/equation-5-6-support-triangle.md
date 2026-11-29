@@ -1,12 +1,3 @@
----
-article_id: af_0efd22e26263ea03e3b608a6
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.CloudB3RC53.ClearingComplex.galoisFullSES_shortExact, ZInQ.Contrib.CloudB3RC53.ClearingComplex.galoisFullSES
----
-
 # (5.6): the support triangle
 
 There are no inputs beyond the data: a number field $K$, sets of places $S\subseteq S'$ whose difference

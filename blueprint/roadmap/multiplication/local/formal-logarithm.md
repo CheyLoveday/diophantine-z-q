@@ -1,12 +1,3 @@
----
-article_id: af_6232cd6ae4ba063700a677b4
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.formalLog, ZInQ.Mult.ellLog, ZInQ.Mult.formalLog_formalAdd, ZInQ.Mult.ellLog_add, ZInQ.Mult.summable_log
----
-
 # The formal logarithm
 
 In the setting of the formal group law $F$ of $W:y^2=x^3+Ax$ over the complete field $K$, let

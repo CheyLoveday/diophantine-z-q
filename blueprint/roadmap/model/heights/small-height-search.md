@@ -1,12 +1,3 @@
----
-article_id: af_6e5ed9f2cb0e8b8174b6d44f
-declaration: lemma
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.smallHeight_search
----
-
 # The finite search for small points on $C$
 
 Let $f(x)=x^3-\delta^2x$ with $\delta^2=11-6s$. Let $\mathcal Q$ be the set of integer triples

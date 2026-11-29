@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/assembly/assembly-lemma.md"}], "object": [{"location": {"declaration": "ZInQ.Assembly.Pstar_spec"}, "role": "states"}, {"location": {"declaration": "ZInQ.Assembly.assembly"}}], "status": "formalized", "kind": "theorem", "id": "af_44a9fcf4a44e0b96baf4f9bc", "extensions": {"org.autoform": {"origin": "cited"}}}

@@ -1,12 +1,3 @@
----
-article_id: af_d7528252d09806f35309869d
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.exists_chi_eq, ZInQ.RouteK.Redei.prod_ite_bit_eq, ZInQ.RouteK.Redei.jacobiSym_finsetProd_right, ZInQ.RouteK.Redei.ne_two_of_mem_primeFactors
----
-
 # The genus characters take all allowed values
 
 Let $n$ be odd and squarefree, and let $\varepsilon$ assign a bit $\varepsilon_q\in\mathbb F_2$ to

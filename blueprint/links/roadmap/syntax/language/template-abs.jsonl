@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/syntax/language/template-abs.md"}], "object": [{"location": {"declaration": "ZInQ.Syntax.absTemplate"}, "role": "states"}, {"location": {"declaration": "ZInQ.Syntax.absTemplate_rel_iff"}}], "status": "formalized", "kind": "def", "id": "af_080ff1ab53de42c87d8ec37e", "extensions": {"org.autoform": {"origin": "cited"}}}

@@ -1,12 +1,3 @@
----
-article_id: af_c6e302a5df326812e58418ad
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.det_border_eq_dotProduct, ZInQ.RouteK.Rank5b.border_mulVec_inl, ZInQ.RouteK.Rank5b.border_mulVec_inr, ZInQ.RouteK.Rank5b.zmod2_eq_zero_or_one'
----
-
 # The bordered determinant (Lemma 4.2)
 
 Let $M$ be a symmetric square matrix over $\mathbb F_2$ of corank one, whose kernel is

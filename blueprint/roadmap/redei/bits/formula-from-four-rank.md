@@ -1,12 +1,3 @@
----
-article_id: af_b934f3b403ab2295ab120815
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.redeiFormula_of_oddGClStatement, ZInQ.RouteK.Redei.gCl_dProd_eq_gBit
----
-
 # Rédei's formula from the 4-rank statement
 
 The 4-rank statement implies Rédei's formula. More precisely, assume the 4-rank statement. Then

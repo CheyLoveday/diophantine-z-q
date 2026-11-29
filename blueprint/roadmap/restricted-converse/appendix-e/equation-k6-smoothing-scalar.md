@@ -1,12 +1,3 @@
----
-article_id: af_262e06d04efc7c9e5f92d173
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Even.padicValNat_sF_smoothing, ZInQ.Manuscript.RC.Even.smoothing, ZInQ.Manuscript.RC.Even.sF, ZInQ.Manuscript.RC.Even.smoothing_modEq_one
----
-
 # (K5)–(K6): the retained smoothing and its central scalar
 
 Assume nothing: the statement is arithmetic, and the Lean theorems take no named input.

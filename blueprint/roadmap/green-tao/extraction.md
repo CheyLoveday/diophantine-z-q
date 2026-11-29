@@ -1,12 +1,3 @@
----
-article_id: af_2349c61e3b7a030b02446f3b
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.GreenTaoDense.containsAP_of_wTrickedSetWeight_offDiagMass_pos
----
-
 # Extraction of a progression in the set
 
 Let $A$ be a set of natural numbers, $k\ge2$, $N\ge1$, $\alpha>0$, $W>0$ and $b$ natural. If the

@@ -1,12 +1,3 @@
----
-article_id: af_1d209ee46eaeaa06074676e5
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Density.goodPrimeDensity
----
-
 # Proposition D: the good slope primes have positive relative density
 
 The good slope primes have positive relative upper density in the primes: there is $c>0$ such that

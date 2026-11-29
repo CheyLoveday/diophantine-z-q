@@ -1,11 +1,3 @@
----
-article_id: af_095c27de41c3a3a60de425ba
-declaration: def
-origin: cited
-statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves89.afConradThm514
----
-
 # Frobenius on the Tate module of Shimura's abelian variety
 
 The *Frobenius statement on $A_f$* is the following assertion. Let $f\in S_2(\Gamma_1(N))$ be a

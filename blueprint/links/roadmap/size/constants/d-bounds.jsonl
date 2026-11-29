@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/size/constants/d-bounds.md"}], "object": [{"location": {"declaration": "ZInQ.Size.D_bounds"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_45a01c2574b50b0f49bca688", "extensions": {"org.autoform": {"origin": "cited"}}}

@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/pole-completeness-from-5-3/pole-completeness-from-crm.md"}], "object": [{"location": {"declaration": "ZInQ.Manuscript.PoleRC.poleCompleteness_of_crm"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_7c83104d95cef05687abbc90", "extensions": {"org.autoform": {"origin": "cited"}}}

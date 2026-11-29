@@ -1,12 +1,3 @@
----
-article_id: af_780130f589d4df53cbd301dc
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.GaussFE.chi_neg_one_mul_chi_two_sq, ZInQ.Contrib.GaussFE.two_add_two_i_dvd_jacobi_add_one
----
-
 # The quartic Jacobi sum is $-1$ modulo $2+2i$
 
 Let $p\equiv1\pmod4$ be prime, $\chi$ a multiplicative character of $\mathbb F_p$ with values in

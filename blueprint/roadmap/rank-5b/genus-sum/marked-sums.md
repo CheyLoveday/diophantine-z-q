@@ -1,12 +1,3 @@
----
-article_id: af_ddcc6f0d8376316caa27b583
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.Sec3.genusSum5b_eq_marked, ZInQ.RouteK.Rank5b.Sec3.markW, ZInQ.RouteK.Rank5b.Sec3.w7_eq_zero, ZInQ.RouteK.Rank5b.Sec3.w3_eq_zero, ZInQ.RouteK.Rank5b.Sec3.w1_eq_zero, ZInQ.RouteK.Rank5b.Sec3.classes_of_markW_ne_zero
----
-
 # Partition sums with marked blocks
 
 > **Partly removed from the Lean development.** Some Lean declarations of this page were removed from this fork's main with the congruent-number route (fork issue #77; they are at the tag `route-k-final`): `ZInQ.RouteK.Rank5b.Sec3.markW'`, `ZInQ.RouteK.Rank5b.Sec3.class73_eq_marked`. The page belongs to the congruent-number route; [Elliot's route](../../main/main-theorem.md) is the other route to the same theorem.

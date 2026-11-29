@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/model/raw-addition-points.md"}], "object": [{"location": {"declaration": "ZInQ.rel_rawAdd_iff"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_51908b404b3c3c366bfec93a", "extensions": {"org.autoform": {"origin": "bridged"}}}

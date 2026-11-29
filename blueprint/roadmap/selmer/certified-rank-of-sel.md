@@ -1,12 +1,3 @@
----
-article_id: af_a4dc298941ad1a7d33450efe
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Selmer.certifiedRank_of_certifiedRankSel, ZInQ.RouteK.Selmer.certifiedRank_of_sel, ZInQ.RouteK.Selmer.exists_point_of_loc, ZInQ.RouteK.Selmer.classInt_natClass, ZInQ.RouteK.Selmer.eq_one_of_squarefree_of_isSquare
----
-
 # The certified rank hypothesis from its Selmer form
 
 The hypothesis CR₃^Sel implies the certified rank hypothesis CR₃.

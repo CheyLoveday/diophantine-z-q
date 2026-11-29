@@ -1,7 +1,3 @@
----
-article_id: af_fdd24cabfc14bc52201eec3f
----
-
 # Hecke's continuation and the functional equation, proved
 
 This section proves two of the literature statements of the chapter: [Hecke's

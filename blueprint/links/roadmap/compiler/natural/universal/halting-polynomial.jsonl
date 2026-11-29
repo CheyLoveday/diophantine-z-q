@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../../roadmap/compiler/natural/universal/halting-polynomial.md"}], "object": [{"location": {"declaration": "ZInQ.Compiler.Universal.haltingCircuit"}, "role": "states"}], "status": "formalized", "kind": "def", "id": "af_dc8b790c97298ce333d4c3be", "extensions": {"org.autoform": {"origin": "cited"}}}

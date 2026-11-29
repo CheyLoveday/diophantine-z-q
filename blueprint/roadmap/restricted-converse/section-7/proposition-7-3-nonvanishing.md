@@ -1,12 +1,3 @@
----
-article_id: af_963856b1e33d072e7a3f2ced
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.GlueSweep.Ana.nonvanishing_even_of_prints, ZInQ.Manuscript.RC.GlueSweep.Ana.nonvanishing_odd_of_prints
----
-
 # Proposition 7.3: nonvanishing in a signed unit filter
 
 Assume modularity in newform form (`ModularNewform`, which follows from [the cited

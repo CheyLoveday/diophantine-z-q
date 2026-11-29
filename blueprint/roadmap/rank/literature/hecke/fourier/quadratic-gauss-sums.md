@@ -1,12 +1,3 @@
----
-article_id: af_f279aed34cfc6d668a69cc19
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeFE.chiC, ZInQ.Contrib.HeckeFE.gP, ZInQ.Contrib.HeckeFE.chiC_isQuadratic, ZInQ.Contrib.HeckeFE.chiC_ne_one, ZInQ.Contrib.HeckeFE.chiC_zero, ZInQ.Contrib.HeckeFE.chiC_sq_of_ne_zero, ZInQ.Contrib.HeckeFE.chiC_inv_eq, ZInQ.Contrib.HeckeFE.jacobiSym_eq_chiC, ZInQ.Contrib.HeckeFE.sum_chi_psi_mul, ZInQ.Contrib.HeckeFE.sum_psi_sq, ZInQ.Contrib.HeckeFE.sum_psi_complete_sq, ZInQ.Contrib.HeckeFE.gP_sq, ZInQ.Contrib.HeckeFE.gP_ne_zero, ZInQ.Contrib.HeckeFE.gauss2D
----
-
 # Quadratic Gauss sums over $\mathbb F_p$ in one and two variables
 
 Let $p$ be a prime, $\chi$ the quadratic character of $\mathbb F_p$ with complex values ($\chi(0)=0$),

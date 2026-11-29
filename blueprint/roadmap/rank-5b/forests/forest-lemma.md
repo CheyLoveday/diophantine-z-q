@@ -1,12 +1,3 @@
----
-article_id: af_66c3af3265939d21034b061b
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.Sec3.pmin_lapl_eq_forests
----
-
 # The forest lemma (Lemma 2.1)
 
 Let $a$ be bits on a finite set $V$, let $U\subseteq V$ with Laplacian $L_U$, and let

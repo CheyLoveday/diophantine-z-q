@@ -1,12 +1,3 @@
----
-article_id: af_1e120dbdaee11316bbac7642
-declaration: lemma
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.duplication_archimedean
----
-
 # Archimedean bounds for the duplication forms
 
 Let $\Delta$ be a real number with $1\le\Delta\le5$, let $a,b\in\mathbb R$, $M=\max(|a|,|b|)$,

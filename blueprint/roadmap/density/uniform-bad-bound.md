@@ -1,11 +1,3 @@
----
-article_id: af_671b769c2e6f8cc663634a5a
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.Density.UniformBadBound
----
-
 # The uniform bound for the primes bad at a medium $\ell$
 
 The *uniform bad-prime bound* is the assertion that there are constants $A>0$ and $N_1$ such that for

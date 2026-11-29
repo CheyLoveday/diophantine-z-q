@@ -1,12 +1,3 @@
----
-article_id: af_93054c0fe96ab22d043f6d86
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Progressions.norm_deriv_LFunction_le, ZInQ.Progressions.deriv_LFunction_eq
----
-
 # A bound for $L'(\sigma,\chi)$ to the right of $1$
 
 Let $q\ge1$, let $\chi$ be a nonprincipal Dirichlet character modulo $q$, and put

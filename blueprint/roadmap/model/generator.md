@@ -1,12 +1,3 @@
----
-article_id: af_7121d7e331db6c27d70c3ca0
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.generator_certificate, ZInQ.carrierD_eq_zmultiples, ZInQ.indexEquivCarrier, ZInQ.iota_injective
----
-
 # The generator certificate
 
 The point $P_0$ has infinite order and

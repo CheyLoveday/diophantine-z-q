@@ -1,11 +1,3 @@
----
-article_id: af_f499552b4c6f6751e21aea6f
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Syntax.slopeTemplate, ZInQ.Syntax.slopeBuild_formula
----
-
 # The slope template
 
 The template $\mathtt{slope}$ has $22$ parameters and $1298$ witnesses ($1320$ variables).

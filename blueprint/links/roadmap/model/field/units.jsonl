@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/model/field/units.md"}], "object": [{"location": {"declaration": "ZInQ.Zs_unit_sqClass"}, "role": "states"}, {"location": {"declaration": "ZInQ.isSquare_of_totallyPositive_unit"}}], "status": "formalized", "kind": "theorem", "id": "af_edfe8c6e5dd37a3a609f8e6f", "extensions": {"org.autoform": {"origin": "cited"}}}

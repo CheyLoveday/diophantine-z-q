@@ -1,11 +1,3 @@
----
-article_id: af_84ac5b40cb99d79645ecd160
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Literature.GrossZagier
----
-
 # Gross–Zagier: a simple zero gives a point of infinite order
 
 The *Gross–Zagier statement* is the following assertion. Let $E$ be a Weierstrass equation over

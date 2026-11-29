@@ -1,9 +1,3 @@
----
-article_id: af_9ce1e3b54e131b088182fed5
-declaration: theorem
-origin: bridged
----
-
 # The main theorem from the Selmer form of the rank hypothesis
 
 > **The congruent-number route.** This page belongs to the congruent-number route to pole completeness, through Tian–Yuan–Zhang and Gross–Zagier. [Elliot's route](main-theorem.md) is the other route to the same theorem. This page's Lean declarations are not on this fork's main (fork issue #77); the route's Lean is kept at the tag `route-k-final` and pinned upstream in elliotglazer/diophantine-z-q.

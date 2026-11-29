@@ -1,11 +1,3 @@
----
-article_id: af_47ec48ac7deb1d7793a0ecd7
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.Mult.SlopeRepresentation, ZInQ.Mult.GoodSlope
----
-
 # The slope representation
 
 For a real $B_0$, say that $t\in\mathbb Q$ satisfies *conditions 1-4 for $B_0$* if:

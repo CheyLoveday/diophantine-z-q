@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/assembly/approximation/real-accumulation.md"}], "object": [{"location": {"declaration": "ZInQ.Assembly.exists_multiple_large_unconditional"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_db94cccfceea1aba7e4e10bc", "extensions": {"org.autoform": {"origin": "background"}}}

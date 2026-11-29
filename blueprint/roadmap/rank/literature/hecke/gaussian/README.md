@@ -1,7 +1,3 @@
----
-article_id: af_c84604eecd8b8160c706e957
----
-
 # The Hecke character $\psi_d$ and its coefficients
 
 This subsection is about the Gaussian integers, with one exception: the vanishing of $\lambda_d(p)$

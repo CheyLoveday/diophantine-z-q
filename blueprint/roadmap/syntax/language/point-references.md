@@ -1,11 +1,3 @@
----
-article_id: af_98571fa7c1951b6d39aa53da
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Syntax.pointRef, ZInQ.Syntax.generatorConstraints
----
-
 # Point references
 
 In a model-evaluation recipe with generator variable indices $g_0,g_1,g_2$, a point

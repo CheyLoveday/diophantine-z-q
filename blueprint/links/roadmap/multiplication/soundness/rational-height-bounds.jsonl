@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/soundness/rational-height-bounds.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.rational_height_bounds"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_e723f99aa1a5e5b7a132dda6", "extensions": {"org.autoform": {"origin": "background"}}}

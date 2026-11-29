@@ -1,12 +1,3 @@
----
-article_id: af_e5ac6a3555ce4c3d96d3663b
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.oddGClStatement, ZInQ.RouteK.Redei.odd_gCl_iff, ZInQ.RouteK.Redei.fourRankVec, ZInQ.RouteK.Redei.fourRankVec_ne_zero
----
-
 # Rédei's theorem on the 4-rank
 
 The 4-rank statement holds: for every odd squarefree $n>1$, the genus class number

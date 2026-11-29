@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/compiler/translation/lagrange-four-squares.md"}], "object": [{"location": {"declaration": "ZInQ.Translation.four_squares"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_1c33d93dc5c1b83fd43ca980", "extensions": {"org.autoform": {"origin": "background"}}}

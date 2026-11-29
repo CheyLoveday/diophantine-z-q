@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/syntax/division-polynomial-multiplication.md"}], "object": [{"location": {"declaration": "ZInQ.DivisionPolynomialMultiplication"}, "role": "states"}], "status": "formalized", "kind": "def", "id": "af_f8094d38409076c12ef5e49c", "extensions": {"org.autoform": {"origin": "background"}}}

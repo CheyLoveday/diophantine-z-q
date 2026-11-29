@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/assembly/approximation/close-completeness.md"}], "object": [{"location": {"declaration": "ZInQ.Assembly.close_complete"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_658a048485d8c44de30ea1dd", "extensions": {"org.autoform": {"origin": "cited"}}}

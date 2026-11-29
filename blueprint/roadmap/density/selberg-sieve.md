@@ -1,12 +1,3 @@
----
-article_id: af_310d372144545a2faaed5520
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: SelbergSieve.selberg_bound_simple, SelbergSieve.selbergTerms, SelbergSieve.selbergBoundingSum, SelbergSieve.selbergBoundingSum_pos, SelbergSieve.selbergWeights, SelbergSieve.selbergUbSieve, SelbergSieve.selberg_bound_simple_mainSum, SelbergSieve.selberg_bound_simple_errSum, SelbergSieve.selberg_bound_weights, SelbergSieve.selberg_bound_muPlus
----
-
 # The Selberg sieve bound
 
 Let $\mathcal A$ be a finite set of natural numbers with nonnegative weights $a_n$ and total mass

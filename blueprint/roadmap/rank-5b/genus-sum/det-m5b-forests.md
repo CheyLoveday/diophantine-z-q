@@ -1,12 +1,3 @@
----
-article_id: af_050c8b5ea0acafe99fe3bc8f
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.Sec3.det_M5bG_forest, ZInQ.RouteK.Rank5b.Sec3.det_M5bG, ZInQ.RouteK.Rank5b.Sec3.det_M1G, ZInQ.RouteK.Rank5b.Sec3.M1G, ZInQ.RouteK.Rank5b.Sec3.M5bG, ZInQ.RouteK.Rank5b.Sec3.M5b_eq_M5bG, ZInQ.RouteK.Rank5b.Sec3.lapl_rowSum, ZInQ.RouteK.Rank5b.Sec3.M1G_eq, ZInQ.RouteK.Rank5b.Sec3.Pmat_mulVec, ZInQ.RouteK.Rank5b.Sec3.dot_elim, ZInQ.RouteK.Rank5b.Sec3.col_row_mulVec, ZInQ.RouteK.Rank5b.Sec3.adjugate_Pmat_inr
----
-
 # The row-5b determinant as a forest sum
 
 Let $a,y,z$ be bits on a finite set $V$ and $L=L_V$ their Laplacian on $V$; its rows sum to zero.

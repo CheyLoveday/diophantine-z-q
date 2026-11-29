@@ -1,11 +1,3 @@
----
-article_id: af_c1959968703bfe1fee90f347
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.SixContactMin
----
-
 # The minimal height hypothesis
 
 Let $\mathcal C$, $h$, $M_S$, $D$, $E_0$ and $C_{\rm cm}$ be as in the six-contact height

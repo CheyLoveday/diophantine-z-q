@@ -1,7 +1,3 @@
----
-article_id: af_d567852df9caa0247f051eac
----
-
 # The Fourier identity for the Hecke character
 
 The functional equation of a periodic twist needs the finite Fourier transform $\hat c$ of the

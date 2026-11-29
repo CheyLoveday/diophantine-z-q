@@ -1,11 +1,3 @@
----
-article_id: af_5b73705f8c8b4e09b8a2db80
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.RouteK.Redei.OddGClStatement
----
-
 # The 4-rank statement
 
 The *4-rank statement* is the following assertion. For every odd squarefree $n>1$, the genus

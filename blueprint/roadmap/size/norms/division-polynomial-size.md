@@ -1,12 +1,3 @@
----
-article_id: af_e412ee299926ce7f7164d234
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Size.normDiv_size, ZInQ.Size.psiComponent_size
----
-
 # Size of the division polynomials
 
 Work in $S[s]$ with $S=\mathbb Z[x_0,x_1,y_0,y_1]$, put $x=x_0+x_1s$, $y=y_0+y_1s$ and

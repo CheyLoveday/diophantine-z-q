@@ -1,12 +1,3 @@
----
-article_id: af_415f6e6a418ad5875f10c0b0
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.slopeRepresentation_of_twoSlopePattern
----
-
 # The two-slope pattern gives the slope representation
 
 Assume the two-slope pattern. Then the slope representation holds: every integer $A$ is the

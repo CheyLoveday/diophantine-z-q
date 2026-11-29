@@ -1,12 +1,3 @@
----
-article_id: af_f8c163ad59bd7bb4cae9e6d0
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank.eight_le_card_quotient_two, ZInQ.RouteK.Rank.card_quotient_two_eq_card_ker, ZInQ.RouteK.Rank.nsmul_two_eq_zero_of_zmod_two, ZInQ.RouteK.Rank.finsupp_int_eq_zero_of_two_nsmul
----
-
 # Counting $A/2A$
 
 Let $A$ be a finitely generated abelian group whose $2$-torsion $A[2]$ has exactly $4$ elements

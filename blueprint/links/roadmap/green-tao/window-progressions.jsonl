@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/green-tao/window-progressions.md"}], "object": [{"location": {"declaration": "ZInQ.GreenTaoDense.containsAP_of_frequently_window"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_38505fe6b85fcc899768546f", "extensions": {"org.autoform": {"origin": "bridged"}}}

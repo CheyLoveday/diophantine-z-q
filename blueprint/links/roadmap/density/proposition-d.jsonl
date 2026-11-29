@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/density/proposition-d.md"}], "object": [{"location": {"declaration": "ZInQ.Density.goodPrimeDensity"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_1d209ee46eaeaa06074676e5", "extensions": {"org.autoform": {"origin": "bridged"}}}

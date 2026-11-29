@@ -1,12 +1,3 @@
----
-article_id: af_49c8761a8f7647758a045719
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Progressions.norm_partialSum_log_le, ZInQ.Progressions.norm_sum_log_div_le, ZInQ.Progressions.sum_norm_char_log_div_cpow_le, ZInQ.Progressions.mul_log_succ_rpow_neg_le
----
-
 # Partial sums of $\chi(n)\log n/n$
 
 Let $q\ge1$, let $\chi$ be a nonprincipal Dirichlet character modulo $q$, and put

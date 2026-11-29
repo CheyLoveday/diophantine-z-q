@@ -1,12 +1,3 @@
----
-article_id: af_07918e9967c49a605a97d420
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Compiler.Precision.rep_jmul, ZInQ.Compiler.Precision.jmul_eq_some, ZInQ.Compiler.Precision.admissible_iff_jmul
----
-
 # Scalar multiplication by halving
 
 A *Jacobian representative* of a point of $E(K_0)$ is a triple $(X,Y,Z)\in\mathbb Z[s]^3$

@@ -1,12 +1,3 @@
----
-article_id: af_1e255bfd28089a965472922c
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.kummer_range_E, ZInQ.card_kummer_range_E, ZInQ.descentGroup_eq
----
-
 # The first descent image has order eight
 
 Let $\alpha=\alpha_{-d^2}:E(K_0)\to K_0^\times/K_0^{\times2}$ be the Kummer map of $E$. Its image

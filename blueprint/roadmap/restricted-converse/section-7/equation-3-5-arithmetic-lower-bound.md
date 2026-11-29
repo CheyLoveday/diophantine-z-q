@@ -1,12 +1,3 @@
----
-article_id: af_c9828e66ba91073d9845ebd9
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Wiring.eq35Target_of_inputsAR, ZInQ.Manuscript.RC.Wiring.Eq35Target
----
-
 # (3.5): the arithmetic lower bound
 
 Assume the field `PreLeaves.eq35` of [the remaining hypotheses](../remaining-hypotheses.md) (ELLIOT and

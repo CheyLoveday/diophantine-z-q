@@ -1,7 +1,3 @@
----
-article_id: af_6bbc497395116be3c56a2f11
----
-
 # Appendix G: nonvanishing, normalization and the final family
 
 Appendix G fixes the order of choices behind (3.3)–(3.9) in the proof of

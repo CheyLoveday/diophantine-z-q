@@ -1,12 +1,3 @@
----
-article_id: af_440fd6c0702e2590e74d6a25
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Even.E12_of_eigenspace, ZInQ.Manuscript.RC.Even.closedForm_of_eigenspace
----
-
 # (E.12): the good $T(p^2)$ recurrence
 
 Assume nothing: the eigenform condition below is a definition (Shimura's operator $T(p^2)$ on Fourier

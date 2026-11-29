@@ -1,12 +1,3 @@
----
-article_id: af_858623715689082574247d1b
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Compiler.Universal.precisionCircuit_counts, ZInQ.Compiler.Universal.precisionCircuitOf_explicitVars, ZInQ.Compiler.Universal.precisionCircuit_addMulBound, ZInQ.Compiler.Universal.precisionCircuitOf_countKind_call, ZInQ.Compiler.Universal.precisionCircuit_consts
----
-
 # Shape of the natural precision circuit
 
 The five-input natural precision circuit $\mathcal N$ has:

@@ -1,12 +1,3 @@
----
-article_id: af_fd9ca2ed87656641014269f6
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeAll.hj_cdLocal, ZInQ.Contrib.HeckeAll.scaleChange, ZInQ.Contrib.HeckeAll.scaleChange_smul, ZInQ.Contrib.HeckeAll.LFunction_cd_sq_mul, ZInQ.Contrib.HeckeAll.LSeries_cd_sq_mul
----
-
 # $L(C_{m^2d},s)=L(C_d,s)$
 
 For a natural number $m\ne0$, the *scaling* by $m$ is the change of variables over $\mathbb Q$ with

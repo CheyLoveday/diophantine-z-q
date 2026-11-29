@@ -1,12 +1,3 @@
----
-article_id: af_1579866d545d1c3ddc8f0152
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.psi_ones, ZInQ.RouteK.Redei.psi_single, ZInQ.RouteK.Redei.ambigClass_eq, ZInQ.RouteK.Redei.mk0_prod_ramIdeal
----
-
 # The classes of the ramified primes
 
 Let $n$ be odd and squarefree. Then $[\mathfrak p_p]^2=1$, so $c_p=[\mathfrak p_p]$, for every

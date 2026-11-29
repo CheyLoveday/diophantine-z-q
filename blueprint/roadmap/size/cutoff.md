@@ -1,12 +1,3 @@
----
-article_id: af_82d475d89100a55547a93a2b
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Size.literal_cutoff, ZInQ.Size.formal_multiple_succeeds
----
-
 # The literal cutoff
 
 Assume the catalogue bound. Then the fixed constants of the specification satisfy

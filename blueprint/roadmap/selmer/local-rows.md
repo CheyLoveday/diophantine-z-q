@@ -1,12 +1,3 @@
----
-article_id: af_db7889cbaf1e518720304a02
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Selmer.loc_padic_selPair_iff_rows, ZInQ.RouteK.Selmer.classCond_dvd_iff_rows, ZInQ.RouteK.Selmer.loc_real_selPair_iff, ZInQ.RouteK.Selmer.loc_two_selPair_iff_D, ZInQ.RouteK.Selmer.loc_two_selPair_iff, ZInQ.RouteK.Selmer.classCond_two_iff_D, ZInQ.RouteK.Selmer.not_dvd_selPair, ZInQ.RouteK.Selmer.isSol_iff_selPair_mem_of_local, ZInQ.RouteK.Selmer.isSol_iff_selPair_mem_of_G2
----
-
 # The local conditions are the rows of the Selmer system
 
 Let $d$ be an odd squarefree natural number, $\mathcal C_d$ the configuration of its primes, and

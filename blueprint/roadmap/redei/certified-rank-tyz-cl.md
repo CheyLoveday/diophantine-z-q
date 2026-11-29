@@ -1,11 +1,3 @@
----
-article_id: af_0e8cc96c11f85b56d03c70e7
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.RouteK.Rank5b.CertifiedRankTYZCl
----
-
 # The certified rank hypothesis with class numbers
 
 The hypothesis CR₃^TYZ_Cl is the following assertion. Let $d$ be squarefree with

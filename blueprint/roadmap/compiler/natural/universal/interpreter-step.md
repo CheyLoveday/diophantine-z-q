@@ -1,12 +1,3 @@
----
-article_id: af_1c24093bb3d036f795f93a6a
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Compiler.Universal.interpreter_step, ZInQ.Compiler.Universal.exec_stepStmt
----
-
 # One interpreter loop simulates one instruction
 
 Call a configuration of $\mathcal U$ *coherent* with a virtual configuration $(i,\rho)$ of

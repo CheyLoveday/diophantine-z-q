@@ -1,12 +1,3 @@
----
-article_id: af_4f96ed92281a909e3bd89a9c
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.GreenTaoDense.hasPrimeModulusSubweightCounts, ZInQ.GreenTaoDense.HasPrimeModulusSubweightCounts, ZInQ.GreenTaoDense.hasPrimeModulusSubweightCounts_of_orderedRemoval_of_linearForms
----
-
 # Transference for every large prime modulus
 
 For $k\ge3$ let $\alpha_k>0$ be the scale of the W-tricked prime weight in the Green–Tao proof (the

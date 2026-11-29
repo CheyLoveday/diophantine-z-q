@@ -1,12 +1,3 @@
----
-article_id: af_7fccb8cca72f8e3e30cb16ec
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.heightCertificate_rel_iff, ZInQ.Mult.HeightCert
----
-
 # Semantics of the height certificate template
 
 For all $Y_1,Y_2,Y_3\in\mathbb Q^5$,

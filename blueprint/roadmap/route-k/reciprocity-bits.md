@@ -1,12 +1,3 @@
----
-article_id: af_cca9419705159051a93f64eb
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.legBit_reciprocity, ZInQ.RouteK.lamBit_eq, ZInQ.RouteK.muBit_eq, ZInQ.RouteK.legBit_mul, ZInQ.RouteK.legBit_prod, ZInQ.RouteK.legBit_eq_zero_iff, ZInQ.RouteK.legBit_symm_of_one_mod_four, ZInQ.RouteK.legBit_symm_of_three_mod_four, ZInQ.RouteK.legBit_eq_iff_legendreSym, ZInQ.RouteK.natCast_zmod_ne_zero_of_prime_ne
----
-
 # Quadratic reciprocity in residue bits
 
 Let $p\ne q$ be odd primes. Then

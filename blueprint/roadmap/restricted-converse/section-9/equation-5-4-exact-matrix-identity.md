@@ -1,12 +1,3 @@
----
-article_id: af_85cd0ab087e0cec7e3b66031
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Uniform.exactChebotarevRealizationGenuine_of_localization, ZInQ.Manuscript.RC.Uniform.ExactChebotarevRealizationGenuine
----
-
 # (5.4): the exact matrix identity at a new prime
 
 Assume that localization at a new prime is evaluation at the square of its Frobenius, to the retained

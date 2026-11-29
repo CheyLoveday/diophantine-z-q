@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/completeness/sb-integrality.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.tests_integral_old"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_2bcee6844345efa5d9d63278", "extensions": {"org.autoform": {"origin": "cited"}}}

@@ -1,11 +1,3 @@
----
-article_id: af_8b98924559f296a33e4f932f
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Contrib.HeckeFE.GaussPointCount
----
-
 # Gauss's point count on $y^2=x^3-x$
 
 *Gauss's point count* is the following assertion. For every prime $p\equiv1\pmod4$,

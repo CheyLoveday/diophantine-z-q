@@ -1,11 +1,3 @@
----
-article_id: af_3438e7a1563596ce561d0f97
-declaration: def
-origin: cited
-statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves89.milneZeroPreservingHomLN
----
-
 # Morphisms of abelian schemes fixing zero are homomorphisms
 
 For every locally noetherian scheme $S$, abelian schemes $\mathcal A$ and $\mathcal A'$ of relative

@@ -1,11 +1,3 @@
----
-article_id: af_df8c5df64eba1db02a7ba912
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Syntax.Formula, ZInQ.Syntax.Formula.compile, ZInQ.Syntax.Formula.Holds, ZInQ.Syntax.Build, ZInQ.Syntax.Build.fresh, ZInQ.Syntax.Build.call, ZInQ.Syntax.Build.rational, ZInQ.Syntax.globalEq, ZInQ.Syntax.Build.template, ZInQ.Syntax.Build.fullFormula, ZInQ.Syntax.Build.template_eq, ZInQ.Syntax.Build.nz, ZInQ.Syntax.Build.pos
----
-
 # Formulas and their polynomial compilation
 
 **Formulas.** A formula over $\mathbb Z[X_i:i\in\mathbb N]$ is built from atoms $a\doteq b$

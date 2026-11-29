@@ -1,12 +1,3 @@
----
-article_id: af_0853f76d0eed4943f87807b2
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Size.admissible_cutoff, ZInQ.Size.D_le_T
----
-
 # The cutoff is an admissible bound
 
 Assume the catalogue bound, and let the program literal satisfy $|c_3|<2^{2^{24}}$ (as it

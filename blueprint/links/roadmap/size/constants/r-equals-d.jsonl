@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/size/constants/r-equals-d.md"}], "object": [{"location": {"declaration": "ZInQ.Size.r_equals_d"}, "role": "states"}, {"location": {"declaration": "ZInQ.Size.R_eq_D"}}], "status": "formalized", "kind": "theorem", "id": "af_b4a0970674dfe0f62cf9b752", "extensions": {"org.autoform": {"origin": "cited"}}}

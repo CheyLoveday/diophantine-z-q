@@ -1,11 +1,3 @@
----
-article_id: af_c62194024c502f07a89b3beb
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.JHeight.Fh, ZInQ.JHeight.Gh, ZInQ.JHeight.Jmap, ZInQ.JHeight.G_ne_zero
----
-
 # The Hauptmodul value $J(u)$
 
 For integers $a,b$ put

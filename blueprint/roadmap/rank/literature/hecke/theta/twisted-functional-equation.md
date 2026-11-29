@@ -1,12 +1,3 @@
----
-article_id: af_4ec99ec48a7613a688b2ac36
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeFE.fourierHat, ZInQ.Contrib.HeckeFE.lambdaC, ZInQ.Contrib.HeckeFE.differentiable_lambdaC, ZInQ.Contrib.HeckeFE.lambdaC_eq, ZInQ.Contrib.HeckeFE.dual_eq, ZInQ.Contrib.HeckeFE.FourierRel, ZInQ.Contrib.HeckeFE.fourierRel_const_mul, ZInQ.Contrib.HeckeFE.mulOneAddI, ZInQ.Contrib.HeckeFE.mulOneAddI_injective, ZInQ.Contrib.HeckeFE.fourier_tsum_eq, ZInQ.Contrib.HeckeFE.lambdaC_two_sub
----
-
 # The functional equation of a periodic twist under a Fourier relation
 
 Let $M\ge1$, $c:(\mathbb Z/M)^2\to\mathbb C$, and $T_c$ the

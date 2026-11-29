@@ -1,12 +1,3 @@
----
-article_id: af_18174ab9ea75bc03b5db2e73
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.legBit_absNorm_eq_of_mk0_eq, ZInQ.RouteK.Redei.legBit_absNorm_mul, ZInQ.RouteK.Redei.not_dvd_absNorm_mul, ZInQ.RouteK.Redei.intCast_natCast_zmod_ne_zero
----
-
 # The norm residue bit depends only on the class
 
 Let $n\ge1$ be squarefree, $\mathcal O$ the ring of integers of $\mathbb Q(\sqrt{-n})$ and $q$ a

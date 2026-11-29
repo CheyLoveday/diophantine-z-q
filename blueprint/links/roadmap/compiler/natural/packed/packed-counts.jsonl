@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../../roadmap/compiler/natural/packed/packed-counts.md"}], "object": [{"location": {"declaration": "ZInQ.Compiler.Packed.packed_counts"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_87fb050a762911fe35006d01", "extensions": {"org.autoform": {"origin": "bridged"}}}

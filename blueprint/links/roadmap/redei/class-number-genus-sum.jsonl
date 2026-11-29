@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/redei/class-number-genus-sum.md"}], "object": [{"location": {"declaration": "ZInQ.RouteK.Rank5b.T5bCl"}, "role": "states"}, {"location": {"declaration": "ZInQ.RouteK.Rank5b.neZero_dProd"}}], "status": "formalized", "kind": "def", "id": "af_450b0d71d54939e58a8ff955", "extensions": {"org.autoform": {"origin": "cited"}}}

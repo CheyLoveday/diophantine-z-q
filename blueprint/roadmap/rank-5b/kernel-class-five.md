@@ -1,12 +1,3 @@
----
-article_id: af_7c9c0ad7b1088a602b98ef41
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.Config.card_sols_eq, ZInQ.RouteK.Rank5b.Config.hEquivKer, ZInQ.RouteK.Rank5b.Config.solEquivTorsH, ZInQ.RouteK.Rank5b.Config.IsH, ZInQ.RouteK.Rank5b.Config.kvec, ZInQ.RouteK.Rank5b.Config.ofKer, ZInQ.RouteK.Rank5b.Config.M1c_mulVec_kvec, ZInQ.RouteK.Rank5b.Config.isH_ofKer, ZInQ.RouteK.Rank5b.Config.kvec_ofKer, ZInQ.RouteK.Rank5b.Config.ofKer_kvec, ZInQ.RouteK.Rank5b.Config.isSol_uadd_tors, ZInQ.RouteK.Rank5b.Config.torsCoord, ZInQ.RouteK.Rank5b.Config.isH_uadd_torsCoord, ZInQ.RouteK.Rank5b.tors, ZInQ.RouteK.Rank5b.uadd, ZInQ.RouteK.Rank5b.uadd_tors_tors, ZInQ.RouteK.Rank5b.Config.D_iff_of_five, ZInQ.RouteK.Rank5b.Config.sum_lam, ZInQ.RouteK.Rank5b.Config.sum_mu, ZInQ.RouteK.Rank5b.Config.lam_sum_of_five, ZInQ.RouteK.Rank5b.Config.mu_sum_of_five, ZInQ.RouteK.Rank5b.Config.bit_eq_bit_add, ZInQ.RouteK.Rank5b.Config.Lc_mulVec, ZInQ.RouteK.Rank5b.Config.LcT_mulVec, ZInQ.RouteK.Rank5b.Config.M1c_mulVec_inl, ZInQ.RouteK.Rank5b.Config.M1c_mulVec_inr, ZInQ.RouteK.Rank5b.Config.monsky_add, ZInQ.RouteK.Rank5b.Config.monsky_const, ZInQ.RouteK.Rank5b.Config.dot_add_right, ZInQ.RouteK.Rank5b.Config.dot_const, ZInQ.RouteK.Rank5b.Config.sum_monsky, ZInQ.RouteK.Rank5b.zmod2_mul_self
----
-
 # The Selmer system of a class-5 configuration and the kernel of $M_1$
 
 Let $\mathcal C$ be a configuration on $S$ of product class $c(\mathcal C)=5$, and let $M_1$ be

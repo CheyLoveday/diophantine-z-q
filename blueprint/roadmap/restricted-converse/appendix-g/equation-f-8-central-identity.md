@@ -1,12 +1,3 @@
----
-article_id: af_00374182f12b7aef814f48ea
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Central.F8_of_calibration
----
-
 # (F.8): the central identity for the corrected coordinate
 
 Let $b\ge1$, let $\widetilde u_x(0)\in\mathbb Q_2$ be the values at $t=0$ of the coefficient data at the

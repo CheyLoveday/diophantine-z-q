@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/assembly/value-templates/close-coordinates-semantics.md"}], "object": [{"location": {"declaration": "ZInQ.Assembly.closeCoordinates_rel_iff"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_4c78eec56e9d363166369fef", "extensions": {"org.autoform": {"origin": "cited"}}}

@@ -1,11 +1,3 @@
----
-article_id: af_70638693e5265599a45e25ae
-declaration: def
-origin: cited
-statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves89.carayolThmAFrob
----
-
 # Carayol's theorem on the conductor
 
 The *Carayol statement* is the following assertion. Let $f$ be a newform of weight $2$, level $N$

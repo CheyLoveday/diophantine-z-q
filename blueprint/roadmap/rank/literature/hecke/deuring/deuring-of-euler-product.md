@@ -1,12 +1,3 @@
----
-article_id: af_3c6bc01ddd53f4415bff2bb4
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeFE.cdCoeff_prime_eq, ZInQ.Contrib.HeckeFE.deuringCd_of_heckeEuler, ZInQ.Contrib.HeckeFE.GaussSplit, ZInQ.Contrib.HeckeFE.deuringCd_of_heckeEuler_gaussSplit
----
-
 # Deuring's identity from the Euler product and the split primes
 
 Let $c_d(n)$ be the coefficients of [the standard Euler product](../../l-function-cd/l-series.md)

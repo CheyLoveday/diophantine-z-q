@@ -1,12 +1,3 @@
----
-article_id: af_6124f10edd6bc9e10b0e74d1
-declaration: lemma
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Assembly.realCurve, ZInQ.Assembly.RealCurve.TendstoPt, ZInQ.Assembly.RealCurve.exists_subseq_tendstoPt, ZInQ.Assembly.RealCurve.tendstoPt_sub_zero
----
-
 # Compactness and continuity of subtraction on a real curve
 
 Let $e\in\mathbb R$, $e\ne0$, and let $E_e(\mathbb R)$ be the group of real points of

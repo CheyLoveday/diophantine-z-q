@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/local/truncation-error.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.log25_truncation_error"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_377edb707386c7c29ff0c184", "extensions": {"org.autoform": {"origin": "cited"}}}

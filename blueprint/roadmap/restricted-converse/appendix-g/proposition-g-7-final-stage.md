@@ -1,12 +1,3 @@
----
-article_id: af_77a133a0cd0a15bc665b535d
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.CloudB3RC53.AppGEndpoints.finalFamily39_proof, ZInQ.Contrib.CloudB3RC53.AppGEndpoints.FinalFamily39, ZInQ.Contrib.CloudB3RC53.AppGEndpoints.AddressInput, ZInQ.Manuscript.RC.AddressGenuine.exists_family_realizesAt
----
-
 # Proposition G.7: one actual stage for the final family
 
 Let $\mathcal U$, the stages and the admissible sets be as on the page of [(F.6)](equation-f-6-odd-minimum.md);

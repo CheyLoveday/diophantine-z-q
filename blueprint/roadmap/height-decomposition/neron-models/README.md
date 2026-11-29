@@ -1,7 +1,3 @@
----
-article_id: af_0c0b5a381c49d42b9fed0648
----
-
 # Néron models, semistable reduction and monodromy
 
 Let $\mathcal O$ be a discrete valuation ring with fraction field $K$ and residue field $k$, and $A$

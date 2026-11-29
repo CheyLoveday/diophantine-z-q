@@ -1,12 +1,3 @@
----
-article_id: af_edc1fa88263906cec6dcdfce
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Literature.localPolynomial_cdLocal_of_not_dvd, ZInQ.Literature.localPolynomial_cdLocal_of_dvd, ZInQ.Literature.localPolynomial_cdLocal_eq
----
-
 # The local polynomial of $C_d$ at each prime
 
 Let $v$ be a finite place of $\mathbb Q$ with prime $p=p_v$, $C_{d,v}$ the

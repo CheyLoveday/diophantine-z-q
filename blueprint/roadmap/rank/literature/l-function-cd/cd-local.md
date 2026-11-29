@@ -1,11 +1,3 @@
----
-article_id: af_b61dbe3690aadec998dbb373
-declaration: abbrev
-origin: background
-statement: formalized
-lean: ZInQ.Literature.cdLocal, ZInQ.Literature.cdLocal_eq, ZInQ.Literature.cdModel_baseChange, ZInQ.Literature.cdLocal_Δ_eq, ZInQ.Literature.cdLocal_c₄_eq, ZInQ.Literature.cdLocal_Δ_ne_zero, ZInQ.Literature.reduction_cdLocal
----
-
 # The curve $C_d$ over a completion of $\mathbb Q$
 
 For a finite place $v$ of $\mathbb Q$ and a natural number $d$, let $C_{d,v}$ be the curve

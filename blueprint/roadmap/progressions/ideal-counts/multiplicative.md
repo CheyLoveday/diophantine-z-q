@@ -1,12 +1,3 @@
----
-article_id: af_23536ccacc85e8fb70736142
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Progressions.idealCount_mul, ZInQ.Progressions.idealCount_one, ZInQ.Progressions.idealCountMulEquiv
----
-
 # Ideal counts are multiplicative
 
 Let $K$ be a number field. For coprime natural numbers $m,n$,

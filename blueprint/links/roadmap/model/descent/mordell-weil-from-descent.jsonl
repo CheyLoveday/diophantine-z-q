@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/model/descent/mordell-weil-from-descent.md"}], "object": [{"location": {"declaration": "ZInQ.mordellWeilE"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_8840c820a588a8783b887fbf", "extensions": {"org.autoform": {"origin": "bridged"}}}

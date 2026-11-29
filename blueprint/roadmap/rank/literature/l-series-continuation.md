@@ -1,11 +1,3 @@
----
-article_id: af_04b3ac954449f43f53027579
-declaration: def
-origin: background
-statement: formalized
-lean: ZInQ.Literature.IsLContinuation, ZInQ.Literature.IsLContinuation.eq
----
-
 # Entire continuations of the L-series of an elliptic curve
 
 Let $E$ be a Weierstrass equation over $\mathbb Q$. For each prime $p$ let $f_p(T)$ be the local

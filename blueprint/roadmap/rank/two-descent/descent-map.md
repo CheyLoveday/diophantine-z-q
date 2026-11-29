@@ -1,11 +1,3 @@
----
-article_id: af_f426a59dca0cf2dcab5e536c
-declaration: def
-origin: background
-statement: formalized
-lean: ZInQ.RouteK.Rank.delta, ZInQ.RouteK.Rank.delta_root_zero, ZInQ.RouteK.Rank.delta_root_d, ZInQ.RouteK.Rank.delta_b_ne_zero
----
-
 # The complete 2-descent map of a congruent number curve
 
 Let $K$ be a field, $d\in K$, and $C_d:y^2=x^3-d^2x$, the curve $E_{-d^2}$. The numbers $0$ and

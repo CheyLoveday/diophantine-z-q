@@ -1,7 +1,3 @@
----
-article_id: af_1b62a6e9391c95287ebef455
----
-
 # Proposition D: the density of good slope primes
 
 Route AP replaces the twenty-two-prime pattern by long arithmetic progressions of good slope

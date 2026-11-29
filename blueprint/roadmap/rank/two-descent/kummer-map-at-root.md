@@ -1,11 +1,3 @@
----
-article_id: af_16db888f0232d0ebd6c3844d
-declaration: def
-origin: background
-statement: formalized
-lean: ZInQ.RouteK.Rank.kummerAt, ZInQ.RouteK.Rank.kummerAt_zero, ZInQ.RouteK.Rank.kummerAt_some, ZInQ.RouteK.Rank.kummerAt_some_of_ne, ZInQ.RouteK.Rank.kummerAt_some_eq, ZInQ.RouteK.Rank.tRootPt, ZInQ.RouteK.Rank.tRootPt_def, ZInQ.RouteK.Rank.kummerAt_tRoot_equation, ZInQ.RouteK.Rank.kummerAt_y_eq_zero, ZInQ.RouteK.Rank.some_eq_tRootPt, ZInQ.RouteK.Rank.kummerAt_tRootPt
----
-
 # The Kummer map at a root of the cubic
 
 Let $K$ be a field, $b,e\in K$, and $E_b:y^2=x^3+bx$. Write $K^\times/K^{\times2}$

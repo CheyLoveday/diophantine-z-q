@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../../roadmap/compiler/natural/exponential/binomial-digit.md"}], "object": [{"location": {"declaration": "ZInQ.binomial_digit_iff_choose"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_39722d80ee6d4f42379f793e", "extensions": {"org.autoform": {"origin": "cited"}}}

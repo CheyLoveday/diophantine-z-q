@@ -1,12 +1,3 @@
----
-article_id: af_e71448061e96f47d0033132e
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Density.GaussSieve.card_zset_prod, ZInQ.Density.GaussSieve.ZSet, ZInQ.Density.GaussSieve.card_zset_prime, ZInQ.Density.GaussSieve.card_zset_mul
----
-
 # Local densities of $(\ell U)^2+(b+\ell V)^2$
 
 Let $\ell,b$ be integers and $F(U,V)=(\ell U)^2+(b+\ell V)^2$. For a prime $q\equiv1\pmod4$ with

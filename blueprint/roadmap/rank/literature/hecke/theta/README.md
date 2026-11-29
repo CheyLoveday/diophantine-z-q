@@ -1,7 +1,3 @@
----
-article_id: af_a85e9b0c0ccf96becdae35af
----
-
 # Theta series of $\mathbb Z[i]$ and Hecke's continuation
 
 This subsection carries out Hecke's method for the Gaussian integers, with no reference to elliptic

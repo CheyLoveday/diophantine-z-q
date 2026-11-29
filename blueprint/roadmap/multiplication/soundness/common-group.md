@@ -1,12 +1,3 @@
----
-article_id: af_bf23c419353066e2df2a5d55
-declaration: lemma
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.common_group
----
-
 # The trace forces one common group and place
 
 Let $t,\eta,q,R_0,a,R$ be as in the slope predicate with $\ell=\ell_0$ (so $t\notin\mathcal C\cup\{1\}$

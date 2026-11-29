@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/completeness/weak-approximation.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.weak_approx_q"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_f97d1580e5ecd3f30a4dd17f", "extensions": {"org.autoform": {"origin": "bridged"}}}

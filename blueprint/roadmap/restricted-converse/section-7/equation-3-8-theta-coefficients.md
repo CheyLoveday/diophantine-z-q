@@ -1,12 +1,3 @@
----
-article_id: af_3878cac255ab47d752eb7e1e
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Visibility.thetaComparison_of_inputs, ZInQ.Manuscript.RC.Odd.ThetaComparison
----
-
 # (3.8): the odd theta coefficients
 
 For each stage $\theta$, with precision $M_\theta$, let a finite model of the weighted ternary theta

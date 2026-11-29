@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/density/dirichlet-density.md"}], "object": [{"location": {"declaration": "ZInQ.Density.primesRelUpperDensityPos_of_dirichlet"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_21cb7e7e6c0f16fb2fd2db0a", "extensions": {"org.autoform": {"origin": "background"}}}

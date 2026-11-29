@@ -1,12 +1,3 @@
----
-article_id: af_83248f24d8a0c98814952724
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Odd.visibility_O8, ZInQ.Manuscript.RC.Wiring.visibilityTarget_of_inputs, ZInQ.Manuscript.RC.Wiring.VisibilityTarget
----
-
 # Proposition F.4: visibility and the genus index (O.8)
 
 Let $M_\theta$ be the stage precisions, $a_\theta(D)$ the phase-removed integer coefficients,

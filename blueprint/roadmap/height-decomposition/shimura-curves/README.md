@@ -1,7 +1,3 @@
----
-article_id: af_365f8fdb1d4c4d16ef353d77
----
-
 # Shimura curves of discriminant 6
 
 Let $B=\left(\frac{2,-3}{\mathbb Q}\right)$ be the quaternion algebra over $\mathbb Q$ with basis

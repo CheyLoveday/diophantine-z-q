@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/size/constants/catalogue-bounds.md"}], "object": [{"location": {"declaration": "ZInQ.Size.catalogue_bounds"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_38e5d07a33c1516033681ac3", "extensions": {"org.autoform": {"origin": "cited"}}}

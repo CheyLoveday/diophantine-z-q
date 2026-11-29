@@ -1,11 +1,3 @@
----
-article_id: af_807a9c14cc628cad3c69ae7a
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Syntax.poleTemplate, ZInQ.Syntax.poleTemplate_poly
----
-
 # The pole template
 
 The template $\mathtt{pole}$ has $1$ parameter and $11$ witnesses ($12$ variables): $B=X_0$,

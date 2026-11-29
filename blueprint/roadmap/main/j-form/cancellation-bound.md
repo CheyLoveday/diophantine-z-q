@@ -1,12 +1,3 @@
----
-article_id: af_09427e5086bb6b0b3b1c600d
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.JHeight.cert_x, ZInQ.JHeight.cert_y, ZInQ.JHeight.C0, ZInQ.JHeight.dvd_C0
----
-
 # The cancellation in $J(u)$ is bounded
 
 Let $F_h$ and $G_h$ be the binary forms of the Hauptmodul value. For all integers $a,b$,

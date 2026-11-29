@@ -1,12 +1,3 @@
----
-article_id: af_abec611ca4524381111e7b1a
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Syntax.Pair.val, ZInQ.Syntax.holds_feq, ZInQ.Syntax.holds_curve
----
-
 # Pair arithmetic represents the quadratic field
 
 For a rational pair $u=(u_0,u_1)$ write $[u]=u_0+u_1s\in K_0$. For rational pairs

@@ -1,11 +1,3 @@
----
-article_id: af_2fa68b68eab2cf0fe4c91881
-declaration: def
-origin: background
-statement: formalized
-lean: ZInQ.RouteK.Rank5b.Sec3.lapl
----
-
 # The Laplacian of a family of bits
 
 Let $V$ be a finite set and $a=(a_{ij})_{i,j\in V}$ a family of bits $a_{ij}\in\mathbb F_2$. For

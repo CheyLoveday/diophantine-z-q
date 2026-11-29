@@ -1,11 +1,3 @@
----
-article_id: af_6adb5a3fa0ba7845489fd6ca
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.RouteK.Selmer.CertifiedRankSel
----
-
 # The certified rank hypothesis in Selmer form
 
 The hypothesis CR₃^Sel is the following assertion. Let $d$ be a squarefree positive integer with

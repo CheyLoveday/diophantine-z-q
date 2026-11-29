@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/redei/redei-matrix.md"}], "object": [{"location": {"declaration": "ZInQ.RouteK.Redei.redeiEntry"}, "role": "states"}], "status": "formalized", "kind": "def", "id": "af_e6eb235dc67654fd2297b3aa", "extensions": {"org.autoform": {"origin": "bridged"}}}

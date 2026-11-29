@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/syntax/templates/pole-semantics.md"}], "object": [{"location": {"declaration": "ZInQ.Syntax.poleTemplate_rel_iff"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_f61d3432262486c8d9d44cac", "extensions": {"org.autoform": {"origin": "bridged"}}}

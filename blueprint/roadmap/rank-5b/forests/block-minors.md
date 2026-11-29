@@ -1,12 +1,3 @@
----
-article_id: af_1ac0d96a8c129fe192a83fb5
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.Sec3.pmin_fromBlocks_anti, ZInQ.RouteK.Rank5b.Sec3.glue, ZInQ.RouteK.Rank5b.Sec3.pmin_add_diagonal
----
-
 # Minors of anti-diagonal block matrices and of diagonal shifts
 
 Minors over $\mathbb F_2$ are the permanent minors $\operatorname{per}M[R,C]$, sums over the

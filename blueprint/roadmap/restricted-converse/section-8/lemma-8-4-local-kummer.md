@@ -1,12 +1,3 @@
----
-article_id: af_f45129f45de08502d192ab01
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.KummerMaps.compKummerAnnihilator_adicCompletion, ZInQ.Contrib.CloudB3RC53.Duality.kummerAnnihilatorNodeCharZero_of_print
----
-
 # Lemma 8.4: the derived Kummer condition is its own annihilator
 
 Assume Milne's local Tate duality for elliptic curves over $p$-adic fields

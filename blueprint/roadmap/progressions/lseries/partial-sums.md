@@ -1,12 +1,3 @@
----
-article_id: af_cc2963c1238dffe3bb9ca9b6
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Progressions.norm_sum_div_sub_LFunction_one_le, ZInQ.Progressions.norm_partialSum_sub_LFunction_one_le, ZInQ.Progressions.norm_partialSum_sub_LFunction_one_le', ZInQ.Progressions.continuous_sum_char_div_cpow
----
-
 # Partial sums of $\chi(n)/n$ approximate $L(1,\chi)$
 
 Let $q\ge1$ and let $\chi$ be a nonprincipal Dirichlet character modulo $q$. For every integer

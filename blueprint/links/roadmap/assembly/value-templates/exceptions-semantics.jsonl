@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/assembly/value-templates/exceptions-semantics.md"}], "object": [{"location": {"declaration": "ZInQ.Assembly.exceptions_rel_iff"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_3f186c028871880047a7d2e0", "extensions": {"org.autoform": {"origin": "cited"}}}

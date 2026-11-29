@@ -1,12 +1,3 @@
----
-article_id: af_46b86f5024883219cc620317
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Density.goodPrimeAP_of_greenTaoDense', ZInQ.Density.goodPrimeAP_of_greenTaoDense_uniformBadBound
----
-
 # Progressions of good slope primes from Szemerédi's theorem in the primes alone
 
 Assume Szemerédi's theorem in the primes (every set of primes of positive relative upper density

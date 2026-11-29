@@ -1,12 +1,3 @@
----
-article_id: af_40b9cec3cdf9ea158b29588b
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeFE.iPow, ZInQ.Contrib.HeckeFE.cexp_two_pi_I_div_four, ZInQ.Contrib.HeckeFE.g2G, ZInQ.Contrib.HeckeFE.g2Sum_eq, ZInQ.Contrib.HeckeFE.g2G_table
----
-
 # The 2-part of the Fourier transform
 
 For $k\in\mathbb Z/4$ let $i^k\in\mathbb Z[i]$ be $i$ raised to the least residue of $k$. For

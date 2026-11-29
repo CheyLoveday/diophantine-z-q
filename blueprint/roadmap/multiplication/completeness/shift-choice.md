@@ -1,12 +1,3 @@
----
-article_id: af_986c5fd18351e100af5d830f
-declaration: lemma
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.shift_choice, ZInQ.Mult.shift_choice'
----
-
 # Choice of the shift at a selected prime
 
 Let $M\ge1$ and $d_1,d_2\ge1$ be integers with $\gcd(d_1,d_2)=4$. Then there is an integer

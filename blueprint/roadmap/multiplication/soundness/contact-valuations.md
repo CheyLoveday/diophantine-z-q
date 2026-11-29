@@ -1,12 +1,3 @@
----
-article_id: af_ffcc22aaa06007eced4e6bf0
-declaration: lemma
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.contact_valuations
----
-
 # Valuations of the normalization at an odd contact prime
 
 Let $t\in\mathbb Q\setminus(\mathcal C\cup\{1\})$, $\eta\in\{1,-1\}$ and $q\in\mathbb Q$, and put

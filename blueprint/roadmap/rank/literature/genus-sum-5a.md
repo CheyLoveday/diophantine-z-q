@@ -1,11 +1,3 @@
----
-article_id: af_a96803d9ba74b2e716af66cc
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.Literature.Admissible5aNat, ZInQ.Literature.T5aCl
----
-
 # The first genus sum $T^{\rm Cl}_{5a}$
 
 Let $d$ be a natural number. For a set $B$ of primes of $d$ write $d_B=\prod_{p\in B}p$. A set

@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/size/norms/l1-norm-estimates.md"}], "object": [{"location": {"declaration": "ZInQ.Size.l1_estimates"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_4d9990ab76ff6b53fb0dc78e", "extensions": {"org.autoform": {"origin": "background"}}}

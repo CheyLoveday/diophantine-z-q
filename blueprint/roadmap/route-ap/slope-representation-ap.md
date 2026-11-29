@@ -1,11 +1,3 @@
----
-article_id: af_c735e73119bb2ed22d88f61b
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.Mult.SlopeRepresentationAP
----
-
 # The slope representation under field 2′
 
 The *slope representation under field 2′* is the assertion that every integer $A$ is a sum

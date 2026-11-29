@@ -1,12 +1,3 @@
----
-article_id: af_89688e04748daefa0f2a5b97
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.AlphaPower.alphaZ_growth, ZInQ.AlphaPower.alphaZ_exponential_bounds
----
-
 # Growth of the alpha sequence
 
 Let $b\ge2$ be a natural number and $U_n=\alpha_b(n)$. Then for every $n\in\mathbb N$

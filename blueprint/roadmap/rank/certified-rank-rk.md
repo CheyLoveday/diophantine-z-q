@@ -1,11 +1,3 @@
----
-article_id: af_69432db87413513c66c26114
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.RouteK.Rank.CertifiedRankRk
----
-
 # The certified rank hypothesis in positive-rank form
 
 The hypothesis CR₃^Rk is the following assertion. Let $d$ be a squarefree positive integer with

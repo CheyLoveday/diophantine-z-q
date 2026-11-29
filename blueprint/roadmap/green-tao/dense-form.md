@@ -1,11 +1,3 @@
----
-article_id: af_76f444b0457a7c7577a0780e
-declaration: def
-origin: background
-statement: formalized
-lean: ZInQ.GreenTaoDense, ZInQ.ContainsArbitraryAPs, ZInQ.PrimesRelUpperDensityPos
----
-
 # Szemerédi's theorem in the primes
 
 A set $A$ of natural numbers *contains arithmetic progressions of every finite length* if for every

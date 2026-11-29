@@ -1,12 +1,3 @@
----
-article_id: af_7de38e35edd5ff952c62e3dc
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeFE.OddGauss, ZInQ.Contrib.HeckeFE.oddGauss_prime, ZInQ.Contrib.HeckeFE.oddGauss_one, ZInQ.Contrib.HeckeFE.crt_injective2, ZInQ.Contrib.HeckeFE.sum_crt2, ZInQ.Contrib.HeckeFE.oddGauss_mul, ZInQ.Contrib.HeckeFE.oddGauss_of_prime
----
-
 # The odd part of the Fourier transform
 
 Let $G_d$ be the odd part of [the factorization](fourier-factorization.md). The *odd Gauss sum

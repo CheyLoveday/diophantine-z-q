@@ -1,12 +1,3 @@
----
-article_id: af_14308f020a47cd5d58e29e79
-declaration: lemma
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.pole_input_valuations_AP, ZInQ.Mult.GoodSlopeAP.contactQuot_eq_one
----
-
 # Valuations of the pole input under field 2′
 
 Let $t\in\mathbb Q$ satisfy conditions 1, 2′, 3, 4 (for some $B_0$), and let $P(t)$ be its set of

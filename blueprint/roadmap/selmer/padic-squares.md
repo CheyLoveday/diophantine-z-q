@@ -1,12 +1,3 @@
----
-article_id: af_41c386d85ab89aa202fa4b5a
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Selmer.isSquare_padic_iff, ZInQ.RouteK.Selmer.isSquare_two_adic_iff, ZInQ.RouteK.Selmer.unitPart, ZInQ.RouteK.Selmer.unitPart_spec, ZInQ.RouteK.Selmer.isSquare_of_norm_sub_one_lt, ZInQ.RouteK.Selmer.sqEq_add_of_norm_lt, ZInQ.RouteK.Selmer.sqEq_add_of_norm_le_two_adic, ZInQ.RouteK.Selmer.isSquare_intCast_div_of_residue, ZInQ.RouteK.Selmer.isSquare_ratCast_of_residue, ZInQ.RouteK.Selmer.isSquare_intCast_div_two_adic, ZInQ.RouteK.Selmer.isSquare_ratCast_two_adic
----
-
 # Squares in the p-adic numbers
 
 Let $p$ be a prime and $x\in\mathbb Q_p$ nonzero, $x=p^ku$ with $u$ a unit of $\mathbb Z_p$.

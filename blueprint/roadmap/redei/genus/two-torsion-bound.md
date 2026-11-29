@@ -1,12 +1,3 @@
----
-article_id: af_4370256ecd82cb5f244f7666
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.card_ker_sq_le
----
-
 # A bound for the 2-torsion of the class group
 
 Let $n>1$ be odd and squarefree, $\mathrm{Cl}$ the class group of the ring of integers of

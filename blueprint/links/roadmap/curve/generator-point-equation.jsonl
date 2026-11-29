@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/curve/generator-point-equation.md"}], "object": [{"location": {"declaration": "ZInQ.genP0_equation"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_08fe96c4dcb911a6ada39272", "extensions": {"org.autoform": {"origin": "bridged"}}}

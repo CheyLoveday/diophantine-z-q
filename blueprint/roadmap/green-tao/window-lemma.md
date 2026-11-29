@@ -1,12 +1,3 @@
----
-article_id: af_cec96c461a3f26b2458d6ee7
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.GreenTaoDense.frequently_window, ZInQ.GreenTaoDense.frequently_window_of, ZInQ.GreenTaoDense.card_filter_range_le_add_Ioc, ZInQ.GreenTaoDense.card_filter_range_le_sum_windows, ZInQ.GreenTaoDense.isLittleO_sqrt_mul_log, ZInQ.GreenTaoDense.eventually_window_error
----
-
 # The window lemma
 
 Let $A$ be a set of natural numbers of positive relative upper density in the primes, with

@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/statements/two-slope-pattern.md"}], "object": [{"location": {"declaration": "ZInQ.TwoSlopePattern"}, "role": "states"}, {"location": {"declaration": "ZInQ.GoodSlopePrime"}}], "status": "formalized", "kind": "def", "id": "af_279f3262ccc49955160fc21e", "extensions": {"org.autoform": {"origin": "bridged"}}}

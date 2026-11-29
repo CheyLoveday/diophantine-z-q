@@ -1,12 +1,3 @@
----
-article_id: af_0be94ccf3fca69a8d9322f8c
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.exists_bounded_integer_polynomial_defining_integers_of_poleCompleteness
----
-
 # The main theorem from three hypotheses
 
 Assume the minimal height hypothesis, pole completeness and the twenty-two-prime pattern. Then the

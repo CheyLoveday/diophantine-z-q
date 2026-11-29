@@ -1,12 +1,3 @@
----
-article_id: af_16bc050ec4ead216b5e2fcab
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank.exists_two_nsmul_eq_of_squares, ZInQ.RouteK.Rank.halve_identities, ZInQ.RouteK.Rank.some_eq_or_eq_neg
----
-
 # The halving lemma
 
 Let $K$ be a field with $2\ne0$ and $d\in K^\times$, and let $(x,y)\in C_d(K)$. If $x=r_1^2$,

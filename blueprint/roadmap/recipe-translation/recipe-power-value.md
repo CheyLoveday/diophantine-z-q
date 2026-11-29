@@ -1,11 +1,3 @@
----
-article_id: af_f910740a6871663ab4eb1c3c
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Syntax.powerValueRecipe, ZInQ.Syntax.powerValueRecipe_variableCount
----
-
 # The power-value recipe
 
 The recipe $\mathtt{power\_value}$ is the translation of the power template of the natural

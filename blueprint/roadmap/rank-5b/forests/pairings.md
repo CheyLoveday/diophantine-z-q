@@ -1,12 +1,3 @@
----
-article_id: af_34cb527730a4387a2a10e58d
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.Sec3.card_fpfi, ZInQ.RouteK.Rank5b.Sec3.fpfi, ZInQ.RouteK.Rank5b.Sec3.mem_fpfi, ZInQ.RouteK.Rank5b.Sec3.fpfi_invol, ZInQ.RouteK.Rank5b.Sec3.card_fpfi_pair
----
-
 # Pairings are odd in number exactly on sets of even size
 
 A *pairing* of a finite set $X$ is a fixed-point-free involution of $X$: a map $s:X\to X$ with

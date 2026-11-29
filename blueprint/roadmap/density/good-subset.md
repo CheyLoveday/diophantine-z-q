@@ -1,12 +1,3 @@
----
-article_id: af_a73d0087272746b2731488aa
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Density.goodSlopePrime_of_mem_CL, ZInQ.Density.BadSet, ZInQ.Density.TL, ZInQ.Density.badSet_eq, ZInQ.Density.cp_rep, ZInQ.Density.TL_subset_primes, ZInQ.Density.goodSlopePrimes_subset_primes
----
-
 # A subset of good slope primes
 
 For a prime $\ell$ let $\mathrm{Bad}_\ell$ be the set of primes $p$ in the class ($p\equiv1\pmod8$,

@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../../roadmap/compiler/natural/exponential/alpha-equations-sound.md"}], "object": [{"location": {"declaration": "ZInQ.AlphaPower.alphaEqns_sound"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_0ea487f5ad964c14627b7c25", "extensions": {"org.autoform": {"origin": "cited"}}}

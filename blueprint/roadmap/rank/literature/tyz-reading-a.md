@@ -1,11 +1,3 @@
----
-article_id: af_0181f4dd06d1590d7fd5da86
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Literature.TYZThm35ReadingA
----
-
 # Tian–Yuan–Zhang's Theorem 3.5(2) in reading A
 
 *Theorem 3.5(2) in reading A* is the following assertion. For every natural number $d$ with

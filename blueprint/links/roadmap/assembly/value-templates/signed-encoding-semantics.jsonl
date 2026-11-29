@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/assembly/value-templates/signed-encoding-semantics.md"}], "object": [{"location": {"declaration": "ZInQ.Assembly.signedEncode_rel_iff"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_2d303128db416726670b75a8", "extensions": {"org.autoform": {"origin": "cited"}}}

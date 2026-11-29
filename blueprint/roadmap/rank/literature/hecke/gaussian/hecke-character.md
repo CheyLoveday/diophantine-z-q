@@ -1,11 +1,3 @@
----
-article_id: af_bb844af85b9d3abd0128f816
-declaration: def
-origin: background
-statement: formalized
-lean: ZInQ.Contrib.HeckeFE.psi, ZInQ.Contrib.HeckeFE.cdChar, ZInQ.Contrib.HeckeFE.cdChar_intCast, ZInQ.Contrib.HeckeFE.psi_mul, ZInQ.Contrib.HeckeFE.psi_units, ZInQ.Contrib.HeckeFE.psi_unit_mul, ZInQ.Contrib.HeckeFE.psi_gmul_unit, ZInQ.Contrib.HeckeFE.psi_split_prime
----
-
 # The Hecke character $\psi_d$
 
 For an integer $a$ and a natural number $n$, $\left(\frac an\right)$ is the Jacobi symbol: the

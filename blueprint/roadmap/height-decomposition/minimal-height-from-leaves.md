@@ -1,12 +1,3 @@
----
-article_id: af_78010d6fcd0139911e3a7f29
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: HDec.HSyn.sixContactMin_of_open111
----
-
 # The minimal height hypothesis from twenty-nine statements
 
 The [minimal height hypothesis](../multiplication/certificate/six-contact-min.md) follows from the

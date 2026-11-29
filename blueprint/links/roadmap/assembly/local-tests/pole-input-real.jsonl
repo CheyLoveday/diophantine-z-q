@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/assembly/local-tests/pole-input-real.md"}], "object": [{"location": {"declaration": "ZInQ.Assembly.poleInput_real"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_64a731d3120f967fc7bc668b", "extensions": {"org.autoform": {"origin": "bridged"}}}

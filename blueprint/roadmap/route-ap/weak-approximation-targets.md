@@ -1,12 +1,3 @@
----
-article_id: af_34c5326453dfe22b7d85c310
-declaration: lemma
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.weak_approx_targets, ZInQ.Mult.padicNorm_le_zpow_iff_ap, ZInQ.Mult.exists_crt_idempotent_ap, ZInQ.Mult.padicNorm_div_pow_mul_le_ap
----
-
 # Weak approximation with residue targets
 
 Let $S$ and $S'$ be disjoint finite sets of primes. For $p\in S$ let $m_p\in\mathbb Z$ and

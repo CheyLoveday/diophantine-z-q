@@ -1,12 +1,3 @@
----
-article_id: af_e0eeec1f0d939696540dd021
-declaration: lemma
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Literature.equation_variableChange_iff, ZInQ.Literature.solutionsVariableChangeEquiv, ZInQ.Literature.pointEquivOption, ZInQ.Literature.natCard_point_variableChange, ZInQ.Literature.natCard_point_map_ringEquiv
----
-
 # Point counts under changes of variables and field isomorphisms
 
 Let $F$ be a field, $E$ a Weierstrass equation over $F$ and $C=(u,r,s,t)$ a change of variables

@@ -1,12 +1,3 @@
----
-article_id: af_7b77afd560677592a7fc6301
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Wiring.calibrationTarget_of_H, ZInQ.Manuscript.RC.Wiring.CalibrationTarget, ZInQ.Manuscript.RC.Central.calibration_46
----
-
 # Proposition 8.9: arithmetic calibration at known simple zeros (4.6)
 
 Assume $\ell>0$, [the cited results](../printed-results.md) (Kolyvagin's theorem, for the free generators

@@ -1,12 +1,3 @@
----
-article_id: af_d4c1a20cf6f2ebc52ffb540f
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Assembly.assembly_AP
----
-
 # The assembly lemma under field 2′
 
 Assume the minimal height hypothesis, pole completeness and the slope representation under

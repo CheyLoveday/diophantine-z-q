@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/size/constants/formal-multiple-size.md"}], "object": [{"location": {"declaration": "ZInQ.Size.formal_multiple_size"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_5efaee9a7805e7c8d026c681", "extensions": {"org.autoform": {"origin": "cited"}}}

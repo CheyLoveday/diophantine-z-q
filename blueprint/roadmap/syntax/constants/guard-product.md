@@ -1,11 +1,3 @@
----
-article_id: af_583092dc0956b4a2983cff03
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Syntax.guardPoly, ZInQ.Syntax.guardPoly_eval_eq_zero_iff
----
-
 # The finite false-triple product
 
 For an integer $T\ge0$, a triple $(a,b,c)\in\mathbb Z^3$ is a false triple in the box if

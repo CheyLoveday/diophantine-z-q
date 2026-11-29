@@ -1,12 +1,3 @@
----
-article_id: af_006624138f53c4295282e261
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.SerreTate.TraceB.traceB_serre1972Sec41Rem2_of_tateThm2, ZInQ.Manuscript.PoleS12.HRankTwist.Local.Serre1972Sec41Rem2
----
-
 # Serre's Frobenius polynomial at primes of good reduction, from Tate's theorem
 
 Let $E$ be an elliptic curve over $\mathbb Q$, given by an equation with integer coefficients

@@ -1,11 +1,3 @@
----
-article_id: af_33ff584ddf75fd3d94b96574
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.FrozenTarget
----
-
 # The target statement
 
 There is a polynomial $P\in\mathbb Z[X_0,\ldots,X_{292890231904}]$ of total degree less

@@ -1,12 +1,3 @@
----
-article_id: af_a666393c733c632e6686c790
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Rings.outerDVR_genuine, ZInQ.Manuscript.RC.Limits.OInf
----
-
 # (5.3): the outer valuation ring
 
 There are no inputs: the theorem is unconditional.

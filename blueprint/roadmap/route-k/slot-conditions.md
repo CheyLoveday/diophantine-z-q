@@ -1,11 +1,3 @@
----
-article_id: af_5c458565dc4c2369ebc1c129
-declaration: structure
-origin: bridged
-statement: formalized
-lean: ZInQ.RouteK.Slots, ZInQ.RouteK.Slots.sum_q₀_sym, ZInQ.RouteK.Slots.card_primes, ZInQ.RouteK.Slots.rev_q₀, ZInQ.RouteK.Slots.rev_rP, ZInQ.RouteK.Slots.rev_rT
----
-
 # The slot conditions
 
 Let $\beta,\theta$ be odd coprime integers, $P=P(\beta)$ and $T=P(\theta)$ their sets of primes,

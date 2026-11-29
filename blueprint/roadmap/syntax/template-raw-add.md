@@ -1,11 +1,3 @@
----
-article_id: af_67ee9f551814beef54b38198
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Syntax.rawAddTemplate, ZInQ.Syntax.rawAddTemplate_rel_iff
----
-
 # The raw addition template
 
 The template $\mathtt{raw\_add}$ has $15$ parameters and $6$ witnesses ($21$ variables).

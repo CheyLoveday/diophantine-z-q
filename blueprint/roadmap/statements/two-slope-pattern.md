@@ -1,11 +1,3 @@
----
-article_id: af_279f3262ccc49955160fc21e
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.TwoSlopePattern, ZInQ.GoodSlopePrime
----
-
 # The two-slope prime pattern
 
 Let $\mathcal C=\{0,-15,-20,-24,-30,-60\}$, let $\mathcal H$ be the prime catalogue of the

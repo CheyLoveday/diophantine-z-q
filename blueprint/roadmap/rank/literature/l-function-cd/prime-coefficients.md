@@ -1,12 +1,3 @@
----
-article_id: af_2f121851c83ac4b0c1680ec4
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Literature.LFunction_cd_apply_prime, ZInQ.Literature.LFunction_cd_apply_prime_of_dvd, ZInQ.Literature.natCard_point_shortCurve_zmod, ZInQ.Literature.LFunction_cd_apply_prime_eq_sub_card
----
-
 # The coefficients of $L(C_d,s)$ at primes as point counts
 
 > **Partly removed from the Lean development.** Some Lean declarations of this page were removed from this fork's main with the congruent-number route (fork issue #77; they are at the tag `route-k-final`): `ZInQ.Contrib.PSide.cuspEquiv`, `ZInQ.Contrib.PSide.natCard_cusp`, `ZInQ.Contrib.PSide.natCard_cd_of_dvd`, `ZInQ.Contrib.PSide.natCard_cd_two`, `ZInQ.Contrib.PSide.LFunction_cd_apply_prime_eq_sub_card_of_dvd`, `ZInQ.Contrib.PSide.LFunction_cd_apply_prime_eq_sub_card_all`. The page belongs to the congruent-number route; [Elliot's route](../../../main/main-theorem.md) is the other route to the same theorem.

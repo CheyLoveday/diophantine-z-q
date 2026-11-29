@@ -1,7 +1,3 @@
----
-article_id: af_28ee2b89c71b8f992d7ca972
----
-
 # The height input
 
 The construction uses one instance of the manuscript's six-contact height estimate (its Theorem 4.1), the

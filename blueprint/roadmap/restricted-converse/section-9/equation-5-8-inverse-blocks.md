@@ -1,12 +1,3 @@
----
-article_id: af_05682e8410761b86cbafa029
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Determinant.PoleData.inv_neumann, ZInQ.Manuscript.RC.Determinant.newLocal_family_pole_genuine
----
-
 # (5.8): the inverse new local blocks
 
 There are no inputs beyond the data: for `inv_neumann`, square matrices $B$, $C$, $F$ over a commutative

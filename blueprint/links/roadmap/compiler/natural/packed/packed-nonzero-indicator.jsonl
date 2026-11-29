@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../../roadmap/compiler/natural/packed/packed-nonzero-indicator.md"}], "object": [{"location": {"declaration": "ZInQ.Compiler.Packed.nonzero_indicator"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_b89f2bc94e8c196fd92d41d1", "extensions": {"org.autoform": {"origin": "cited"}}}

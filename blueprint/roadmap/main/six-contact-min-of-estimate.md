@@ -1,12 +1,3 @@
----
-article_id: af_d90d073e6528d96e052d5dd8
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.sixContactMin_of_sixContactEstimate, ZInQ.Mult.le_heightD_of_mem_S_mul
----
-
 # The six-contact estimate implies its minimal form
 
 Every prime of $S_{\rm mul}$ is at most $D$. Consequently the six-contact height estimate

@@ -1,12 +1,3 @@
----
-article_id: af_ae6d1ccb743d60061a6a19a9
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Odd.O9, ZInQ.Manuscript.RC.Odd.O9_odd_stage, ZInQ.Manuscript.RC.Odd.SourceHyp
----
-
 # (O.9): the valuation of the operator coefficients
 
 Let $a$ be a coefficient function with values in a commutative ring, with a character $\eta$, a set of

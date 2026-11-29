@@ -1,12 +1,3 @@
----
-article_id: af_43e294603cc158e1874428a8
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.prime_trichotomy, ZInQ.RouteK.Redei.absNorm_span_natCast_eq, ZInQ.RouteK.Redei.span_natCast_isPrime, ZInQ.RouteK.Redei.natCast_mem_of_liesOver, ZInQ.RouteK.Redei.span_le_of_liesOver, ZInQ.RouteK.Redei.intCast_mem_iff_of_liesOver, ZInQ.RouteK.Redei.liesOver_of_natCast_mem, ZInQ.RouteK.Redei.exists_prime_liesOver, ZInQ.RouteK.Redei.natCast_ne_zero_O, ZInQ.RouteK.Redei.ne_bot_of_liesOver, ZInQ.RouteK.Redei.smul_natCast_O, ZInQ.RouteK.Redei.smul_intCast_O, ZInQ.RouteK.Redei.smul_span_natCast, ZInQ.RouteK.Redei.span_le_smul_of_liesOver, ZInQ.RouteK.Redei.smul_ne_bot, ZInQ.RouteK.Redei.smul_isMaximal, ZInQ.RouteK.Redei.smul_eq_of_pow_le, ZInQ.RouteK.Redei.eq_of_dvd_of_absNorm_eq
----
-
 # Split, inert and ramified primes
 
 Let $n\ge1$, $\mathcal O$ the ring of integers of $K=\mathbb Q(\sqrt{-n})$ and $\sigma$ the

@@ -1,11 +1,3 @@
----
-article_id: af_09f60d6f1e4ca8be36ec3b6a
-declaration: structure
-origin: cited
-statement: formalized
-lean: ZInQ.Contrib.CloudB3RC53.Prints
----
-
 # The cited results
 
 The proof of Theorem 5.3 in Lean takes four cited results as one structure:

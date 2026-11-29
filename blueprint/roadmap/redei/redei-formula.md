@@ -1,12 +1,3 @@
----
-article_id: af_a7ef048d21dda4cff0b7a2de
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.redeiFormula
----
-
 # Rédei's formula
 
 Rédei's formula holds. Let $d$ be odd and squarefree, and let $B$ be a nonempty set of primes of

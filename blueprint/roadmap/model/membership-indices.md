@@ -1,12 +1,3 @@
----
-article_id: af_1fbe0479e46d3b2016d732ae
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.rel_member_iff_iota, ZInQ.rel_member_iff_existsUnique_iota
----
-
 # Accepted inputs have unique indices
 
 For every $p\in\mathbb Q^5$,

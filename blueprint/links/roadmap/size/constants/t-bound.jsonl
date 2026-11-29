@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/size/constants/t-bound.md"}], "object": [{"location": {"declaration": "ZInQ.Size.closedT_lt"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_ffb01c564fad22b4e5a844c7", "extensions": {"org.autoform": {"origin": "cited"}}}

@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/size/constants/t-identity.md"}], "object": [{"location": {"declaration": "ZInQ.Size.t_identity"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_042cffb72f4407aa6f13963f", "extensions": {"org.autoform": {"origin": "cited"}}}

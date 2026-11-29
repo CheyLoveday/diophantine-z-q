@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/soundness/contact-valuations.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.contact_valuations"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_ffcc22aaa06007eced4e6bf0", "extensions": {"org.autoform": {"origin": "bridged"}}}

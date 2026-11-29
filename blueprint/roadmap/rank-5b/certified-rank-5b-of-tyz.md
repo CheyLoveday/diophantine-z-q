@@ -1,12 +1,3 @@
----
-article_id: af_5012b9f3eb6f702d0b769d18
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.certifiedRank5b_of_certifiedRankTYZ
----
-
 # CR₃^TYZ implies CR₃^5b
 
 Assume the certified rank hypothesis in Tian–Yuan–Zhang form CR₃^TYZ. Then the certified rank

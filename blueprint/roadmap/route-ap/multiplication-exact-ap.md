@@ -1,12 +1,3 @@
----
-article_id: af_b151a7b9eaa5551d199767a1
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.multiplication_exact_AP
----
-
 # Correctness of the multiplication template under field 2′
 
 Assume the minimal height hypothesis, pole completeness and the slope representation under

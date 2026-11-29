@@ -1,12 +1,3 @@
----
-article_id: af_54f42222e571b6052c2f2e07
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Density.uniformBadBound_holds, ZInQ.Density.uniformBadBound, ZInQ.Density.uniformGaussBadBound, ZInQ.Density.gaussBad_final_ineq
----
-
 # The uniform bound holds
 
 The uniform bad-prime bound holds. More precisely, there is $N_1$ such that for every $N\ge N_1$ and

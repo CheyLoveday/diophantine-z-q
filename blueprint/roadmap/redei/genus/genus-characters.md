@@ -1,11 +1,3 @@
----
-article_id: af_545fa47957fb9dc881e81597
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.RouteK.Redei.chi, ZInQ.RouteK.Redei.chiBit, ZInQ.RouteK.Redei.chiBit_mk0, ZInQ.RouteK.Redei.chiBit_mul, ZInQ.RouteK.Redei.chi_mk0
----
-
 # The genus characters
 
 Let $n\ge1$, $\mathrm{Cl}$ the class group of the ring of integers $\mathcal O$ of

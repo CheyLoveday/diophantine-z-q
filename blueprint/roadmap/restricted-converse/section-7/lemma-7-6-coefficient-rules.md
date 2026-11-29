@@ -1,12 +1,3 @@
----
-article_id: af_2c0491819a8ce4711eff5e68
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.CloudB3RC53.CoefficientDictionary.coefficientRules_symb, ZInQ.Contrib.CloudB3RC53.CoefficientDictionary.rulesUpTo_symb, ZInQ.Manuscript.RC.Symbols.limSymbol_rules, ZInQ.Manuscript.RC.Symbols.CoefficientRules
----
-
 # Lemma 7.6: the coefficient rules
 
 A function $A$ from typed graphs to $\mathbb F_2$ *satisfies the coefficient rules* if, for every

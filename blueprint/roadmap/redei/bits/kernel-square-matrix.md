@@ -1,12 +1,3 @@
----
-article_id: af_ac4c26d5ea93859974e99c96
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.redeiK_kernel_iff_updateCol, ZInQ.RouteK.Redei.redeiK_lapl_rowSum, ZInQ.RouteK.Redei.redeiK_sum_updateCol, ZInQ.RouteK.Redei.redeiK_zmod2_cases
----
-
 # The kernel of $(L_B\mid z_B)$ through a square matrix
 
 Let $V$ be a finite set with bits $a_{ij},y_i,z_i\in\mathbb F_2$ on $V$ satisfying reciprocity, as in

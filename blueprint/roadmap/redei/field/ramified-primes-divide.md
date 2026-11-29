@@ -1,12 +1,3 @@
----
-article_id: af_ca9c7825ffd1bc5f4306747f
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.dvd_of_ramified, ZInQ.RouteK.Redei.absNorm_of_ramified, ZInQ.RouteK.Redei.exists_int_sub_mem_of_absNorm, ZInQ.RouteK.Redei.sub_conj_mem, ZInQ.RouteK.Redei.conj_thetaO
----
-
 # Ramified primes divide the discriminant
 
 Let $n\ge1$, $\mathcal O$ the ring of integers of $K=\mathbb Q(\sqrt{-n})$, $p$ a prime and $P$

@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/size/constants/catalogue-size.md"}], "object": [{"location": {"declaration": "ZInQ.Size.catalogue_size"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_502bc0108d251ff8c4634664", "extensions": {"org.autoform": {"origin": "cited"}}}

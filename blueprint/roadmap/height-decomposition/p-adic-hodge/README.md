@@ -1,7 +1,3 @@
----
-article_id: af_01e9d0bac12cc3dd70538642
----
-
 # p-adic Hodge theory
 
 Let $p$ be a prime, $\overline{\mathbb Q}_p$ an algebraic closure of $\mathbb Q_p$, $\mathbb C_p$

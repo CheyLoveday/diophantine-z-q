@@ -1,12 +1,3 @@
----
-article_id: af_a35b63122b55e1cf8db42104
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.det_M5b_eq_T5b, ZInQ.RouteK.Rank5b.Sec3.det_M5bG_eq_genusSum5b, ZInQ.RouteK.Rank5b.recip_bits, ZInQ.RouteK.Rank5b.sum_yBit_univ
----
-
 # Row 5b of Smith's table (Theorem 3.6)
 
 Let $n$ be squarefree with $n\equiv5\pmod8$. Then

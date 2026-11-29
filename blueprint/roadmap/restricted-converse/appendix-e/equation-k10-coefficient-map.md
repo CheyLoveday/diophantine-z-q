@@ -1,12 +1,3 @@
----
-article_id: af_ad3353ca27976f35b3a29b95
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.AppEK1.familyMap, ZInQ.Manuscript.RC.AppEK1.weightedMap, ZInQ.Manuscript.RC.AppEK1.weightedMap_invDeck, ZInQ.Manuscript.RC.AppEK1.specialize_familyMap, ZInQ.Manuscript.RC.AppEK1.weightedMap_fullWeight_single, ZInQ.Manuscript.RC.AppEK1.constituentWeight, ZInQ.Manuscript.RC.Even.coeffMap_equivariant
----
-
 # (K10) and (E.2): the coefficient maps on group bases
 
 Assume nothing: the Lean theorems take no named input.

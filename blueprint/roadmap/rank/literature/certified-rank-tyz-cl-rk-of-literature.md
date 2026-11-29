@@ -1,12 +1,3 @@
----
-article_id: af_a9fe4b0787e2eeac99834093
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Literature.certifiedRankTYZClRk_of_literature
----
-
 # Row 5b, vanishing at the centre and Gross–Zagier give CR₃^TYZ_Cl,Rk
 
 Tian–Yuan–Zhang's row 5b, vanishing at the centre and the Gross–Zagier statement together imply

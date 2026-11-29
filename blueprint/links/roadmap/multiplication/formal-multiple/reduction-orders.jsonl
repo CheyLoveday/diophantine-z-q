@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/formal-multiple/reduction-orders.md"}], "object": [{"location": {"declaration": "ZInQ.Size.exists_reduction_multiple"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_da12d4dc3fbbb86f5fa951b7", "extensions": {"org.autoform": {"origin": "cited"}}}

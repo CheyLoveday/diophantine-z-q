@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../../roadmap/compiler/natural/universal/interpreter-correct.md"}], "object": [{"location": {"declaration": "ZInQ.Compiler.Universal.interpreter_accepts_iff"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_a2cb0a59a5bbc0318db98e86", "extensions": {"org.autoform": {"origin": "cited"}}}

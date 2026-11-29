@@ -1,12 +1,3 @@
----
-article_id: af_7a34d8ef25ec1b14644bfac8
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.CloudB3RC53.AppGEndpoints.genusLowerF4_proof, ZInQ.Contrib.CloudB3RC53.AppGEndpoints.GenusLowerF4
----
-
 # (3.6): the genus lower bound
 
 Let "prepared", "simple zero" and "companion" be predicates, $L_*$, $j_{\rm gen}$, $j_{\rm rc}$ and

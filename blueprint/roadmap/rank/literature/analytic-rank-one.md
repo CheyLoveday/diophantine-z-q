@@ -1,12 +1,3 @@
----
-article_id: af_e1f9458e005305102bbe0f3d
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Literature.analyticOrder_eq_one
----
-
 # Analytic rank one for the curves of row 5b
 
 Assume Tian–Yuan–Zhang's row 5b and vanishing at the centre. Let $d$ be a natural number with

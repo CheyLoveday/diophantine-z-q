@@ -1,12 +1,3 @@
----
-article_id: af_9d89b9c570bda987f7a1c44b
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.GlueSweep.Even.E4a_of_smith, ZInQ.Manuscript.RC.Even.E4a_nonneg, ZInQ.Manuscript.RC.GlueSweep.Even.length_coker_eq_addVal_det
----
-
 # (E.4a): the height-one valuations of the even scalar
 
 Assume three steps of the manuscript, taken as hypotheses of the Lean theorem and not proved: the

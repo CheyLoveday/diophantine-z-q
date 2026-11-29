@@ -1,11 +1,3 @@
----
-article_id: af_ab56121ec985cb71290b9a86
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Syntax.testGroupTemplate, ZInQ.Syntax.testGroupBuild_formula
----
-
 # The test-group template
 
 The template $\mathtt{test\_group}$ has $44$ parameters and $162$ witnesses ($206$

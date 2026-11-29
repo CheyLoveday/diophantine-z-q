@@ -1,12 +1,3 @@
----
-article_id: af_6d7acb79120fde3c55d5ae14
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Even.E6_length
----
-
 # (E.6): the length of global $H^2$
 
 Assume an exact sequence of the shape below with the given lengths (a hypothesis of the Lean theorem;

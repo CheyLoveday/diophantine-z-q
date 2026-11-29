@@ -1,11 +1,3 @@
----
-article_id: af_60c884c70a9f86fa477bbaad
-declaration: def
-origin: background
-statement: formalized
-lean: ZInQ.Progressions.Qsqrt, ZInQ.Progressions.Qsqrt.instNumberField, ZInQ.Progressions.Qsqrt.instCharZero, ZInQ.Progressions.Qsqrt.finrank, ZInQ.Progressions.Qsqrt.not_isSquare_of_squarefree, ZInQ.Progressions.Qsqrt.fact_not_isSquare, ZInQ.Progressions.Qsqrt.sqrtInt, ZInQ.Progressions.Qsqrt.sqrtInt_sq
----
-
 # The quadratic field $\mathbb Q(\sqrt d)$
 
 For an integer $d$, let $K_d=\mathbb Q(\sqrt d)=\mathbb Q[X]/(X^2-d)$ be the $\mathbb Q$-algebra

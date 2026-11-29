@@ -1,12 +1,3 @@
----
-article_id: af_c75f388c3db2dda2301ca2f3
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeFE.tyzRow5b_of_readingA_five
----
-
 # Row 5b from reading A and Hecke's continuation for $d\equiv5\pmod8$
 
 [Tian–Yuan–Zhang's Theorem 3.5(2) in reading A](../tyz-reading-a.md) and

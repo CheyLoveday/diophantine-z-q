@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/model/field/dyadic-valuation.md"}], "object": [{"location": {"declaration": "ZInQ.vS_sq_add_one"}, "role": "states"}, {"location": {"declaration": "ZInQ.val_s_sq_add_delta_sq"}}], "status": "formalized", "kind": "lemma", "id": "af_960e0383740cd6108b391665", "extensions": {"org.autoform": {"origin": "cited"}}}

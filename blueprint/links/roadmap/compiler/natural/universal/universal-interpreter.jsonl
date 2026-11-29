@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../../roadmap/compiler/natural/universal/universal-interpreter.md"}], "object": [{"location": {"declaration": "ZInQ.Compiler.Universal.interpreter"}, "role": "states"}], "status": "formalized", "kind": "def", "id": "af_384081d5fc94326347f96838", "extensions": {"org.autoform": {"origin": "cited"}}}

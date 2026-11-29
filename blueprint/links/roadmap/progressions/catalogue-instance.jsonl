@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/progressions/catalogue-instance.md"}], "object": [{"location": {"declaration": "ZInQ.catalogueBound8"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_e33c13903b172075cd2ead63", "extensions": {"org.autoform": {"origin": "bridged"}}}

@@ -1,12 +1,3 @@
----
-article_id: af_39ef01931d4fb7c8636a4d4a
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Descent.rescale_phi_phi, ZInQ.phiHatE_phiE, ZInQ.Descent.kummer_rescale
----
-
 # The composite of the two-isogenies is doubling
 
 Let $K$ be a field of characteristic different from $2$ and $b\in K^\times$. For every

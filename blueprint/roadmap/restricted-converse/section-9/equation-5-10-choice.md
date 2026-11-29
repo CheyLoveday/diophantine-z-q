@@ -1,12 +1,3 @@
----
-article_id: af_f01f918e43625d56bc9399ed
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Boolean.choice510_exists, ZInQ.Manuscript.RC.Boolean.Choice510
----
-
 # (5.10): the choice of the precision and the address dimension
 
 There are no inputs: the theorem is unconditional.

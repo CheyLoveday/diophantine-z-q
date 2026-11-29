@@ -1,12 +1,3 @@
----
-article_id: af_546c4f2413398cbcf9ca1e1d
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Symbols.odd_stabilization, ZInQ.Manuscript.RC.Symbols.odd_stabilization_witness
----
-
 # Proposition G.5: one table per cutoff on the ultrafilter
 
 Let $\mathcal L$ be a finite alphabet (an additive group) with sign coordinate $\epsilon$, $\mathcal U$ an

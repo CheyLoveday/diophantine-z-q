@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/route-ap/assembly-ap.md"}], "object": [{"location": {"declaration": "ZInQ.Assembly.assembly_AP"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_d4c1a20cf6f2ebc52ffb540f", "extensions": {"org.autoform": {"origin": "bridged"}}}

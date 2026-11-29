@@ -1,12 +1,3 @@
----
-article_id: af_0f101b9e91748e2bf42d0e17
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Translation.translate_rel_iff, ZInQ.Translation.modelRecipe_rel_iff
----
-
 # Relational form of a model-evaluation recipe
 
 Let $\rho$ be the model-evaluation recipe obtained by translating a natural circuit with $k$

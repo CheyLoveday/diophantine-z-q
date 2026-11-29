@@ -1,11 +1,3 @@
----
-article_id: af_f842c459324b1507e04f1551
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.RouteK.Rank5b.T5b, ZInQ.RouteK.Rank5b.Admissible5bNat, ZInQ.RouteK.Rank5b.dProd, ZInQ.RouteK.Rank5b.Sec3.genusSum5b, ZInQ.RouteK.Rank5b.Sec3.Admissible5b
----
-
 # The genus sum $T_{5b}$
 
 Let $a,y,z$ be bits on a finite set $V$. A set $B\subseteq V$ has *class* $1$, $5$, $7$ or $3$

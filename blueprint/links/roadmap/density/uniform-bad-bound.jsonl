@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/density/uniform-bad-bound.md"}], "object": [{"location": {"declaration": "ZInQ.Density.UniformBadBound"}, "role": "states"}], "status": "formalized", "kind": "def", "id": "af_671b769c2e6f8cc663634a5a", "extensions": {"org.autoform": {"origin": "bridged"}}}

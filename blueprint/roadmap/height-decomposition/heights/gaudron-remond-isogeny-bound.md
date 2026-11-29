@@ -1,11 +1,3 @@
----
-article_id: af_7e432b9262db4dfd0cf66150
-declaration: def
-origin: cited
-statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves89.gaudronRemondThm14GR1
----
-
 # The isogeny theorem of Gaudron and Rémond
 
 The *isogeny statement* is the following assertion. Let $A$ and $B$ be abelian varieties over a

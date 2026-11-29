@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/green-tao/dense-theorem.md"}], "object": [{"location": {"declaration": "ZInQ.greenTaoDense"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_de9b8d9f8aeac3e47f171e4d", "extensions": {"org.autoform": {"origin": "background"}}}

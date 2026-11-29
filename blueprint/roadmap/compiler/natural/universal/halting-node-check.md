@@ -1,12 +1,3 @@
----
-article_id: af_106a3a57d021fd5dd896df13
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Compiler.NodeCheck.HaltingAddMulBound, ZInQ.Compiler.NodeCheck.haltingAddMulBound, ZInQ.Compiler.NodeCheck.haltingCircuit_varNodes, ZInQ.Compiler.NodeCheck.haltingCircuit_constNodes, ZInQ.Compiler.NodeCheck.haltingCircuit_constList, ZInQ.Compiler.Universal.haltingCircuit_countKind_call, ZInQ.Compiler.Universal.haltingCircuit_nodes_eq, ZInQ.Compiler.Universal.powerTemplate_nodeStats, ZInQ.Compiler.Universal.powerTemplate_nodes_length
----
-
 # Node statistics of the halting circuit and the power template
 
 1. The node list of the universal halting circuit $\mathcal H$ has at most $125{,}307$

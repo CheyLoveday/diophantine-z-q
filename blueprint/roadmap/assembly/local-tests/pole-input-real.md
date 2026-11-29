@@ -1,12 +1,3 @@
----
-article_id: af_64a731d3120f967fc7bc668b
-declaration: lemma
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Assembly.poleInput_real
----
-
 # Real conditions on the pole input
 
 Let $R_0>1$ be an integer and $C_1,\dots,C_6\in K_0$. There is $q\in\mathbb Q$ whose reduced denominator

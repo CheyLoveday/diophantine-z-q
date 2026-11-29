@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/route-ap/good-prime-ap-from-green-tao.md"}], "object": [{"location": {"declaration": "ZInQ.goodPrimeAP_of_greenTaoDense"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_e138ccfd67060a15d34203cb", "extensions": {"org.autoform": {"origin": "bridged"}}}

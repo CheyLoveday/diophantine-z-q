@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/model/field/point-code-properties.md"}], "object": [{"location": {"declaration": "ZInQ.pointCode_injective"}, "role": "states"}, {"location": {"declaration": "ZInQ.iota_add"}}], "status": "formalized", "kind": "lemma", "id": "af_a619b79cc067a2bfa738d415", "extensions": {"org.autoform": {"origin": "bridged"}}}

@@ -1,12 +1,3 @@
----
-article_id: af_2eb53120e758e95195659432
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeAll.twChar, ZInQ.Contrib.HeckeAll.twChar_intCast, ZInQ.Contrib.HeckeAll.isLContinuation_of_squarefree
----
-
 # The continuation of $L(C_d,s)$ for every squarefree $d$, from Gauss's point count
 
 For a natural number $d$ define on $(\mathbb Z/4d)^2$

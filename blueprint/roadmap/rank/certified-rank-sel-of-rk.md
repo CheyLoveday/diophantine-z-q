@@ -1,12 +1,3 @@
----
-article_id: af_a34adccc91b3ad0dc23af3ad
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank.certifiedRankSel_of_certifiedRankRk, ZInQ.RouteK.Rank.ne_zero_of_mod_eight_eq_five
----
-
 # CR₃^Sel from CR₃^Rk
 
 > **Partly removed from the Lean development.** Some Lean declarations of this page were removed from this fork's main with the congruent-number route (fork issue #77; they are at the tag `route-k-final`): `ZInQ.RouteK.Rank.certifiedRankSel_of_certifiedRankRk'`. The page belongs to the congruent-number route; [Elliot's route](../main/main-theorem.md) is the other route to the same theorem.

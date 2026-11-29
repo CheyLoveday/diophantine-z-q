@@ -1,12 +1,3 @@
----
-article_id: af_8d326148c1ddb9cf48c24374
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.CalPoint.centralClassFunctional_v2_a0, ZInQ.Manuscript.RC.CalPoint.centralClassFunctional_v2_b0, ZInQ.Manuscript.RC.CalPoint.centralClassFunctional
----
-
 # Lemma 8.8: central specialization keeps the same class
 
 Assume, for the ordinary compact central Kummer complex $C_K$ of the twist $E^{(h)}$ over $K$ with finitely

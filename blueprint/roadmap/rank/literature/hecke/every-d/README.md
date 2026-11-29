@@ -1,7 +1,3 @@
----
-article_id: af_af664e675dd6b9d4e1facb01
----
-
 # The L-series of $C_d$ for every $d\ne0$
 
 [Hecke's continuation](../../hecke-continuation.md) is stated for every $d\ne0$, while

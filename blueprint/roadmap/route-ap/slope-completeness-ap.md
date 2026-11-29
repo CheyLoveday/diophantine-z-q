@@ -1,12 +1,3 @@
----
-article_id: af_ee3deb61dc82f812eeea2a77
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.slope_complete_AP
----
-
 # Completeness of the slope certificate under field 2′
 
 Assume pole completeness. Let $n_1,n_2\in\mathbb Z$, $n_3=n_1n_2$ and

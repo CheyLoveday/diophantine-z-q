@@ -1,12 +1,3 @@
----
-article_id: af_b748c0f7e1277d9d92558eb9
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Density.jacobsthal, ZInQ.Density.jac_even, ZInQ.Density.sum_jac_sq
----
-
 # Jacobsthal's identity
 
 Let $p$ be an odd prime. Every $\varphi_p(a)$ is even, and

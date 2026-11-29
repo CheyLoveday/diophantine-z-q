@@ -1,7 +1,3 @@
----
-article_id: af_40aedbf7a5b2b45b2d8da0e4
----
-
 # Complex multiplication
 
 Let $k$ be an imaginary quadratic field, with ring of integers $\mathcal O_k$ and discriminant

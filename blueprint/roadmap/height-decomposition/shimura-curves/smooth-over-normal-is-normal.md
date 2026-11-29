@@ -1,11 +1,3 @@
----
-article_id: af_f79086806a088696b615ebb1
-declaration: def
-origin: cited
-statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves89.egaIV1757SmoothNormal
----
-
 # A scheme smooth over a normal base is normal
 
 For every smooth morphism of schemes $f:X\to Y$ and every point $x$ of $X$, if the local ring of $Y$

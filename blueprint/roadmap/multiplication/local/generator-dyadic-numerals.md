@@ -1,12 +1,3 @@
----
-article_id: af_392544edd99811aacdc5c7f2
-declaration: lemma
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.genP0_dyadic_numerals
----
-
 # The $2$-adic valuations of the coordinates of $P_0$
 
 $$v_2(1641)=0,\qquad v_2(1160)=3,\qquad v_2(123720)=3,\qquad v_2(87483)=0,\qquad

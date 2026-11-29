@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/local/generator-dyadic-numerals.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.genP0_dyadic_numerals"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_392544edd99811aacdc5c7f2", "extensions": {"org.autoform": {"origin": "bridged"}}}

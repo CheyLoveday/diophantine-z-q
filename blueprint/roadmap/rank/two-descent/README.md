@@ -1,7 +1,3 @@
----
-article_id: af_a7b01fdbb71a05f3f27da3ad
----
-
 # The complete 2-descent on a congruent number curve
 
 For a field $K$ with $2\ne0$ and $d\in K^\times$, the curve $C_d:y^2=x(x-d)(x+d)$ has full

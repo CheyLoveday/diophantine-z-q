@@ -1,12 +1,3 @@
----
-article_id: af_87d292690d64885d4a6b6e34
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Compiler.Universal.precisionCircuit_poly, ZInQ.Compiler.Universal.precisionCircuit_natRel_iff, ZInQ.Compiler.Universal.precisionCircuit_wellScoped
----
-
 # The precision circuit is a specialization
 
 Let $\theta$ be the substitution $X_0\mapsto c_3$, $X_1\mapsto X_5$, $X_i\mapsto X_{i+7}$ for $i\ge2$.

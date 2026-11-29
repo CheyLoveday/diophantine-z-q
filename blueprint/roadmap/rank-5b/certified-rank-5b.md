@@ -1,11 +1,3 @@
----
-article_id: af_7f47b80a1f14d4ae4c83477b
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.RouteK.Rank5b.CertifiedRank5b
----
-
 # The certified rank hypothesis in row-5b form
 
 The hypothesis CR₃^5b is the following assertion. Let $n>0$ be squarefree with

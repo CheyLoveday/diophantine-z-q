@@ -1,12 +1,3 @@
----
-article_id: af_38505fe6b85fcc899768546f
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.GreenTaoDense.containsAP_of_frequently_window
----
-
 # Progressions in a set of primes with mass in dyadic windows
 
 Let $A$ be a set of primes and $c_1>0$ such that

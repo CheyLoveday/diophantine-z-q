@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/syntax/template-member.md"}], "object": [{"location": {"declaration": "ZInQ.Syntax.memberTemplate"}, "role": "states"}, {"location": {"declaration": "ZInQ.Syntax.memberTemplate_rel_iff"}}], "status": "formalized", "kind": "def", "id": "af_1db83f57595f0c0fba18bc86", "extensions": {"org.autoform": {"origin": "cited"}}}

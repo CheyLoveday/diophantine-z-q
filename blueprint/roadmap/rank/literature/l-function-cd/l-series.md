@@ -1,12 +1,3 @@
----
-article_id: af_a0ff1efde53216e94fc47a23
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Literature.cdCoeff, ZInQ.Literature.LSeries_cd_eq, ZInQ.Literature.LSeries_cd_eq_of_mod_eight
----
-
 # $L(C_d,s)$ is the Dirichlet series of the standard Euler product
 
 For natural numbers $d$ and $n$ put $c_d(0)=0$ and, for $n\ne0$,

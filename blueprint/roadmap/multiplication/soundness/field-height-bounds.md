@@ -1,12 +1,3 @@
----
-article_id: af_c6f0b214ab1f42a429e679b4
-declaration: lemma
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.field_height_bounds
----
-
 # Height bounds in $K_0$
 
 Let $h$ be the absolute logarithmic height on $K_0$ and $\epsilon=1+s$. For all $x,y\in K_0$ and

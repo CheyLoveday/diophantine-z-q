@@ -1,12 +1,3 @@
----
-article_id: af_e6df458181c1c890ae0ec00a
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Progressions.mertensSum, ZInQ.Progressions.abs_mertensSum_sub_log_le, ZInQ.Progressions.log_sub_two_le_mertensSum, ZInQ.Progressions.mertensSum_le_log_add_three, ZInQ.Progressions.psi_le_three_mul, ZInQ.Progressions.psi_div_le_three
----
-
 # Mertens' first theorem
 
 Let $\Lambda$ be the von Mangoldt function and $\psi(x)=\sum_{n\le x}\Lambda(n)$. For every

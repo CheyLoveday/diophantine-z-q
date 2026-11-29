@@ -1,12 +1,3 @@
----
-article_id: af_0043ba08f65aae62fe95f838
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.slopeRepresentationAP_of_goodPrimeAP
----
-
 # Proposition AP: progressions of good slope primes give the slope representation
 
 Assume 22P_AP. Then the slope representation under field 2′ holds: every integer $A$ is a sum of

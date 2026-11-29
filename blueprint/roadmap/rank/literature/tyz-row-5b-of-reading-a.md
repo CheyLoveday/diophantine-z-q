@@ -1,12 +1,3 @@
----
-article_id: af_fbdb4e2025a4a24c1c8e30be
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Literature.tyzRow5b_of_readingA
----
-
 # Row 5b from reading A and Hecke's continuation
 
 Tian–Yuan–Zhang's Theorem 3.5(2) in reading A and Hecke's continuation together imply

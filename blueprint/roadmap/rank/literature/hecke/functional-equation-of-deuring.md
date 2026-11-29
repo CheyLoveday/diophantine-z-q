@@ -1,12 +1,3 @@
----
-article_id: af_2170ac7ff1b21a7278526919
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeFE.jacobiSym_two_of_mod_eight, ZInQ.Contrib.HeckeFE.cpow_of_pos, ZInQ.Contrib.HeckeFE.const_identity, ZInQ.Contrib.HeckeFE.functionalEquation5_of_deuring_fourier, ZInQ.Contrib.HeckeFE.functionalEquation5_of_deuring_fourier'
----
-
 # The functional equation from Deuring's identity and the Fourier identity
 
 Let $\Lambda_N$ be the completed function of [the functional equation](../functional-equation.md):

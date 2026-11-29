@@ -1,7 +1,3 @@
----
-article_id: af_128074e33aea9ba6ca55666c
----
-
 # Primes in arithmetic progressions
 
 The size bounds need every unit class modulo $W=4\prod_{p\le324}p$ to contain twenty-two

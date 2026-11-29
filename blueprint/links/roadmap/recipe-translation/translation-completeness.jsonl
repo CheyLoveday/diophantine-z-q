@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/recipe-translation/translation-completeness.md"}], "object": [{"location": {"declaration": "ZInQ.Translation.translate_complete"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_a670c1d34c64ea00736b9abb", "extensions": {"org.autoform": {"origin": "cited"}}}

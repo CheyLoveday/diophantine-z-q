@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/model/field/division-polynomial-multiples.md"}], "object": [{"location": {"declaration": "ZInQ.mulByN_formulas"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_374b9276355457843f422392", "extensions": {"org.autoform": {"origin": "background"}}}

@@ -1,12 +1,3 @@
----
-article_id: af_90809b8ed2b01245929dcac4
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.exists_slots, ZInQ.RouteK.exists_slots_of_admissible, ZInQ.RouteK.exists_multiplier_and_slots
----
-
 # The slots exist
 
 Let $\beta,\theta$ be odd coprime integers and $p_0\in P(\beta)$. Then slot data for

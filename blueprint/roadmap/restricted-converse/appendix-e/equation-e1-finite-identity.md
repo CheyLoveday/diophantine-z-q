@@ -1,12 +1,3 @@
----
-article_id: af_54aa6c42584ac758e6d1d56d
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Kato812.finite_e1_812, ZInQ.Manuscript.RC.AppEK1.finite_e1, ZInQ.Manuscript.RC.AppEK1.constituentFactor, ZInQ.Manuscript.RC.Kato812.KatoZetaInterface812
----
-
 # (E.1): the constituent identity at finite level
 
 Assume Kato's retained-smoothed zeta elements for $E$ with the support-sensitive norm relation of his

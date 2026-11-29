@@ -1,11 +1,3 @@
----
-article_id: af_f4017126e765a2997d058b31
-declaration: def
-origin: cited
-statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves89.milneTorsionCount
----
-
 # The n-torsion of an abelian surface has n⁴ points
 
 For every scheme $S$ over $\mathbb Z[1/30]$, every abelian scheme $\mathcal A$ of relative dimension

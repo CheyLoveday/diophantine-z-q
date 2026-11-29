@@ -1,12 +1,3 @@
----
-article_id: af_6f8979d1f7bac23ec5a3951a
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Assembly.exists_value_relation_iff_AP
----
-
 # The ordinary-value relation under field 2′
 
 Assume the minimal height hypothesis, pole completeness and the slope representation under

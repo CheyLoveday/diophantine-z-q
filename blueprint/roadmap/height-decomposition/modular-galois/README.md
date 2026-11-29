@@ -1,7 +1,3 @@
----
-article_id: af_31b1488b551276bc318db774
----
-
 # Galois representations of modular forms
 
 Cusp forms $f=\sum_{n\ge1}a_n(f)q^n$ of weight $k$ on $\Gamma_1(N)$ carry the Hecke operators $T_n$

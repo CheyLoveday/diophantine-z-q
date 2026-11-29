@@ -1,12 +1,3 @@
----
-article_id: af_c8086e0cc6c1b01a7d3c3ef0
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.Sec3.det_add_col_mul_row_of_mulVec, ZInQ.RouteK.Rank5b.Sec3.det_add_col_mul_row, ZInQ.RouteK.Rank5b.Sec3.det_updateCol_finset_sum, ZInQ.RouteK.Rank5b.Sec3.rowPiece, ZInQ.RouteK.Rank5b.Sec3.rowPiece_row, ZInQ.RouteK.Rank5b.Sec3.det_rowPiece_eq_zero, ZInQ.RouteK.Rank5b.Sec3.det_border_zmod2, ZInQ.RouteK.Rank5b.Sec3.quad_symm_zmod2, ZInQ.RouteK.Rank5b.Sec3.zmod2_neg, ZInQ.RouteK.Rank5b.Sec3.zmod2_sub, ZInQ.RouteK.Rank5b.Sec3.zmod2_mul_self
----
-
 # Rank-one updates and bordered determinants
 
 Let $K$ be a field, $I$ a finite index set, $A$ an $I\times I$ matrix over $K$ and

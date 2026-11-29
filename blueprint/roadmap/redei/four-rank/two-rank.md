@@ -1,12 +1,3 @@
----
-article_id: af_48a05b1be6514059f4f6807f
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.card_ker_sq_eq, ZInQ.RouteK.Redei.card_ker_psi
----
-
 # The 2-rank of the class group
 
 Let $n>1$ be odd and squarefree, $\mathrm{Cl}$ the class group of $\mathbb Q(\sqrt{-n})$ and

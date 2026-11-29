@@ -1,11 +1,3 @@
----
-article_id: af_81092045b02e5b696f16c4c3
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Syntax.l1, ZInQ.Size.PairRing, ZInQ.Size.pairNorm, ZInQ.Size.pairDeg
----
-
 # Coefficient norms and degrees
 
 For a polynomial $f=\sum_\alpha c_\alpha X^\alpha\in\mathbb Z[X_i:i\in I]$ (finitely many nonzero

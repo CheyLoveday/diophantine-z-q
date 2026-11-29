@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/size/syntax-bounds.md"}], "object": [{"location": {"declaration": "ZInQ.Size.Pstar_size"}, "role": "states"}, {"location": {"declaration": "ZInQ.Size.Pstar_target_bounds"}}], "status": "formalized", "kind": "theorem", "id": "af_59ef7ca67a1fe0dbf4f25ea2", "extensions": {"org.autoform": {"origin": "cited"}}}

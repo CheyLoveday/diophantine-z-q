@@ -1,7 +1,3 @@
----
-article_id: af_97f524cf206504624584a763
----
-
 # Section 7: the restricted converse and its dependency order
 
 Section 7 begins the proof of [Theorem 5.3](../restricted-converse.md) for one fixed admissible $\ell$

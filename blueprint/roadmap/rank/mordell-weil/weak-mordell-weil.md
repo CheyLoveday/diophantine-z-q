@@ -1,9 +1,3 @@
----
-article_id: af_1264d0c7b6b5c43ed275aece
-declaration: theorem
-origin: background
----
-
 # The weak Mordell–Weil theorem for $C_n$
 
 > **The congruent-number route.** This page belongs to the congruent-number route to pole completeness, through Tian–Yuan–Zhang and Gross–Zagier. [Elliot's route](../../main/main-theorem.md) is the other route to the same theorem. This page's Lean declarations are not on this fork's main (fork issue #77); the route's Lean is kept at the tag `route-k-final` and pinned upstream in elliotglazer/diophantine-z-q.

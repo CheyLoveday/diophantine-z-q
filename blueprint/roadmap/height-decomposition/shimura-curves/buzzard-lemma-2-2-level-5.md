@@ -1,11 +1,3 @@
----
-article_id: af_36bc44a9d53a247992646d02
-declaration: def
-origin: cited
-statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves89.buzzardLemma22Full5
----
-
 # An automorphism fixing a full level-5 structure is the identity
 
 Let $k$ be an algebraically closed field whose characteristic is not $2$, $3$ or $5$, $\mathcal A$

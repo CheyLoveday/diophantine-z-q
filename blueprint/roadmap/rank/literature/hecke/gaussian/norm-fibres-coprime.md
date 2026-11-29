@@ -1,12 +1,3 @@
----
-article_id: af_d0af1128e738f1ed1f9a5e22
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeFE.norm_gcd_eq, ZInQ.Contrib.HeckeFE.card_mul_fiber
----
-
 # Factoring a Gaussian integer along coprime norms
 
 Let $m,n>0$ be coprime natural numbers. Pairs and Gaussian integers are identified as in

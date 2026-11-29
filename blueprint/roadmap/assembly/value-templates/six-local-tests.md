@@ -1,11 +1,3 @@
----
-article_id: af_b0daad8c7392a63e44c272db
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Assembly.Test, ZInQ.Assembly.test_iff
----
-
 # The six local tests
 
 For $n,\kappa\in\mathbb Z$ and $t\in\mathbb Q$, the relation $\operatorname{Test}(n,\kappa,t)$ holds when

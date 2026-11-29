@@ -1,12 +1,3 @@
----
-article_id: af_62005a99b7d7ae05446f0c9c
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Progressions.Qsqrt.regulator_ge_of_pos, ZInQ.Progressions.Qsqrt.unit_quadratic, ZInQ.Progressions.golden_le_of_quadratic, ZInQ.Progressions.log_golden_le_abs_log
----
-
 # The regulator of a real quadratic field
 
 Let $d>0$ be an integer that is not the square of a rational number and

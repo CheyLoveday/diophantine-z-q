@@ -1,7 +1,3 @@
----
-article_id: af_7cac67080ae6aebfdc9de96d
----
-
 # Appendix E: the even coefficient source
 
 Appendix E builds the even side of the proof of [Theorem 5.3](../restricted-converse.md). From Kato's

@@ -1,11 +1,3 @@
----
-article_id: af_64589cdf0e4c6094b22e002e
-declaration: def
-origin: background
-statement: formalized
-lean: ZInQ.Contrib.HeckeFE.gaussTheta, ZInQ.Contrib.HeckeFE.gaussThetaDual, ZInQ.Contrib.HeckeFE.oddKernel_one_div, ZInQ.Contrib.HeckeFE.evenKernel_one_div, ZInQ.Contrib.HeckeFE.gaussTheta_one_div, ZInQ.Contrib.HeckeFE.isBigO_atTop_of_sub_const, ZInQ.Contrib.HeckeFE.evenKernel_isBigO_one, ZInQ.Contrib.HeckeFE.cosKernel_isBigO_one, ZInQ.Contrib.HeckeFE.prod_isBigO_rpow, ZInQ.Contrib.HeckeFE.gaussTheta_isBigO, ZInQ.Contrib.HeckeFE.gaussThetaDual_isBigO, ZInQ.Contrib.HeckeFE.continuousOn_gaussTheta, ZInQ.Contrib.HeckeFE.continuousOn_gaussThetaDual
----
-
 # The weight-two theta kernels of a shifted lattice
 
 For $a\in\mathbb R/\mathbb Z$ and real $x>0$ the four one-variable kernels are

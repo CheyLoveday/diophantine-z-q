@@ -1,12 +1,3 @@
----
-article_id: af_dfc6b5a5ee0db064fb811a5b
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Selmer.loc_padic_dvd_iff, ZInQ.RouteK.Selmer.padic_norm_natCast_of_squarefree, ZInQ.RouteK.Selmer.padic_norm_ne_zpow_odd
----
-
 # Local solubility at odd primes dividing d
 
 Let $p$ be an odd prime, $d$ a squarefree natural number divisible by $p$, and $a,b$ nonzero

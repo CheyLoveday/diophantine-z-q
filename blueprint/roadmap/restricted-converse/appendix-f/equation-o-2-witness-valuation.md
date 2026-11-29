@@ -1,12 +1,3 @@
----
-article_id: af_809f68bd769e04334dc6243c
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Wiring.OddStagedInstance.witnessValuation, ZInQ.Manuscript.RC.Stages.witnessValuation_withStages, ZInQ.Manuscript.RC.Visibility.WitnessValuation
----
-
 # (O.2): the stage valuation at the fixed witness
 
 Let $E=E_\ell$, $h_*$ the genus partner and $L$ the fixed multiplier. Assume the staged odd data

@@ -1,12 +1,3 @@
----
-article_id: af_3470d8eb99cb5fb627363cfe
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Selmer.prop0Statement, ZInQ.RouteK.Selmer.Prop0Statement, ZInQ.RouteK.Selmer.prop0, ZInQ.RouteK.Selmer.sel2_subset_range_selPair, ZInQ.RouteK.Selmer.exists_classInt_eq
----
-
 # Proposition 0
 
 Let $d$ be a squarefree natural number with $d\equiv5\pmod8$, and $\mathcal C_d$ the configuration of

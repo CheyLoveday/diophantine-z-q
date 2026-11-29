@@ -1,9 +1,3 @@
----
-article_id: af_f74996c1558c73365e2fa419
-declaration: theorem
-origin: bridged
----
-
 # The main theorem from the Tian–Yuan–Zhang forms of the rank hypothesis
 
 > **The congruent-number route.** This page belongs to the congruent-number route to pole completeness, through Tian–Yuan–Zhang and Gross–Zagier. [Elliot's route](main-theorem.md) is the other route to the same theorem. This page's Lean declarations are not on this fork's main (fork issue #77); the route's Lean is kept at the tag `route-k-final` and pinned upstream in elliotglazer/diophantine-z-q.

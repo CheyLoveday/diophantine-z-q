@@ -1,12 +1,3 @@
----
-article_id: af_223d5e1a47af6d3d8b268bce
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.CloudB3RC53.AppGEndpoints.unitSymbolF7_proof, ZInQ.Contrib.CloudB3RC53.AppGEndpoints.UnitSymbolF7
----
-
 # (F.7): the units of the odd stage symbol
 
 Let $\mathcal U$, the stages and the admissible sets be as on the page of [(F.6)](equation-f-6-odd-minimum.md),

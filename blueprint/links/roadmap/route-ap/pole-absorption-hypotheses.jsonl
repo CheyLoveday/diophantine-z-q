@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/route-ap/pole-absorption-hypotheses.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.PoleAbsorbHyp"}, "role": "states"}, {"location": {"declaration": "ZInQ.Mult.apContactNum"}}], "status": "formalized", "kind": "def", "id": "af_6b92c04eb95e037e454b5251", "extensions": {"org.autoform": {"origin": "bridged"}}}

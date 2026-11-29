@@ -1,12 +1,3 @@
----
-article_id: af_3d593d4291ee7b232eaf24bb
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.odd_card_range_sq_iff, ZInQ.RouteK.Redei.card_ker_sq_mul_card_range_sq
----
-
 # When the subgroup of squares has odd order
 
 Let $G$ be a finite commutative group, $G^2=\{x^2:x\in G\}$ its subgroup of squares and

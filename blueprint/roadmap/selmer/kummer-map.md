@@ -1,12 +1,3 @@
----
-article_id: af_5a85853b22f77ca5668151d7
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Selmer.loc_iff_kummer, ZInQ.RouteK.Selmer.kummer
----
-
 # Coverings and the Kummer map
 
 Let $K$ be a field with $2\ne0$ and $d\ne0$ in $K$. The *Kummer map* of the complete 2-descent

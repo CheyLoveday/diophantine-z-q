@@ -1,11 +1,3 @@
----
-article_id: af_730c4846acb67ae15156a7d9
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.RouteK.Rank5b.M5b, ZInQ.RouteK.Rank5b.M1, ZInQ.RouteK.Rank5b.Lmat, ZInQ.RouteK.Rank5b.aBit, ZInQ.RouteK.Rank5b.yBit, ZInQ.RouteK.Rank5b.zBit, ZInQ.RouteK.Rank5b.border, ZInQ.RouteK.Rank5b.M1_transpose, ZInQ.RouteK.Rank5b.Config.Lc, ZInQ.RouteK.Rank5b.Config.M1c, ZInQ.RouteK.Rank5b.Config.M5bc, ZInQ.RouteK.Rank5b.Config.M1c_transpose, ZInQ.RouteK.Rank5b.natConfig_bit_eq_aBit, ZInQ.RouteK.Rank5b.natConfig_lam_eq_yBit, ZInQ.RouteK.Rank5b.natConfig_mu_eq_zBit, ZInQ.RouteK.Rank5b.Lmat_eq_Lc, ZInQ.RouteK.Rank5b.M1_eq_M1c, ZInQ.RouteK.Rank5b.M5b_eq_M5bc, ZInQ.RouteK.Rank5b.aBit_add_aBit, ZInQ.RouteK.Rank5b.Lmat_add_transpose_apply
----
-
 # Smith's matrices $L$, $M_1$ and $M_{5b}$
 
 Let $n>0$ be odd and squarefree with prime set $P$. For $p\ne q$ in $P$ put

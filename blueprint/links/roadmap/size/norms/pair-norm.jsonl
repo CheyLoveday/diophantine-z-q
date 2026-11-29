@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/size/norms/pair-norm.md"}], "object": [{"location": {"declaration": "ZInQ.Size.pair_norm_estimates"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_fea335fde9760f46198e77d4", "extensions": {"org.autoform": {"origin": "cited"}}}

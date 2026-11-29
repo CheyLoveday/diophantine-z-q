@@ -1,12 +1,3 @@
----
-article_id: af_892003ce9681cbfe5df38f8a
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeFE.gz, ZInQ.Contrib.HeckeFE.gq, ZInQ.Contrib.HeckeFE.gq_eq_norm_sq, ZInQ.Contrib.HeckeFE.gq_nonneg, ZInQ.Contrib.HeckeFE.norm_cexp_two_pi_I, ZInQ.Contrib.HeckeFE.ech, ZInQ.Contrib.HeckeFE.norm_ech, ZInQ.Contrib.HeckeFE.hasSum_gaussTheta, ZInQ.Contrib.HeckeFE.hasSum_gaussThetaDual, ZInQ.Contrib.HeckeFE.gaussPeriodPair, ZInQ.Contrib.HeckeFE.summable_norm_gz_rpow, ZInQ.Contrib.HeckeFE.hasSum_gaussLambda, ZInQ.Contrib.HeckeFE.summable_gz_div, ZInQ.Contrib.HeckeFE.hasSum_gaussLambdaDual, ZInQ.Contrib.HeckeFE.gaussL, ZInQ.Contrib.HeckeFE.gaussL_continuation
----
-
 # The lattice Dirichlet series and its entire continuation
 
 For real $a,b$ and $(m,n)\in\mathbb Z^2$ put

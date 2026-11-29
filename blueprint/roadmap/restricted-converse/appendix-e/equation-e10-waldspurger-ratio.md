@@ -1,12 +1,3 @@
----
-article_id: af_af027210b01bb05cf98b4f05
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.GlueSweep.Even.E10_of_waldspurgerCor2_of_bcdt, ZInQ.Manuscript.RC.Even.E10_of_waldspurgerCor2
----
-
 # (E.10): Waldspurger's ratio of squared coefficients
 
 Assume Waldspurger's Corollaire 2 in weight $3/2$ (`WaldspurgerCor2`, GLUE: a restatement of Purkait's

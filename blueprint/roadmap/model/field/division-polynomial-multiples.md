@@ -1,12 +1,3 @@
----
-article_id: af_374b9276355457843f422392
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.mulByN_formulas
----
-
 # Division polynomials compute multiples
 
 The multiplication-by-$n$ formulas hold for $E$ over $K_0$: for every affine point

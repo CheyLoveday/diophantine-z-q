@@ -1,12 +1,3 @@
----
-article_id: af_e105afcdf13adafbd2bc496d
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.lemmaP_three, ZInQ.Mult.padicValRat_traceTheta_of_clear
----
-
 # Lemma P, part (3): the valuation of the pole input
 
 Let $p$ be a prime, $\eta\in\{1,-1\}$, $\ell\in\mathbb Q$ nonzero with $v_p(\ell)\ge0$, and

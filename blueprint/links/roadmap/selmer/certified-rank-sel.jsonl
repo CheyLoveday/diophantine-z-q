@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/selmer/certified-rank-sel.md"}], "object": [{"location": {"declaration": "ZInQ.RouteK.Selmer.CertifiedRankSel"}, "role": "states"}], "status": "formalized", "kind": "def", "id": "af_6adb5a3fa0ba7845489fd6ca", "extensions": {"org.autoform": {"origin": "bridged"}}}

@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../../roadmap/compiler/natural/precision/decision-program.md"}], "object": [{"location": {"declaration": "ZInQ.Compiler.Precision.decide5"}, "role": "states"}], "status": "formalized", "kind": "def", "id": "af_e4f9b68fbf3164e279d44472", "extensions": {"org.autoform": {"origin": "cited"}}}

@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/size/constants/small-constant-bounds.md"}], "object": [{"location": {"declaration": "ZInQ.Size.small_constant_bounds"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_b6b83bc5e59e0921bfd92a5c", "extensions": {"org.autoform": {"origin": "cited"}}}

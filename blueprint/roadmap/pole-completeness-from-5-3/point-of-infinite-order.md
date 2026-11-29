@@ -1,12 +1,3 @@
----
-article_id: af_59a0d9aa56e9c860c15210a1
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.PoleS12.HRankV1.hRankV1Target_of_rows, ZInQ.Manuscript.PoleS12.HRankV1.HRankV1Target
----
-
 # A point of infinite order from analytic rank one
 
 Let $\ell$ be a positive squarefree integer with $\ell\equiv11\pmod{12}$, and write

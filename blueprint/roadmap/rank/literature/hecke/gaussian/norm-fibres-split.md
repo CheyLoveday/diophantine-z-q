@@ -1,12 +1,3 @@
----
-article_id: af_d0b699b487389ac1d725c787
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeFE.piZ, ZInQ.Contrib.HeckeFE.split_ne, ZInQ.Contrib.HeckeFE.norm_piZ, ZInQ.Contrib.HeckeFE.norm_conj_piZ, ZInQ.Contrib.HeckeFE.not_conj_dvd, ZInQ.Contrib.HeckeFE.prime_piZ, ZInQ.Contrib.HeckeFE.prime_conj_piZ, ZInQ.Contrib.HeckeFE.p_eq_mul, ZInQ.Contrib.HeckeFE.split_dvd, ZInQ.Contrib.HeckeFE.sum_normFiber_prime
----
-
 # The Gaussian primes above a split prime
 
 Notation of [Gaussian integers as pairs](norm-fibres.md): $A_n$ is the set of Gaussian integers of

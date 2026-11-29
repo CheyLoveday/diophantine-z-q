@@ -1,12 +1,3 @@
----
-article_id: af_641a8042c2f47ab8c7f49abc
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.BaseZeroAssembly.boundary45_finite_of_construction, ZInQ.Manuscript.RC.BaseZeroAssembly.boundary45_finite
----
-
 # (4.5): the retained boundary
 
 Assume, at one finite stage at the base $h_0=1$ with moving prime $r$ (`SplitNormStage`): the split norm

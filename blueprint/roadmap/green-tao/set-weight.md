@@ -1,11 +1,3 @@
----
-article_id: af_71df4dd906825832a7c2fdb0
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.GreenTaoDense.wTrickedSetWeight, ZInQ.GreenTaoDense.wTrickedSetWeight_nonneg, ZInQ.GreenTaoDense.wTrickedSetWeight_le, ZInQ.GreenTaoDense.wTrickedSetWeight_pos_iff
----
-
 # The W-tricked weight of a set of primes
 
 Let $N\ge1$, let $\alpha$ be real and $W,b$ natural numbers, and for $n\in\mathbb Z/N$ let $\bar n$ be

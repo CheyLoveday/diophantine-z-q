@@ -1,12 +1,3 @@
----
-article_id: af_d82d30c52ed71539c5914fec
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Selmer.loc_two_adic_iff, ZInQ.RouteK.Selmer.loc_two_adic_iff_of_odd, ZInQ.RouteK.Selmer.loc_two_adic_five
----
-
 # Local solubility at the place 2
 
 Let $d$ be an odd natural number (in particular $d\equiv5\pmod8$) and $a,b$ nonzero integers. Then

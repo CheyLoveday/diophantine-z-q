@@ -1,11 +1,3 @@
----
-article_id: af_75a8968399f5180685929541
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Manuscript.SelmerTwoPower.RestrictedConverseGenuine, ZInQ.Manuscript.RestrictedConverse, ZInQ.Manuscript.SelmerTwoPower.SelmerCorankOne, ZInQ.Manuscript.AnalyticRankOne
----
-
 # Theorem 5.3: the restricted converse
 
 For every positive squarefree $\ell\equiv11\pmod{12}$, the curve $E_\ell:y^2=x(x-\ell)(x+3\ell)$ satisfies

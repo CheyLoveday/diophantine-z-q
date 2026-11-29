@@ -1,12 +1,3 @@
----
-article_id: af_a48917532060f169c6a957e0
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Translation.translate_rel_iff_zero, ZInQ.Translation.translate_rel_iff_value
----
-
 # Semantics of the model-evaluation translation
 
 Assume the multiplication statement M in its all-input form.

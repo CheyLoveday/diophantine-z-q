@@ -1,12 +1,3 @@
----
-article_id: af_85c7350516d8428c3fa3e07f
-declaration: lemma
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeFE.coeff_inv_quadratic, ZInQ.Contrib.HeckeFE.map_invOfUnit_one, ZInQ.Contrib.HeckeAll.coeff_twist_quadratic
----
-
 # Inverses of quadratic power series
 
 For a power series $\varphi$ with constant coefficient $1$, $\varphi^{-1}$ is its inverse in the

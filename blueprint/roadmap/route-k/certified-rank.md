@@ -1,11 +1,3 @@
----
-article_id: af_f29543d708a24f1e27d766f9
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.CertifiedRank
----
-
 # The certified rank hypothesis
 
 > **The congruent-number route.** The certified rank hypothesis is the hypothesis of the congruent-number route to pole completeness, through Tian–Yuan–Zhang and Gross–Zagier. [Elliot's route](../main/main-theorem.md), the other route to the same theorem, does not use it. The route's Lean is kept at the tag `route-k-final` and pinned upstream in elliotglazer/diophantine-z-q; this definition is still in the tree.

@@ -1,12 +1,3 @@
----
-article_id: af_517b72bb2aa877d83ed4c2b0
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.exists_absNorm_eq_of_isSquare
----
-
 # Split primes
 
 Let $n\ge1$, $\mathcal O$ the ring of integers of $\mathbb Q(\sqrt{-n})$, and $p$ an odd prime

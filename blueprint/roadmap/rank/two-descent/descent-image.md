@@ -1,12 +1,3 @@
----
-article_id: af_cf69d1d1ebebd169a1fd75c4
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank.selRep_mem_sel2, ZInQ.RouteK.Rank.selRep, ZInQ.RouteK.Rank.loc_selRep, ZInQ.RouteK.Rank.selRep_eq_iff, ZInQ.RouteK.Rank.loc_map, ZInQ.RouteK.Rank.loc_cast_of_loc_rat
----
-
 # The image of the descent map lies in the 2-Selmer group
 
 Let $d$ be a positive integer. For $P\in C_d(\mathbb Q)$ with $\delta_d(P)=(\alpha,\beta)$, let

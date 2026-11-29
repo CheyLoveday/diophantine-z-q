@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/assembly/value-templates/value-test-semantics.md"}], "object": [{"location": {"declaration": "ZInQ.Assembly.valueTest_rel_iff"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_c12e743750678945c2261197", "extensions": {"org.autoform": {"origin": "cited"}}}

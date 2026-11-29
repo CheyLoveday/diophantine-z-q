@@ -1,11 +1,3 @@
----
-article_id: af_2bf8076bd166679a24683be2
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.RouteK.Rank5b.RedeiFormula
----
-
 # The statement of Rédei's formula
 
 *Rédei's formula* is the following assertion. Let $d$ be odd and squarefree, and let $B$ be a

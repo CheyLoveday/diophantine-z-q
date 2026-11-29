@@ -1,12 +1,3 @@
----
-article_id: af_c3fad4cb3e12a347a2c1f694
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Selmer.loc_torsion, ZInQ.RouteK.Selmer.loc_mul_sq_iff, ZInQ.RouteK.Selmer.loc_congr_sq, ZInQ.RouteK.Selmer.loc_of_sqEq_torsion
----
-
 # Square classes and torsion witnesses of a covering
 
 Let $K$ be a field with $2\ne0$ and $d,a,b\in K$, $d,a,b\ne0$.

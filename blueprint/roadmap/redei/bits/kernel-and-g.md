@@ -1,12 +1,3 @@
----
-article_id: af_875569043402ff6fc05e161f
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.kernel_trivial_iff_redeiG, ZInQ.RouteK.Redei.redeiK_det_updateCol, ZInQ.RouteK.Redei.redeiK_ker_iff_det
----
-
 # Rédei's bit as the triviality of a kernel
 
 Let $V$ be a finite set with bits $a_{ij},y_i,z_i\in\mathbb F_2$ satisfying reciprocity, and let

@@ -1,11 +1,3 @@
----
-article_id: af_6ed95e961b9f8f38b7632e7a
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.RouteK.natConfig, ZInQ.RouteK.primeCfg, ZInQ.RouteK.natClass, ZInQ.RouteK.SelmerCertified
----
-
 # The configuration of an odd number and Selmer certificates
 
 Let $(f_k)_{k\in K}$ be a finite family of distinct odd primes. Its *configuration* has the

@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../../roadmap/rank/literature/hecke/row-5b-restricted.md"}], "object": [{"location": {"declaration": "ZInQ.Contrib.HeckeFE.tyzRow5b_of_readingA_five"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_c75f388c3db2dda2301ca2f3", "extensions": {"org.autoform": {"origin": "bridged"}}}

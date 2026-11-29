@@ -1,12 +1,3 @@
----
-article_id: af_de9b8d9f8aeac3e47f171e4d
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.greenTaoDense
----
-
 # Szemerédi's theorem in the primes holds
 
 Every set of primes of positive relative upper density contains arithmetic progressions of every

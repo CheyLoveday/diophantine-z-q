@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/model/descent/fixed-point-codes.md"}], "object": [{"location": {"declaration": "ZInQ.iota_eq_psi_unconditional"}, "role": "states"}, {"location": {"declaration": "ZInQ.iota_eq_psi"}}], "status": "formalized", "kind": "theorem", "id": "af_c6d2fe5c039199bb2ade26a6", "extensions": {"org.autoform": {"origin": "cited"}}}

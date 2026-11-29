@@ -1,12 +1,3 @@
----
-article_id: af_0c6c5ab9c8312f5cd00e7765
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Symbols.one_symbol_address
----
-
 # Lemma 7.11: one symbol with a stationary base
 
 Assume that $A$ satisfies [the coefficient rules](lemma-7-6-coefficient-rules.md). Let $\Gamma$ be a

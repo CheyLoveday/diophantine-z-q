@@ -1,12 +1,3 @@
----
-article_id: af_cffca754ab49bccd6570e79e
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.CloudB3RC53.GenusOdd.genusLower34_of_artin, ZInQ.Contrib.CloudB3RC53.GenusOdd.GenusLower34
----
-
 # (3.4): the height comparison
 
 Assume [the cited results](../printed-results.md) and the Artin factorization of ring-class

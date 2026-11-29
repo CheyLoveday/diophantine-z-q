@@ -1,7 +1,3 @@
----
-article_id: af_ae76263b094e8b8df983f7ad
----
-
 # Counting primes in a residue class
 
 The count follows the classical proof of Dirichlet's theorem with explicit constants.

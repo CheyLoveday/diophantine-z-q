@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/completeness/slope-completeness.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.slope_complete"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_f409a876f4ee828ed69ca8a4", "extensions": {"org.autoform": {"origin": "bridged"}}}

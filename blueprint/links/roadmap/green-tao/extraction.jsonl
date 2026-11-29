@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/green-tao/extraction.md"}], "object": [{"location": {"declaration": "ZInQ.GreenTaoDense.containsAP_of_wTrickedSetWeight_offDiagMass_pos"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_2349c61e3b7a030b02446f3b", "extensions": {"org.autoform": {"origin": "bridged"}}}

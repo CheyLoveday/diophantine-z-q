@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../../roadmap/compiler/natural/precision/saturated-arithmetic.md"}], "object": [{"location": {"declaration": "ZInQ.Compiler.Precision.saturatedArithmetic"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_2f869f448416e81630918759", "extensions": {"org.autoform": {"origin": "cited"}}}

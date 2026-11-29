@@ -1,12 +1,3 @@
----
-article_id: af_155f60e374e9c7ca4219f799
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.certifiedRankTYZ_iff', ZInQ.RouteK.Rank5b.certifiedRankTYZ_iff_of_redeiFormula, ZInQ.RouteK.Redei.certifiedRankTYZ_iff_of_oddGClStatement
----
-
 # CR₃ with class numbers is CR₃^TYZ
 
 The hypothesis CR₃^TYZ_Cl, stated with Tian, Yuan and Zhang's genus class numbers $g(d_B)$, holds

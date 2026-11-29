@@ -1,12 +1,3 @@
----
-article_id: af_7b166a18caa5975513104fe5
-declaration: lemma
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.exists_multiplier_pos, ZInQ.RouteK.exists_multiplier
----
-
 # The multiplier lemma
 
 Let $B$ be a nonzero rational. Then there is a positive divisor $m$ of $2730$ such that

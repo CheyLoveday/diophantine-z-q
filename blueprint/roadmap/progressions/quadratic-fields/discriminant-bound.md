@@ -1,12 +1,3 @@
----
-article_id: af_408ab79c9adbebe7cffb238a
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Progressions.Qsqrt.abs_discr_le, ZInQ.Progressions.Qsqrt.exists_four_mul_eq_sq_mul_discr, ZInQ.Progressions.Qsqrt.discr_basis
----
-
 # The discriminant of $\mathbb Q(\sqrt d)$
 
 Let $d$ be an integer that is not the square of a rational number, and let $D_K$ be the

@@ -1,12 +1,3 @@
----
-article_id: af_a66e1c49f09946a83fb208f2
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Density.four_dvd_pointCount, ZInQ.Density.four_dvd_pointCount_of_mod_four
----
-
 # Four divides the point count of $y^2=x^3-D^2x$
 
 Let $p$ be an odd prime and $D\in\mathbb F_p^\times$. Then $4$ divides the number of points, the point

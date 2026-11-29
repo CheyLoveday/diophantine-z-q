@@ -1,12 +1,3 @@
----
-article_id: af_c05412d70698f82bddf68e5e
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Literature.rootNumberVanishing_of_functionalEquation
----
-
 # The functional equation gives vanishing at the centre
 
 The functional equation of $L(C_d,s)$ on the critical strip implies vanishing at the centre: if

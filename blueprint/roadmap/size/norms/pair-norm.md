@@ -1,12 +1,3 @@
----
-article_id: af_fea335fde9760f46198e77d4
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Size.pair_norm_estimates
----
-
 # The weighted pair norm
 
 For $u=a+bs$ and $u'=a'+b's$ in $S[s]$, $S=\mathbb Z[X_i:i\in I]$, and $c\in\mathbb Z$:

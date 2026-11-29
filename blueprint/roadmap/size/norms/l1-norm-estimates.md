@@ -1,12 +1,3 @@
----
-article_id: af_4d9990ab76ff6b53fb0dc78e
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Size.l1_estimates
----
-
 # Elementary estimates for the coefficient norm
 
 For $f,g\in\mathbb Z[X_i:i\in I]$, $c\in\mathbb Z$, $i\in I$ and $k\in\mathbb N$:

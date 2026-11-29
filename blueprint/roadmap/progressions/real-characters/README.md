@@ -1,7 +1,3 @@
----
-article_id: af_751ec67ab29e29e3c391a3f4
----
-
 # Real characters
 
 A real nonprincipal character $\chi$ agrees, on primes not dividing $2q$, with the Legendre

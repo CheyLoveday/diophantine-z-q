@@ -1,12 +1,3 @@
----
-article_id: af_af71ec8b6402e3bfe9544571
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.redeiB_kernel_iff
----
-
 # The two kernel conditions agree
 
 Let $d$ be odd and $B$ a set of primes of $d$. Let $e_{d_B}\in\mathbb F_2^{T_{d_B}}$ be $1$ at the

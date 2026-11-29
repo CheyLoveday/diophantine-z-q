@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/progressions/effective-dirichlet.md"}], "object": [{"location": {"declaration": "ZInQ.Progressions.effective_dirichlet"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_85601b4f63ca8f5eb41719f4", "extensions": {"org.autoform": {"origin": "background"}}}

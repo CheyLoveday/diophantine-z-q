@@ -1,12 +1,3 @@
----
-article_id: af_e51d769c404e3b817b7fc6c9
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.Sec3.card_compat_even
----
-
 # Maps with a cycle contribute an even number
 
 Let $U,F$ be subsets of a finite set $V$, and let $f$ be a map that moves $U\setminus F$ in $U$

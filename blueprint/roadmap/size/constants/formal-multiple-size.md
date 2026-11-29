@@ -1,12 +1,3 @@
----
-article_id: af_5efaee9a7805e7c8d026c681
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Size.formal_multiple_size
----
-
 # Size of the formal multiple constant
 
 Assume the catalogue bound. Then $1\le M_0\le N_s^{10}$ and

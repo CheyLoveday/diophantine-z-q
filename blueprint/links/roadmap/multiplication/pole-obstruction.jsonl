@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/multiplication/pole-obstruction.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.pole_obstruction"}, "role": "states"}], "status": "formalized", "kind": "lemma", "id": "af_6084e6770febd47d6a3e6c37", "extensions": {"org.autoform": {"origin": "cited"}}}

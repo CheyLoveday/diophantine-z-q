@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/curve/point-codes.md"}], "object": [{"location": {"declaration": "ZInQ.pointCode"}, "role": "states"}, {"location": {"declaration": "ZInQ.iota"}}], "status": "formalized", "kind": "def", "id": "af_5b8f9b0bc47edf814405a99e", "extensions": {"org.autoform": {"origin": "cited"}}}

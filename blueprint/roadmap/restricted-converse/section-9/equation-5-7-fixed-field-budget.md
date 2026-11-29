@@ -1,12 +1,3 @@
----
-article_id: af_784b0f3cb252c33f9cb7089a
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Determinant.fixed_field_budget, ZInQ.Contrib.CloudB3RC53.RankCounts.budget_rank
----
-
 # (5.7): the fixed-field budget
 
 Fix the final imaginary quadratic field $K$. Let $C_K$ be the Kummer Selmer complex of $T_2E$ over $K$,

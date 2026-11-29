@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../../roadmap/compiler/natural/packed/packed-complete.md"}], "object": [{"location": {"declaration": "ZInQ.Compiler.Packed.packed_complete"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_fed5f50978e36b1cd93a1d06", "extensions": {"org.autoform": {"origin": "cited"}}}

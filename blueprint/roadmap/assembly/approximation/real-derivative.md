@@ -1,12 +1,3 @@
----
-article_id: af_535faba1774d5ef403d98fe6
-declaration: lemma
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Assembly.zCoord, ZInQ.Assembly.z_ratio_tendsto
----
-
 # The derivative of multiplication at a real place
 
 Let $\tau\in\{\sigma_+,\sigma_-\}$ be a real embedding of $K_0$ and $n$ a nonzero integer. For every

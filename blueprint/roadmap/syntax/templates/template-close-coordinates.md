@@ -1,11 +1,3 @@
----
-article_id: af_5b9f4ecf1b194e5d21b268ee
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Syntax.closeTemplate, ZInQ.Syntax.close_facts
----
-
 # The coordinate-window template
 
 The template $\mathtt{value.close\_coordinates}$ has $16$ parameters and $53$ witnesses

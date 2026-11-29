@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/statements/catalogue-bound.md"}], "object": [{"location": {"declaration": "ZInQ.CatalogueBound8"}, "role": "states"}, {"location": {"declaration": "ZInQ.CatalogueBound"}}], "status": "formalized", "kind": "def", "id": "af_075f1a21fc89092c9c041b93", "extensions": {"org.autoform": {"origin": "cited"}}}

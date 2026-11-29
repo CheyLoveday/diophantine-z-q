@@ -1,7 +1,3 @@
----
-article_id: af_db16108e301c927b0aa3bede
----
-
 # CR₃^TYZ_Cl,Rk from three literature statements
 
 The positive-rank class-number hypothesis CR₃^TYZ_Cl,Rk follows from three statements about the

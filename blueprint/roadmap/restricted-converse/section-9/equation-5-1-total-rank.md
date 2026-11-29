@@ -1,12 +1,3 @@
----
-article_id: af_a8c8ed1c1ecc7e9f1194c11b
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.GlueSweep.Lim.ex_limits_residual_bound_5_1_lim, ZInQ.Manuscript.RC.Limits.display_5_1
----
-
 # (5.1): the total rank of the smaller-support cone
 
 Assume the four specializations of statements of Milne's *Arithmetic Duality Theorems* used in [Lemma

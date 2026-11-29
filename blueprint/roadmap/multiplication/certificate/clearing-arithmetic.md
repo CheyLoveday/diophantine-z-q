@@ -1,12 +1,3 @@
----
-article_id: af_496f44c864138e067b934eb0
-declaration: lemma
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.clearing_arithmetic, ZInQ.Mult.clearing_identities
----
-
 # The clearing inequalities
 
 For every $B\in\{1,4\}$ and every $v\in\{0,1,2\}$, with $C=14B$, $D=51C$ and $E=52C+v+4$,

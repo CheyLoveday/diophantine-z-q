@@ -1,12 +1,3 @@
----
-article_id: af_c970c8ff7cac51210174afcd
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Progressions.norm_LSeries_one_le, ZInQ.Progressions.tsum_one_div_succ_rpow_le_one_add_inv
----
-
 # The principal $L$-function to the right of $1$
 
 Let $\chi_0$ be the principal Dirichlet character modulo $q$, for any modulus $q$. For every

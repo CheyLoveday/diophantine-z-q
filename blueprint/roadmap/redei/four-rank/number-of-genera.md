@@ -1,12 +1,3 @@
----
-article_id: af_fa1bec2fd5f5cf3f1c58f854
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.pow_le_card_range_genusMap, ZInQ.RouteK.Redei.genusMap, ZInQ.RouteK.Redei.genusMap_apply, ZInQ.RouteK.Redei.fourRankSum, ZInQ.RouteK.Redei.fourRankSum_apply, ZInQ.RouteK.Redei.card_ker_fourRankSum, ZInQ.RouteK.Redei.fourRank_primeFactors_nonempty, ZInQ.RouteK.Redei.fourRank_card_ramSet
----
-
 # There are at least $2^{t-1}$ genera
 
 For $n\ge1$ the *genus map* of $\mathbb Q(\sqrt{-n})$ is the homomorphism

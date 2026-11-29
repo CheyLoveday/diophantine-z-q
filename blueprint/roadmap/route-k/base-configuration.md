@@ -1,12 +1,3 @@
----
-article_id: af_776e5a2d174ef37175301e95
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Config.base_card_sols', ZInQ.RouteK.Config.base_mem_sols', ZInQ.RouteK.Config.base_exists_first', ZInQ.RouteK.Config.base_isSol_iff, ZInQ.RouteK.Config.base_card_sols, ZInQ.RouteK.Config.baseSol₀_mem, ZInQ.RouteK.Config.base_exists_first
----
-
 # The base configuration
 
 Let $\mathcal C_0$ be a configuration on two symbols $\{p^*,q_0\}$ with $c_{p^*}=7$ and

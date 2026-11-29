@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../roadmap/route-ap/slope-completeness-ap.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.slope_complete_AP"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_ee3deb61dc82f812eeea2a77", "extensions": {"org.autoform": {"origin": "bridged"}}}

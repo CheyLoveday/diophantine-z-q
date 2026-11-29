@@ -1,12 +1,3 @@
----
-article_id: af_d6427210834a14db2c75d746
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Mult.lemmaP_one, ZInQ.Mult.lemmaP_two, ZInQ.Mult.lemmaP_two_ball, ZInQ.Mult.lemmaP_two_rat, ZInQ.Mult.exists_sqrt_apContactNum, ZInQ.Mult.apContactNum_dvd, ZInQ.Mult.contactQuot_apContactNum, ZInQ.Mult.PoleAbsorbHyp.not_dvd, ZInQ.Mult.not_dvd_apContactNum, ZInQ.Mult.norm_intCast_eq_one_of_not_dvd, ZInQ.Mult.PoleAbsorbHyp.num_sub_den_ne_zero, ZInQ.Mult.eq_num_div_den, ZInQ.Mult.exists_int_div_pow_near, ZInQ.Mult.norm_one_sub_le_of_near
----
-
 # Lemma P: a pole at an old prime is absorbed by the parameter $q$
 
 Let $\ell$ be a prime and let $t=u/v$ satisfy the hypotheses of Lemma P at $\ell$, with

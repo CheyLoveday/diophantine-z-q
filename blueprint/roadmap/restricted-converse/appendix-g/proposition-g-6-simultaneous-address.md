@@ -1,12 +1,3 @@
----
-article_id: af_e1f1080675f1c6f7b77d6b40
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Symbols.address_general, ZInQ.Manuscript.RC.Symbols.address_general_one, ZInQ.Manuscript.RC.Symbols.degree_count, ZInQ.Manuscript.RC.Symbols.final_family_graphs
----
-
 # Proposition G.6: the address constructions, (G.1a)
 
 Assume that $A_1$ and $A_2$ satisfy [the coefficient rules](../section-7/lemma-7-6-coefficient-rules.md).

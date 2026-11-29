@@ -1,12 +1,3 @@
----
-article_id: af_dfb09b8d14338f0fea503569
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.greenTao_primes, Submission.green_tao
----
-
 # The Green–Tao theorem
 
 The set of primes contains arithmetic progressions of every finite length: for every $k$ there are

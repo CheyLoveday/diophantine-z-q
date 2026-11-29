@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/multiplication/completeness/slope-representation-from-two-slope.md"}], "object": [{"location": {"declaration": "ZInQ.Mult.slopeRepresentation_of_twoSlopePattern"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_415f6e6a418ad5875f10c0b0", "extensions": {"org.autoform": {"origin": "bridged"}}}

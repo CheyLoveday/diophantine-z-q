@@ -1,11 +1,3 @@
----
-article_id: af_44a387a6a4bfab5f955c6223
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Literature.HeckeContinuation
----
-
 # Hecke's continuation of $L(C_d,s)$
 
 *Hecke's continuation* is the following assertion. For every natural number $d\ne0$, $L(C_d,s)$

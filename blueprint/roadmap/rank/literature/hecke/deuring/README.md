@@ -1,7 +1,3 @@
----
-article_id: af_8d91b5ea31fc13a111110275
----
-
 # Deuring's identity for $C_d$
 
 Deuring's identity says that the L-series of $C_d$ has the same coefficients as the Hecke L-series

@@ -1,12 +1,3 @@
----
-article_id: af_0ed1181e9cbfc97dc4b11348
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Redei.span_omega, ZInQ.RouteK.Redei.omegaO_mem_ramIdeal
----
-
 # The ideal $(\sqrt{-n})$ is the product of the ramified odd primes
 
 Let $n$ be odd and squarefree. Then

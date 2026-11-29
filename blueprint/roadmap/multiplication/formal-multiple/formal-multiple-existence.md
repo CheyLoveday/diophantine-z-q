@@ -1,12 +1,3 @@
----
-article_id: af_5ab0ee2cb4c01274f034ffe1
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Size.exists_formal_multiple, ZInQ.Size.leastFormalMultiple_bounds, ZInQ.Size.leastFormalMultiple_formalCondition, ZInQ.Size.M0_bounds
----
-
 # A successful formal multiple
 
 For a point $Q\in E(K_0)$ let $\xi(Q)=1/x(Q)$ if $Q\ne O$ and $x(Q)\ne0$, and $\xi(Q)=0$

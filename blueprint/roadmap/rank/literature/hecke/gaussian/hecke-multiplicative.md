@@ -1,12 +1,3 @@
----
-article_id: af_0a9a6462a79a9f3288611081
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeFE.HeckeMult, ZInQ.Contrib.HeckeFE.heckeMult
----
-
 # The Hecke coefficients are multiplicative
 
 For a natural number $d$, the Hecke coefficients are *multiplicative* if

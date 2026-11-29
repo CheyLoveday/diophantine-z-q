@@ -1,12 +1,3 @@
----
-article_id: af_aa6fe39f20d62ada0f3e3403
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Syntax.eq_abs_iff_four_squares, ZInQ.Syntax.absTemplate_rel_iff
----
-
 # Absolute value by four squares
 
 For all $a,x\in\mathbb Q$,

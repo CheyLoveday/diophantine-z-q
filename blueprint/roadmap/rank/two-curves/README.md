@@ -1,7 +1,3 @@
----
-article_id: af_753ce65272850c48056a59ca
----
-
 # The rank hypothesis on the two curves of a slot choice
 
 Pole completeness uses the rank hypothesis at two curves only. For an admissible input $B$, a

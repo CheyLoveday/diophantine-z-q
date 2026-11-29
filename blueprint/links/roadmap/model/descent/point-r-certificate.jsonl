@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/model/descent/point-r-certificate.md"}], "object": [{"location": {"declaration": "ZInQ.pointR"}, "role": "states"}, {"location": {"declaration": "ZInQ.theta_symm_two_smul_pointR"}}], "status": "formalized", "kind": "lemma", "id": "af_a57ed2a7c0584ec5d3e159b0", "extensions": {"org.autoform": {"origin": "cited"}}}

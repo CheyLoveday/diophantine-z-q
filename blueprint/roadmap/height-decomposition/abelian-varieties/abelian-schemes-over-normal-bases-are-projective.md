@@ -1,11 +1,3 @@
----
-article_id: af_0d4313da0b4be6281787099c
-declaration: def
-origin: cited
-statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves89.raynaudLNM119Normal
----
-
 # Abelian schemes over a normal base are projective
 
 For every noetherian ring $R$ all of whose localizations at primes are integrally closed domains,

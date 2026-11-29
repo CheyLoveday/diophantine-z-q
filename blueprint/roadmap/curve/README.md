@@ -1,7 +1,3 @@
----
-article_id: af_499338b42ca5fb1547638960
----
-
 # The generator curve and its point codes
 
 This chapter fixes the field, the curve, the base point and the coding of points by rationals. The

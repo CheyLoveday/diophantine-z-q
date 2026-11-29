@@ -1,12 +1,3 @@
----
-article_id: af_d4dfcf1a949ae256164c4607
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.CloudB3RC53.AppGEndpoints.oddMinimumF6_proof, ZInQ.Contrib.CloudB3RC53.AppGEndpoints.OddMinimumF6, ZInQ.Contrib.CloudB3RC53.AppGEndpoints.f6_of_isLeast, ZInQ.Manuscript.RC.Wiring.exists_oddMinimum
----
-
 # (F.6): the attained odd minimum
 
 Let $\mathcal U$ be an ultrafilter on the stages $\theta\in\mathbb N$, with precisions $M_\theta$, odd

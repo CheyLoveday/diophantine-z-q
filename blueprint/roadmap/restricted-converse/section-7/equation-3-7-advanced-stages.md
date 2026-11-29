@@ -1,12 +1,3 @@
----
-article_id: af_8d0940f0253e8b9217773a3c
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Stages.exists_detector_stages
----
-
 # (3.7): arbitrarily advanced stages
 
 Assume Serre's open image theorem (`SerreThm3`, a printed result that is not one of [the cited

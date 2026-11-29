@@ -1,11 +1,3 @@
----
-article_id: af_1321f1f06a91780dddd8a9f2
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.GoodPrimeAP
----
-
 # The statement 22P_AP: long progressions of good slope primes
 
 The statement 22P_AP is the assertion that for every $K\in\mathbb N$ there are integers $x\ge1$

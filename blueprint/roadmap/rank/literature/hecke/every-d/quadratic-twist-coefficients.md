@@ -1,12 +1,3 @@
----
-article_id: af_f262ae2708977dd12642578d
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeAll.jacobiSym_mul_right_all, ZInQ.Contrib.HeckeAll.jacobiSym_factorization, ZInQ.Contrib.HeckeAll.eulerCoeff, ZInQ.Contrib.HeckeAll.eulerCoeff_cast, ZInQ.Contrib.HeckeAll.eulerCoeff_zero, ZInQ.Contrib.HeckeAll.eulerCoeff_of_dvd, ZInQ.Contrib.HeckeAll.cdEulerPoly_twist, ZInQ.Contrib.HeckeAll.jacobiSym_sq_of_not_dvd, ZInQ.Contrib.HeckeAll.eulerCoeff_twist, ZInQ.Contrib.HeckeAll.cdCoeff_twist
----
-
 # The coefficients of $C_d$ as a quadratic twist of $C_1$
 
 For natural numbers $d,p,k$ let $e_{d,p}(k)$ be the coefficient of $T^k$ in $P_{d,p}(T)^{-1}$,

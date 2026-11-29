@@ -1,12 +1,3 @@
----
-article_id: af_b11d599aa85f39a072d01b09
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Progressions.exists_legendre_of_real_char, ZInQ.Progressions.exists_legendre_of_real_char_dvd
----
-
 # Real characters are Legendre symbols away from $2q$
 
 Let $q\ge1$ and let $\chi$ be a nonprincipal Dirichlet character modulo $q$ with

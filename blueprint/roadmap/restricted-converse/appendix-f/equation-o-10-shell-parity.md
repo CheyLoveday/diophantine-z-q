@@ -1,12 +1,3 @@
----
-article_id: af_892777c7d8d70d6fdec2f9fd
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Odd.shellDiff_half_modEq, ZInQ.Manuscript.RC.Odd.shellDiff_modEq, ZInQ.Manuscript.RC.GlueSweep.Odd.ap_mod_four_curve
----
-
 # (O.10): the parity of the divided shells
 
 Assume only that $p$ is odd, $a_p\equiv p+1\pmod4$ and $\kappa\in\{1,-1\}$; there are no other inputs.

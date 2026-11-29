@@ -1,7 +1,3 @@
----
-article_id: af_ea9fc206c9b7c3d897205e2c
----
-
 # The construction: the polynomial and why its zeros project to ℤ
 
 The target polynomial $P_*$ is written down explicitly, as a finite composition of existential gadgets

@@ -1,11 +1,3 @@
----
-article_id: af_5bf99da09fd2edaa97602a8b
-declaration: structure
-origin: bridged
-statement: formalized
-lean: ZInQ.RouteK.Config, ZInQ.RouteK.oddClasses, ZInQ.RouteK.lam8, ZInQ.RouteK.mu8, ZInQ.RouteK.Config.lam, ZInQ.RouteK.Config.mu, ZInQ.RouteK.Config.prodClass, ZInQ.RouteK.Config.bit_symm_of_cls_one
----
-
 # Configurations
 
 For an odd class $c$ modulo $8$ put $\lambda(c)=[c\equiv3\pmod4]$ and

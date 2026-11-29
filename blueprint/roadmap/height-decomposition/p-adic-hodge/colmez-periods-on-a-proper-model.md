@@ -1,11 +1,3 @@
----
-article_id: af_499a21142865d03d0fe69763
-declaration: def
-origin: cited
-statement: formalized
-lean: HDec.HSyn.OpenAddedLeaves31.colmez1992DeRhamAbVarModel
----
-
 # Colmez's p-adic periods of an abelian variety, on a proper model
 
 For every prime $p$, every finite extension $F$ of $\mathbb Q_p$, every abelian variety $A$ over $F$

@@ -1,11 +1,3 @@
----
-article_id: af_9aebf643fde94402441656fa
-declaration: def
-origin: background
-statement: formalized
-lean: ZInQ.Literature.cdModel, ZInQ.Literature.cdModel_Δ, ZInQ.Literature.cdModel_c₄, ZInQ.Literature.cdModel_map, ZInQ.Literature.cdModel_eq_shortCurve
----
-
 # The model $y^2=x^3-d^2x$ over a ring
 
 For a commutative ring $S$ and a natural number $d$, the *model $y^2=x^3-d^2x$ over $S$* is the

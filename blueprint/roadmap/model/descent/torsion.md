@@ -1,12 +1,3 @@
----
-article_id: af_17be38e8a9f33d942a4ac5d9
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.mem_torsion_E_iff, ZInQ.card_torsion_E, ZInQ.genP0_not_isOfFinAddOrder, ZInQ.mem_torsion_C_iff, ZInQ.card_torsion_C
----
-
 # The torsion of $E(K_0)$ is the full two-torsion
 
 Every point of finite order in $E(K_0)$ lies in $E(K_0)[2]=\{O,(0,0),(d,0),(-d,0)\}$. Thus the

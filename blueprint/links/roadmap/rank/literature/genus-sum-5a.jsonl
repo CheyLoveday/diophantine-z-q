@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/rank/literature/genus-sum-5a.md"}], "object": [{"location": {"declaration": "ZInQ.Literature.Admissible5aNat"}, "role": "states"}, {"location": {"declaration": "ZInQ.Literature.T5aCl"}}], "status": "formalized", "kind": "def", "id": "af_a96803d9ba74b2e716af66cc", "extensions": {"org.autoform": {"origin": "bridged"}}}

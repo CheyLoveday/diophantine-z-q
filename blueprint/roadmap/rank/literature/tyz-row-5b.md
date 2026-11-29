@@ -1,11 +1,3 @@
----
-article_id: af_f1681d8689bb4a1fafe5d264
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Literature.TYZRow5b
----
-
 # Tian–Yuan–Zhang's row 5b
 
 *Tian–Yuan–Zhang's row 5b* is the following assertion. For every natural number $d$ with

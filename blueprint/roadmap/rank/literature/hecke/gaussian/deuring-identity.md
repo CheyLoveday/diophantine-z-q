@@ -1,11 +1,3 @@
----
-article_id: af_dd7ab12b0aea4310cae11dda
-declaration: def
-origin: background
-statement: formalized
-lean: ZInQ.Contrib.HeckeFE.DeuringCd, ZInQ.Contrib.HeckeFE.cdCoeff_eq_LFunction
----
-
 # Deuring's identity for $C_d$
 
 For natural numbers $d$ and $n$ let $c_d(n)$ be the coefficients of

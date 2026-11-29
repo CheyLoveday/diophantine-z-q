@@ -1,12 +1,3 @@
----
-article_id: af_e280a7ecf164acebf9c98268
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.Progressions.sum_nonprime_vonMangoldt_div_le_two, ZInQ.Progressions.sum_Ioc_nonprime_vonMangoldt_div_le, ZInQ.Progressions.sum_vonMangoldt_mul_le_sum_primePow, ZInQ.Progressions.sum_Icc_log_div_mul_pred_le'
----
-
 # Higher prime powers contribute little
 
 For every integer $N\ge0$,

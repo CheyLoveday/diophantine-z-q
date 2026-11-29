@@ -1,12 +1,3 @@
----
-article_id: af_d6fbe52fe8977c7a3dd3a943
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.GreenTaoDense.exists_reducedResidue_setWeight_mean_lower_bound, ZInQ.GreenTaoDense.quarterIntervalSetClass, ZInQ.GreenTaoDense.wTrickedSetWeight_untrickPrimeZMod, ZInQ.GreenTaoDense.setClass_log_mass_div_card_le_mean, ZInQ.GreenTaoDense.card_mul_log_cutoff_le_setClass_log_mass
----
-
 # The residue pigeonhole for a set of primes
 
 Let $A$ be a set of natural numbers, $w$ and $N\ge1$ natural numbers, $\alpha\ge0$, $W=\prod_{p\le w}p$

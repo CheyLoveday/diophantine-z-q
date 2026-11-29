@@ -1,12 +1,3 @@
----
-article_id: af_ed20659bce59e10b32da0289
-declaration: theorem
-origin: background
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.Sec3.prod_sum_allF, ZInQ.RouteK.Rank5b.Sec3.restrict, ZInQ.RouteK.Rank5b.Sec3.iterate_agree, ZInQ.RouteK.Rank5b.Sec3.root_agree, ZInQ.RouteK.Rank5b.Sec3.restrict_mem_allF, ZInQ.RouteK.Rank5b.Sec3.ofPartFun, ZInQ.RouteK.Rank5b.Sec3.part_ofPartFun, ZInQ.RouteK.Rank5b.Sec3.parts_eq_image_part, ZInQ.RouteK.Rank5b.Sec3.finpartition_ext_part, ZInQ.RouteK.Rank5b.Sec3.mem_part_univ, ZInQ.RouteK.Rank5b.Sec3.part_mem_univ, ZInQ.RouteK.Rank5b.Sec3.part_eq_part_of_mem
----
-
 # Gluing forests along a set partition
 
 Let $\pi$ be a set partition of a finite set $V$, and write $\pi(i)$ for the block containing $i$.

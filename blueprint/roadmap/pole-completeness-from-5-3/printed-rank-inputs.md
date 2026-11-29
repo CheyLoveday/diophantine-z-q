@@ -1,11 +1,3 @@
----
-article_id: af_dfd9a46f8c8fe67e38176f9b
-declaration: def
-origin: cited
-statement: formalized
-lean: ZInQ.Manuscript.PoleS12.HRankTwist.BCDT.BCDTThmAPrinted, ZInQ.Manuscript.PoleS12.HRankTwist.GZThm73NonTorsionAtLevel, ZInQ.Manuscript.PoleS12.HRankTwist.Local.DDTProp212a, ZInQ.Manuscript.PoleS12.HRankTwist.Local.Serre1972Sec56a, ZInQ.Manuscript.PoleS12.HRankTwist.Local.DDTThm31ae, ZInQ.Manuscript.PoleS12.HRankTwist.Local.ALThm3, ZInQ.Manuscript.PoleS12.HRankTwist.Local.TateThm2
----
-
 # The seven printed inputs for a point of infinite order
 
 The point of infinite order on the curves $E_\ell:y^2=x(x-\ell)(x+3\ell)$ of analytic rank one is proved

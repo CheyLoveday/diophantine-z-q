@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/size/norms/guard-size.md"}], "object": [{"location": {"declaration": "ZInQ.Size.guardPoly_size"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_e749e0a0a9f07c74c2982ab0", "extensions": {"org.autoform": {"origin": "cited"}}}

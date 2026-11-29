@@ -1,11 +1,3 @@
----
-article_id: af_6b92c04eb95e037e454b5251
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.Mult.PoleAbsorbHyp, ZInQ.Mult.apContactNum
----
-
 # The hypotheses of Lemma P
 
 Let $\ell$ be a prime and $t\in\mathbb Q$, written $t=u/v$ in lowest terms with $v>0$. Then $t$

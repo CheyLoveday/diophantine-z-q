@@ -1,12 +1,3 @@
----
-article_id: af_ea09b200a2b7c441df8e8645
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Density.goodSlopePrime_iff, ZInQ.Density.InClass, ZInQ.Density.cp, ZInQ.Density.cp_odd, ZInQ.Density.exists_sq_add_sq, ZInQ.Density.sq_add_sq_of_nonsquare, ZInQ.Density.pointCount_pair, ZInQ.Density.gcd_pointCount_eq, ZInQ.Density.goodSlopePrime_of_gcd, ZInQ.Density.mod_four_of_dvd_cp, ZInQ.Density.d_mul_dbar, ZInQ.Density.int_gcd_sub_add_two_mul, ZInQ.Density.goodSlopePrime_seventeen'
----
-
 # The description of the good slope primes
 
 Say that a prime $p$ is *in the class* if $p\equiv1\pmod8$ and $p\bmod7\in\{3,5,6\}$ (that is,

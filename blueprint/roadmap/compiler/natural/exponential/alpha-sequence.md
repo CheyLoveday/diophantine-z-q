@@ -1,11 +1,3 @@
----
-article_id: af_91330468ecd40d4439cb24f2
-declaration: def
-origin: background
-statement: formalized
-lean: ZInQ.AlphaPower.alphaZ, ZInQ.AlphaPower.alphaInt, ZInQ.AlphaPower.alphaInt_neg, ZInQ.AlphaPower.alphaInt_add_two
----
-
 # The alpha sequence
 
 For a natural number $b$ the *alpha sequence* $U_n=\alpha_b(n)\in\mathbb Z$, $n\in\mathbb N$, is

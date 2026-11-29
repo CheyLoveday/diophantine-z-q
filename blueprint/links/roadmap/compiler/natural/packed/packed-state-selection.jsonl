@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../../roadmap/compiler/natural/packed/packed-state-selection.md"}], "object": [{"location": {"declaration": "ZInQ.Compiler.Packed.one_active_state"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_69ae2c37eee8a8d5e2ccdf10", "extensions": {"org.autoform": {"origin": "cited"}}}

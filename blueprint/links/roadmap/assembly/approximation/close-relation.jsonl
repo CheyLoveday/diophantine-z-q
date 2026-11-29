@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/assembly/approximation/close-relation.md"}], "object": [{"location": {"declaration": "ZInQ.Assembly.close_relation_iff"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_517787cb87d502cb82d7e15b", "extensions": {"org.autoform": {"origin": "cited"}}}

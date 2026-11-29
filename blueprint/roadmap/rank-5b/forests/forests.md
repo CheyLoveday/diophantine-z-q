@@ -1,11 +1,3 @@
----
-article_id: af_8eeafc4ecc00ef041521429d
-declaration: def
-origin: background
-statement: formalized
-lean: ZInQ.RouteK.Rank5b.Sec3.forests, ZInQ.RouteK.Rank5b.Sec3.mapsOn, ZInQ.RouteK.Rank5b.Sec3.wt, ZInQ.RouteK.Rank5b.Sec3.root, ZInQ.RouteK.Rank5b.Sec3.IsAcyc, ZInQ.RouteK.Rank5b.Sec3.IsTransv, ZInQ.RouteK.Rank5b.Sec3.rootsOf, ZInQ.RouteK.Rank5b.Sec3.allF, ZInQ.RouteK.Rank5b.Sec3.mem_mapsOn, ZInQ.RouteK.Rank5b.Sec3.mem_forests, ZInQ.RouteK.Rank5b.Sec3.mem_allF, ZInQ.RouteK.Rank5b.Sec3.rootsOf_of_forests, ZInQ.RouteK.Rank5b.Sec3.mem_forests_rootsOf, ZInQ.RouteK.Rank5b.Sec3.sum_allF, ZInQ.RouteK.Rank5b.Sec3.iterate_mem, ZInQ.RouteK.Rank5b.Sec3.mem_of_ne, ZInQ.RouteK.Rank5b.Sec3.ne_of_mem, ZInQ.RouteK.Rank5b.Sec3.iterate_fixed', ZInQ.RouteK.Rank5b.Sec3.iterate_comm, ZInQ.RouteK.Rank5b.Sec3.fixed_of_periodic, ZInQ.RouteK.Rank5b.Sec3.exists_periodic_of_not_acyc, ZInQ.RouteK.Rank5b.Sec3.root_apply, ZInQ.RouteK.Rank5b.Sec3.root_iterate, ZInQ.RouteK.Rank5b.Sec3.root_mem, ZInQ.RouteK.Rank5b.Sec3.root_mem_F, ZInQ.RouteK.Rank5b.Sec3.root_of_fixed, ZInQ.RouteK.Rank5b.Sec3.root_eq_of_not_mem, ZInQ.RouteK.Rank5b.Sec3.root_mem_of_forests
----
-
 # Forests on a finite set
 
 Let $V$ be a finite set with $N$ elements and $f:V\to V$ a map.

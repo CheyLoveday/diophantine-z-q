@@ -1,12 +1,3 @@
----
-article_id: af_a0e52115333297f45beee072
-declaration: theorem
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.Manuscript.RC.Odd.O11_theta, ZInQ.Manuscript.RC.Odd.O11_offJ, ZInQ.Manuscript.RC.Odd.O11_odd_stage
----
-
 # (O.11): the halved operator $H_U$
 
 Assume a coefficient source of integer depth $\delta$ truncated at $T$, as on the page of

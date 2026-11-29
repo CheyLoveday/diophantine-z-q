@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/model/descent/rank-one.md"}], "object": [{"location": {"declaration": "ZInQ.exists_generator_E"}, "role": "states"}, {"location": {"declaration": "ZInQ.exists_generator_C"}}], "status": "formalized", "kind": "theorem", "id": "af_d5ceda39108993ca5f43dce3", "extensions": {"org.autoform": {"origin": "cited"}}}

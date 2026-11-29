@@ -1,12 +1,3 @@
----
-article_id: af_151513ff830bae631d1b2d55
-declaration: lemma
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Size.padicValRat_coords_ge
----
-
 # Rational coordinates at odd primes
 
 Let $p$ be an odd prime, $k\in\mathbb Z$, and $u=u_0+u_1s\in K_0$ with $u_0,u_1\in\mathbb Q$.

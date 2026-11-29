@@ -1,12 +1,3 @@
----
-article_id: af_5daacdcd02624e3eaafe4f86
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.Contrib.HeckeFE.certifiedRankTYZClRk_of_elementary, ZInQ.Contrib.HeckeFE.certifiedRankTYZClRk_of_gaussPointCount
----
-
 # CR₃^TYZ_Cl,Rk from reading A, Gross–Zagier and Gauss's point count
 
 1. Assume [Tian–Yuan–Zhang's Theorem 3.5(2) in reading A](../tyz-reading-a.md), the

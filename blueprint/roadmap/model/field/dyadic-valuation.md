@@ -1,12 +1,3 @@
----
-article_id: af_960e0383740cd6108b391665
-declaration: lemma
-origin: cited
-statement: formalized
-proof: formalized
-lean: ZInQ.vS_sq_add_one, ZInQ.val_s_sq_add_delta_sq
----
-
 # A dyadic valuation computation
 
 1. Let $A,B\in\mathbb Q$ with $v_2(A)=0$ and $v_2(B)\ge0$ (so $A+Bs$ is a unit at the prime

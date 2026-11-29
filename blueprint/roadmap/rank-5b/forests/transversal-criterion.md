@@ -1,12 +1,3 @@
----
-article_id: af_b53cd05a37e84a307c04bf24
-declaration: theorem
-origin: bridged
-statement: formalized
-proof: formalized
-lean: ZInQ.RouteK.Rank5b.Sec3.sigmaW_mem_iff, ZInQ.RouteK.Rank5b.Sec3.sigmaW, ZInQ.RouteK.Rank5b.Sec3.merge
----
-
 # The map $\sigma_W$ and the transversal criterion
 
 Let $U,F,W$ be subsets of a finite set $V$ and let $f$ be a forest on $U$ rooted at $F$. Call a

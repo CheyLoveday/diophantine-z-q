@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../../roadmap/rank/literature/l-function-cd/prime-power-coefficients.md"}], "object": [{"location": {"declaration": "ZInQ.Literature.LFunction_cd_apply_prime_pow"}, "role": "states"}], "status": "formalized", "kind": "theorem", "id": "af_7bee51f55a4c60cd04c942ec", "extensions": {"org.autoform": {"origin": "background"}}}

@@ -1,0 +1,1 @@
+{"subject": [{"type": "generic", "uri": "../../../../roadmap/main/j-form/j-height-bound.md"}], "object": [{"location": {"declaration": "ZInQ.JHeight.heightX"}, "role": "states"}, {"location": {"declaration": "ZInQ.JHeight.JHeightBound"}}], "status": "formalized", "kind": "def", "id": "af_df88386e87dd78513b1a2952", "extensions": {"org.autoform": {"origin": "bridged"}}}

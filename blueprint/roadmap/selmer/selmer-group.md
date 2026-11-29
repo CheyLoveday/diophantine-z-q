@@ -1,11 +1,3 @@
----
-article_id: af_ac5e273163c0c47b18355894
-declaration: def
-origin: bridged
-statement: formalized
-lean: ZInQ.RouteK.Selmer.Sel2, ZInQ.RouteK.Selmer.classInt, ZInQ.RouteK.Selmer.selPair, ZInQ.RouteK.Selmer.selPair_injective, ZInQ.RouteK.Selmer.squarefree_classInt
----
-
 # The 2-Selmer group of a congruent number curve
 
 For a natural number $d$, the *2-Selmer group* $\mathrm{Sel}_2(C_d)$ is the set of pairs $(a,b)$ of

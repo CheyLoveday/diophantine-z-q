@@ -1,7 +1,3 @@
----
-article_id: af_91c0ceba51fd419ca2adadf7
----
-
 # The pole input
 
 The multiplication template and the six local tests of the construction need, for completeness, that a
