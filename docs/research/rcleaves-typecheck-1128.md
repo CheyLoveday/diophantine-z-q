@@ -59,8 +59,8 @@ equivalent to "every u_{prim,x} ∈ Λ[1/2]" (`primRegularityInputs_iff`, :768).
   `AddressMovingFamily ℓ h W`, a `MovingRetainedLimit` L, an integral model `Dfin`, and the pin
   `HomotopyEquiv (selCx (Φ.fibre Φ.actual)).toCC (L.finiteFibre P).toCC`. HPK and `E` produce none of these. A
   necessary condition (c02d, CHECKED), untied: ILP at 𝔭 gives some K, W, `Fam : MovingStageFamily W` and
-  `L : MovingRetainedLimit Fam` with `1 ≤ finrank (ResAt P) ((L.finiteFibre P).toCC.homology 1)`, where W is any
-  elliptic curve over any number field K. None of ILP's ties survives (Φ genuine at P, W = (Ecurve ℓ).baseChange K,
+  `L : MovingRetainedLimit Fam` with `1 ≤ finrank (ResAt P) ((L.finiteFibre P).toCC.homology 1)`, where W is an
+  elliptic curve not tied to the witness, over any number field K. None of ILP's ties survives (Φ genuine at P, W = (Ecurve ℓ).baseChange K,
   A : AddressMovingFamily, the pin), so the same bound for ILP's own pinned L is OPEN (not restated over the
   witness). The tree derives ILP at 𝔭 from terminal data (`regularityInputsILPAt_of_terminal`,
   RC/Wiring/InnerLimitAddressPinTerminal.lean:432, a sufficient condition: a genuine realization of L's finite
@@ -105,9 +105,9 @@ regularity conjunct at each ring instance (h, k′): `RegularityInputsHPK`, `Reg
   finite-level modules. CHECKED (c02e): `RegularityInputsILP.need : RegularityInputsILP ℓ h k u → u ≠ 0 → ∀ P
   [P.IsPrime], P.height = 1 → P ≠ Ideal.span {2} → ∃ (K : Type) (_ : Field K) (_ : NumberField K)
   (W : WeierstrassCurve K) (_ : W.IsElliptic) (Fam : MovingStageFamily W) (L : MovingRetainedLimit Fam),
-  1 ≤ finrank (ResAt P) ((L.finiteFibre P).toCC.homology 1)`. The existential is untied: W is any elliptic curve
+  1 ≤ finrank (ResAt P) ((L.finiteFibre P).toCC.homology 1)`. The existential is untied: W is an elliptic curve not tied to the witness,
   over any number field, and none of ILP's ties to its own witness survives. So ILP with u ≠ 0 implies only that
-  some such finite fibre has nonzero H¹ at every height-one 𝔭 ≠ (2); that ILP's own pinned finite fibres have
+  for every height-one 𝔭 ≠ (2), some such finite fibre has nonzero H¹ at 𝔭; that ILP's own pinned finite fibres have
   nonzero H¹ is OPEN (not restated over the witness).
 - **Does either form force u = 0?** The current form does not, given `E` (c01c). **For ILP: OPEN.** The tree
   has no non-vacuity theorem with u ≠ 0. `primRegularityInputsILP_of_uPrim_zero` (InnerLimitAddressPin.lean:636)
@@ -324,7 +324,7 @@ Plan (appendix-plan-1128.md, second pass), rows in its format:
 
 | # | field | departure | kind |
 |---|---|---|---|
-| S10 | base_zero | CHECKED (typecheck-1128 c02h): the consumer `baseZeroInputsCST_of_leaf` closes under R6 (`BaseZeroInputsCST D` from `h47`, R6 and the leaf inputs), since it needs `HeightOneTarget` only under `SelmerCorankOneOverK ℓ D.kfin`; base_zero still depends on prim_regular | coupling (confirmed; closes under R6) |
+| S10 | base_zero | CHECKED (typecheck-1128 c02h): the consumer `baseZeroInputsCST_of_leaf` closes under R6 (`BaseZeroInputsCST D` from `h47`, R6 and the leaf inputs), since it needs `HeightOneTarget` only under `SelmerCorankOneOverK ℓ D.kfin`; base_zero still depends on prim_regular | coupling (read from baseZeroInputsCST_of_leaf's signature); closes under R6 (CHECKED, c02h) |
 | S14 | eq35, prim_regular | CHECKED (typecheck-1128 c01): under `E`, `RegularityInputsHPK u ↔ u ∈ Λ[1/2]`, `PrimRegularityInputsHPK ↔ PrimRegularityInputs`, `Eq35InputsGenuineABoundedR ↔ …RL` | conclusion-shaped (confirmed) |
 | S15 | prim_regular | CHECKED: tied to 2-power-torsion actual fibres, the two forms checked collapse to u = 0: `GenuineSwitchData` (`regularityInputsActual_iff`, c02a) and `HomologySwitchDataPK` (`regularityInputsHPKActual_iff`, c02c); the wired HPK is not tied. ILP with u ≠ 0 gives, at every odd height-one 𝔭, some retained limit L over some elliptic curve and number field with H¹(L.finiteFibre 𝔭) ≠ 0, untied to ILP's own witness (CHECKED); for ILP's own pinned L this is OPEN; whether ILP forces u = 0 is OPEN | trap; refined |
 | S16 | prim_regular | CHECKED: the x = 0 clause ranges over every final family; its consumers are base_zero (has the corank premise), height_one and clearing (used in the skeleton only after `hSelK`, Skeleton.lean:152) | scope; for the owner |
