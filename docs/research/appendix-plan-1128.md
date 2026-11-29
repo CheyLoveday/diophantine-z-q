@@ -155,8 +155,9 @@ Departures 2–4.
 7. `WaldspurgerProp2H1`, `WaldspurgerCor2WithH1`, `waldspurgerCor2_of_H1`. Medium.
 8. Split `RamseyAlgebraicModel` into `RamseySpan` and `ramseyConj_of_theta`. Medium.
 9. Pin `N₀ := N₀ ℓ` (`CST.newformLevel`, Contrib/RC53Assist/EvenUpper/Faithful.lean:43) in `EvenUpperRC11Inputs`, or
-   consume `evenScalar32_of_kato_fixed` (Contrib/OneProof/RC/AppE32Fixed/Fixed.lean:28). The pin is stronger at the
-   same count (pinned ⇒ existential only; departure 5), so the 11-24 fold rule forbids it as a swap; owner's call.
+   consume `evenScalar32_of_kato_fixed` (Contrib/OneProof/RC/AppE32Fixed/Fixed.lean:28). The pin is stronger or equal at
+   the same count (pinned ⇒ current CHECKED, current ⇒ pinned OPEN; departure 5), so as it stands it is not admissible
+   as a same-count swap; owner's call.
    `evenScalar32_of_kato_fixed` and `evenScalar32_of_kato_ecurve` (Contrib/OneProof/RC/GlueSweep/EvenKato.lean:31)
    give bullet 2 from `KatoZetaLeaf`, `CMjInteger` (both outside `Prints`) and the open bundle `AppEFromKato`.
    Cheap as a statement; not a fold gain. CHECKED: pinned ⇒ current; the fixed route gives bullet 2 from its
@@ -436,7 +437,7 @@ tex 5070 `\cite[6.3.3--6.3.4]{nekovar}`; tex 4922–4923 restricts the base clau
 | S12 | eq35 | `RetainedOuterModels` (Contrib/RC53Assist/OuterRealization/RetainedClass.lean:450) are existential; `IsGenuineTwoTermModel` (:749) asks for some genuine Selmer datum not tied to the instance; each step's `SelmerNonquadStep` (Contrib/CloudB3RC53/SwitchInputs/Plug.lean:407) is met by finite models (Contrib/OneProof/RC/Wiring/Leaves.lean:355–362) | existential family |
 | S13 | eq35 | the (5.1) cap clause `T.nOf l ≤ eq51Cap ℓ A l.length` is never used ("the size bound is not used", Contrib/OneProof/RC/Wiring/GenuineEq35H.lean:88–92); the proved `residualRankCounts_genuine` (Contrib/CloudB3RC53/Mattuck/ResidualGenuine.lean:54) is not wired | dead clause |
 | S14 | eq35, prim_regular | both consumers read only u ∈ Λ[1/2]; given one genuine `[k →0 k]` fibre per 𝔭 each field is equivalent to that conclusion (Contrib/OneProof/RC/Wiring/Leaves.lean:135–140; `regularityInputsGPK_iff_of_unitFibre`); Φ is existential and each `model c` arbitrary | conclusion-shaped CHECKED under `E` (the unformalized collapse condition): `RegularityInputsHPK u ↔ u ∈ Λ[1/2]`, `PrimRegularityInputsHPK ↔ PrimRegularityInputs`, `Eq35InputsGenuineABoundedR ↔ …RL` |
-| S15 | prim_regular | vacuity trap: tied to the finite-level modules, every fibre is zero (`regularityInputsActual_iff : … ↔ u = 0`); the text's complex (4979) is the Λ-adic inner limit of Lemma 9.1 at 𝔭. Faithful-pin variants exist and are unwired: `PrimRegularityInputsILP`, `Eq35InputsGenuineABoundedRP` (Contrib/OneProof/RC/Wiring/GenuineEq35ILP.lean:69), also `…ILG`, `…ILA` | trap; unwired variants Refined (CHECKED): the trap reaches any form tied to 2-power-torsion actual fibres, the current HPK form included (`regularityInputsHPKActual_iff`); the wired HPK field is not tied, and is target-shaped under `E`. ILP with u ≠ 0 gives, at every odd height-one 𝔭, some retained limit L over some elliptic curve and number field with H¹(L.finiteFibre 𝔭) ≠ 0, untied to ILP's own witness (CHECKED); for ILP's own pinned L this is OPEN (c02d's pinned form); whether ILP forces u = 0 is OPEN (missing: the Λ-adic fibre cohomology) |
+| S15 | prim_regular | vacuity trap: tied to the finite-level modules, every fibre is zero (`regularityInputsActual_iff : … ↔ u = 0`); the text's complex (4979) is the Λ-adic inner limit of Lemma 9.1 at 𝔭. Faithful-pin variants exist and are unwired: `PrimRegularityInputsILP`, `Eq35InputsGenuineABoundedRP` (Contrib/OneProof/RC/Wiring/GenuineEq35ILP.lean:69), also `…ILG`, `…ILA` | trap; unwired variants Refined (CHECKED): tied to 2-power-torsion actual fibres, the two forms checked collapse to u = 0: `GenuineSwitchData` (`regularityInputsActual_iff`) and the current HPK form's `HomologySwitchDataPK` (`regularityInputsHPKActual_iff`); the wired HPK field is not tied, and is target-shaped under `E`. ILP with u ≠ 0 gives, at every odd height-one 𝔭, some retained limit L over some elliptic curve and number field with H¹(L.finiteFibre 𝔭) ≠ 0, untied to ILP's own witness (CHECKED); for ILP's own pinned L this is OPEN (c02d's pinned form); whether ILP forces u = 0 is OPEN (missing: the Λ-adic fibre cohomology) |
 | S16 | prim_regular | the x = 0 clause asserts regularity at the base of every final family; the text asserts it only at "the unknown full-corank-one base" (4922–4923, 5196–5199) | scope: the x = 0 clause ranges over every final family (CHECKED, c02f); resolved by R6, which the lead ruled in (below) |
 | S17 | eq35 | Nekovář 6.3.3–6.3.4 (4896, 5070) is never stated; U = U^⊥ enters per step as GLUE `LocalizationDualityInput` (Contrib/CloudB3RC53/SwitchInputs/ExactSequences.lean:336) or field `hU`; rank-two detection as `hdet`/`DetectingPrime`; the proved detection and Chebotarev pieces are unwired | bundle |
 | S18 | clearing_model | `clearingInputsG3_of_G3Q2` drops `below`, `lies`, `two`, `hqq`: the two-place data is inert; `hdet` is generic (d_q ≤ 4), so det Ā_q = t⁴/(1+t)² is never derived | bundle |
@@ -540,8 +541,8 @@ base_zero
 - D3. Drop or document the `HeightOneTarget` use (S10). Cheap.
 
 eq35 and prim_regular
-- R1. `prim_regular : PrimRegularityInputsILP W.toRCData`, consumed by `primRegularityInputs_of_ILP` and `heightOneTarget_of_ILP` (Contrib/OneProof/RC/Wiring/InnerLimitAddressPin.lean:626, 630). Consumers CHECKED; ILP ⇒ PRI and, under `E`, ILP ⇒ HPK CHECKED; HPK ⇒ ILP OPEN even under `E` (needs R10). At least as strong as the current field relative to `E`, so add-only, never a swap.
-- R2. `eq35 : Eq35InputsGenuineABoundedRP W`, consumed by `eq35Target_of_inputsARP`. As R1 through RL: RP ⇒ RL CHECKED, R ⇔ RL under `E`, RL ⇒ RP OPEN. Add-only, never a swap.
+- R1. `prim_regular : PrimRegularityInputsILP W.toRCData`, consumed by `primRegularityInputs_of_ILP` and `heightOneTarget_of_ILP` (Contrib/OneProof/RC/Wiring/InnerLimitAddressPin.lean:626, 630). Consumers CHECKED; ILP ⇒ PRI and, under `E`, ILP ⇒ HPK CHECKED; HPK ⇒ ILP OPEN even under `E` (needs R10). At least as strong as the current field relative to `E`, so not admissible as a same-count swap as it stands; it becomes admissible once HPK ⇒ ILP is proved (PRI ⇒ ILP, R10, suffices; nothing checked makes `E` necessary). Add-only until then.
+- R2. `eq35 : Eq35InputsGenuineABoundedRP W`, consumed by `eq35Target_of_inputsARP`. As R1 through RL: RP ⇒ RL CHECKED, R ⇔ RL under `E`, RL ⇒ RP OPEN. Add-only as it stands; a same-count swap once R ⇒ RP is proved (RL ⇒ RP suffices).
 - R3. One (4.6) for every ring instance, `Calib46At W uprimOf C₀`, with `post.calibration` its restriction to (h_x, k) (S11). Medium; Jack's call.
 - R4. `uprimOf i := (Dfin i).stage.u` from a `MovingRetainedLimit` of `AddressMovingFamily ℓ i.h W`. Medium.
 - R5. Drop the unused (5.1) cap (cheap) or derive it from `residualRankCounts_genuine` (medium).
@@ -613,7 +614,7 @@ Marks as in the update note.
 - **Departure 6** is a Lean restriction of a loosely quantified sentence, not a manuscript error (the summary row).
   The scan's verdict "false as written" holds only under the widest literal reading; both skeptics found the text
   true for the types hk′ can take (square at every place of 2Nh, root number +1, tex 10046).
-- **R1, R2:** add-only, never swaps (second-pass items). **R6:** ruled in by the lead; a lane implements it.
+- **R1, R2:** add-only as they stand; same-count swaps only once HPK ⇒ ILP and R ⇒ RP are proved (R10) (second-pass items). **R6:** ruled in by the lead; a lane implements it.
 - **Type-check lane, manuscript:** no errors found. Tex 4922–4923 and 4334–4336 OK (the Lean asks more at 4922, S16);
   5196–5199 OK as a sketch; at 4368–4369 the regularity's local argument (4362–4369) is CHECKED, the vanishing not rechecked; the
   Smith/semicontinuity step (4353–4361) is not covered.

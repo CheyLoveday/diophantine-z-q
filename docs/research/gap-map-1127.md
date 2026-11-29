@@ -45,7 +45,7 @@ it cannot remove the step.
 | `pre.stage_support` | definitions on the chosen data | cheap | choose S (e.g. `CompanionUnit.finalSupport`) and prove the four clauses |
 | `pre.aux_factor` | definitions + manuscript sources | cheap (toy route) / big (faithful route) | faithful: `auxFactorInputs_of_realizations`, blocked on `BudgetRealization` |
 | `pre.even_upper` | manuscript: (3.3a), (3.2), cubes | big | (3.2) through App E's Kato class (`Even.AppEFromKato`) |
-| `pre.odd_staged` | manuscript + prints; conclusion-shaped (O.7) | big | finish `SamePlaceData` (`wip/rc-same-place1`), feed `GoodRowWire.oddStagedOfSamePlace` |
+| `pre.odd_staged` | manuscript + prints; conclusion-shaped (O.7) | big | finish `SamePlaceData` (on the first SamePlace lane's work branch), feed `GoodRowWire.oddStagedOfSamePlace` |
 | `pre.eq35` | manuscript + glue; conclusion-shaped | big | move to the `…RG` form, then genuine outer models |
 | `post.companion` | from prints + a support choice | cheap | `companionLeaf_of` with `exists_companion` |
 | `post.address` | manuscript + glue; conclusion-shaped parts | big | wire `addressDensityLeaf_of_genuineEven`; KSplitSeed and density models remain |
@@ -77,15 +77,15 @@ it cannot remove the step.
 - **even_upper** (`EvenUpperRC11Inputs`, Wiring/EvenUpper3.lean:45). The even upper bound (3.3b) (tex
   2295–2341, 10079–10129). `rc11Inputs_of_sourceFamily` (EvenUpperCubes/Application.lean:253) proves the cubes
   and (3.3a) from `SourceFamily`, `SourceRules` and (3.2). (3.2) stops at the retained Kato class
-  (`Even.AppEFromKato`, Even/KatoBridge.lean:39; rc-appE-32-fixed.md). Unmerged `wip/rc-kato-p2-reroute2`
+  (`Even.AppEFromKato`, Even/KatoBridge.lean:39; rc-appE-32-fixed.md). The second Kato reroute lane's work branch, unmerged,
   (52476d1ac) has a conditional route; Kato 2004 at 2 keeps the gap of issue #168. Flag: the level N₀ is
   existential, and N₀ = 0 makes the families constant (EvenUpper3.lean:20-23).
 - **odd_staged** (`OddStagedInstance`, StageData.lean:198). The odd objects of (3.4), the visibility models and
   the theta-side comparison (O.7) (tex 2403–2546, 8225–8405, 9101–9445). Inputs: Birch–Manin, Manin–Drinfeld
   and the twist root-number formula (glue); AEC VII.3.1 and Cornut–Jetchev (prints); the exact witness and
   detector outputs (manuscript), whose existence is proved given Serre's open image (`SerreThm3`, not in
-  `Prints`). The only recent work: `SamePlaceData` on `wip/rc-same-place1` (20ec445fc, 11-27), with
-  `wip/rc-model-generic6/7`; the special fibre of `point_W` is open. Conclusion-shaped: the theta side with the
+  `Prints`). The only recent work: `SamePlaceData` on the first SamePlace lane's work branch (20ec445fc, 11-27), with
+  the work branches of the sixth and seventh generic model lanes; the special fibre of `point_W` is open. Conclusion-shaped: the theta side with the
   comparison is (O.7) itself (Leaves.lean:297-304).
 - **eq35** (`Eq35InputsGenuineABoundedR`, Wiring/GenuineEq35R.lean:91). The uniform lower bound (3.5) (tex
   2441–2446, 4909–5202). Primitive kernel vectors, the Cramer step and (3.5) are proved from regularity, the
@@ -144,7 +144,7 @@ them is a gain only once those inputs are proved.
 3. **aux_factor**: decide first whether a toy-route discharge is acceptable. It is formally valid but drops the
    text's sources; the faithful route waits on `BudgetRealization`.
 4. **common_coordinate**: the rewire to the proved reduction narrows the field.
-5. **odd_staged**: the only field with live work (`wip/rc-same-place1`); big under any ordering.
+5. **odd_staged**: the only field with live work (the first SamePlace lane's work branch); big under any ordering.
 
 The other seven manuscript fields (even_upper, eq35, address, calibration, clearing_model, base_zero, and
 prim_regular with its vacuity trap) are big, and four have no work beyond main. Seven of the twelve are
