@@ -3,7 +3,7 @@ article_id: af_7e432b9262db4dfd0cf66150
 declaration: def
 origin: cited
 statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves87.gaudronRemondThm14GR1
+lean: HDec.HSyn.OpenResearchLeaves88.gaudronRemondThm14GR1
 ---
 
 # The isogeny theorem of Gaudron and Rémond
@@ -20,17 +20,17 @@ $h_F$ in Faltings' original normalization, which they take from §2.3 of their p
 *Commentarii*; the printed couple of isogenies is split into two isogenies, each of degree at most
 $\kappa$. It was read in Duke's typeset version of record, as posted on the first author's page (its
 first-page footer gives the volume, issue and DOI, and its pages 2057–2108 match the journal's
-record), so the reading is against the journal text. The steps of the height that the reading took
-as arguments, the commutativity of the model, the passage from stalks to global sections, one
-identity of wedges in the Hodge line, and the identification of the sheaf used here with the sheaf
-of relative differentials $\Omega_{X/S}$ of the Stacks Project, are now proved in Lean. With the
-constructibility statement of EGA IV (9.7.7), the statement implies the same theorem for the stable
-Faltings heights of this section, built from Néron models, and this implication is proved in Lean;
-the converse is not proved here. It is a hypothesis, not proved here.
+record), so the reading is against the journal text. Three steps of the height that the reading took
+as arguments, the commutativity of the model, the passage from stalks to global sections and one
+identity of wedges in the Hodge line, are now proved in Lean, and so is the identification of the
+stalk formula and the global sections used here with those of the sheaf of relative differentials.
+With the constructibility statement of EGA IV (9.7.7), the statement implies the same theorem for
+the stable Faltings heights of this section, built from Néron models, and this implication is proved
+in Lean; the converse is not proved here. It is a hypothesis, not proved here.
 
 ## Depends on
 
-- [The lower bound for the Faltings height](bost-lower-bound.md)
+None.
 
 ## Sources
 

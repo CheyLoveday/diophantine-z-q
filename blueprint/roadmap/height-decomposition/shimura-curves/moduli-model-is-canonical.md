@@ -3,7 +3,7 @@ article_id: af_483a20b96430ad2a299bf085
 declaration: def
 origin: cited
 statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves87.milneCanonicalModelPrint
+lean: HDec.HSyn.OpenResearchLeaves88.milneCanonicalModelPrint
 ---
 
 # A model on which Galois acts as on the moduli objects is canonical

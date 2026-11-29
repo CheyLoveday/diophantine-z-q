@@ -3,7 +3,7 @@ article_id: af_f3dc6d0ab5c33fe5bce3bfe0
 declaration: def
 origin: cited
 statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves87.boutotCarayolRepresentabilityPrint
+lean: HDec.HSyn.OpenResearchLeaves88.boutotCarayolRepresentabilityPrint
 ---
 
 # The level-three QM moduli problem is representable over the rationals

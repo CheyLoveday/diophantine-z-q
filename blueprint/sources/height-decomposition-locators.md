@@ -25,13 +25,6 @@ P. Deligne and J.-P. Serre, *Formes modulaires de poids 1*, Ann. Sci. ÉNS (4) 7
 with display (4.1.1), pp. 513–514 (AI-read). The form for normalized eigenforms is F. Diamond and J.
 Shurman, GTM 228 (2005), Theorem 9.6.6 (numbering unverified).
 
-## Diamond-Shurman 9.6.5 on Af
-
-F. Diamond and J. Shurman, *A First Course in Modular Forms*, GTM 228, corrected fourth printing
-(2016), Theorem 9.6.5 and the paragraph after it, p. 404; Lemma 9.5.3, Theorem 9.5.4 and Exercise
-9.5.2(a), in Section 9.5, pp. 397–402 (read by a human reader, Deicyde/diophantine-z-q#14 comment
-7121091136); $A_f$ and the action of $K_f$, Definition 6.6.3 and Proposition 6.6.4 (AI-read).
-
 ## Kato Hodge-Tate weights
 
 P. Deligne, Sém. Bourbaki 355 (1969); G. Faltings, Math. Ann. 278 (1987); T. Saito, Invent. Math.
@@ -64,12 +57,6 @@ G. Fowler, *Some uniform effective results on André–Oort for sums of powers i
 Proc. Cambridge Philos. Soc. 180 (2026), 607–641, Proposition 2.7, p. 615, with the class number
 defined on p. 613; the manuscript's citation (`diophantine_zq.tex`, lines 588–593).
 
-## Semistable reduction theorem
-
-A. Silverberg and Yu. G. Zarhin, *Semistable reduction and torsion subgroups of abelian varieties*,
-Ann. Inst. Fourier 45 (1995), 403–420, Theorem 3.4, pp. 405–406 (proof: SGA 7 I, Exposé IX, Théorème
-3.6, p. 351), with semistable reduction as defined in §3, p. 405.
-
 ## Berger monodromy theorem
 
 L. Berger, *Représentations $p$-adiques et équations différentielles*, Invent. Math. 148 (2002),
@@ -95,16 +82,6 @@ by dimension, 1.8.5, pp. 134–135, under the regularity that 5.1.2(ii), p. 155,
 $B_{\rm st}$; $B_{\rm st}$ inside $B_{\rm dR}$ as in J.-M. Fontaine, *Le corps des périodes
 $p$-adiques*, Astérisque 223 (1994), Exp. II, 4.2.4–4.2.5, p. 86. AI-read: a three-lens adversarial
 reading of page images, 2026-11-26 (docs/research/pb-adversarial-readings.md).
-
-## Gaudron-Remond lower bound
-
-É. Gaudron and G. Rémond, *Théorème des périodes et degrés minimaux d'isogénies*, Comment. Math.
-Helv. 89 (2014), 343–403, Corollaire 8.4, p. 400, attributed there to Bost, with the height of §2.3,
-p. 351, and the normalization and the weakening on p. 352. The manuscript cites É. Gaudron and G.
-Rémond, *Polarisations et isogénies*, Duke Math. J. 163 (2014), 2057–2108, §9, proof of Lemme 9.1,
-p. 2098, which cites Corollaire 8.4. AI-read: a three-lens adversarial reading of page images of the
-journal file, 2026-11-27 (docs/research/item-m-adversarial-readings.md); no person has read these
-pages.
 
 ## Gaudron-Remond isogeny bound
 
@@ -211,6 +188,39 @@ Hodge II*, Publ. Math. IHÉS 40 (1971), Rappel (4.4.3), p. 51.
 J. S. Milne, *Introduction to Shimura varieties*, Clay Math. Proc. 4 (2005), §14, pp. 353–355 (the
 PEL case), Definition 12.8 and (54), p. 346, (52), p. 345, (51), p. 341, and "Models of varieties",
 p. 343.
+
+## Semistable reduction theorem
+
+A. Grothendieck, *Modèles de Néron et monodromie*, SGA 7 I, Exposé IX, Lecture Notes in Math. 288
+(1972), Théorème 3.6, p. 351, with Définition 3.4, p. 349, Proposition 3.2(i), p. 347, 3.2.1, p.
+348, and 3.4.0, p. 349; restated in A. Silverberg and Yu. G. Zarhin, *Semistable reduction and
+torsion subgroups of abelian varieties*, Ann. Inst. Fourier 45 (1995), 403–420, Theorem 3.4, pp.
+405–406. These SGA 7 pages were read by a human reader for the earlier statement
+(Deicyde/diophantine-z-q#14 comment 7200201479); this statement is AI-read: a three-lens adversarial
+reading of the scans, 2026-11-28 (docs/research/sga7-conrad-duke-readings-1128.md).
+
+## Conrad 5.14 on Af
+
+B. Conrad, *The Shimura construction in weight 2*, appendix to K. A. Ribet and W. A. Stein,
+*Lectures on Serre's conjectures*, in *Arithmetic Algebraic Geometry* (Park City, UT, 1999),
+IAS/Park City Math. Ser. 9, Amer. Math. Soc. (2001), 143–232, Theorem 5.14, with Definitions 5.6 and
+5.13 and the standing $N\ge5$ (p. 63 of the appendix), read in the authors' revised version (2010),
+p. 73. AI-read: a three-lens adversarial reading, 2026-11-28
+(docs/research/sga7-conrad-duke-readings-1128.md); no person has read these pages. The manuscript
+cites F. Diamond and J. Shurman, *A First Course in Modular Forms*, GTM 228, Theorem 9.6.5, p. 404,
+which states the polynomial for $k=2$ without proof (read by a human reader,
+Deicyde/diophantine-z-q#14 comment 7121091136).
+
+## Gaudron-Remond lower bound
+
+É. Gaudron and G. Rémond, *Polarisations et isogénies*, Duke Math. J. 163 (2014), 2057–2108, §9, p.
+2101, with the setting on p. 2058 and the same bound on pp. 2098 and 2102, read in Duke's version of
+record; the proof: É. Gaudron and G. Rémond, *Théorème des périodes et degrés minimaux d'isogénies*,
+Comment. Math. Helv. 89 (2014), 343–403, Corollaire 8.4, p. 400, attributed there to Bost, with the
+height of §2.3, p. 351, and the normalization and the weakening on p. 352. The manuscript cites the
+Duke paper, §9, proof of Lemme 9.1, p. 2098. AI-read: three-lens adversarial readings of page
+images, 2026-11-27 and 2026-11-28 (docs/research/sga7-conrad-duke-readings-1128.md and
+docs/research/item-m-adversarial-readings.md); no person has read these pages.
 
 ## Fontaine Theorem 2
 

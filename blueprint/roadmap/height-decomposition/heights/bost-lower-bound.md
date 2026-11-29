@@ -3,14 +3,15 @@ article_id: af_c8b49eabbe55128e11c3f65c
 declaration: def
 origin: cited
 statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves87.gaudronRemondSec9LowerGR1Weak
+lean: HDec.HSyn.OpenResearchLeaves88.gaudronRemondDuke163Bost
 ---
 
 # The lower bound for the Faltings height
 
 The *lower bound statement* is the following assertion. Let $A$ be an abelian variety of dimension
-$g$ over a number field $K$. Then every height $h_F(A)$ of a semi-abelian model of $A$, in Faltings'
-normalization, satisfies $h_F(A)\ge-\tfrac32\,g$. Here such a height is a real number of the form
+$g\ge1$ over a number field $K$. Then every height $h_F(A)$ of a semi-abelian model of $A$, in
+Faltings' normalization, satisfies $h_F(A)\ge-\tfrac32\,g$. Here such a height is a real number of
+the form
 $$h_F(A)=\frac1{[L:\mathbb Q]}\Bigl(\log\#\bigl(\omega/\mathcal O_L\eta\bigr)-\frac12\sum_{\tau:L\to\mathbb C}\log\|\eta\|_\tau^2\Bigr),$$
 where $L\supseteq K$ is a number field, $\mathcal A$ is a semi-abelian model of $A_L$ over
 $\mathcal O_L$ (a smooth separated group scheme of finite type over $\mathcal O_L$, with an
@@ -21,22 +22,25 @@ along its zero section, $\eta\in\omega$ is nonzero with $\omega/\mathcal O_L\eta
 $\|\eta\|_\tau^2=2^{-g}\int_{A_\tau(\mathbb C)}|\eta\wedge\overline\eta|$, integrated over the
 complex manifold $A_\tau(\mathbb C)$.
 
-It is not printed in this form but follows from published theorems; reaching it from the print takes
-further theorems, which are not proved here. Here, unlike the general case, the one further step is
-proved in Lean (`ZInQ.HeightModelM.gaudronRemondSec9LowerGR1Weak_of_GR1`): Gaudron and Rémond's
-Corollaire 8.4 states $h(A)\ge-\frac g2\log(2\pi)$ for their height $h=h_F+\frac g2\log\pi$ of a
-semi-abelian model, that is $h_F(A)\ge-\frac g2\log(2\pi^2)$, and since
-$\frac12\log(2\pi^2)<\frac32$ this gives the statement, a weakening they make themselves on p. 352.
-That step is still an argument, so the statement is not the printed form and the strict count does
-not count it as published; the corollary itself over this height passed a three-lens AI reading, and
-the project declined to carry it instead, as it is stronger (ruling of 2026-11-24). They print no
-formula for the normalized Arakelov degree, and the standard one is used here. The model is not
-required to be commutative; that it is, is proved in Lean, and so are the passage from stalks to
-global sections, one identity of wedges in the Hodge line, and the identification of the sheaf used
-here with the sheaf of relative differentials $\Omega_{X/S}$ of the Stacks Project. With the
-constructibility statement of EGA IV (9.7.7), the statement implies the same bound for the stable
-Faltings heights of this section, built from Néron models, and this implication is proved in Lean;
-the converse is not proved here. It is a hypothesis, not proved here.
+It is a published statement: the printed theorem, or a direct instance of it that needs no argument.
+Its reading against the print or its review is not complete, and until both are the project's strict
+count does not count it as published. Gaudron and Rémond state this inequality in the proof of the
+main theorems of *Polarisations et isogénies* (p. 2101), for the abelian variety of their
+introduction, any abelian variety of dimension $g\ge1$ over a number field (p. 2058), and attribute
+it to Bost; they use it again on pp. 2098 and 2102, and on p. 2098 they cite for it Corollaire 8.4
+of their *Théorème des périodes et degrés minimaux d'isogénies*. That corollary states
+$h(A)\ge-\frac g2\log(2\pi)$ for their height $h=h_F+\frac g2\log\pi$ of a semi-abelian model, that
+is $h_F(A)\ge-\frac g2\log(2\pi^2)$, and $\frac12\log(2\pi^2)<\frac32$, a weakening they make on p.
+352. The statement is thus printed, and its proof is in the cited corollary; the strictest count
+does not count an attributed sentence as published. The case $g=0$, which the print leaves out, is
+proved here (the height is then $0$), so the statement is equivalent to the bound for every $g$, the
+form the proof uses. They print no formula for the normalized Arakelov degree, and the standard one
+is used here. The model is not required to be commutative; that it is, is proved in Lean, and so are
+the passage from stalks to global sections, one identity of wedges in the Hodge line, and the
+identification of the stalk formula and the global sections used here with those of the sheaf of
+relative differentials. With the constructibility statement of EGA IV (9.7.7), the statement implies
+the same bound for the stable Faltings heights of this section, built from Néron models, and this
+implication is proved in Lean; the converse is not proved here. It is a hypothesis, not proved here.
 
 ## Depends on
 

@@ -3,7 +3,7 @@ article_id: af_3ff1aab671ea18a5f43ec95a
 declaration: def
 origin: cited
 statement: formalized
-lean: HDec.HSyn.OpenResearchLeaves87.milneShimuraFamilyPrint
+lean: HDec.HSyn.OpenResearchLeaves88.milneShimuraFamilyPrint
 ---
 
 # The complex Shimura curve at level three carries its family of QM surfaces

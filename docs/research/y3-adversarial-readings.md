@@ -700,3 +700,95 @@ Boutot-Carayol scan, whose text layer is garbled, were checked by hand on the pa
 
 Ratings: T2c″ and M2 LEAF and T2c′ LEAF (the maintainer ruled the Clay volume and Astérisque 196-197 published on
 2026-11-28, and the readings found no mismatch); M1 GLUE (a consequence).
+
+## 14. Addendum (2026-11-28): carayolThmAFrob against Darmon-Diamond-Taylor, units U26-U27
+
+The row `carayolThmAFrob` (`CarayolRefold.CarayolThmAFrob`, `ZInQKernel/Contrib/OneProof/CarayolRefold.lean`) states,
+for a weight-2 newform `f` of level `N` with coefficient field `K_f` a number field, a prime `ℓ` and a place `λ | ℓ`
+of `K_f`, a continuous `ρ : G_ℚ → GL₂(K_{f,λ})` that is irreducible over `K_{f,λ}`, unramified at `p ∤ Nℓ` with
+arithmetic Frobenius of trace `a_p` and determinant `p ψ(p)`, and of conductor exponent `v_p(N)` at every `p ≠ ℓ`
+(codimension of the inertia invariants plus the integral of the upper-numbering codimensions). It was read against
+Darmon-Diamond-Taylor, *Fermat's Last Theorem*, Current Developments in Mathematics 1 (1995) 1-157 (reprinted in
+*Elliptic curves, modular forms & Fermat's last theorem*, International Press (1997) 2-140), Thm 3.1, in the authors'
+2007 revision (McGill copy; SHA-256 254f6e29957f95219eff046c29478f5ee584615bee12c8aa8357f499c8cbe8b3; the printed
+volumes' pages were not compared). Decisions R6 and R8 of 2026-11-28 (delegated; docs/DECISIONS.md) admit this copy
+and this kind of reading.
+
+Sources read: DDT 2007 revision pp. 1, 10, 26-27, 31, 33, 37, 46, 50-54, 84-87, 158-166; Detinko-Flannery,
+*Computing in nilpotent matrix groups*, LMS J. Comput. Math. 9 (2006) 104-134, the publisher's PDF (SHA-256
+6762520dd6f032f882a7d67b509c360619c6c2111142d44c27e43097d4fcf421), pp. 104, 106. Lean read at main 99177965, with
+kernel printouts of every constant in the statement (SHA-256 7a62a863…), of the new subspace (SHA-256 40e99f50…), and
+of the helpers it uses (SHA-256 3d71b9ca… and f2df9d55…).
+
+| Unit | Question | Fidelity | Skeptic | Red team |
+| --- | --- | --- | --- | --- |
+| U26 | the row against DDT Thm 3.1 (a)-(d), §2.1, §3.1 | FWC, MAJOR | FWC, MINOR | FWC, MAJOR |
+| U27 | (A) Tau Ceti's new subspace against DDT Def. 1.21; (B) "absolutely irreducible" | FWC, MINOR | FWC, MINOR | FWC, MAJOR (A; MINOR after the follow-up printout) |
+
+### 14.1 Unit U26: no clause stronger than the print; two open points
+
+All three readers found nothing in the row stronger than DDT 3.1 and no convention error:
+
+- Frobenius is arithmetic on both sides: DDT's `Frob_p` "raises elements of F̄p to their pth power" (p. 50), and
+  `IsArithFrob` asks `σx − x^p ∈ 𝔪_v`. Quantifying over every place `v | p` and every lift is covered by DDT pp. 51-52
+  ("vary by conjugation"; the conjugacy class of `ρ(Frob p)` "is independent of the choice of vp").
+- The character is `ψ_f = f.χ`, not its inverse: DDT's `⟨d⟩f(τ) = (cτ + d)^{-2} f((aτ + b)/(cτ + d))` (p. 27) and
+  Tau Ceti's `diamondOpCusp` both slash by the matrix with lower-right entry `d`; `ψ_f` maps `d` to the eigenvalue of
+  `⟨d⟩` (p. 84).
+- Every `λ | ℓ` is reached: take DDT's `K = ℚ_ℓ` and an embedding `Q̄ → Q̄_ℓ` inducing `λ`; then `K′_f` is the
+  completion `K_{f,λ}` as a topological field (p. 85: `K′_f` "contains the completion of Kf at the prime over ℓ
+  determined by our choice of embeddings").
+- The determinant clause, guarded by `b = p ψ(u)` in `K_f`, is equivalent to (a), since `ψ_f` takes values in `K_f^×`
+  (p. 84).
+- `inertiaSet` is `I_p`, `upperAbs p u` is `I_p^u` for `u > 0` (p. 51: Serre's `G^u_{Q_p}` "except that there,
+  G^{-1} = G" ), and DDT's `u = −1` convention never enters. The Bochner integral is integrable because `ρ(P_p)` is
+  finite (p. 54), so the clause is `m_p(ρ) = v_p(N)`, and the prime-by-prime form is equivalent to (d), "The
+  conductor N(ρ) is the prime-to-ℓ-part of N", by the integrality of `m_p` and unique factorization.
+
+The readers left two points open: (i) the definition of `TauCeti.cuspFormsNew` was not printed, and the conductor
+clause depends on `Newform` being a DDT newform of level `N`; (ii) DDT's (c) is "ρ is absolutely irreducible", and
+under the definition "irreducible over K̄" the row's irreducibility over `K_{f,λ}` needs a base-change argument (the
+proved `CarayolDDT.irreducible_of_absIrreducible`), which the LEAF rule counts against a direct instance.
+
+R6 proof check (pp. 86-87): (a) by argument and attribution to Shimura [Shi2], [Shi3] (the Eichler-Shimura relation,
+Thm 1.29; "corollary 1.41", not read); (b) by argument (Chebotarev and `ψ(−1) = 1`); (c) by precise citation, "section
+2 of [R3]" (Ribet, LNM 601); (d) by precise citation, "a deep result of Carayol [Ca1], Thm. (A)", with "this result
+and the local Langlands correspondence characterize ρ|Gp". The readers split on (d) (passes the work-and-locator
+check; a precise citation with a step implicit; an R6 gap); the decision of 2026-11-28 counts it as a proof by
+citation for the strict reading and puts the implicit steps in the strictest residual.
+
+### 14.2 Unit U27: both points settled
+
+(A) `TauCeti.cuspFormsNew N k` is the Petersson orthogonal of `cuspFormsOld N k`, the span of the images of
+`g ↦ g(dz)` from levels `M` with `dM | N`, `M ≠ N` (printouts). The three readers match this to Definition 1.21
+(p. 31: "g(az), where g is in S2(Γ1(M)) for some M < N and aM divides N"; the new subspace is "the orthogonal
+complement of the old subspace with respect to the Petersson scalar product"). The Lean pairing is conjugate-linear in
+the other slot and may differ from DDT's by a positive covering factor; neither changes the orthogonal complement. A
+`Newform N 2` is an eigenform away from the level, normalized `a₁ = 1`, in the new subspace; DDT's Theorem 1.22 (p. 31)
+makes it an eigenform for all of `T`, so it is a DDT newform of level `N`. The first reading left the bodies of some
+helpers unprinted (the source group of each level raise, the Petersson integral, the fundamental domain, the coset type);
+the red team rated that gap MAJOR. A follow-up printout of those bodies (SHA-256 3d71b9ca… and f2df9d55…) closed it for
+all three readers: each level raise runs from `Γ₁(M)` to `Γ₁(N)`; the pairing sums, over the left cosets of `Γ` with
+the centre adjoined, the integral over the standard domain `ModularGroup.fd` of `conj(f)·g·y^k` against `dx dy / y²`
+(with the inverse representatives, so the translates tile `Γ\ℍ` once, with no covering factor), which is DDT's product
+up to conjugation; and the integrand of two cusp forms is integrable on `fd`, so the Bochner integral never takes its
+default value (background; the tree has no lemma for it). Follow-up verdicts: fidelity, skeptic and red team all FWC,
+MINOR. What stays open is minor: the reliance on DDT's Theorem 1.22 (cited in the print, not proved in Lean), and the
+unprinted bodies of the Hecke and character-space operators and of `CuspForm.translate`.
+
+(B) Detinko-Flannery (p. 106): "If G is irreducible as a subgroup of GL(n, E) for every extension field E of F, then G
+is absolutely irreducible", and, on the same page, the equivalence with irreducibility over `F̄`. Under the first
+definition, DDT's (c) with `G = ρ(G_ℚ)` gives the row's clause as the case `E = F` (no argument); under the second, the
+step is the proved `irreducible_of_absIrreducible`. All three readers agree.
+
+### 14.3 Rating
+
+Decisions of 2026-11-28 (delegated): (c) is read under the definition "irreducible over every extension field"
+(Detinko-Flannery, p. 106), so the row is a direct instance with weakenings of DDT Thm 3.1 (a), (c), (d) with the
+§3.1 set-up and §2's conductor (dropped: (b), (e)-(g) and integrality); DDT proves (d) by precise citation. Rated
+published, LEAF (strict). GLUE under the strictest reading, with two residuals: Thm 3.1's number is not independently
+confirmed for the printed volumes (zbMATH 0877.11035 gives no theorem numbers; Barnet-Lamb, Gee and Geraghty cite
+"Theorem 2.47(b) of [DDT97]", matching the revision's numbering of §2); and the standard steps implicit in DDT's proof
+of (d) (the conductor compatibility of the local Langlands correspondence; Casselman's `a(π_p) = v_p(N)`, which is not
+in DDT's bibliography; the Galois conductor against the Weil-Deligne conductor). A later publication citing "[DDT],
+Theorem 3.1" of the 1995 or 1997 printing clears the first residual.
