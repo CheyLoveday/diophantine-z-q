@@ -3764,3 +3764,12 @@ import ZInQKernel.Contrib.OneProof.HeightModelM5.StacksOmega
 import ZInQKernel.Contrib.OneProof.VonKanelJ1.Check
 import ZInQKernel.Contrib.OneProof.VonKanelJ1.Print
 import ZInQKernel.Contrib.OneProof.VonKanelJ1.LiveBridge
+import ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain1
+import ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain2
+import ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain3
+import ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain4
+import ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain5
+import ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6
+import ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain7
+import ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain8
+import ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain9
