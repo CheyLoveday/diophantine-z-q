@@ -1,0 +1,4 @@
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/ResidueAtkin.lean:186:0: 'ZInQ.Manuscript.RC.ModelGeneric8.Y0LevelPoints_residue_atkin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (13602 jobs).

@@ -136,18 +136,60 @@ correspondences, is proved here and is no longer an open statement.
 ]
 
 LEAVES = {
-    'deligneCanonicalModelY3EveryPrint': dict(
-        group='shimura-curves', slug='shimura-main-theorem-y3',
-        title="Shimura's Main Theorem I on Y₃ in Deligne's form",
-        anchor='Shimura Main Theorem I in Deligne form',
+    'voightQMComplexModuliPrint': dict(
+        group='shimura-curves', slug='complex-qm-abelian-surfaces-voight',
+        title="Complex abelian surfaces with quaternionic multiplication, in lattice form",
+        anchor='Voight 43.6.14',
         statement=r"""
-The *Shimura–Deligne statement on $Y_3$* is the following assertion. Let $\mathfrak H$ be the upper half-plane in $\mathfrak H^\pm=\mathbb C\setminus\mathbb R$, $\widehat{\mathcal O}^\times$ the group of units of the closure $\widehat{\mathcal O}$ of $\mathcal O$ in $B\otimes\mathbb A_f$, and $K_3=\{k\in\widehat{\mathcal O}^\times: k\equiv1\bmod 3\widehat{\mathcal O}\}$. Let $B$ act on $\mathbb C^2$, and by Möbius transformations on $\mathfrak H^\pm$, through a fixed embedding $B\to\mathrm M_2(\mathbb R)$, which identifies $B\otimes\mathbb R$ with $\mathrm M_2(\mathbb R)$, and for $\tau\in\mathfrak H$ let $J_\tau\in\mathrm M_2(\mathbb R)$ be the matrix with $J_\tau(\tau,1)^T=i(\tau,1)^T$. Let $Y$ be a proper smooth curve over $\mathbb Q$ with, for every field $F\supseteq\mathbb Q$, a bijection between $Y(F)$ and the isomorphism classes of QM abelian surfaces over $F$ with a level-$3$ structure (an $\mathcal O$-linear injection $\mathcal O/3\mathcal O\to A(F)$); say that a point *classifies* the surfaces in its class. Suppose that these bijections are compatible with extension of $F$; that each point classifies the fibre at that point of a single abelian scheme $\mathcal A$ over $Y$ with a ring homomorphism $\mathcal O\to\operatorname{End}_Y(\mathcal A)$ and an $\mathcal O$-linear map $\mathcal O/3\mathcal O\to\mathcal A(Y)$ that is a bijection onto $\mathcal A_s[3]$ at every geometric point $s$; and that every abelian scheme of this kind over a proper smooth curve $S$ over $\mathbb Q$, whose fibres at field-valued points are QM abelian surfaces with level-$3$ structure, has a morphism $S\to Y$ taking each field-valued point of $S$ to a point classifying its fibre. Then there is a map $\Psi:\mathfrak H^\pm\times(B\otimes\mathbb A_f)^\times\to Y(\mathbb C)$ with four properties. First, $\Psi$ is surjective, and $\Psi(z,g)=\Psi(z',g')$ exactly when $z'=\gamma z$ and $g'=\gamma gk$ for some $\gamma\in B^\times$ and $k\in K_3$; so $\Psi$ identifies $B^\times\backslash\bigl(\mathfrak H^\pm\times(B\otimes\mathbb A_f)^\times\bigr)/K_3$ with $Y(\mathbb C)$. Second, for every $g$ the map $\tau\mapsto\Psi(\tau,g)$ is holomorphic on $\mathfrak H$. Third, for $\tau\in\mathfrak H$ and $u\in\widehat{\mathcal O}^\times$ the point $\Psi(\tau,u)$ classifies a QM abelian surface $(A,\iota)$ with a level-$3$ structure such that $H_1(A(\mathbb C),\mathbb Z)$, the abelianized fundamental group of $A(\mathbb C)$ with $\mathcal O$ acting through $\iota$, is isomorphic to $\mathcal O$ with left multiplication by an isomorphism whose real extension $B\otimes\mathbb R\to H_1(A(\mathbb C),\mathbb R)=\operatorname{Lie}A$ carries right multiplication by $J_\tau$ to multiplication by $i$. Fourth, Shimura's reciprocity law holds at the CM points of $\mathfrak H$ in the following form: there are a sign $\varepsilon=\pm1$ and a choice, made once for all fields, between an embedding into $\mathbb C$ and its complex conjugate, such that for every imaginary quadratic field $K$, embedding $\kappa:K\to\mathbb C$, embedding $q:K\to B$ and point $z\in\mathfrak H$ with $q(a)(z,1)^T=\kappa'(a)(z,1)^T$ for all $a\in K$, where $\kappa'$ is the chosen one of $\kappa$ and $\bar\kappa$, and for every $\sigma\in\operatorname{Aut}(\mathbb C)$ and every idele $s$ of $K$ such that $\sigma$ acts on each finite abelian extension of $\kappa(K)$ in $\mathbb C$ as the Artin symbol of $s$, one has $\sigma(\Psi(z,g))=\Psi\bigl(z,\hat q(s)^{\varepsilon}g\bigr)$ for every $g$, where $\hat q:\mathbb A_{K,f}\to B\otimes\mathbb A_f$ is the extension of $q$ to finite adeles, applied to the finite part of $s$.
+Let $B$ be the quaternion algebra over $\mathbb Q$ of discriminant $6$, $\mathcal O$ its maximal order, $\iota:B\to M_2(\mathbb R)$ the fixed splitting, and for $\tau$ in the upper half-plane let $\Lambda_\tau=\iota(\mathcal O)\binom{\tau}{1}\subset\mathbb C^2$. (i) For every $\tau$ there is a complex abelian surface $A$ with an injective ring homomorphism $\mathcal O\to\operatorname{End}(A)$ and an $\mathcal O$-equivariant analytic isomorphism $\mathbb C^2/\Lambda_\tau\cong A(\mathbb C)$. (ii) Every complex abelian surface with such an action and a principal polarization whose Rosati involution induces $x\mapsto\mu^{-1}\bar x\mu$ on $\mathcal O$, $\mu=2j+ij$, is of this form for some $\tau$. (iii) If one such surface is of this form for $\tau$ and for $\tau'$, then $\tau'=\gamma\tau$ for some $\gamma\in\mathcal O$ of reduced norm $1$, acting by Möbius transformations through $\iota$.
 """,
         caveat=r"""
-It is Shimura's Main Theorem I in Deligne's adelic form, at $B=\left(\frac{2,-3}{\mathbb Q}\right)$ and level $K_3$, stated for every curve with these moduli properties; it asserts nothing about the existence of such a curve. It is weaker than the print in three ways: it asks for a bijection from the double coset space that is holomorphic in $\tau$ in place of a biholomorphism; it states the moduli clause only at the points $(\tau,u)$ with $u\in\widehat{\mathcal O}^\times$, without the polarization or the level structure; and it states the reciprocity law only at CM points of $\mathfrak H$, with its sign conventions left open. Deligne's moduli problem is the polarized one; that $H_1(A(\mathbb C),\mathbb Z)$ carries exactly one principal Riemann form of the type the project fixes is proved here, and Riemann's theorem turns it into the polarization. The project's earlier form, on the upper half-plane, is proved equivalent to it.
+It is Voight's construction 43.6.12, Main Theorem 43.6.14 and Proposition 43.6.28, with the polarization kept only as the hypothesis of (ii) and dropped from the conclusions. A complex abelian surface is read as an algebraic one through Riemann's theorem (43.4.6) and GAGA. The proof of 43.6.28 cites Lemma 43.4.17 to put $\tau$ in the upper half-plane, which that lemma does not give; a unit of norm $-1$ (43.7.1) repairs the step, and the statement is unaffected. The author's corrected edition was read; the quotations agree with the printed book.
 """,
         src=r"""
-G. Shimura, Ann. of Math. 85 (1967), Main Theorem I; P. Deligne, *Travaux de Shimura*, Sém. Bourbaki 389 (1971), §§4–5 (Corollaire 5.7, Exemple 5.8); J. Milne, *Introduction to Shimura varieties* (2005), §§5–8 and 12–14. Numbers unverified.
+J. Voight, *Quaternion Algebras*, Graduate Texts in Mathematics 288, Springer (2021), §43.4 and §43.6: 43.4.6, 43.6.12, Main Theorem 43.6.14, Proposition 43.6.28.
+""",
+    ),
+    'boutotCarayolPolarizationPrint': dict(
+        group='shimura-curves', slug='principal-polarization-qm-surfaces',
+        title="Complex QM abelian surfaces carry a compatible principal polarization",
+        anchor='Boutot–Carayol III 1.5',
+        statement=r"""
+Every abelian surface over $\mathbb C$ with an action of $\mathcal O$ and a full level-$3$ structure has a principal polarization whose Rosati involution induces $x\mapsto\mu^{-1}\bar x\mu$ on $\mathcal O$, with $\mu=2j+ij$.
+""",
+        caveat=r"""
+It is Boutot and Carayol's Proposition (1.5) over $\mathbb C$, at the level $U(3)$ and for their choice $t=\mu$ (III.0.5). A polarization is read as a principal Riemann form on the period lattice (Appell–Humbert). The article cites the existence of a polarization up to a rational multiple and sketches the proof that it can be taken principal; uniqueness, which it also states, is not used.
+""",
+        src=r"""
+J.-F. Boutot, H. Carayol, *Uniformisation $p$-adique des courbes de Shimura : les théorèmes de Čerednik et de Drinfeld*, Astérisque 196–197 (1991), 45–158, Ch. III, 0.5 (p. 127) and 1.5 (p. 129).
+""",
+    ),
+    'moduliMapHolomorphic': dict(
+        group='shimura-curves', slug='family-over-complex-shimura-curve',
+        title="The moduli map of the level-three Shimura curve is holomorphic",
+        anchor='Milne 14.8, Boutot–Carayol III 1.4',
+        statement=r"""
+Let $Y$ be a proper smooth curve over $\mathbb Q$ whose points with values in every field $K\supseteq\mathbb Q$ are in bijection, compatibly with extension of fields, with the isomorphism classes of abelian surfaces over $K$ with an action of $\mathcal O$ and a full level-$3$ structure, carrying a universal family through which every such family over a proper smooth curve over $\mathbb Q$ is classified. For $(z,g)\in\mathbb H^\pm\times(B\otimes\mathbb A_f)^\times$ let $\Psi(z,g)\in Y(\mathbb C)$ be the point of the level-$3$ QM surface of $[z,g]$. Then for every $g$ the map $\tau\mapsto\Psi(\tau,g)$ from the upper half-plane to $Y(\mathbb C)$ is holomorphic: the preimage of every Zariski open set is open, and every regular function on such a set pulls back to a holomorphic function on its preimage.
+""",
+        caveat=r"""
+It is what the proof of the canonical model takes from two statements that it no longer uses separately: Boutot and Carayol's 1.4, that the level-$3$ moduli problem is representable over $\mathbb Q$ by a proper smooth curve, and the family of QM surfaces over the complex Shimura curve, with a holomorphic uniformization, that Milne constructs in his existence proof for canonical models (his Theorem 14.8, which is Deligne's Rappel (4.4.3) in *Théorie de Hodge II*, with Baily–Borel). The two give it in Lean: the classifying map of that family, composed with the uniformization and with the isomorphism between two fine moduli curves, is the moduli map. It is not printed as such. Milne's Corvallis paper proves the pointwise description: a bijection between $B^\times\backslash(\mathbb H^\pm\times(B\otimes\mathbb A_f)^\times)/K_3$ and the isomorphism classes, with the surface, its $\mathcal O$-action and its level structure explicit (Lemma 1.1 and Theorem 1.2); the analytic family over the quotient is outlined there, and its algebraicity and the comparison of the moduli scheme with the analytic quotient are asserted. The compatibility of the algebraic model with the analytic quotient (Baily–Borel, or GAGA), the level structure as global sections at level $3$, and the relative dimension are derived steps, not printed.
+""",
+        src=r"""
+J. S. Milne, *Introduction to Shimura varieties*, in *Harmonic Analysis, the Trace Formula, and Shimura Varieties*, Clay Math. Proc. 4 (2005), 265–378, Theorem 14.8 (p. 352) and its use on p. 354, Theorem 3.12 (pp. 291–292), Proposition 3.8 (p. 290), Theorem 6.8 (p. 319); P. Deligne, *Théorie de Hodge II*, Publ. Math. IHÉS 40 (1971), Rappel (4.4.3), p. 51; J.-F. Boutot, H. Carayol, Astérisque 196–197 (1991), Ch. III, 1.1–1.4 (pp. 127–129); J. S. Milne, *Points on Shimura varieties mod p*, Proc. Sympos. Pure Math. 33, Part 2 (1979), 165–184, Lemma 1.1 and Theorem 1.2 (pp. 169–170), Remark 1.4(b) and §2 (pp. 170–172).
+""",
+    ),
+    'milneCanonicalModelPrint': dict(
+        group='shimura-curves', slug='moduli-model-is-canonical',
+        title="A model on which Galois acts as on the moduli objects is canonical",
+        anchor='Milne §14, Def. 12.8',
+        statement=r"""
+For every proper smooth curve $M$ over $\mathbb Q$ with a uniformization $\psi$ of $M(\mathbb C)$ by $B^\times\backslash(\mathbb H^\pm\times(B\otimes\mathbb A_f)^\times/K_3)$, holomorphic in the first variable, on which every automorphism $\sigma$ of $\mathbb C$ acts as on the level-$3$ QM surfaces of the points, there is a sign $\varepsilon$ such that, at every CM point $z$ of an imaginary quadratic field $K$, the automorphism $\sigma=\mathrm{rec}_K(\lambda)$ acts by $\sigma\,\psi(z,g)=\psi(z,\hat q(\lambda)^{\varepsilon}g)$.
+""",
+        caveat=r"""
+It is Milne's statement in the PEL case of type A or C, that a model over the reflex field on which $\mathrm{Aut}(\mathbb C/E)$ acts as on the moduli quadruples is canonical, with his definition of a canonical model at one level (Definition 12.8 and (54)). The reflex field is $\mathbb Q$ and the datum is of type C (proved in Lean). Milne's quadruples are read on the integral objects: the polarization is the unique compatible principal one, and the level structure is the level-$3$ structure of the Tate module. Milne's Artin map is the reciprocal of the arithmetic one ((51), p. 341). The source is a survey that states the result with an outline.
+""",
+        src=r"""
+J. S. Milne, *Introduction to Shimura varieties*, Clay Math. Proc. 4 (2005), §14, pp. 353–355 (the PEL case), Definition 12.8 and (54), p. 346, (52), p. 345, (51), p. 341, and "Models of varieties", p. 343.
 """,
     ),
     'buzzardXDV15Lit': dict(
@@ -276,52 +318,6 @@ It is the case $g=2$, $n=5$ of Milne's Proposition 20.7, which states for an abe
 J. S. Milne, *Abelian varieties*, in G. Cornell and J. H. Silverman (eds.), *Arithmetic Geometry*, Springer (1986), Proposition 20.7, read in the author's retyped edition (p. 44 there; abelian schemes are defined on p. 42). The pages of the 1986 printing are unverified.
 """,
     ),
-    'cmHeight62': dict(
-        group='cm-fibres', slug='elliptic-height-discriminant-formula',
-        title='The discriminant formula for the Faltings height of an elliptic curve',
-        anchor='Barquero-Sanchez et al. Eq. (6.2)',
-        statement=r"""
-The *discriminant formula statement* is the following assertion. Let $K$ be a number field, $L$ a number field containing $K$, and $E$ an elliptic curve over $K$ with good reduction everywhere over $L$: some smooth separated group scheme $\mathcal G$ of finite type over $\mathcal O_L$, proper over $\mathcal O_L$, has generic fibre isomorphic to $E_L$ as a group scheme. For each embedding $\sigma:L\to\mathbb C$ let $\tau_\sigma$ be a period of $E$ at $\sigma$, that is, at the restriction of $\sigma$ to $K$, with $\operatorname{Im}\tau_\sigma>0$: some surjective homomorphism $\Phi$ from $\mathbb C$ to the complex points $E_\sigma(\mathbb C)$ of $E$ through $\sigma$, under which the preimage of the complex points of each Zariski open subset $U$ of $E$ is open and each regular function on $U$ is holomorphic along $\Phi$, has kernel $c(\mathbb Z+\tau_\sigma\mathbb Z)$ for some $c\ne0$. Then
-$$h_F(E)\le\frac1{[L:\mathbb Q]}\sum_{\sigma:L\to\mathbb C}-\frac1{12}\log\Bigl(\bigl|\Delta(\tau_\sigma)\bigr|\,(\operatorname{Im}\tau_\sigma)^6\Bigr),\qquad\Delta(\tau)=(2\pi)^{12}\eta(\tau)^{24}.$$
-Here $h_F(E)$ is the stable Faltings height of $E$: the infimum in $[-\infty,+\infty]$, over all number fields $L'\supseteq K$ and all smooth separated group schemes $\mathcal N$ of finite type over $\mathcal O_{L'}$ whose generic fibre is isomorphic to $E_{L'}$ as a group scheme, of the height of $\mathcal N$, which is the Arakelov degree of the $\mathcal O_{L'}$-module $\omega_{\mathcal N}$ of invariant differentials of $\mathcal N$, with the metric $\|\omega\|_{\sigma'}^2=\frac i2\int_{E_{\sigma'}(\mathbb C)}\omega\wedge\overline\omega$ at each embedding $\sigma':L'\to\mathbb C$, divided by $[L':\mathbb Q]$.
-""",
-        caveat=r"""
-Equation (6.2) of Barquero-Sanchez, Cadwallader, Cannon, Genao and Masri is the general formula for the Faltings height of an elliptic curve over a number field through its minimal discriminant and the modular discriminant at its periods, which the paper attributes to Silverman; the upstream review of the manuscript's CM argument read it in the published article, in Faltings' original metric and with $\Delta(\tau)=(2\pi)^{12}\eta(\tau)^{24}$. The statement is its case of good reduction everywhere, where the term of the minimal discriminant vanishes, and keeps only the inequality $\le$, the half the manuscript uses; it is not restricted to curves with complex multiplication. The manuscript's remark that the extension to $L$ does not change the stable height is built into the definition above, an infimum over all extensions. An exact formula is proved here for every smooth group scheme $\mathcal G$ as above, proper or not: if $D$ is the discriminant of a short Weierstrass equation of $E$ over $K$, $\eta$ its invariant differential and $J$ the fractional ideal of $\mathcal O_L$ of the $a\in L$ with $a\eta\in\omega_{\mathcal G}$, then the height $h(\mathcal G)$ of $\mathcal G$ satisfies $[L:\mathbb Q]\,h(\mathcal G)=\sum_\sigma-\frac1{12}\log\bigl(|\Delta(\tau_\sigma)|(\operatorname{Im}\tau_\sigma)^6\bigr)+\frac1{12}\bigl(\log|N_{L/\mathbb Q}D|-12\log N(J)\bigr)$. The statement follows from this formula and the inequality $|N_{L/\mathbb Q}D|\le N(J)^{12}$ for proper $\mathcal G$, which is not proved here. The display of (6.2) has not been re-read for this statement, and a review of the statement is pending.
-""",
-        src=r"""
-A. Barquero-Sanchez, L. Cadwallader, O. Cannon, T. Genao and R. Masri, *Faltings heights of CM elliptic curves and special Gamma values*, Res. Number Theory 3 (2017), art. 13, §6, Eq. (6.2), pp. 13–14, with the metric on p. 1, read in the published article by the upstream review of the manuscript's CM argument (project note `docs/reviews/height-replacement/height/AUDIT.md`, item 2); the manuscript's citation (`diophantine_zq.tex`, lines 595–605). The paper attributes the formula to Silverman, Proposition 1.1 (not read).
-""",
-    ),
-    'cmjDegreePrint': dict(
-        group='cm-fibres', slug='cm-field-degree',
-        title='The degree of a singular modulus',
-        anchor='Degree of singular moduli',
-        statement=r"""
-The *degree statement* is the following assertion. Let $\tau$ be a point of the upper half-plane
-satisfying $a\tau^2+b\tau+c=0$ with $a,b,c\in\mathbb Z$, $a>0$ and $\gcd(a,b,c)=1$, put
-$\Delta=b^2-4ac$, and let $x=j(\tau)$ be the corresponding singular modulus. Then for every order $R$
-of an imaginary quadratic field with discriminant $\Delta$, $[\mathbb Q(x):\mathbb Q]=\#\operatorname{Pic}(R)$,
-the class number of $R$.
-""",
-        caveat=r"""
-This is the equality over $\mathbb Q$ in a sentence of Fowler's §2.1, which he derives from Cox (Theorem
-11.1 and Proposition 13.2): for a singular modulus of discriminant $\Delta$, $[\mathbb Q(x):\mathbb Q]=h(\Delta)$,
-the class number of the imaginary quadratic order of discriminant $\Delta$. The discriminant is the
-one of his form definition. The order of discriminant $\Delta$ is a parameter here; Lean proves that it
-is unique up to isomorphism and that its class number does not depend on the choice. The manuscript
-uses the fact without a citation ("The degree of $j(E)$ is its order class number, so $h(\Delta)\le d\le D$"),
-and Lean derives from this statement the bound it needs: an elliptic curve over a number field $L$
-with complex multiplication by $R$ has $\#\operatorname{Pic}(R)\le[L:\mathbb Q]$. A person's reading
-of the publisher's PDF, recorded as a human reading, compared the sentence with the print. A two-lens
-review rated the statement published in its printed form.
-""",
-        src=r"""
-G. Fowler, *Some uniform effective results on André–Oort for sums of powers in $\mathbb C^n$*, Math.
-Proc. Cambridge Philos. Soc. 180 (2026), 607–641, §2.1, p. 613, with the discriminant of a singular
-modulus defined on p. 612; D. A. Cox, *Primes of the form $x^2+ny^2$*, Theorem 11.1 and Proposition
-13.2, as Fowler cites them. The manuscript's use: `diophantine_zq.tex`, lines 584–587.
-""",
-    ),
     'fowlerProp27PrintCanonical': dict(
         group='cm-fibres', slug='fowler-class-number-bound',
         title="Fowler's bound for discriminants of bounded class number",
@@ -337,7 +333,7 @@ This is Fowler's Proposition 2.7 as printed: the print takes $h(\Delta)$ to be t
 G. Fowler, *Some uniform effective results on André–Oort for sums of powers in $\mathbb C^n$*, Math. Proc. Cambridge Philos. Soc. 180 (2026), 607–641, Proposition 2.7, p. 615, with the class number defined on p. 613; the manuscript's citation (`diophantine_zq.tex`, lines 588–593).
 """,
     ),
-    'silverbergZarhinThm34': dict(
+    'silverbergZarhinThm34Printed': dict(
         group='neron-models', slug='semistable-reduction-theorem',
         title="Grothendieck's semistable reduction theorem",
         anchor='Semistable reduction theorem',
@@ -345,21 +341,30 @@ G. Fowler, *Some uniform effective results on André–Oort for sums of powers i
 The *semistable reduction statement* is the following assertion. Let $K$ be a field, $\mathcal O$ a
 valuation ring of $K$ that is a discrete valuation ring, and $A$ an abelian variety over $K$. Then
 there is a finite Galois extension $E$ of $K$ inside an algebraic closure of $K$ such that for every
-valuation ring $V$ of $E$ with $V\cap K=\mathcal O$, the base change $A_E$ has semistable reduction
-at $V$: some Néron model of $A_E$ over $V$ has a special fibre over the residue field whose identity
-component is an extension of an abelian variety by a torus, not necessarily split.
+valuation ring $V$ of $E$ with $V\cap K=\mathcal O$, every Néron model of $A_E$ over $V$ (a smooth,
+separated, quasi-compact group model with the Néron mapping property for smooth schemes) has a special
+fibre over the residue field whose identity component is an extension of an abelian variety by a
+torus, not necessarily split.
 """,
         caveat=r"""
-It is Theorem 3.4 of Silverberg and Zarhin, Grothendieck's semistable reduction theorem, which they
-prove by citing SGA 7 IX, Théorème 3.6. As stated here it also asserts that $A_E$ has a Néron model
-at each such $V$, which their notion of semistable reduction presupposes. That the valuation rings of
-$E$ over $\mathcal O$ are the localizations of the integral closure of $\mathcal O$ in $E$ at its
-maximal ideals is standard and not printed.
+It is Théorème 3.6 of SGA 7 IX for $S=\operatorname{Spec}\mathcal O$, with semistable reduction as in
+its Définition 3.4 and Proposition 3.2(i), read on the Néron model over each localization of the
+normalization of $\mathcal O$ in $E$ (§3.2.1, §3.4.0); Silverberg and Zarhin restate it as their
+Theorem 3.4. The statement takes the Néron model as given; that $A_E$ has a Néron model at each such
+$V$ is proved here, so the statement is equivalent to the form the proof uses. That the valuation rings
+of $E$ over $\mathcal O$ are the localizations of the integral closure of $\mathcal O$ in $E$ at its
+maximal ideals, and that a Néron model is unique up to unique isomorphism, are reading steps; the
+second is proved here. The definition of the Néron model (SGA 7 I, §1.1) was compared with Silverberg
+and Zarhin's (p. 405), not read in SGA 7.
 """,
         src=r"""
-A. Silverberg and Yu. G. Zarhin, *Semistable reduction and torsion subgroups of abelian varieties*,
-Ann. Inst. Fourier 45 (1995), 403–420, Theorem 3.4, pp. 405–406 (proof: SGA 7 I, Exposé IX,
-Théorème 3.6, p. 351), with semistable reduction as defined in §3, p. 405.
+A. Grothendieck, *Modèles de Néron et monodromie*, SGA 7 I, Exposé IX, Lecture Notes in Math. 288
+(1972), Théorème 3.6, p. 351, with Définition 3.4, p. 349, Proposition 3.2(i), p. 347, 3.2.1, p. 348,
+and 3.4.0, p. 349; restated in A. Silverberg and Yu. G. Zarhin, *Semistable reduction and torsion
+subgroups of abelian varieties*, Ann. Inst. Fourier 45 (1995), 403–420, Theorem 3.4, pp. 405–406.
+These SGA 7 pages were read by a human reader for the earlier statement (Deicyde/diophantine-z-q#14
+comment 7200201479); this statement is AI-read: a three-lens adversarial reading of the scans,
+2026-11-28 (docs/research/sga7-conrad-duke-readings-1128.md).
 """,
     ),
     'egaIV_9_7_7_OL': dict(
@@ -393,13 +398,13 @@ of page images of the numdam scans, 2026-11-27 (docs/research/item-m-adversarial
 person has read these pages.
 """,
     ),
-    'gaudronRemondSec9LowerGR1Weak': dict(
+    'gaudronRemondDuke163Bost': dict(
         group='heights', slug='bost-lower-bound',
         title='The lower bound for the Faltings height',
         anchor='Gaudron-Remond lower bound',
         statement=r"""
 The *lower bound statement* is the following assertion. Let $A$ be an abelian variety of dimension
-$g$ over a number field $K$. Then every height $h_F(A)$ of a semi-abelian model of $A$, in
+$g\ge1$ over a number field $K$. Then every height $h_F(A)$ of a semi-abelian model of $A$, in
 Faltings' normalization, satisfies $h_F(A)\ge-\tfrac32\,g$. Here such a height is a real number of
 the form
 $$h_F(A)=\frac1{[L:\mathbb Q]}\Bigl(\log\#\bigl(\omega/\mathcal O_L\eta\bigr)-\frac12\sum_{\tau:L\to\mathbb C}\log\|\eta\|_\tau^2\Bigr),$$
@@ -413,29 +418,48 @@ finite, and $\|\eta\|_\tau^2=2^{-g}\int_{A_\tau(\mathbb C)}|\eta\wedge\overline\
 over the complex manifold $A_\tau(\mathbb C)$.
 """,
         caveat=r"""
-Here, unlike the general case, the one further step is proved in Lean
-(`ZInQ.HeightModelM.gaudronRemondSec9LowerGR1Weak_of_GR1`): Gaudron and Rémond's Corollaire 8.4
-states $h(A)\ge-\frac g2\log(2\pi)$ for their height $h=h_F+\frac g2\log\pi$ of a semi-abelian
-model, that is $h_F(A)\ge-\frac g2\log(2\pi^2)$, and since $\frac12\log(2\pi^2)<\frac32$ this gives
-the statement, a weakening they make themselves on p. 352. That step is still an argument, so the
-statement is not the printed form and the strict count does not count it as published; the corollary itself over this height passed a three-lens AI reading, and the project
-declined to carry it instead, as it is stronger (ruling of 2026-11-24).
+Gaudron and Rémond state this inequality in the proof of the main theorems of *Polarisations et
+isogénies* (p. 2101), for the abelian variety of their introduction, any abelian variety of dimension
+$g\ge1$ over a number field (p. 2058), and attribute it to Bost; they use it again on pp. 2098 and 2102,
+and on p. 2098 they cite for it Corollaire 8.4 of their *Théorème des périodes et degrés minimaux
+d'isogénies*. That corollary states $h(A)\ge-\frac g2\log(2\pi)$ for their height $h=h_F+\frac g2\log\pi$
+of a semi-abelian model, that is $h_F(A)\ge-\frac g2\log(2\pi^2)$, and $\frac12\log(2\pi^2)<\frac32$, a
+weakening they make on p. 352. The statement is thus printed, and its proof is in the cited corollary, which Gaudron and Rémond
+prove in the appendix of that paper from their Théorème 8.1, Bost's theorem, of which they give the
+first published proof. Its proof states one choice of theta coordinates too strongly; the repair, by
+a two-torsion translation, is a reader's and is not printed. The bound is now read instead from
+Corollary (1.7) of de Jong and Shokrieh (*Faltings height and Néron–Tate height of a theta
+divisor*, Compositio Math. 158 (2022), p. 4), for principally polarized abelian varieties, applied to the
+principally polarized $Z(A)=A^4\times\hat A^4$ through Bost's reduction (Sém. Bourbaki exp. 795,
+p. 155, with (2.7) and Raynaud's Corollaire 2.1.3), the height of a semi-abelian model being
+independent of the model (p. 351 of the cited paper); so the appendix proof of the corollary, with its
+choice of theta coordinates, is no longer used. The case $g=0$, which the
+print leaves out, is proved here (the height is then $0$), so the statement is equivalent to the bound
+for every $g$, the form the proof uses.
 They print no formula for the normalized Arakelov degree, and the standard one is used here. The
 model is not required to be commutative; that it is, is proved in Lean, and so are the passage from
-stalks to global sections and one identity of wedges in the Hodge line; what remains a reading is
-that the stalk formula and the global sections used here are those of the sheaf of differentials,
-which Mathlib does not yet have. With the constructibility statement of EGA IV (9.7.7),
+stalks to global sections, one identity of wedges in the Hodge line, and the identification of the
+stalk formula and the global sections used here with those of the sheaf of relative differentials. With the constructibility statement of EGA IV (9.7.7),
 the statement implies the same bound for the stable Faltings heights of this section, built from
 Néron models, and this implication is proved in Lean; the converse is not proved here.
 """,
         src=r"""
-É. Gaudron and G. Rémond, *Théorème des périodes et degrés minimaux d'isogénies*, Comment. Math.
-Helv. 89 (2014), 343–403, Corollaire 8.4, p. 400, attributed there to Bost, with the height of §2.3,
-p. 351, and the normalization and the weakening on p. 352. The manuscript cites É. Gaudron and
-G. Rémond, *Polarisations et isogénies*, Duke Math. J. 163 (2014), 2057–2108, §9, proof of
-Lemme 9.1, p. 2098, which cites Corollaire 8.4. AI-read: a three-lens adversarial reading of page
-images of the journal file, 2026-11-27 (docs/research/item-m-adversarial-readings.md); no person has
-read these pages.
+É. Gaudron and G. Rémond, *Polarisations et isogénies*, Duke Math. J. 163 (2014), 2057–2108, §9,
+p. 2101, with the setting on p. 2058 and the same bound on pp. 2098 and 2102, read in Duke's version of
+record; the proof: É. Gaudron and G. Rémond, *Théorème des périodes et degrés minimaux d'isogénies*,
+Comment. Math. Helv. 89 (2014), 343–403, Corollaire 8.4, p. 400, attributed there to Bost, with the
+height of §2.3, p. 351, and the normalization and the weakening on p. 352. The manuscript cites the
+Duke paper, §9, proof of Lemme 9.1, p. 2098. The bound as now read: R. de Jong and F. Shokrieh,
+*Faltings height and Néron–Tate height of a theta divisor*, Compositio Math. 158 (2022), 1–32,
+§1.3, Corollary, (1.7), p. 4, read in the version of record; J.-B. Bost, *Périodes et isogénies des
+variétés abéliennes sur les corps de nombres*, Sém. Bourbaki exp. 795, Astérisque 237 (1996),
+pp. 118–119 and 155; M. Raynaud, *Hauteurs et isogénies*, Astérisque 127 (1985), Corollaire 2.1.3,
+p. 207; P. Deligne, Sém. Bourbaki exp. 616, Astérisque 121–122 (1985), p. 27. AI-read: three-lens
+adversarial readings of page images, 2026-11-27, 2026-11-28 and 2026-11-29, the third of the proof of
+Corollaire 8.4 and the fourth of the chain above
+(docs/research/sga7-conrad-duke-readings-1128.md, docs/research/item-m-adversarial-readings.md,
+docs/research/gr1-cor84-proof-1129.md and docs/research/djs-bost-raynaud-lower-bound-1129.md); no person
+has read these pages.
 """,
     ),
     'gaudronRemondThm14GR1': dict(
@@ -457,9 +481,9 @@ $\kappa$. It was read in Duke's typeset version of record, as posted on the firs
 (its first-page footer gives the volume, issue and DOI, and its pages 2057–2108 match the journal's
 record), so the reading is against the journal text. Three steps of the height that the reading took
 as arguments, the commutativity of the model, the passage from stalks to global sections and one
-identity of wedges in the Hodge line, are now proved in Lean; what remains a reading is that the
-stalk formula and the global sections used here are those of the sheaf of differentials, which
-Mathlib does not yet have. The published rating still waits on the lead's confirmation. With the
+identity of wedges in the Hodge line, are now proved in Lean, and so is the
+identification of the stalk formula and the global sections used here with those of the sheaf of
+relative differentials. With the
 constructibility statement of EGA IV (9.7.7), the statement implies the
 same theorem for the stable Faltings heights of this section, built from Néron models, and this
 implication is proved in Lean; the converse is not proved here.
@@ -472,38 +496,58 @@ on the first author's page, 2026-11-27 (docs/research/item-m-adversarial-reading
 docs/research/duke163-version-of-record.md); no person has read these pages.
 """,
     ),
-    'javanpeykarThm111An': dict(
+    'vonKanelLemma41Print': dict(
         group='heights', slug='javanpeykar-bound',
-        title="Javanpeykar's bound for curves with a Belyi map",
-        anchor='Javanpeykar bound',
+        title="Von Känel's bound for the heights of modular Jacobians",
+        anchor='von Kanel bound',
         statement=r"""
-The *Javanpeykar statement* is the following assertion. Let $\overline{\mathbb Q}$ be an algebraic
-closure of $\mathbb Q$ and $X$ an integral, projective, smooth proper geometrically connected curve
-over $\overline{\mathbb Q}$ of genus $g=\dim H^1(X,\mathcal O_X)\ge1$ that has a Belyi map, a
-finite morphism $X\to\mathbf P^1_{\overline{\mathbb Q}}$ unramified over
-$\mathbf P^1\setminus\{0,1,\infty\}$; let $\deg_B(X)$ be the least degree of a Belyi map of $X$. Let
-$W$ be an abelian variety over $\overline{\mathbb Q}$ that represents the degree-zero part of the
-Picard functor of $X$, with the group law given by the tensor product of line bundles. Then every
-stable Faltings height $h$ of $W$ satisfies $h\le13\cdot10^6\,g\,\deg_B(X)^5$; here a stable
-Faltings height of $W$ is a stable Faltings height, in the sense of the
-[introduction](README.md), of an abelian variety $V$ over a number field
-$L\subset\overline{\mathbb Q}$ whose base change to $\overline{\mathbb Q}$ is isomorphic to $W$.
+The *von Känel statement* is the following assertion. Let $N\ge1$ be an integer, $E_j$ a fixed
+Weierstrass model over $\mathbb Q(j)$ of the elliptic curve with $j$-invariant $j$, $x$ its
+$x$-coordinate and $P$ a point of order $N$ of $E_j$ over an algebraic closure of $\mathbb Q(j)$. A
+*model of $X_1(N)$* over $\mathbb Q$ is a proper smooth geometrically connected integral curve over
+$\mathbb Q$ whose function field is isomorphic to $\mathbb Q(j)(x(P))$; a *model of $X_0(N)$* is
+the same with $\mathbb Q(j)$ and the coefficients of $\prod_{0<k<N,\,kP\ne0}(T-x(kP))$ in place of
+$\mathbb Q(j)(x(P))$; and a *model of $X(N)$* over a number field $K$ is such a curve over $K$ whose
+function field is isomorphic to $\mathbb Q(j)(x(E_j[N]))$. Let $J$ be a Jacobian, with its
+Abel–Jacobi map at a rational point, of such a model, and $h$ a stable Faltings height of $J$, in
+the sense of the [introduction](README.md), with semistable reduction read on the fibres over an
+algebraic closure of the residue fields. Then $h\le7\cdot10^7(N\log N)^6$ for a model of $X_0(N)$,
+$h\le17\cdot10^3N^{12}$ for a model of $X_1(N)$, and $h\le17\cdot10^3N^{18}$ for a model of
+$X(N)$, where $\log$ is the natural logarithm.
 """,
         caveat=r"""
-Javanpeykar's Theorem 1.1.1 bounds the Faltings height of the curve by its Belyi degree, and §2.3 of
-his paper identifies that height with the stable Faltings height of the Jacobian; the statement is
-the composite of the two, stated for the Jacobian. Semistability is that of the Néron model of the
-Jacobian, not the semistability of a model of the curve that the paper uses. Reaching it from the
-print also takes the fact that the height of a Néron model with semistable reduction everywhere does
-not depend on the number field or on the model (Faltings 1983; Deligne, Sém. Bourbaki 616), so that
-every stable height of $W$ in this sense is the stable Faltings height of the Jacobian.
+It is Lemma 4.1 of von Känel's paper, all three bounds, with the stable height $h_F$ of its §2.1,
+built from the Néron model over a field where the abelian variety has semistable reduction, with
+the metric $(i/2)^g\int\alpha\wedge\overline\alpha$ and $h_F(0)=0$. The paper takes the curves over
+$\overline{\mathbb Q}$ and $J(\Gamma)=\operatorname{Pic}^0(X(\Gamma))$, and notes that the stable
+height makes $h_F(\operatorname{Pic}^0(X))$ well defined; the statement takes models over
+$\mathbb Q$, or over a number field for $X(N)$, characterized by their function fields, with the
+Albanese form of the Jacobian, which restricts when it applies and does not strengthen it. Von
+Känel proves the lemma from Javanpeykar's Theorem 1.1.1, the bound for curves with a Belyi map that
+this statement replaces, and the index and genus formulas of Diamond and Shurman, through his
+(4.2). His proof leaves two steps implicit: that Javanpeykar's height has the normalization of §2.1,
+which a reading of Javanpeykar's definitions confirms, and the arithmetic of the step for $J_0(N)$,
+which is proved in Lean from the formulas he cites. No lawful copy of the published version was
+found, and the only lawful text, a 2014 preprint, numbers the lemma 5.2 and lacks those details,
+so the strictest count does not count the statement as published. Javanpeykar's theorem thus
+implies the statement mathematically,
+which is not proved here; the statement covers only the three modular families and does not imply
+Javanpeykar's. The proof reads only the bound for models of $X_1(N)$: with the existence of Néron
+models, Faltings' invariance of the height of a semistable Néron model under extension of the base
+field and the semistable reduction theorem, it gives the bound $13\cdot10^6N^{12}$ for the stable
+Faltings height of a Jacobian of positive dimension that the proof uses, and that step is proved
+here.
 """,
         src=r"""
+R. von Känel, *The effective Shafarevich conjecture for abelian varieties of
+$\mathrm{GL}_2$-type*, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8, with the stable Faltings
+height of §2.1, p. 5, the curves, (4.1) and (4.2) on p. 8, and the proof on p. 9; read in the
+publisher's version of record (DOI 10.1017/fms.2021.29, CC BY 4.0). The proof rests on
 A. Javanpeykar, *Polynomial bounds for Arakelov invariants of Belyi curves*, Algebra Number Theory 8
-(2014), Theorem 1.1.1, p. 90 (arXiv:1403.6404v1, p. 1), and §2.3, p. 98 (arXiv p. 9); the
-manuscript's citation. AI-read: arXiv:1403.6404v1, pp. 1 and 9, and p. 90; p. 98 not checked.
-Independence of the height: G. Faltings, Invent. Math. 73 (1983), 349–366; P. Deligne, Sém.
-Bourbaki 616 (1983/84); locators unverified.
+(2014), Theorem 1.1.1, p. 90, the manuscript's citation, and on F. Diamond and J. Shurman, *A First
+Course in Modular Forms*, GTM 228, §3.9. AI-read: a three-lens adversarial reading of page images of
+the version of record, 2026-11-28 (docs/research/vonkanel-lemma41-readings-1128.md); no person has
+read these pages.
 """,
     ),
     'pazukiCor13Upper': dict(
@@ -554,10 +598,10 @@ read by the locator audit. The level-$2$ coordinates are a risk (project note he
 The *Berger statement* is the following assertion. Let $E$ be a finite extension of $\mathbb Q_p$ inside $\overline{\mathbb Q}_p$ and $\rho:G_{\mathbb Q_p}\to\mathrm{GL}_n(E)$ a continuous representation, and let $V=E^n$, viewed as a representation of $G_{\mathbb Q_p}$ over $\mathbb Q_p$ of dimension $d=\dim_{\mathbb Q_p}V$. If $V$ is de Rham, that is, $\dim_{\mathbb Q_p}(B_{\rm dR}\otimes_{\mathbb Q_p}V)^{G_{\mathbb Q_p}}=d$, then $V$ is potentially semistable: there is a finite extension $K$ of $\mathbb Q_p$ inside $\overline{\mathbb Q}_p$ with $\dim_{B_{\rm st}^{G_K}}(B_{\rm st}\otimes_{\mathbb Q_p}V)^{G_K}=d$. Here $B_{\rm st}$ is the $\mathbb Q_p$-subalgebra of $B_{\rm dR}$ generated by $A_{\rm cris}$, $1/t$ and $\log[\tilde p]$: $A_{\rm cris}$ is the set of sums $\sum_{m\ge0}a_m\omega^m/m!$ in $B_{\rm dR}^+$ with $a_m\in A_{\rm inf}=W(\mathcal O_{\mathbb C_p}^\flat)$ tending to $0$ $p$-adically, where $\omega$ generates the kernel of $\theta:A_{\rm inf}\to\mathcal O_{\mathbb C_p}$; $t=\log[\varepsilon]$, where $\varepsilon=(1,\zeta_p,\zeta_{p^2},\dots)\in\mathcal O_{\mathbb C_p}^\flat$ is a compatible system of primitive $p$-power roots of unity; and $\log[\tilde p]=-\sum_{m\ge1}(1-[\tilde p]/p)^m/m$ for $\tilde p=(p,p^{1/p},\dots)$, Fontaine's $\log[\tilde p]$ with $\log_p(p)=0$. The assertion is made for every such $\omega$ and $\varepsilon$.
 """,
         caveat=r"""
-It is Berger's theorem, from his Inventiones paper (Théorème 0.6 in the arXiv version; the journal's theorem number is unverified), at the base field $\mathbb Q_p$ for representations of the form $E^n$, with potential semistability in Fontaine's sense: the representation becomes $B_{\rm st}$-admissible over a finite extension, admissibility meaning the equality of dimensions, with $B_{\rm st}$ taken as its image in $B_{\rm dR}$, as Fontaine describes it. Berger works over his own variant of $B_{\rm st}$ and states that it has the same $D_{\rm st}$ as Fontaine's; reaching Fontaine's ring from his is a step of the reading, not a theorem proved here, so the statement counts as a consequence of the print. Its de Rham condition is the one above because $B_{\rm dR}^{G_{\mathbb Q_p}}=\mathbb Q_p$, which is proved here. Colmez prints the conclusion in the stronger form of a basis (Théorème 0.1 of his 2008 paper); that form implies this statement, which is proved here, and the converse is proved here from two properties of $B_{\rm st}$ that make it $G_K$-regular, for every finite extension $K$ of $\mathbb Q_p$ in $\overline{\mathbb Q}_p$: the $G_K$-invariants of its field of fractions lie in $B_{\rm st}$, and a nonzero element $b$ of $B_{\rm st}$ with $\sigma(b)\in\mathbb Q_pb$ for every $\sigma\in G_K$ is a unit of $B_{\rm st}$. Both are in Fontaine's account of $B_{\rm st}$ (the locator is unverified); neither is proved here.
+It is Théorème 0.7 of Berger's Inventiones paper (Théorème 0.6 in the arXiv version), at the base field $\mathbb Q_p$ for representations of the form $E^n$, with potential semistability in Fontaine's sense: the representation becomes $B_{\rm st}$-admissible over a finite extension, admissibility meaning the equality of dimensions, with $B_{\rm st}$ taken as its image in $B_{\rm dR}$, as Fontaine describes it. Berger works over his own variant of $B_{\rm st}$ and states that it has the same $D_{\rm st}$ as Fontaine's; reaching Fontaine's ring from his is a step of the reading, not a theorem proved here. Its de Rham condition is the one above because $B_{\rm dR}^{G_{\mathbb Q_p}}=\mathbb Q_p$, which is proved here. Colmez prints the conclusion in the stronger form of a basis (Théorème 0.1 of his 2008 paper); that form implies this statement, which is proved here, and the converse is proved here from two properties of $B_{\rm st}$ that make it $G_K$-regular, for every finite extension $K$ of $\mathbb Q_p$ in $\overline{\mathbb Q}_p$: the $G_K$-invariants of its field of fractions lie in $B_{\rm st}$, and a nonzero element $b$ of $B_{\rm st}$ with $\sigma(b)\in\mathbb Q_pb$ for every $\sigma\in G_K$ is a unit of $B_{\rm st}$. Both are in Fontaine's account of $B_{\rm st}$ (the locator is unverified); neither is proved here.
 """,
         src=r"""
-L. Berger, *Représentations $p$-adiques et équations différentielles*, Invent. Math. 148 (2002), 219–284, the manuscript's citation; its theorem number in the journal is unverified. In arXiv math/0102179v3 it is Théorème 0.6 = Théorème 5.19, pp. 6 and 56. An earlier AI reading of the author copy, with no recorded hash or quote, gives Théorème 0.7, p. 6, proved as Corollaire 5.22, with Théorème 0.8 there Sen's theorem. The typeset journal pages are unread. Potential semistability in the sense of J.-M. Fontaine, *Représentations $p$-adiques semi-stables*, Astérisque 223 (1994), Exp. III: potential $B_{\rm st}$-admissibility, 5.6.1, p. 166; admissibility by dimension, 1.8.5, pp. 134–135; $B_{\rm st}$ inside $B_{\rm dR}$ as in J.-M. Fontaine, *Le corps des périodes $p$-adiques*, Astérisque 223 (1994), Exp. II, 4.2.4–4.2.5, p. 86. The basis form: P. Colmez, Astérisque 319 (2008), 117–186, Théorème 0.1, p. 118 (a corroborating record, not this row's source).
+L. Berger, *Représentations $p$-adiques et équations différentielles*, Invent. Math. 148 (2002), 219–284, the manuscript's citation: Théorème 0.7, p. 6, proved as Corollaire 5.22, p. 52, read in the author's post-referee copy (dated May 2002). Two refereed papers cite it as Théorème 0.7 of the journal paper (Diamond–Flach–Guo, Ann. Sci. ÉNS 37 (2004), p. 669; Ohkubo, Algebra Number Theory 7 (2013), p. 1978); in arXiv math/0102179v3 it is Théorème 0.6 = Théorème 5.19, pp. 6 and 56. The journal pages were not compared. Potential semistability in the sense of J.-M. Fontaine, *Représentations $p$-adiques semi-stables*, Astérisque 223 (1994), Exp. III: potential $B_{\rm st}$-admissibility, 5.6.1, p. 166; admissibility by dimension, 1.8.5, pp. 134–135; $B_{\rm st}$ inside $B_{\rm dR}$ as in J.-M. Fontaine, *Le corps des périodes $p$-adiques*, Astérisque 223 (1994), Exp. II, 4.2.4–4.2.5, p. 86. The basis form: P. Colmez, Astérisque 319 (2008), 117–186, Théorème 0.1, p. 118 (a corroborating record, not this row's source). AI-read: a three-lens adversarial reading of page images of the author copy, 2026-11-27 (docs/research/berger-thm07-readings-1129.md); no person has read these pages.
 """,
     ),
     'panThm104F': dict(
@@ -568,24 +612,38 @@ L. Berger, *Représentations $p$-adiques et équations différentielles*, Invent
 The *Fontaine–Mazur statement* is the following assertion. Let $p\ge5$ be a prime, $\iota_p:\overline{\mathbb Q}_p\to\mathbb C$ an isomorphism of fields, and $\rho:G_{\mathbb Q}\to\mathrm{GL}_2(\overline{\mathbb Q}_p)$ a continuous representation that is irreducible over $\overline{\mathbb Q}_p$, unramified outside finitely many primes and odd ($\det\rho(c)=-1$ for every complex conjugation $c$), and whose restriction to $G_{\mathbb Q_p}$ is potentially semistable in the sense of Fontaine and Hodge–Tate with two distinct Hodge–Tate weights. Then $\rho$ comes from a cuspidal eigenform up to twist: there are a nonzero cusp form $g$ of some weight on some $\Gamma_1(N)$, on which the diamond operators act through a character, that is an eigenvector of every Hecke operator $T_n$ with $n$ prime to $N$, with eigenvalues $\lambda_n(g)$; a continuous representation $\rho_g:G_{\mathbb Q}\to\mathrm{GL}_2(\overline{\mathbb Q}_p)$ attached to $g$ through $\iota_p$, in the sense that for all but finitely many primes $q\nmid N$ it is unramified at $q$ and every geometric Frobenius at $q$ has trace $\iota_p^{-1}(\lambda_q(g))$; a continuous character $\psi:G_{\mathbb Q}\to\overline{\mathbb Q}_p^\times$; and a matrix $P\in\mathrm{GL}_2(\overline{\mathbb Q}_p)$ with $\rho=\psi\cdot P\rho_gP^{-1}$. Each of the two local conditions is asked on some model $V=E^2$ of $\rho|_{G_{\mathbb Q_p}}$ over a finite extension $E$ of $\mathbb Q_p$ inside $\overline{\mathbb Q}_p$. *Hodge–Tate with two distinct weights* means that $\dim_E(V\otimes_{\mathbb Q_p}\mathbb C_p(w))^{G_{\mathbb Q_p}}$ is $1$ for two distinct integers $w$ and $0$ for every other $w$, where $\mathbb C_p(w)$ is $\mathbb C_p$ with $\sigma$ acting as $\chi_p(\sigma)^w\sigma$ for the cyclotomic character $\chi_p$, so that $\chi_p$ has Hodge–Tate weight $-1$. *Potentially semistable* means that for some finite extension $K$ of $\mathbb Q_p$ inside $\overline{\mathbb Q}_p$, $\dim_{B_{\rm st}^{G_K}}(B_{\rm st}\otimes_{\mathbb Q_p}V)^{G_K}=\dim_{\mathbb Q_p}V$, where $B_{\rm st}=B_{\rm cris}[\log[\tilde p]]$ is Fontaine's ring inside $B_{\rm dR}$, with $B_{\rm cris}=A_{\rm cris}[1/t]$ and $\log_p(p)=0$.
 """,
         caveat=r"""
-It is Theorem 1.0.4 of Pan, whose hypotheses are those of his Conjecture 1.0.1, taken for $p\ge5$; the print covers every odd $p$, with a further residual condition at $p=3$. A three-lens AI reading checked every clause against the arXiv version that the manuscript cites, with Pan's conventions: geometric Frobenius, Hodge–Tate weight $-1$ for the cyclotomic character, and a fixed $\iota_p$; the journal text has not been read. Potential semistability is Fontaine's notion: the representation becomes $B_{\rm st}$-admissible over a finite extension, admissibility meaning the equality of dimensions, with $B_{\rm st}$ taken as its image in $B_{\rm dR}$, as Fontaine describes it; that it does not depend on the model of $\rho$ is proved here, and so is the same for the Hodge–Tate condition. The conclusion asks only for the traces at almost every prime, which is weaker than the printed modularity. Pan obtains Theorem 1.0.4 by combining his results with work of Skinner–Wiles, Kisin and Hu–Tan.
+It is Theorem 1.0.4 of Pan, whose hypotheses are those of his Conjecture 1.0.1, taken for $p\ge5$; the print covers every odd $p$, with a further residual condition at $p=3$. A three-lens AI reading checked every clause against the arXiv version that the manuscript cites, with Pan's conventions: geometric Frobenius, Hodge–Tate weight $-1$ for the cyclotomic character, and a fixed $\iota_p$; that version is the author's last, posted after the journal registered the paper's DOI, and the journal's pages have not been compared. Potential semistability is Fontaine's notion: the representation becomes $B_{\rm st}$-admissible over a finite extension, admissibility meaning the equality of dimensions, with $B_{\rm st}$ taken as its image in $B_{\rm dR}$, as Fontaine describes it; that it does not depend on the model of $\rho$ is proved here, and so is the same for the Hodge–Tate condition. The conclusion asks only for the traces at almost every prime, which is weaker than the printed modularity. Pan obtains Theorem 1.0.4 by combining his results with work of Skinner–Wiles, Kisin and Hu–Tan.
 """,
         src=r"""
 L. Pan, *The Fontaine–Mazur conjecture in the residually reducible case*, J. Amer. Math. Soc. 35 (2022), 1031–1169, Theorem 1.0.4, read in arXiv:1901.07166v2, the version the manuscript cites: Conjecture 1.0.1, p. 2; Theorem 1.0.4, p. 5; conventions (geometric Frobenius, Hodge–Tate weight $-1$ for the cyclotomic character), pp. 6–7. The journal text and its numbering are unread. Potential semistability in the sense of J.-M. Fontaine, *Représentations $p$-adiques semi-stables*, Astérisque 223 (1994), Exp. III: potential $B_{\rm st}$-admissibility, 5.6.1, p. 166; admissibility by dimension, 1.8.5, pp. 134–135, under the regularity that 5.1.2(ii), p. 155, supplies for $B_{\rm st}$; $B_{\rm st}$ inside $B_{\rm dR}$ as in J.-M. Fontaine, *Le corps des périodes $p$-adiques*, Astérisque 223 (1994), Exp. II, 4.2.4–4.2.5, p. 86. AI-read: a three-lens adversarial reading of page images, 2026-11-26 (docs/research/pb-adversarial-readings.md).
 """,
     ),
-    'colmez1992DeRhamAbVar': dict(
-        group='p-adic-hodge', slug='colmez-p-adic-periods',
-        title="Colmez's p-adic periods of an abelian variety",
-        anchor='Colmez Theorem 5.2',
+    'milneThm71Projective': dict(
+        group='abelian-varieties', slug='abelian-varieties-are-projective',
+        title="Every abelian variety is projective",
+        anchor='Milne 1986 Thm 7.1',
         statement=r"""
-The *period statement* is the following assertion. Let $F$ be a finite extension of $\mathbb Q_p$, $\overline F$ an algebraic closure of $F$, $G_F=\operatorname{Gal}(\overline F/F)$, $A$ an abelian variety over $F$, $T_pA=\varprojlim_nA(\overline F)[p^n]$ its Tate module and $V_pA=\mathbb Q_p\otimes_{\mathbb Z_p}T_pA$, on which $G_F$ acts through its action on the points of $A$, and let $G_F$ act on $B_{\rm dR}$ through the restriction map $G_F\to G_{\mathbb Q_p}$ along an embedding of $\overline{\mathbb Q}_p$ in $\overline F$. Then there are a set $H$ and, for each $\omega\in H$, a $\mathbb Q_p$-linear map $P_\omega:V_pA\to B_{\rm dR}$ with the following properties: every value $P_\omega(u)$ lies in $B_{\rm dR}^+$; $P_\omega(\sigma u)=\sigma\bigl(P_\omega(u)\bigr)$ for every $\sigma\in G_F$ and $u\in V_pA$; and if $x\in B_{\rm dR}\otimes_{\mathbb Q_p}V_pA$ is sent to $0$ by the $B_{\rm dR}$-linear extension $b\otimes u\mapsto b\,P_\omega(u)$ of every $P_\omega$, then $x=0$.
+For every field $K$ and every abelian variety $A$ over $K$ there are $N$ and a closed immersion $A\to\mathbb P^N_K$ over $K$.
 """,
         caveat=r"""
-It is Théorème 5.2 (i)–(ii) of Colmez with $H$ the de Rham cohomology $H^1_{\rm dR}(A/F)$ and $P_\omega(u)=\int_u\omega$, the $p$-adic period of $\omega$ along $u$, extended $\mathbb Q_p$-linearly from $T_pA$ to $V_pA$. Of the printed theorem the statement keeps three clauses: the periods lie in $B_{\rm dR}^+$, they commute with the action of $G_F$, and the pairing is non-degenerate on the side of $T_pA$ once the scalars are extended to $B_{\rm dR}$. The extension to $V_pA$ uses the linearity in $u$, which the readings take from "bilinéaire" and from the proof on p. 640. The statement drops the identification of $H$ with de Rham cohomology, the linearity in $\omega$, the compatibility with the filtrations, part (iii) and the functoriality. Colmez works with a proper model $\mathcal X$ of $A$ over the integers $\mathcal O_F$ of $F$, and the periods do not depend on it. He builds $T_pA$ from $\mathcal X(\mathcal O_{\mathbb C_p})$, which he identifies with the points of $A$ over $\mathbb C_p$; for every proper model this identification, compatible with the action of $G_F$, is proved here, and so is the identification of the Tate module built from $\mathcal X(\mathcal O_{\mathbb C_p})$ with the one built from the points of $A$ over $\mathbb C_p$. On $p$-power torsion these points are the points over $\overline F$, since $A[p^n]$ is finite over $F$, and this identification, compatible with the action of $G_F$, is also proved here. The model step therefore reduces to the existence of a proper model of $A$ over $\mathcal O_F$, which is proved neither here nor in Mathlib.
+It is Milne's Theorem 7.1 in his survey in *Arithmetic Geometry*. Milne calls a variety projective when it has a very ample linear system (citing Hartshorne II 7.8.2), which gives the closed immersion. His proof treats an algebraically closed field first and then descends to any field. Here $\mathbb P^N_K$ is the base change of $\mathbb P^N_{\mathbb Z}$ (EGA II (4.1.1), (4.1.3)). Taking the closure of $A$ in $\mathbb P^N$ over the integers of a finite extension of $\mathbb Q_p$ gives a proper model of $A$, which Colmez's theorem below assumes. The page and wording of the 1986 printing were not checked; the author's retyped edition was read.
 """,
         src=r"""
-P. Colmez, *Périodes $p$-adiques des variétés abéliennes*, Math. Ann. 292 (1992), 629–644, Théorème 5.2 (i)–(ii), p. 639, with the standing hypotheses on pp. 629 and 638 and $B_{\rm dR}$ as in §2, p. 632; the proof is on pp. 639–641. AI-read: a three-lens adversarial reading of page images, 2026-11-26 (docs/research/tate-prints-adversarial-readings.md); no person has read these pages. For this step the manuscript's lemma on de Rham comparison and finite descent (`diophantine_zq.tex`, lines 10939–10973) cites Scholze's Corollary 1.8 and Milne's Theorem 12.1(a); this statement and the Hodge–Tate theorem of Tate and Raynaud (Fontaine's Théorème 2) replace those two citations.
+J. S. Milne, *Abelian varieties*, in G. Cornell, J. H. Silverman (eds.), *Arithmetic Geometry* (Storrs 1984), Springer (1986), 103–150, §7, Theorem 7.1 (author's retyped edition, p. 10); A. Grothendieck, EGA II, Publ. Math. IHÉS 8 (1961), (4.1.1) and (4.1.3), pp. 71–72.
+""",
+    ),
+    'colmez1992DeRhamAbVarModel': dict(
+        group='p-adic-hodge', slug='colmez-periods-on-a-proper-model',
+        title="Colmez's p-adic periods of an abelian variety, on a proper model",
+        anchor='Colmez 1992 Thm 5.2',
+        statement=r"""
+For every prime $p$, every finite extension $F$ of $\mathbb Q_p$, every abelian variety $A$ over $F$ and every proper model $\mathcal X$ of $A$ over $\mathcal O_F$, there is a family of $\mathbb Z_p$-linear maps from the Tate module of $\mathcal X(\mathcal O_{\mathbb C_p})$ to $B_{\mathrm{dR}}$, with values in $B^+_{\mathrm{dR}}$, compatible with the action of $\mathrm{Gal}(\bar F/F)$, whose extension of scalars to $B_{\mathrm{dR}}$ has no common kernel.
+""",
+        caveat=r"""
+It is Colmez's Théorème 5.2 (i)–(ii), in his own setting: a proper model of the abelian variety over the integers, points with coordinates in $\mathcal O_{\mathbb C_p}$, and $B^+_{\mathrm{dR}}$ built from $W(R)[1/p]$ as on p. 632. The de Rham cohomology is kept only as an index set; linearity in it, the filtration clause and the Riemann relation (iii) are dropped. The model is not required to be flat: replacing it by the closure of its generic fibre changes neither its points nor the statement. Given a proper model for every abelian variety, which Milne's theorem above supplies, it is equivalent to the row it replaces.
+""",
+        src=r"""
+P. Colmez, *Périodes p-adiques des variétés abéliennes*, Math. Ann. 292 (1992), 629–644, Théorème 5.2 (i)–(ii), p. 639 (setting p. 638; $B^+_{\mathrm{dR}}$ p. 632; proof pp. 639–641).
 """,
     ),
     'fontaine1982HTAbVar': dict(
@@ -602,18 +660,18 @@ It is Théorème 2 of Fontaine, which he credits to Tate and Raynaud and proves 
 J.-M. Fontaine, *Formes différentielles et modules de Tate des variétés abéliennes sur les corps locaux*, Invent. Math. 65 (1982), 379–409, Théorème 2 and its proof, p. 388, with the standing hypotheses in 0.1, p. 379, §1.1, p. 381, and §3, p. 387, and $T_p(X)$ as in 3.1, p. 388. AI-read: a three-lens adversarial reading of page images, 2026-11-26 (docs/research/tate-prints-adversarial-readings.md); no person has read these pages. For this step the manuscript's lemma on de Rham comparison and finite descent (`diophantine_zq.tex`, lines 10939–10973) cites Scholze's Corollary 1.8 and Milne's Theorem 12.1(a), and it states the Hodge numbers $2,2$ of $H^1_{\rm dR}(A/F)$ and the weights $0,0,-1,-1$ of the Tate module without a citation (lines 10996–10997). With Colmez's Théorème 5.2 this statement replaces the two citations, and Lean derives from the pair the de Rham property and the Hodge filtration of the dual of $V_pA$ that those lines use (`DeRhamScholze.TatePrints.vpDual_of_colmezFontaine`).
 """,
     ),
-    'afCharpolyDS965': dict(
+    'afConradThm514': dict(
         group='modular-galois', slug='shimura-af-frobenius',
         title="Frobenius on the Tate module of Shimura's abelian variety",
-        anchor='Diamond-Shurman 9.6.5 on Af',
+        anchor='Conrad 5.14 on Af',
         statement=r"""
-The *Frobenius statement on $A_f$* is the following assertion. Let $f\in S_2(\Gamma_1(N))$ be a newform with character $\chi$, $N\ge2$; let $X$, $P_0$ and $J$ be as in the [introduction](README.md), $T_p$ ($p$ prime) and $\langle d\rangle$ ($d\in(\mathbb Z/N)^\times$) Hecke operators on $J$ in the sense there, and $I_f$ the set of endomorphisms $h(T_p,\langle d\rangle)$ of $J$, for $h$ a polynomial with integer coefficients in noncommuting variables, one for each prime $p$ and each $d$, such that $h(a_p(f),\chi(d))=0$; a homomorphism $\phi$ from $J$ *kills $I_fJ$* when $\phi\circ u=0$ for every $u\in I_f$. Let $A$ be an abelian variety over $\mathbb Q$ with a surjective homomorphism $\pi:J\to A$ that kills $I_fJ$ and through which every homomorphism from $J$ to an abelian variety killing $I_fJ$ factors uniquely, and let $\theta:K_f\to\operatorname{End}^0(A)$ be a ring homomorphism such that, for every prime $p$, $\theta(a_p(f))$ is an endomorphism $e$ of $A$ with $\pi\circ T_p=e\circ\pi$, and, for every $d$, $\chi(d)$ lies in $K_f$ and $\theta(\chi(d))$ is an endomorphism $e$ of $A$ with $\pi\circ\langle d\rangle=e\circ\pi$. Suppose that $K_f$ is a number field. Let $\ell$ be a prime, $\lambda$ a place of $K_f$ above $\ell$ and $V_\lambda=K_{f,\lambda}\otimes_{\mathbb Q_\ell\otimes K_f}V_\ell(A)$, where $K_f$ acts on $V_\ell(A)$ through $\theta$, and suppose that $V_\lambda$ is finite-dimensional over $K_{f,\lambda}$. Then for every prime $p\nmid N\ell$, $\chi(p)$ lies in $K_f$ and every arithmetic Frobenius at $p$ acts on $V_\lambda$ with characteristic polynomial $x^2-a_p(f)x+\chi(p)\,p$ over $K_{f,\lambda}$.
+The *Frobenius statement on $A_f$* is the following assertion. Let $f\in S_2(\Gamma_1(N))$ be a newform with character $\chi$, $N\ge2$; let $X$, $P_0$ and $J$ be as in the [introduction](README.md), $T_p$ ($p$ prime) and $\langle d\rangle$ ($d\in(\mathbb Z/N)^\times$) Hecke operators on $J$ in the sense there, and $I_f$ the set of endomorphisms $h(T_p,\langle d\rangle)$ of $J$, for $h$ a polynomial with integer coefficients in noncommuting variables, one for each prime $p$ and each $d$, such that $h(a_p(f),\chi(d))=0$; a homomorphism $\phi$ from $J$ *kills $I_fJ$* when $\phi\circ u=0$ for every $u\in I_f$. Let $A$ be an abelian variety over $\mathbb Q$ with a surjective homomorphism $\pi:J\to A$ that kills $I_fJ$ and through which every homomorphism from $J$ to an abelian variety killing $I_fJ$ factors uniquely, and let $\theta:K_f\to\operatorname{End}^0(A)$ be a ring homomorphism such that, for every prime $p$, $\theta(a_p(f))$ is an endomorphism $e$ of $A$ with $\pi\circ T_p=e\circ\pi$, and, for every $d$, $\chi(d)$ lies in $K_f$ and $\theta(\chi(d))$ is an endomorphism $e$ of $A$ with $\pi\circ\langle d\rangle=e\circ\pi$. Suppose that $K_f$ is a number field, and let $\ell$ be a prime and $V_\ell(A)$ the rational Tate module of $A$, a module over $\mathbb Q_\ell\otimes_{\mathbb Q}K_f$ through $\theta$. Then $V_\ell(A)$ is free of rank $2$ over $\mathbb Q_\ell\otimes_{\mathbb Q}K_f$, and for every prime $p\nmid N\ell$, $\chi(p)$ lies in $K_f$ and every arithmetic Frobenius at $p$ acts on $V_\ell(A)$ with characteristic polynomial $X^2-(1\otimes a_p(f))X+1\otimes p\,\chi(p)$ over $\mathbb Q_\ell\otimes_{\mathbb Q}K_f$.
 """,
         caveat=r"""
-Diamond and Shurman's Theorem 9.6.5 asserts that there is a representation $\rho_{f,\lambda}$ in which Frobenius has this characteristic polynomial, and a paragraph after it, on the same page, identifies $\rho_{f,\lambda}$ for $k=2$ with the construction of their Section 9.5 on $V_\ell(A_f)$, which is $V_\lambda$. The statement asks for the polynomial on every $(A,\pi,\theta)$ with these properties of $A_f$, for newforms with $N\ge2$, and drops irreducibility and unramifiedness; that $K_f$ is a number field and that $V_\lambda$ is finite-dimensional are the print's presuppositions. A review rates it a consequence: the theorem is an existence statement, identified with $V_\lambda$ only in the text after it, and that the given Hecke operators and $I_f$ are Diamond and Shurman's rests on statements about the complex points and the Abel–Jacobi map of $X_1(N)$ that are not proved here. That $(A,\pi)$ is unique up to unique isomorphism, and $\theta$ determined by it, is proved here. A human reader has checked the theorem at $k=2$, the paragraph after it and Section 9.5 in a print copy of the corrected fourth printing (2016). Diamond and Shurman state the characteristic polynomial for $k=2$ without proof or citation, and Section 9.5 proves only that Frobenius satisfies it.
+It is Theorem 5.14 (Shimura) of Conrad's appendix to Ribet and Stein's lectures, without its first clause $\dim A_f=[K_f:\mathbb Q]$, asked of every $(A,\pi,\theta)$ with these properties of $A_f$. That $K_f$ is a number field is an input, which Conrad asserts, and his standing $N\ge5$ is no restriction, since $S_2(\Gamma_1(N))=0$ for $N<5$. Through the decomposition of $\mathbb Q_\ell\otimes_{\mathbb Q}K_f$ over the places of $K_f$ above $\ell$ and Mumford's theorem on torsion points, both proved here, the statement is equivalent to the form at each place $\lambda$ that the proof uses. That $(A,\pi)$ is unique up to unique isomorphism, and $\theta$ determined by it, is proved here; that the operators given in the sense of the introduction are Conrad's $(T_p)_*$ and $\langle d\rangle_*$ was checked by the readers on lattices, not proved here. Conrad omits the proofs of several compatibilities (his Theorem 5.1, and verifications he refers to his [18, Ch. 3]). The theorem was read in the authors' revised version of 2010 and checked against their version of April 2003, which agree; its number in the 2001 print is confirmed only by these two versions.
 """,
         src=r"""
-F. Diamond and J. Shurman, *A First Course in Modular Forms*, GTM 228, corrected fourth printing (2016), Theorem 9.6.5 and the paragraph after it, p. 404; Lemma 9.5.3, Theorem 9.5.4 and Exercise 9.5.2(a), in Section 9.5, pp. 397–402 (read by a human reader, Deicyde/diophantine-z-q#14 comment 7121091136); $A_f$ and the action of $K_f$, Definition 6.6.3 and Proposition 6.6.4 (AI-read).
+B. Conrad, *The Shimura construction in weight 2*, appendix to K. A. Ribet and W. A. Stein, *Lectures on Serre's conjectures*, in *Arithmetic Algebraic Geometry* (Park City, UT, 1999), IAS/Park City Math. Ser. 9, Amer. Math. Soc. (2001), 143–232, Theorem 5.14, with Definitions 5.6 and 5.13 and the standing $N\ge5$ (p. 63 of the appendix), read in the authors' revised version (2010), p. 73. AI-read: a three-lens adversarial reading, 2026-11-28 (docs/research/sga7-conrad-duke-readings-1128.md); no person has read these pages. The manuscript cites F. Diamond and J. Shurman, *A First Course in Modular Forms*, GTM 228, Theorem 9.6.5, p. 404, which states the polynomial for $k=2$ without proof (read by a human reader, Deicyde/diophantine-z-q#14 comment 7121091136).
 """,
     ),
     'carayolThmAFrob': dict(

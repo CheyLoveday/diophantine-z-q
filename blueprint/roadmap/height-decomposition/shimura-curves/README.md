@@ -22,10 +22,13 @@ curve with the moduli properties that it lists, and asserts nothing about the ex
 curve; the lists differ from one statement to another. A *proper smooth curve* over a base is a
 scheme over it that is proper and smooth of relative dimension $1$; it need not be connected.
 
-Of these four statements, three are published statements and one is a consequence of published
+Of these seven statements, six are published statements and one is a consequence of published
 theorems; none is proved here.
 
-- [Shimura's Main Theorem I on Y₃ in Deligne's form](shimura-main-theorem-y3.md)
 - [Buzzard's moduli problem at level V₁(5) is a projective curve over ℤ[1/30]](buzzard-v15-moduli-problem.md)
 - [An automorphism fixing a full level-5 structure is the identity](buzzard-lemma-2-2-level-5.md)
 - [A scheme smooth over a normal base is normal](smooth-over-normal-is-normal.md)
+- [Complex abelian surfaces with quaternionic multiplication, in lattice form](complex-qm-abelian-surfaces-voight.md)
+- [Complex QM abelian surfaces carry a compatible principal polarization](principal-polarization-qm-surfaces.md)
+- [A model on which Galois acts as on the moduli objects is canonical](moduli-model-is-canonical.md)
+- [The moduli map of the level-three Shimura curve is holomorphic](family-over-complex-shimura-curve.md)

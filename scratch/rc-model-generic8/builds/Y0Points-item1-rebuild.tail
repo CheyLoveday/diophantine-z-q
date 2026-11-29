@@ -1,0 +1,8 @@
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric7/Y0Points.lean:201:0: 'ZInQ.Manuscript.RC.ModelGeneric7.coverLevel_isUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric7/Y0Points.lean:202:0: 'ZInQ.Manuscript.RC.ModelGeneric7.Y0LevelPoints_comp_inclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric7/Y0Points.lean:203:0: 'ZInQ.Manuscript.RC.ModelGeneric7.exists_comp_inclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric7/Y0Points.lean:204:0: 'ZInQ.Manuscript.RC.ModelGeneric7.Y0LevelPoints_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric7/Y0Points.lean:205:0: 'ZInQ.Manuscript.RC.ModelGeneric7.Y0LevelPoints_algEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (9146 jobs).

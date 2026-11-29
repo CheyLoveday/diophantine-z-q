@@ -90,12 +90,7 @@ statements retain their scope.
 
 ## Known issues
 
-- The prior source audit (A052 in
-  `docs/theorem-application-audit/INVENTORY.md`) reports that
-  Jetchev–Kane has `N > 1` and prime-to-`ℓ₀` level, without a squarefree
-  assumption. Its scope does not, by itself, certify the manuscript's
-  wording “every `N` prime to `ℓ₀`” at `N = 1`; no level-one
-  application of that citation is made here. The audit separates the
+- Jetchev–Kane scope: the scope error is withdrawn (see `docs/research/rc-hcm-v21g.md`, Jetchev–Kane scope); it rested on the earlier `N > 1` record of audit row A052, which now reads `N ≥ 1` (arXiv v1 §1.1; the audit pins a copy by SHA256 but records no quote of §1.1, so UNVERIFIED). What stands either way: the cited source does not prove the class correspondence, because §2.5 refers to Ribet 1990 Prop. 3.3, which reports it without proof. The audit separates the
   class-set identification from the later theta and orientation arguments.
 - The manuscript switches its symbol `F`: tex 8379–8388 uses the
   prime-field action, while tex 8440–8446 uses quadratic-field Frobenius.

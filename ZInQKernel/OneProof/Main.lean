@@ -1,10 +1,11 @@
-import ZInQKernel.OneProof.H.TailZ111
+import ZInQKernel.OneProof.H.TailZ118
 import ZInQKernel.MainGreenTao
 import ZInQKernel.Contrib.OneProof.DeRhamRange
 import ZInQKernel.Contrib.OneProof.PoleCompletenessFromRCGenuineFinal
 import ZInQKernel.Contrib.OneProof.CasselsTatePairing
 import ZInQKernel.Contrib.RC53Assist.BCDTPrint.Descent
 import ZInQKernel.Contrib.OneProof.SilvermanRankOne
+import ZInQKernel.Contrib.OneProof.HRankV1.Assembly
 
 /-!
 # The whole proof in one theorem
@@ -169,8 +170,8 @@ fold-cm (the CM-branch package, cm-branch, cm-branch2, cox-lattice and cm-fold-r
 at +4 (Recommended)") replaced the base of the chain, NoCM (FS5, from González–Rotger's Thm 5.12 on `X₆`, its count and the
 `X₆` Kummer fibre), by the manuscript's CM branch (L581-631): the research field `gonzalezRotgerThm512X6RCF` is no longer
 read, and the CM-branch inputs `cmFibreSplit` (glue), `fowlerProp27`, `cmjDegree`, `cmPotentialGood` and `cmHeight62`
-(leaves pending review) became fields (of these only `cmHeight62` is still a field; the others were discharged or
-replaced by the folds below). `OpenResearchLeaves62` (`TailZ88`) is the new generation, and
+(leaves pending review) became fields (none of these is still a field; each was discharged or replaced by the folds
+below). `OpenResearchLeaves62` (`TailZ88`) is the new generation, and
 `HDec.HSyn.sixContactMin_of_open81` goes through the chain of `sixContactMin_of_open80` with the CM inputs threaded and the
 CM branch at its base (`Contrib/OneProof/CMBranchUC8.lean`, `OneProof/H/CMTopLive.lean`), the moduli row carried in its
 weak form (`R5ptProps` as `True`, `OneProof/H/CMR5*.lean`) and the bundles without the field (`OneProof/H/CMOpen.lean`);
@@ -311,6 +312,68 @@ chain and its vpdual-merge copy; the generations off the live route keep it. `Af
 existence, the coefficient recurrence and the finiteness of `K_f`: it is weaker than Shimura 1973 Theorem 1, and its
 proof is not a Lean proof of that theorem. No generation is added (22 → 21 assumptions).
 
+cmj-reroute-fold (`TailZ114`, `Contrib/OneProof/CMjReroute/README.md`) removes `cmjDegreePrint` without proving it.
+Its one reader on the live route, `CMBranch.faltingsHeight_le_bcm`, used it (as `cmjDegree`) only to bound the class
+number of the CM order `R` of the matrix-unit curve by `[L:ℚ]`, before Fowler's Prop. 2·7 at `n = D`. The copy chain
+`Contrib/OneProof/CMjReroute/Chain1` to `Chain4` (top `sixContactMin_of_open106_cmj`) applies Fowler at `n = 324` to a
+sub-order `R₀ ⊆ R` with at most `324` proper ideal classes (`CMjReroute.cmBranchOut_of_bl`):
+`CMjReroute.cmFibreSplitBL_of_liveInputs_nos` supplies `R₀` from the inputs of the CM split, as the order of the CM
+point of the fibre, whose ring class field has degree at most the number of points of a fibre of `Y₃ → P¹_j`, by
+Shimura's reciprocity law in `Y3Hodge.DeligneCanonicalModelY3EveryPrint`, which the chain derives from the rows that
+replaced the field `deligneCanonicalModelY3EveryPrint`. `OpenResearchLeaves85` is the new generation and
+`HDec.HSyn.sixContactMin_of_open107` the new top (33 → 32 assumptions).
+
+cmheight62-fold (`TailZ115`, autofold, fork PR #252, `Contrib/OneProof/CMHeight62Full/`) proves `cmHeight62` in Lean,
+with no hypotheses: `ZInQ.Contrib.CMHeight62Full.cmHeight62_unconditional` is `cmHeight62_of_step7'` applied to
+`step7_unconditional`, the bound `|N_{L/ℚ} D| ≤ N(J)^12` for a proper smooth group model, from a local comparison at
+every finite place (`CMHeight62Full/FinalAssembly.lean`). No leaf enters. `OpenResearchLeaves86` is the new generation
+and `HDec.HSyn.sixContactMin_of_open108` the new top (32 → 31 assumptions).
+
+y3-milne-1128 (`TailZ116`, fork PR #261, `Contrib/OneProof/DelignePrintShapedMilne/`) builds its generation from the cmj
+chain's `OpenResearchLeaves83CMJ`: `deligneCanonicalModelY3EveryPrint` is filled by
+`DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_milne` from `voightQMComplexModuliPrint` and four rows from
+Boutot–Carayol (Astérisque 196–197, III 1.4 and Prop. (1.5)) and Milne (Clay Math. Proc. 4, Thm 14.8 and §14), and
+`cmHeight62` by `cmHeight62_unconditional`; `cornutVatsalCMReciprocityPrint` and `fineModuliCanonicalModelGlue` leave.
+`OpenResearchLeaves87` is the new generation and `HDec.HSyn.sixContactMin_of_open109` the new top (31 → 33 assumptions).
+
+glue-leaves-1128 (`TailZ117`, autofold, fork PRs #223, #224, #232) replaces three fields by equivalent printed leaves,
+at the same count: `silverbergZarhinThm34` by `silverbergZarhinThm34Printed` (SGA 7 I, Exp. IX, Th. 3.6, the Néron
+model taken as given; `ZInQ.OneProof.SZ34Printed.silverbergZarhinThm34_iff_printed`), `afCharpolyDS965` by
+`afConradThm514` (Conrad's Theorem 5.14 in the appendix to Ribet–Stein; `AfTateLam.Conrad.afCharpolyDS965_iff_conrad`)
+and `gaudronRemondSec9LowerGR1Weak` by `gaudronRemondDuke163Bost` (Gaudron–Rémond, Duke 163, p. 2101, for g ≥ 1, with
+g = 0 proved; `ZInQ.GRDuke163.gaudronRemondDuke163Bost_iff`). `OpenResearchLeaves88` is the new generation and
+`HDec.HSyn.sixContactMin_of_open110` the new top (33 → 33 assumptions).
+
+vonkanel-modulihol-1129 (`TailZ118`, fork PRs #271, #278, #279, #280 and #281; `Contrib/OneProof/VonKanelJ1/`,
+`Contrib/OneProof/VonKanelReroute/`, `Contrib/OneProof/DelignePrintShapedMilne/ModuliHol.lean` and
+`Contrib/OneProof/ModuliHolReroute/`) makes two replacements. First, `javanpeykarThm111An` is replaced by
+`vonKanelLemma41Print` (von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1). The new row does not imply the old
+one, so the fold re-roots: `VonKanelReroute/Chain1` to `Chain9` copy the 52 bundles and 124 theorems that carry the
+field, with the field replaced, down to the consumer `CMBranch.nonCMBranch_of_u_y3c_nos`, which now reads
+`G0Split.JavanpeykarJ1` from `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F` (Néron-model existence,
+`faltingsSemistableHeightBC` and the semistable reduction theorem). Second, `milneShimuraFamilyPrint` and
+`boutotCarayolRepresentabilityPrint`, which the chain reads only together, in `DelignePSMilne.holFamily_of_prints`, are
+replaced by its conclusion `moduliMapHolomorphic` (`DelignePSMilne.ModuliMapHolomorphic`: the moduli map of every fine
+moduli curve over ℚ is holomorphic in τ), proved from them by `DelignePSMilne.moduliMapHolomorphic_of_prints`;
+`deligneCanonicalModelY3EveryPrint` is then filled by `DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_hol` through
+the copy chain `ModuliHolReroute/Chain1`, whose top `sixContactMin_of_open110_vk_h` this generation converts to.
+`OpenResearchLeaves89` is the new generation and `HDec.HSyn.sixContactMin_of_open111` the new top (33 → 32
+assumptions).
+
+The rank fold (hrank-v1-1129; `Contrib/OneProof/PoleRCPointHyp.lean`, `Contrib/OneProof/SilvermanPointHyp.lean`,
+`Contrib/OneProof/HRankTwist/` and `Contrib/OneProof/HRankV1/`, fork PRs #292, #293, #295 and #297–#301) replaces
+the root argument `hRank`, Silverman's rank-one forward implication (Appendix C, Evidence 16.5.5), by eight printed
+inputs:
+`bcdtThmAPrinted` (Breuil, Conrad, Diamond and Taylor, J. Amer. Math. Soc. 14 (2001), Theorem A, with condition (2)
+of the Introduction), `gzThm73NonTorsionAtLevel` (Gross and Zagier, Invent. Math. 84 (1986), Theorem (7.3) of
+Chapter I, proved in Chapter V), `ddtProp212a` and `ddtThm31ae` (Darmon, Diamond and Taylor, Current Developments
+in Mathematics 1995, Proposition 2.12(a) and Theorem 3.1(a), (e)), `serre1972Sec56a` and `serre1972Sec41Rem2Trace`
+(Serre, Invent. Math. 15 (1972), §5.6 a) and §4.1, Remarques 2)), `alThm3` (Atkin and Lehner, Math. Ann. 185
+(1970), Theorem 3) and `tate1974Thm2` (Tate, Invent. Math. 23 (1974), Theorem 2). From them and the research
+bundle's `carayolThmAFrob`, `HRankV1.poleCompleteness_of_rows` proves pole completeness through
+`PoleRC.PoleRCPointHyp`, a point of infinite order on each curve `E_ℓ` of analytic rank one, which suffices for
+the pole construction (#292). The eight inputs are root hypotheses outside the H part (32 → 39 assumptions).
+
 The hypotheses of `frozenTarget` are therefore exactly the open statements. Discharging one means replacing a field or
 hypothesis by its proof; the theorem's statement then loses that hypothesis.
 -/
@@ -318,18 +381,30 @@ hypothesis by its proof; the theorem's statement then loses that hypothesis.
 namespace ZInQ.OneProof
 
 /-- **Theorem 1.1, from every statement still open:** the open H bundles, the manuscript's Theorem 5.3 over
-its genuine Selmer condition, the Cassels–Tate pairing on the curves `E_ℓ`, and Silverman's rank-one forward
-implication (Appendix C, Evidence 16.5.5). Pole completeness (Theorem 5.2) uses only these last three inputs. -/
+its genuine Selmer condition, the Cassels–Tate pairing on the curves `E_ℓ`, and eight printed inputs that, with the
+research bundle's `carayolThmAFrob`, give a point of infinite order on each curve `E_ℓ` of analytic rank one
+(Breuil–Conrad–Diamond–Taylor's Theorem A, Gross–Zagier's Theorem (7.3), Darmon–Diamond–Taylor's Proposition
+2.12(a) and Theorem 3.1, Serre's results of 1972 on inertia and on Frobenius traces, Atkin–Lehner's Theorem 3,
+Tate's Theorem 2 of 1974). Pole completeness (Theorem 5.2) uses Theorem 5.3, the Cassels–Tate pairing, the eight
+printed inputs and the research bundle's `carayolThmAFrob`. -/
 theorem _root_.ZInQ.OneProof.frozenTarget
-    (r : HDec.HSyn.OpenResearchLeaves83) (t : HDec.HSyn.OpenTextbookLeaves18) (l : HDec.HSyn.OpenAddedLeaves30)
+    (r : HDec.HSyn.OpenResearchLeaves89) (t : HDec.HSyn.OpenTextbookLeaves18) (l : HDec.HSyn.OpenAddedLeaves31)
     (hRC : ZInQ.Manuscript.SelmerTwoPower.RestrictedConverseGenuine)
     (hCT : ZInQ.Manuscript.PoleS12.CasselsTatePairingCurves)
-    (hRank : ZInQ.Manuscript.PoleS12.SilvermanRank.SilvermanAEC_C_16_5_5_RankOne) :
+    (bcdtThmAPrinted : ZInQ.Manuscript.PoleS12.HRankTwist.BCDT.BCDTThmAPrinted)
+    (gzThm73NonTorsionAtLevel : ZInQ.Manuscript.PoleS12.HRankTwist.GZThm73NonTorsionAtLevel)
+    (ddtProp212a : ZInQ.Manuscript.PoleS12.HRankTwist.Local.DDTProp212a)
+    (serre1972Sec56a : ZInQ.Manuscript.PoleS12.HRankTwist.Local.Serre1972Sec56a)
+    (ddtThm31ae : ZInQ.Manuscript.PoleS12.HRankTwist.Local.DDTThm31ae)
+    (alThm3 : ZInQ.Manuscript.PoleS12.HRankTwist.Local.ALThm3)
+    (serre1972Sec41Rem2Trace : ZInQ.Manuscript.PoleS12.HRankTwist.Local.Serre1972Sec41Rem2)
+    (tate1974Thm2 : ZInQ.Manuscript.PoleS12.HRankTwist.Local.TateThm2) :
     ZInQ.FrozenTarget :=
   ZInQ.exists_bounded_integer_polynomial_defining_integers_of_sixContactMin_poleCompleteness
-    (HDec.HSyn.sixContactMin_of_open104 r t l)
-    (ZInQ.Manuscript.PoleS12.SilvermanRank.poleCompleteness_of_rankOne hRC hCT
-      (ZInQ.Manuscript.PoleS12.SilvermanRank.rankOne_of_aec hRank))
+    (HDec.HSyn.sixContactMin_of_open111 r t l)
+    (ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows bcdtThmAPrinted gzThm73NonTorsionAtLevel
+      ddtProp212a serre1972Sec56a ddtThm31ae alThm3 serre1972Sec41Rem2Trace tate1974Thm2 r.carayolThmAFrob
+      hRC hCT)
 
 end ZInQ.OneProof
 

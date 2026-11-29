@@ -7,7 +7,8 @@ comparison on double cosets and ELLIOT's modular special-fibre statements.
 The ramification, level, right operations and comparison on ideal classes
 are supplied by the join. In the Hecke comparison, every line indexing
 gives the same multiset of neighbour classes, including multiplicities.
-The citation itself supplies no level-one case.
+Whether the citation covers level one is UNVERIFIED (audit A052 now reads
+`N ≥ 1`), and it proves no case of the correspondence.
 
 The Heegner specialization stops at the comparison of the actual enhanced
 CM points and at the identification of the same evaluation map on the
@@ -112,11 +113,7 @@ match and lift; none of these pointwise inputs is a new print.
 
 ## Known issues
 
-- Citation scope error at tex 8468–8474: the manuscript says the
-  description allows every level prime to the ramified prime. The
-  existing source audit A052 records Jetchev–Kane's hypothesis as
-  `N > 1`, with general prime powers allowed. The citation does not
-  cover level one; this is a gap in its application there. The Lean
+- Citation scope at tex 8468–8474: the scope error is withdrawn (see `docs/research/rc-hcm-v21g.md`, Jetchev–Kane scope); it rested on the earlier `N > 1` record of audit row A052, which now reads `N ≥ 1` (arXiv v1 §1.1; the audit pins a copy by SHA256 but records no quote of §1.1, so UNVERIFIED). What stands either way: the cited source does not prove the class correspondence, because §2.5 refers to Ribet 1990 Prop. 3.3, which reports it without proof. The Lean
   constructor is conditional on explicit comparison data at the level
   in question and does not assert the comparison exists at level one.
 - The prime-field `F` used here acts on the quadratic model by an
@@ -128,7 +125,7 @@ match and lift; none of these pointwise inputs is a new print.
 
 - 8462–8465 — OK: the explicit ramified algebra and level order supply the corresponding fields.
 - 8465–8468 — OK: the adelic class and left-order identifications are supplied by `classesEquiv` and `classGEquiv`.
-- 8468–8474 — error: the cited source's scope omits `N = 1`. The comparison is supplied as a named input, with no level-one application.
+- 8468–8474 — unverified: the scope error is withdrawn (see `docs/research/rc-hcm-v21g.md`, Jetchev–Kane scope); it rested on the earlier `N > 1` record of audit row A052, which now reads `N ≥ 1` (arXiv v1 §1.1; the audit pins a copy by SHA256 but records no quote of §1.1, so UNVERIFIED). What stands either way: the cited source does not prove the class correspondence, because §2.5 refers to Ribet 1990 Prop. 3.3, which reports it without proof. The comparison is supplied as a named input, with no level-one application.
 - 8470–8473 — unverified: the quadratic-field coarse model is used as stated; a construction by scalar Frobenius is not formalized here.
 - 8476–8481 — unverified: the modular good model, specialized divisor class map and extended quotient are the ELLIOT inputs listed above.
 - 8481–8487, 9040–9042, 9067–9071 — gap filled: the adelic multiset gives the actual neighbour sum for every line indexing, with multiplicity; the imported divisor calculation removes the cusp term.

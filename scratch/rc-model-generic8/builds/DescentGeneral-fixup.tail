@@ -1,0 +1,10 @@
+ℹ [13596/13596] Built ZInQKernel.Contrib.OneProof.RC.ModelGeneric8.DescentGeneral (5.7s)
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/DescentGeneral.lean:176:0: 'ZInQ.Manuscript.RC.ModelGeneric8.reduceHom_changePoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/DescentGeneral.lean:177:0: 'ZInQ.Manuscript.RC.ModelGeneric8.Y0LevelPoints_residue_of_model' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/DescentGeneral.lean:178:0: 'ZInQ.Manuscript.RC.ModelGeneric8.variableChange_map_inv' depends on axioms: [propext, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/DescentGeneral.lean:179:0: 'ZInQ.Manuscript.RC.ModelGeneric8.ptRel_changePoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/DescentGeneral.lean:180:0: 'ZInQ.Manuscript.RC.ModelGeneric8.addOrderOf_changePoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/DescentGeneral.lean:181:0: 'ZInQ.Manuscript.RC.ModelGeneric8.mapAddSubgroup_zmultiples' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (13596 jobs).

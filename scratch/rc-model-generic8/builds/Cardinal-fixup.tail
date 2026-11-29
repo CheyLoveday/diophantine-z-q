@@ -1,0 +1,66 @@
+⚠ [11260/11260] Built ZInQKernel.Contrib.OneProof.RC.ModelGeneric8.Cardinal (72s)
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Cardinal.lean: imports `Mathlib.RingTheory.Algebraic.Cardinality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Cardinal.lean:46:0: automatically included section variable(s) unused in theorem `ZInQ.Manuscript.RC.ModelGeneric8.mk_wittVector`:
+  [Fact (Nat.Prime ell)]
+  [Field k]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime ell)] [Field k] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Cardinal.lean:65:0: automatically included section variable(s) unused in theorem `ZInQ.Manuscript.RC.ModelGeneric8.mk_fractionRing_wittVector`:
+  [CharP k ell]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP k ell] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Cardinal.lean:93:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Cardinal.lean:98:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Cardinal.lean:115:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Cardinal.lean:116:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Cardinal.lean:117:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Cardinal.lean:125:0: 'ZInQ.Manuscript.RC.ModelGeneric8.mk_wittVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Cardinal.lean:126:0: 'ZInQ.Manuscript.RC.ModelGeneric8.charZero_wittVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Cardinal.lean:127:0: 'ZInQ.Manuscript.RC.ModelGeneric8.mk_fractionRing_wittVector' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Cardinal.lean:128:0: 'ZInQ.Manuscript.RC.ModelGeneric8.mk_liftField' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Cardinal.lean:129:0: 'ZInQ.Manuscript.RC.ModelGeneric8.charZero_liftField' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Cardinal.lean:130:0: 'ZInQ.Manuscript.RC.ModelGeneric8.countable_qbar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Cardinal.lean:131:0: 'ZInQ.Manuscript.RC.ModelGeneric8.mk_residueAt_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Cardinal.lean:132:0: 'ZInQ.Manuscript.RC.ModelGeneric8.aleph0_le_mk_of_isAlgClosed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (11260 jobs).

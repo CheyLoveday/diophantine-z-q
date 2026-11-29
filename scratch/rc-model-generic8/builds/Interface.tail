@@ -1,0 +1,2 @@
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Interface.lean:55:0: 'ZInQ.Manuscript.RC.ModelGeneric7.atkinLevel_moduli_special' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (15181 jobs).

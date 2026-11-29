@@ -1,0 +1,10 @@
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Readings.lean:128:0: 'ZInQ.Manuscript.RC.ModelGeneric8.levelPointOfRat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Readings.lean:129:0: 'ZInQ.Manuscript.RC.ModelGeneric8.levelPointOfRat_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Readings.lean:130:0: 'ZInQ.Manuscript.RC.ModelGeneric8.Y0LevelPoints_levelPointOfRat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Readings.lean:131:0: 'ZInQ.Manuscript.RC.ModelGeneric8.levelPointOfRat_atkin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ZInQKernel/Contrib/OneProof/RC/ModelGeneric8/Readings.lean:132:0: 'ZInQ.Manuscript.RC.ModelGeneric8.Y0LevelPoints_atkinLevel_formulaSeam' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (13602 jobs).

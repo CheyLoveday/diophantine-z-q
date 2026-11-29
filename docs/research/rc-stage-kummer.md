@@ -52,7 +52,7 @@ The pointwise gap left here has the size of the two finite families of equations
 
 ## Known issues
 
-- Inherited citation scope error at tex 8468–8474: the Jetchev–Kane citation does not cover level one, as recorded in the existing source audit and in `docs/research/pm-adelic-join.md`. This lane does not apply it at level one.
+- Jetchev–Kane scope at tex 8468–8474: the scope error is withdrawn (see `docs/research/rc-hcm-v21g.md`, Jetchev–Kane scope); it rested on the earlier `N > 1` record of audit row A052, which now reads `N ≥ 1` (arXiv v1 §1.1; the audit pins a copy by SHA256 but records no quote of §1.1, so UNVERIFIED). What stands either way: the cited source does not prove the class correspondence, because §2.5 refers to Ribet 1990 Prop. 3.3, which reports it without proof. This lane does not apply it at level one.
 - The manuscript switches Frobenius notation: the map called $F^2$ at tex 8382 is called $F$ at tex 8444. Both mean arithmetic Frobenius over the quadratic residue field; the Lean detector consistently squares prime-field Frobenius.
 - The old selector's default zero does not construct a datum, and its globally specified `jgen` cannot simply be reused after filling holes. The optional selector adapter updates that index and proves the precise agreement needed on the old prepared simple zeros.
 - Cornut–Jetchev's cited external locators are UNVERIFIED here. The existing print and its geometric scope are unchanged.
@@ -63,7 +63,7 @@ The pointwise gap left here has the size of the two finite families of equations
 - Tex 8374, 8437 — OK: the Chebotarev congruence at precision at least two gives $\ell_0 \equiv 3 \pmod 4$.
 - Tex 8378–8391, 8439–8456 — OK: use the finite Kummer map and the invariant row, with inverse torsion specialization on the same residue group.
 - Tex 8392–8398, 8457–8459 — gap filled (c): the shared family's whole witness entry matches the split twist map in the wiring, so its existing cocycle proof applies.
-- Tex 8468–8474 — error: the cited scope does not include level one.
+- Tex 8468–8474 — unverified: the scope error is withdrawn (see `docs/research/rc-hcm-v21g.md`, Jetchev–Kane scope); it rested on the earlier `N > 1` record of audit row A052, which now reads `N ≥ 1` (arXiv v1 §1.1; the audit pins a copy by SHA256 but records no quote of §1.1, so UNVERIFIED). What stands either way: the cited source does not prove the class correspondence, because §2.5 refers to Ribet 1990 Prop. 3.3, which reports it without proof.
 - Tex 8476–8479 — unverified: commutation of the actual specialized parametrization with reduction stays a pointwise input.
 - Tex 9205–9209 — OK: the product of the Legendre symbols yields the inert discriminant.
 - Tex 9265 — gap filled (c): use the common absolute place and contract via embeddings compatible with the witness and the given complex data.
