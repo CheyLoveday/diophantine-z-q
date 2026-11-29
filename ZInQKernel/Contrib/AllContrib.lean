@@ -3825,3 +3825,5 @@ import ZInQKernel.Contrib.OneProof.VonKanelJ1.Arith
 import ZInQKernel.Contrib.OneProof.HeightModelM.DJSBost
 import ZInQKernel.Contrib.OneProof.PoleRCPointHyp
 import ZInQKernel.Contrib.OneProof.SilvermanPointHyp
+import ZInQKernel.Contrib.OneProof.HRankV1.Curve
+import ZInQKernel.Contrib.OneProof.HRankV1.LFunctionEuler
