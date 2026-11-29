@@ -1,0 +1,7 @@
+DISCHARGES [OpenResearchLeaves89.egaIV1757SmoothNormal] by Y3Buzzard.SmoothNormal.egaIV17_5_7_proof
+  still assumes: []
+  axioms: [propext, Classical.choice, Quot.sound]
+DISCHARGES [OpenResearchLeaves89.buzzardLemma22Full5] by Y3Buzzard.buzzardLemma22Full5_of_xdv15
+  still assumes: [Y3Buzzard.XDV15.BuzzardXDV15Lit, Y3Buzzard.MilneProp207 5, Y3Buzzard.MilneRem84]
+  axioms: [propext, Classical.choice, Quot.sound]
+#discharges: 39 open hypotheses, 26543 theorems checked, 691 discharge one

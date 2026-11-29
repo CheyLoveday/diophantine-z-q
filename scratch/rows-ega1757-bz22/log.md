@@ -48,3 +48,9 @@ Remaining bundle-path links (traced from the brief, unchanged at this base since
 - Y3Buzzard.buzzardLemma22Full5_of_xdv15 (hL : XDV15.BuzzardXDV15Lit) (hM5 : MilneProp207 5) (hR : MilneRem84) : BuzzardLemma22Full5 (ZInQKernel/Contrib/OneProof/RowsEga1757Bz22/BuzzardLemma22.lean). Built first try (lake build, Build completed successfully).
 - axioms: both depend on [propext, Classical.choice, Quot.sound].
 - scratch/rows-ega1757-bz22/NoUnusedHyps.lean: the same proof for the statement without [IsAlgClosed k], Function.Injective A.iota and IsMonHom θ.hom compiles (no output): none of the three is used.
+
+## Checks
+
+- Discharge check (scratch/rows-ega1757-bz22/Discharges.lean, one run): DISCHARGES [OpenResearchLeaves89.egaIV1757SmoothNormal] by Y3Buzzard.SmoothNormal.egaIV17_5_7_proof (still assumes: []); DISCHARGES [OpenResearchLeaves89.buzzardLemma22Full5] by Y3Buzzard.buzzardLemma22Full5_of_xdv15 (still assumes: [Y3Buzzard.XDV15.BuzzardXDV15Lit, Y3Buzzard.MilneProp207 5, Y3Buzzard.MilneRem84]); summary "#discharges: 39 open hypotheses, 26543 theorems checked, 691 discharge one" (baseline 689 = recorded).
+- autofold dry run (scratch/rows-ega1757-bz22/autofold.json): strict count: 26/3 on 29 -> 24/3 on 27; strictest 23/6 -> 21/6 (new bundle OpenResearchLeaves90).
+- scan_contrib.py on both Lean files: 0 likely, 0 possible hits.
