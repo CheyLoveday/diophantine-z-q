@@ -39,6 +39,14 @@ that replaces an older one says so, and the older line stays.
 - 2026-11-29 (delegated): An error that a reader finds in a printed proof, and repairs, stays in the row's strictest
   residual until the repair is printed or proved in Lean (first: `gaudronRemondDuke163Bost`, the choice of theta
   coordinates on p. 397 of the proof of Gaudron-Rémond's Corollaire 8.4).
+- 2026-11-29 (delegated): Source access. The AI agents reading sources honour each host's robots.txt: cambridge.org
+  (including Crossref and text-mining links into it, and search-tool views of its pages), intlpress.com and
+  zbmath.org's web pages are not used; api.zbmath.org, which has no robots.txt, may be used for occasional lookups;
+  arXiv only through arxiv.org/abs and arxiv.org/pdf, with its crawl delay. A copy fetched against a host's rule is
+  no longer cited. If the article is openly licensed, its rating stands on the text until a lawful copy is found,
+  and the strictest count rests only on a lawfully obtained copy (first: `vonKanelLemma41Print`); if it is not
+  openly licensed, the rating is re-based on lawful evidence or reverted (first: `carayolThmAFrob`'s definition,
+  re-sourced to Pálfy).
 - 2026-11-28 (delegated): Journal text. An author-posted copy counts as the copy read when it is the version of record
   or the author's final version, posted at or after acceptance, and the statement's number in the journal version is
   confirmed by an independent record of that version (the publisher's page or preview, Crossref, zbMATH or
