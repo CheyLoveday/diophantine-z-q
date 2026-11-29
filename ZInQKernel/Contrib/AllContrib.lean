@@ -3857,3 +3857,4 @@ import ZInQKernel.Contrib.OneProof.HRankV1.CarayolAbstract
 import ZInQKernel.Contrib.OneProof.HRankV1.Assembly
 import ZInQKernel.Contrib.OneProof.HRankTwist.BCDTCuspBound
 import ZInQKernel.Contrib.OneProof.SerreTate.TorsionFreeKernel
+import ZInQKernel.Contrib.OneProof.SerreTate.WeierstrassSingular
