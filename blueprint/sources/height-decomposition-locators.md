@@ -203,8 +203,9 @@ record; the proof: É. Gaudron and G. Rémond, *Théorème des périodes et degr
 Comment. Math. Helv. 89 (2014), 343–403, Corollaire 8.4, p. 400, attributed there to Bost, with the
 height of §2.3, p. 351, and the normalization and the weakening on p. 352. The manuscript cites the
 Duke paper, §9, proof of Lemme 9.1, p. 2098. AI-read: three-lens adversarial readings of page
-images, 2026-11-27 and 2026-11-28 (docs/research/sga7-conrad-duke-readings-1128.md and
-docs/research/item-m-adversarial-readings.md); no person has read these pages.
+images, 2026-11-27, 2026-11-28 and 2026-11-29, the last of the proof of Corollaire 8.4
+(docs/research/sga7-conrad-duke-readings-1128.md, docs/research/item-m-adversarial-readings.md and
+docs/research/gr1-cor84-proof-1129.md); no person has read these pages.
 
 ## von Kanel bound
 

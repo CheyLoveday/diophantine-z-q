@@ -31,12 +31,15 @@ it to Bost; they use it again on pp. 2098 and 2102, and on p. 2098 they cite for
 of their *Théorème des périodes et degrés minimaux d'isogénies*. That corollary states
 $h(A)\ge-\frac g2\log(2\pi)$ for their height $h=h_F+\frac g2\log\pi$ of a semi-abelian model, that
 is $h_F(A)\ge-\frac g2\log(2\pi^2)$, and $\frac12\log(2\pi^2)<\frac32$, a weakening they make on p.
-352. The statement is thus printed, and its proof is in the cited corollary; the strictest count
-does not count an attributed sentence as published. The case $g=0$, which the print leaves out, is
-proved here (the height is then $0$), so the statement is equivalent to the bound for every $g$, the
-form the proof uses. They print no formula for the normalized Arakelov degree, and the standard one
-is used here. The model is not required to be commutative; that it is, is proved in Lean, and so are
-the passage from stalks to global sections, one identity of wedges in the Hodge line, and the
+352. The statement is thus printed, and its proof is in the cited corollary, which Gaudron and
+Rémond prove in the appendix of that paper from their Théorème 8.1, Bost's theorem, of which they
+give the first published proof. Its proof states one choice of theta coordinates too strongly; the
+repair, by a two-torsion translation, is a reader's and is not printed, so the strictest count does
+not count the statement as published. The case $g=0$, which the print leaves out, is proved here
+(the height is then $0$), so the statement is equivalent to the bound for every $g$, the form the
+proof uses. They print no formula for the normalized Arakelov degree, and the standard one is used
+here. The model is not required to be commutative; that it is, is proved in Lean, and so are the
+passage from stalks to global sections, one identity of wedges in the Hodge line, and the
 identification of the stalk formula and the global sections used here with those of the sheaf of
 relative differentials. With the constructibility statement of EGA IV (9.7.7), the statement implies
 the same bound for the stable Faltings heights of this section, built from Néron models, and this
