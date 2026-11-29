@@ -6,12 +6,11 @@ import Mathlib
 Source: J. W. S. Cassels, *Arithmetic on curves of genus 1. IV. Proof of the Hauptvermutung*,
 J. reine angew. Math. 211 (1962), pp. 104–105.
 
-Lemma 4.1 (p. 104) reads: "Let q be a prime. A necessary and sufficient condition for a
-ξ ∈ Ш to be divisible by q in Ш is that l(ξ, η) = 0 for all η ∈ Ш with qη = 0."
-The proof of Theorem 1.1 (p. 105) passes from this to the full criterion: "the quotient
-group Ш / qШ is finite. Hence the q-primary part Ц(q) of Ц is a finite group", then
-"the map of Ц(q) into X(Ц(q)) is an isomorphism so far as elements of order q are
-concerned. It now readily follows that it is an isomorphism of the complete group Ц(q)".
+Lemma 4.1 (p. 104) characterizes divisibility of ξ by a prime q in Ш by the vanishing
+of l(ξ, η) for every η in Ш killed by q. On p. 105, Cassels invokes the finiteness of
+Ш/qШ (footnote 26), passes to the finite q-primary part Ц(q) of Ш/Ч, and extends the
+character-map isomorphism from its q-torsion to the whole group. The Lean argument
+below proves the resulting divisibility criterion by a different route.
 
 ## What is proved
 
@@ -21,8 +20,9 @@ and such that the nontrivial direction of Lemma 4.1 holds for every prime `q`. T
 natural `m > 0` and every `η`, if `l ξ η = 0` for all `ξ` with `m • ξ = 0`, then `η = m • H`
 for some `H`. This is the criterion of Theorem 1.1 (p. 95) with `η` in the second slot.
 
-`cassels_thm11_criterion` is the same statement with the torsion hypothesis on `S` kept,
-in the binding shape of the project row. The torsion hypothesis is not needed by the proof.
+`cassels_thm11_criterion` keeps the torsion hypothesis natural for Ш, although this
+proof does not use it. Its conclusion is the criterion clause of the project row;
+the supplied pairing and its alternation proof give the other components of that row.
 
 The target type is written literally as `ℚ ⧸ AddSubgroup.zmultiples (1 : ℚ)`, so the
 statements apply to the project's `QZ` (an `abbrev` for that type) by `rfl`.
@@ -394,9 +394,10 @@ theorem criterion_of_lemma41 (hskew : ∀ ξ, l ξ ξ = 0)
 
 end Pairing
 
-/-- Cassels IV, p. 105: Lemma 4.1 for all primes, with `Ш` torsion and `Ш/qШ` finite,
-gives the criterion of Theorem 1.1 for every `m > 0`. The pairing takes values in
-`ℚ ⧸ AddSubgroup.zmultiples (1 : ℚ)`, which is the project's `QZ` by `rfl`. -/
+/-- Cassels IV, pp. 104–105: the divisibility direction of Lemma 4.1 for each prime,
+alternation, and finiteness of `Ш/qШ` imply the criterion clause of Theorem 1.1 for
+all `m > 0`. Torsion is retained to reflect the setting of `Ш`, but the proof does
+not use it. The value group is definitionally the project's `QZ`. -/
 theorem cassels_thm11_criterion {S : Type*} [AddCommGroup S]
     (l : S →+ S →+ (ℚ ⧸ AddSubgroup.zmultiples (1 : ℚ)))
     (hskew : ∀ ξ, l ξ ξ = 0)
