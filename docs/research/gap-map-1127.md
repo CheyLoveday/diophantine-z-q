@@ -77,7 +77,7 @@ it cannot remove the step.
 - **even_upper** (`EvenUpperRC11Inputs`, Wiring/EvenUpper3.lean:45). The even upper bound (3.3b) (tex
   2295–2341, 10079–10129). `rc11Inputs_of_sourceFamily` (EvenUpperCubes/Application.lean:253) proves the cubes
   and (3.3a) from `SourceFamily`, `SourceRules` and (3.2). (3.2) stops at the retained Kato class
-  (`Even.AppEFromKato`, Even/KatoBridge.lean:39; rc-appE-32-fixed.md). The second Kato reroute lane's work branch, unmerged,
+  (`Even.AppEFromKato`, Even/KatoBridge.lean:39; rc-appE-32-fixed.md). The second Kato reroute lane's unmerged work branch
   (52476d1ac) has a conditional route; Kato 2004 at 2 keeps the gap of issue #168. Flag: the level N₀ is
   existential, and N₀ = 0 makes the families constant (EvenUpper3.lean:20-23).
 - **odd_staged** (`OddStagedInstance`, StageData.lean:198). The odd objects of (3.4), the visibility models and
