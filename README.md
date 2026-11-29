@@ -36,13 +36,14 @@ six-contact height estimate (the manuscript's Theorem 4.1). They differ in how t
 (Theorem 5.2).
 
 - **Elliot's route**, the proof on `main`, uses the manuscript's own pole polynomial, with
-  curves y² = x(x − ℓ)(x + 3ℓ), and proves pole completeness from three statements:
+  curves y² = x(x − ℓ)(x + 3ℓ), and proves pole completeness from:
   - the manuscript's restricted converse theorem (Theorem 5.3);
   - the Cassels–Tate pairing on the curves of Theorem 5.3 (Poonen–Stoll's statement of Cassels' theorem, the print
     the manuscript cites for its Lemma 5.4; Lean proves Lemma 5.4 from it);
-  - the forward rank-one implication in Silverman, *The Arithmetic of Elliptic Curves*, 2nd ed., Appendix C,
-    Evidence 16.5.5, p. 453. This supplies just the Mordell–Weil rank conclusion of Lemma 5.5. It replaces the
-    two previous modularity and Kolyvagin inputs; the pole construction and the restricted converse are unchanged.
+  - eight printed theorems: Breuil–Conrad–Diamond–Taylor's Theorem A (modularity), Gross–Zagier's Theorem 7.3,
+    and local statements of Darmon–Diamond–Taylor, Serre, Atkin–Lehner and Tate. With Carayol's theorem on the
+    conductor, one of the height estimate's open statements, they give a point of infinite order on each curve
+    of analytic rank one, which is all the proof uses of Lemma 5.5.
 
   Theorem 5.3 stays one hypothesis of the main theorem. Separately,
   [#110](https://github.com/Deicyde/diophantine-z-q/pull/110) reduces it, along the manuscript's Sections 7–9 and

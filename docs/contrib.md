@@ -1,6 +1,6 @@
 # Contributed Lean modules (`ZInQKernel/Contrib/`)
 
-One row per group under `ZInQKernel/Contrib/`. `ZInQKernel/Contrib/AllContrib.lean` imports 9214 of the 13046 modules,
+One row per group under `ZInQKernel/Contrib/`. `ZInQKernel/Contrib/AllContrib.lean` imports 9459 of the 13046 modules,
 directly or through other modules, and no module of the eight groups `CloudB3E1Dihedral`, `CloudB3E1Moving`,
 `CloudB3E1NoCM`, `CloudB3E1RingClass`, `CloudB3E1TameKummer`, `CloudB3E1Torsion`, `CloudB3E2Norm` and `CloudR2Raynaud`;
 no CI job builds it. The description is the first heading of the group's main module (named in the table); for the

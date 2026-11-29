@@ -4,10 +4,13 @@ Reading packet for the three-lens reading of the hypothesis
 `HDec.HSyn.OpenResearchLeaves78.deligneCanonicalModelY3EveryPrint`, Lean statement
 `Y3Hodge.DeligneCanonicalModelY3EveryPrint` (`ZInQKernel/Contrib/OneProof/Y3HodgePrint.lean`).
 It is no longer open: y3-deligne-1127 (`ZInQKernel/OneProof/H/TailZ112.lean`) replaced the field
-by three rows, and y3-milne-1128 (`TailZ116.lean`) now fills it by
+by three rows, and y3-milne-1128 (`TailZ116.lean`) fills it by
 `DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_milne` from the five rows
 `voightQMComplexModuliPrint`, `boutotCarayolPolarizationPrint`,
 `boutotCarayolRepresentabilityPrint`, `milneShimuraFamilyPrint` and `milneCanonicalModelPrint`.
+vonkanel-modulihol-1129 (`TailZ118.lean`) replaced the third and fourth by their consequence
+`moduliMapHolomorphic`, and its route fills the field by
+`DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_hol` (`ModuliHolReroute/Chain1.lean`).
 
 **What this directory is.** Proved identifications between the objects in the Lean statement and
 the objects of the print, plus the leaf restated with the print's objects and proved equivalent
@@ -134,8 +137,8 @@ equivalence, and clauses 3, 4, 5 and U are weakenings of the print's statements.
 * `Similitude.lean` (Mathlib only): `QB R`, `psi`, `nrd`, `simGroup`, `simEquiv`,
   `mem_simGroup_iff`, `psi_simEquiv`, `baseChangeOf`, `IsStab`, `IsCongr`, `unit_iff`,
   `level_iff`, `rel_inv_iff`.
-* `LevelCompat.lean` (Mathlib only): `eq_smul_E0K` (ported from the branch
-  `wip/y3abu-strict`, head `e0197d03acee9946ebfa74617cf661ec77238665`, file
+* `LevelCompat.lean` (Mathlib only): `eq_smul_E0K` (ported from commit
+  `e0197d03acee9946ebfa74617cf661ec77238665`, file
   `ZInQKernel/Contrib/OneProof/ShimuraY3StrictLemmaP.lean`, section `LevelCompat`),
   `psi_eq_E0K`, `level_similitude`.
 * `Statement.lean`: the identifications at `ℚ` and `𝔸_f`, `DCRelPEL`, `DCRelDel`, the PEL form of

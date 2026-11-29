@@ -16,17 +16,21 @@ reciprocity from Milne's criterion for a model to be canonical. The sibling rout
 clauses from Cornut–Vatsal (T2b, `DelignePS.CornutVatsalCMReciprocityPrint`) and the statement W-a
 (`DelignePS.FineModuliCanonicalModelGlue`) instead.
 
-The chain uses it in `ZInQKernel/OneProof/H/TailZ116.lean` (imported by
-`ZInQKernel/OneProof/Main.lean`): `HDec.HSyn.openResearchLeaves83CMJ_of_OpenResearchLeaves87`
-fills the field `deligneCanonicalModelY3EveryPrint` of `HDec.HSyn.OpenResearchLeaves83CMJ` with
+The chain uses it. In `ZInQKernel/OneProof/H/TailZ116.lean`,
+`HDec.HSyn.openResearchLeaves83CMJ_of_OpenResearchLeaves87` fills the field
+`deligneCanonicalModelY3EveryPrint` of `HDec.HSyn.OpenResearchLeaves83CMJ` with
 `DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_milne`, applied to the fields
 `voightQMComplexModuliPrint`, `boutotCarayolPolarizationPrint`,
 `boutotCarayolRepresentabilityPrint`, `milneShimuraFamilyPrint` and `milneCanonicalModelPrint` of
-`HDec.HSyn.OpenResearchLeaves87`.
+`HDec.HSyn.OpenResearchLeaves87`. `TailZ118.lean` replaces the third and fourth of these by their
+consequence `moduliMapHolomorphic`; on its route,
+`HDec.HSyn.openResearchLeaves83CMJ_of_OpenResearchLeaves87_vk_h` (`ModuliHolReroute/Chain1.lean`)
+fills the field with `DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_hol` (`ModuliHol.lean`).
 
 ## Main results
 
-The declarations of `Bridges.lean` and `Prints.lean` are in namespace `DelignePSMilne`; those of
+The declarations of `Bridges.lean`, `Prints.lean` and `ModuliHol.lean` are in namespace
+`DelignePSMilne`; those of
 `Datum.lean` and `Freeness.lean` are in `DelignePSMilne.Datum` and `DelignePSMilne.Freeness`. No
 file of the directory contains `sorry` or an `axiom` declaration.
 
@@ -52,6 +56,13 @@ file of the directory contains `sorry` or an `axiom` declaration.
 * `agree_of_witness`: for a witness and such a `Ψ`, if `P` is a moduli object of `[z, g]`, `Q` one
   of `[z', g']`, and `Q` is a base change of `P` along `σ : ℂ ≃+* ℂ`, then
   `galPt σ (Ψ z g) = Ψ z' g'`. This is the hypothesis of M2 on the action of `Aut(ℂ)`.
+* `ModuliHol.lean`: the Prop `ModuliMapHolomorphic` says that for every witness `(Y, Φ)` and every
+  `Ψ` as in `holFamily_of_prints`, the map `τ ↦ Ψ(τ, g)` is holomorphic for every `g`. T2c″ and M1
+  together imply it (`moduliMapHolomorphic_of_prints`, by `holFamily_of_prints`).
+  `deligneCanonicalModelY3EveryPrint_of_hol` derives `Y3Hodge.DeligneCanonicalModelY3EveryPrint`
+  from T2a, T2c′, `ModuliMapHolomorphic` and M2, and
+  `deligneCanonicalModelY3EveryPrint_of_milne_hol` recovers the discharge from the five Props
+  through it.
 * `Datum.lean` (namespace `DelignePSMilne.Datum`), for `B = (2, -3)_ℚ` (`LeafQM.B`), its embedding
   `ι = BPAnalytic.QM.iota : B → M₂(ℝ)`, the involution `x* = RvQMPolar.dag x = μ⁻¹ x̄ μ` with
   `μ = 2j + ij`, and `S = Sd = diag(2 - √2, 6 + 3√2)`:
@@ -84,11 +95,16 @@ file of the directory contains `sorry` or an `axiom` declaration.
 | `Freeness.lean` | `Datum` | freeness of the action of `B^×` at level `K₃` |
 | `Prints.lean` | `DelignePrintShaped.Assembly` | the Props M1, T2c″, M2 with prints, identifications, dropped clauses |
 | `Bridges.lean` | `Prints`, `GAGAMorphism` | `compare_iso_P`, base change, holomorphy, `Aut(ℂ)`, the discharge |
+| `ModuliHol.lean` | `Bridges` | `ModuliMapHolomorphic`, `moduliMapHolomorphic_of_prints`, `deligneCanonicalModelY3EveryPrint_of_hol`, `deligneCanonicalModelY3EveryPrint_of_milne_hol` |
 
 `Datum.lean` and `Freeness.lean` are not imported by `Prints.lean`, `Bridges.lean` or any module
-outside the directory. The docstring of `MilneCanonicalModelPrint` cites
-`DelignePSMilne.Datum.exists_rat_trace_iota` for `E(G, X) = ℚ`, and `Freeness.lean` proves the
-freeness behind step 2 of the derivation listed in the docstring of `MilneShimuraFamilyPrint`.
+outside the directory. `ModuliHol.lean` is imported by `ZInQKernel/Contrib/AllContrib.lean`, by
+`ModuliHolReroute/Chain1.lean`, a copy of the top of the chain in which the one field
+`moduliMapHolomorphic` replaces `boutotCarayolRepresentabilityPrint` and `milneShimuraFamilyPrint`,
+and by `ZInQKernel/OneProof/H/TailZ118.lean`, which puts that copy on the route. The docstring of
+`MilneCanonicalModelPrint` cites `DelignePSMilne.Datum.exists_rat_trace_iota` for `E(G, X) = ℚ`, and
+`Freeness.lean` proves the freeness behind step 2 of the derivation listed in the docstring of
+`MilneShimuraFamilyPrint`.
 
 ## What is assumed
 
