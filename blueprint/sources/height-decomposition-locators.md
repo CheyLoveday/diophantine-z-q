@@ -202,10 +202,17 @@ Deicyde/diophantine-z-q#14 comment 7121091136).
 record; the proof: É. Gaudron and G. Rémond, *Théorème des périodes et degrés minimaux d'isogénies*,
 Comment. Math. Helv. 89 (2014), 343–403, Corollaire 8.4, p. 400, attributed there to Bost, with the
 height of §2.3, p. 351, and the normalization and the weakening on p. 352. The manuscript cites the
-Duke paper, §9, proof of Lemme 9.1, p. 2098. AI-read: three-lens adversarial readings of page
-images, 2026-11-27, 2026-11-28 and 2026-11-29, the last of the proof of Corollaire 8.4
-(docs/research/sga7-conrad-duke-readings-1128.md, docs/research/item-m-adversarial-readings.md and
-docs/research/gr1-cor84-proof-1129.md); no person has read these pages.
+Duke paper, §9, proof of Lemme 9.1, p. 2098. The bound as now read: R. de Jong and F. Shokrieh,
+*Faltings height and Néron–Tate height of a theta divisor*, Compositio Math. 158 (2022), 1–32, §1.3,
+Corollary, (1.7), p. 4, read in the version of record; J.-B. Bost, *Périodes et isogénies des
+variétés abéliennes sur les corps de nombres*, Sém. Bourbaki exp. 795, Astérisque 237 (1996), pp.
+118–119 and 155; M. Raynaud, *Hauteurs et isogénies*, Astérisque 127 (1985), Corollaire 2.1.3, p.
+207; P. Deligne, Sém. Bourbaki exp. 616, Astérisque 121–122 (1985), p. 27. AI-read: three-lens
+adversarial readings of page images, 2026-11-27, 2026-11-28 and 2026-11-29, the third of the proof
+of Corollaire 8.4 and the fourth of the chain above
+(docs/research/sga7-conrad-duke-readings-1128.md, docs/research/item-m-adversarial-readings.md,
+docs/research/gr1-cor84-proof-1129.md and docs/research/djs-bost-raynaud-lower-bound-1129.md); no
+person has read these pages.
 
 ## von Kanel bound
 
