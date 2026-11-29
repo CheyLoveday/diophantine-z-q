@@ -3846,3 +3846,8 @@ import ZInQKernel.Contrib.OneProof.HRankTwist.LocalChi
 import ZInQKernel.Contrib.OneProof.HRankTwist.LocalChiFinite
 import ZInQKernel.Contrib.OneProof.HRankTwist.LocalChiGeneral
 import ZInQKernel.Contrib.OneProof.HRankTwist.BCDTPrint
+import ZInQKernel.Contrib.OneProof.Ms7HK.TraceQuadratic
+import ZInQKernel.Contrib.OneProof.Ms7HK.TwoTorsionCore
+import ZInQKernel.Contrib.OneProof.Ms7HK.Frobenius
+import ZInQKernel.Contrib.OneProof.Ms7TS.Reduction
+import ZInQKernel.Contrib.OneProof.Ms7TS.Rational
