@@ -15,12 +15,14 @@ The chain uses the first two. In `Contrib/OneProof/PoleCompletenessFromRCGenuine
 `ZInQ.Manuscript.PoleS12.simultaneousConstruction` is
 `simultaneousConstruction_of matrixRealization dimThreeCount`, with
 `dimThreeCount := dimThreeCount_S12 localGoodUnram`.
-`PoleS12.SilvermanRank.poleCompleteness_of_pointHyp` (`Contrib/OneProof/SilvermanPointHyp.lean`)
-passes it to `PoleRC.poleCompleteness_of_crm`, and at c180eca2d `ZInQ.OneProof.frozenTarget`
-(`ZInQKernel/OneProof/Main.lean`) obtains pole completeness from that theorem through
-`PoleS12.HRankV1.poleCompleteness_of_rows` (`Contrib/OneProof/HRankV1/Assembly.lean`).
-`PoleS12.SilvermanRank.poleCompleteness_of_rankOne` (`Contrib/OneProof/SilvermanRankOne.lean`),
-the route before the rank fold (8fa746089), passes it the same way.
+`PoleS12.SilvermanRank.poleCompleteness_of_pointHyp_casselsIV`
+(`Contrib/OneProof/CasselsIV/RowsFold.lean`) passes it to `PoleRC.poleCompleteness_of_crm`, and at
+ee1636b8c `ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`) obtains pole completeness
+from that theorem through `PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV` (same file). The
+earlier routes pass it the same way: `SilvermanRank.poleCompleteness_of_rankOne`
+(`Contrib/OneProof/SilvermanRankOne.lean`) before the rank fold (8fa746089), and
+`SilvermanRank.poleCompleteness_of_pointHyp` (`Contrib/OneProof/SilvermanPointHyp.lean`) until
+the Cassels IV re-root (f8f806da7).
 
 Notation, all from `ZInQ.Manuscript.PoleRC`: `E_ℓ : y² = x(x − ℓ)(x + 3ℓ)`; `LocM K ℓ a b`
 says that the class of `(a, b)` in `(K*/K*²)²` is in the Kummer image of `E_ℓ(K)` in the
@@ -133,16 +135,18 @@ the toggles; `localGoodUnram` reduces to `𝔽_p` (the Kummer map of the reduced
   Prop. X.1.4). It is proved outside the directory: `PoleS12.kummerSelmerM`
   (`Contrib/OneProof/PoleCompletenessFromRCGenuineFinal.lean`), from
   `PoleRC.kummerSelmerM_proof`. `lemma54At_of_casselsTate`
-  (`Contrib/OneProof/Lemma54FromCasselsTate.lean`) uses it, and the chain reaches it through
-  `PoleS12.lemma54At_of_casselsTatePairing` (`Contrib/OneProof/CasselsTatePairing.lean`), which
-  `SilvermanRank.poleCompleteness_of_rankOne` and `SilvermanRank.poleCompleteness_of_pointHyp`
-  take for Lemma 5.4 at the curves `E_ℓ`.
+  (`Contrib/OneProof/Lemma54FromCasselsTate.lean`) uses it. At ee1636b8c the chain reaches it
+  through `PoleS12.lemma54At_of_casselsTatePairingPS` (`Contrib/OneProof/CasselsTatePS/Basic.lean`),
+  which `SilvermanRank.poleCompleteness_of_pointHyp_casselsIV` takes for Lemma 5.4 at the curves
+  `E_ℓ`; the earlier routes take `PoleS12.lemma54At_of_casselsTatePairing`
+  (`Contrib/OneProof/CasselsTatePairing.lean`).
 
-At c180eca2d, `frozenTarget` takes none of `Lemma54`, `BCDTThmA` and `KolyvaginThm1` as a
-hypothesis; its pole inputs are `RestrictedConverseGenuine`, `CasselsTatePairingCurves` and the
-eight printed inputs of the rank fold (8fa746089), read with the research bundle's
-`carayolThmAFrob` (`ZInQKernel/OneProof/Main.lean`). Before that fold the third input was
-`SilvermanRank.SilvermanAEC_C_16_5_5_RankOne`.
+At ee1636b8c, `frozenTarget` takes none of `Lemma54`, `BCDTThmA` and `KolyvaginThm1` as a
+hypothesis; its pole inputs are `RestrictedConverseGenuine`, `SelmerTwoPower.CasselsIVThm11Elliptic`
+and seven printed inputs, read with the research bundle's `carayolThmAFrob`
+(`ZInQKernel/OneProof/Main.lean`). The rank fold (8fa746089) put eight printed inputs in place of
+`SilvermanRank.SilvermanAEC_C_16_5_5_RankOne`, the trace fold (ed275e0e6) proved one of them, and
+the Cassels IV re-root (f8f806da7) replaced `CasselsTatePairingCurves`.
 
 `docs/research/pc-s12.md` checks each step of the manuscript's lines 1019–1121 and of S12
 against the Lean names of this directory and lists the remaining issues of the source text.

@@ -28,14 +28,18 @@
 > some of which still state their step's conclusion directly and are being restated over the manuscript's objects.
 > Proving those steps is fork issue #83. The rest of this document is kept as a record of the plan.
 >
-> **Since the rank fold (2026-11-29, 8fa746089).** The third input is no longer Silverman's display:
-> `frozenTarget` takes eight printed inputs in its place (Breuil–Conrad–Diamond–Taylor's Theorem A,
-> Gross–Zagier's Theorem (7.3), Darmon–Diamond–Taylor's Proposition 2.12(a) and Theorem 3.1,
-> Serre's results of 1972 on inertia and on Frobenius traces, Atkin–Lehner's Theorem 3 and Tate's
-> Theorem 2 of 1974), which with the research bundle's `carayolThmAFrob` give a point of infinite
-> order on each `E_ℓ` of analytic rank one. The proof of pole completeness is
-> `ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows`, which runs the construction of
-> `poleCompleteness_of_rankOne` from that point (`SilvermanRank.poleCompleteness_of_pointHyp`).
+> **Since 2026-11-29.** The rank fold (8fa746089) replaced Silverman's display by eight printed
+> inputs, and the trace fold (ed275e0e6) proved one of them, Serre's 1972 trace formula, from
+> Tate's Theorem 2 of 1974. At ee1636b8c `frozenTarget` takes the other seven
+> (Breuil–Conrad–Diamond–Taylor's Theorem A, Gross–Zagier's Theorem (7.3), Darmon–Diamond–Taylor's
+> Proposition 2.12(a) and Theorem 3.1, Serre's 1972 result on inertia, Atkin–Lehner's Theorem 3,
+> Tate's Theorem 2), which with the research bundle's `carayolThmAFrob` give a point of infinite
+> order on each `E_ℓ` of analytic rank one. The Cassels IV re-root (f8f806da7) gives `hCT` the
+> type `SelmerTwoPower.CasselsIVThm11Elliptic`, Cassels's Theorem 1.1 of 1962 at `k = ℚ`, in place
+> of `PoleS12.CasselsTatePairingCurves`. The proof of pole completeness is
+> `ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV`, which runs the
+> construction of `poleCompleteness_of_rankOne` from that point
+> (`SilvermanRank.poleCompleteness_of_pointHyp_casselsIV`).
 
 This fork works toward a Lean proof of the 11/5 manuscript's Theorem 1.1, the statement
 frozen upstream as `ZInQ.exists_bounded_integer_polynomial_defining_integers`
