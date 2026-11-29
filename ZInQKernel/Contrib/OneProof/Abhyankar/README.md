@@ -15,15 +15,14 @@ umbrella module and fills the field with `_root_.Abhyankar.nvLocalInertia` in
 `HDec.HSyn.openGlue8_proof`; its "Fields removed" line is `nvLocalInertia`, it adds no field, and
 `HDec.HSyn.sixContactMin_of_open36` takes no glue bundle. `TailZ43.lean` is the only module that
 imports the umbrella, and the umbrella is the only module outside the directory that imports the
-directory's modules. No later generation adds the field back. At this checkout
-`ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`) takes no glue bundle, and
-`nvLocalInertia` is not among the open statements of `docs/one-proof/OPEN.md`. The route of
-`frozenTarget` goes through `HDec.HSyn.sixContactMin_of_open110` (`TailZ117.lean`),
-`HDec.HSyn.sixContactMin_of_open109` (`TailZ116.lean`) and
-`HDec.HSyn.sixContactMin_of_open104_cmj` (`ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean`)
-down to `HDec.HSyn.GR9.sixContactMin_of_open36_hf_gm_pz_eb_sf_u_c8_cm_y3c_nos_ds_cmj`
-(`CMjReroute/Chain1.lean`), which passes `openGlue8_proof`, the only proof of `OpenGlue8` in the
-tree.
+directory's modules. No later generation adds the field back. At 682898088,
+`ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`) takes no glue bundle,
+`nvLocalInertia` is not among the open statements of `docs/one-proof/OPEN.md`, and
+`openGlue8_proof` is the only proof of `OpenGlue8` in the tree. The copy chains of later re-roots
+pass it on: `HDec.HSyn.GR9.sixContactMin_of_open36_hf_gm_pz_eb_sf_u_c8_cm_y3c_nos_ds_cmj`
+(`CMjReroute/Chain1.lean`) and its copy with the suffix `_vk` (`VonKanelReroute/Chain5.lean`),
+which the route of `frozenTarget` reaches from `TailZ118.lean` through
+`ModuliHolReroute/Chain1.lean`.
 
 Notation below: `A = R_m`, `S` the integral closure of `R` (or of `A`) in `L`, `N = [L : K]`,
 `Ω = L(t, u)` with `t^N = f`, `u^N = g`, `A'' = A[t, u] ⊆ Ω`, and `S'` the integral closure of

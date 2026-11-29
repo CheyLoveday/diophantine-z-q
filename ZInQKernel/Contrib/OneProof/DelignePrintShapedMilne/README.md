@@ -16,13 +16,16 @@ reciprocity from Milne's criterion for a model to be canonical. The sibling rout
 clauses from Cornut–Vatsal (T2b, `DelignePS.CornutVatsalCMReciprocityPrint`) and the statement W-a
 (`DelignePS.FineModuliCanonicalModelGlue`) instead.
 
-The chain uses it in `ZInQKernel/OneProof/H/TailZ116.lean` (imported by
-`ZInQKernel/OneProof/Main.lean`): `HDec.HSyn.openResearchLeaves83CMJ_of_OpenResearchLeaves87`
-fills the field `deligneCanonicalModelY3EveryPrint` of `HDec.HSyn.OpenResearchLeaves83CMJ` with
+The chain uses it. In `ZInQKernel/OneProof/H/TailZ116.lean`,
+`HDec.HSyn.openResearchLeaves83CMJ_of_OpenResearchLeaves87` fills the field
+`deligneCanonicalModelY3EveryPrint` of `HDec.HSyn.OpenResearchLeaves83CMJ` with
 `DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_milne`, applied to the fields
 `voightQMComplexModuliPrint`, `boutotCarayolPolarizationPrint`,
 `boutotCarayolRepresentabilityPrint`, `milneShimuraFamilyPrint` and `milneCanonicalModelPrint` of
-`HDec.HSyn.OpenResearchLeaves87`.
+`HDec.HSyn.OpenResearchLeaves87`. `TailZ118.lean` replaces the third and fourth of these by their
+consequence `moduliMapHolomorphic`; on its route,
+`HDec.HSyn.openResearchLeaves83CMJ_of_OpenResearchLeaves87_vk_h` (`ModuliHolReroute/Chain1.lean`)
+fills the field with `DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_hol` (`ModuliHol.lean`).
 
 ## Main results
 
@@ -95,10 +98,10 @@ file of the directory contains `sorry` or an `axiom` declaration.
 | `ModuliHol.lean` | `Bridges` | `ModuliMapHolomorphic`, `moduliMapHolomorphic_of_prints`, `deligneCanonicalModelY3EveryPrint_of_hol`, `deligneCanonicalModelY3EveryPrint_of_milne_hol` |
 
 `Datum.lean` and `Freeness.lean` are not imported by `Prints.lean`, `Bridges.lean` or any module
-outside the directory. `ModuliHol.lean` is imported by `ZInQKernel/Contrib/AllContrib.lean` and by
-`ModuliHolReroute/Chain1.lean`, a copy of the top of the live chain in which the one field
-`moduliMapHolomorphic` replaces `boutotCarayolRepresentabilityPrint` and `milneShimuraFamilyPrint`;
-the live chain uses `deligneCanonicalModelY3EveryPrint_of_milne`. The docstring of
+outside the directory. `ModuliHol.lean` is imported by `ZInQKernel/Contrib/AllContrib.lean`, by
+`ModuliHolReroute/Chain1.lean`, a copy of the top of the chain in which the one field
+`moduliMapHolomorphic` replaces `boutotCarayolRepresentabilityPrint` and `milneShimuraFamilyPrint`,
+and by `ZInQKernel/OneProof/H/TailZ118.lean`, which puts that copy on the route. The docstring of
 `MilneCanonicalModelPrint` cites `DelignePSMilne.Datum.exists_rat_trace_iota` for `E(G, X) = ℚ`, and
 `Freeness.lean` proves the freeness behind step 2 of the derivation listed in the docstring of
 `MilneShimuraFamilyPrint`.

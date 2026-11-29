@@ -22,11 +22,13 @@ other importer of the umbrella); `TailZ110` stays imported as history. From `Tai
 the route runs through a copy of that conversion: `TailZ116.lean` builds `OpenResearchLeaves87`
 from `OpenResearchLeaves83CMJ`, and `HDec.HSyn.openResearchLeaves80_of_OpenResearchLeaves83_cmj`
 (`CMjReroute/Chain3.lean`), reached through `HDec.HSyn.sixContactMin_of_open104_cmj`, fills
-`y3FullThreeRepZ30` with the same `y3FullThreeRepZ30_of_printed_raynaud`. The field
+`y3FullThreeRepZ30` with the same `y3FullThreeRepZ30_of_printed_raynaud`. At 682898088 the route
+of `ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`) uses the copy
+`openResearchLeaves80_of_OpenResearchLeaves83_cmj_vk` (`VonKanelReroute/Chain7.lean`, reached from
+`TailZ118.lean` through `ModuliHolReroute/Chain1.lean`), with the same filler. The field
 `buzzardXDV15Lit : Y3Buzzard.XDV15.BuzzardXDV15Lit` is carried up to
-`HDec.HSyn.OpenResearchLeaves88` (`TailZ117.lean`), the type of the hypothesis `r` of
-`ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`), and `docs/one-proof/OPEN.md`
-lists it.
+`HDec.HSyn.OpenResearchLeaves89` (`TailZ118.lean`), the type of the hypothesis `r` of
+`frozenTarget` there, and `docs/one-proof/OPEN.md` lists it.
 
 Declarations are in the namespace `Y3Buzzard.XDV15`, except the two theorems of the umbrella
 (namespace `Y3Buzzard`).
@@ -112,7 +114,7 @@ file.
   is finite and étale) and `GeomCard5` (`625` points of `5`-torsion at each geometric point;
   `y3FullThreeRepZ30_of_printed_xdv15` takes it from `MilneRem84` by `geomCard5_of_rem84`).
   `BuzzardFrameRepTorsor 5` is not an extra input: `Bridge.lean` derives it from these two. In
-  `HDec.HSyn.OpenResearchLeaves88`, `MilneProp207 5` and `MilneRem84` are the fields
+  `HDec.HSyn.OpenResearchLeaves89`, `MilneProp207 5` and `MilneRem84` are the fields
   `milneProp207At5` and `milneTorsionCount`.
 * **`B5Bridge`** (`Defs.lean`) is the statement
   `BuzzardXDV15 → MilneProp207 5 → GeomCard5 → BuzzardThm21Cor23V15'`. No declaration is stated

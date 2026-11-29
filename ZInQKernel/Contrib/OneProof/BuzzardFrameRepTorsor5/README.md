@@ -81,11 +81,13 @@ calls `y3FullThreeRepZ30_of_printed_rem84`. Later generations fill the field by 
 `TailZ110` fills it by `y3FullThreeRepZ30_of_printed_xdv15` and removes `buzzardThm21Cor23V15`
 and `serreRigidityLevel3`. `TailZ111` fills it by
 `SmoothNormal.y3FullThreeRepZ30_of_printed_raynaud` and removes `projectiveFalseEllipticCurve`.
-The newest generation reaches the same Raynaud filler through the CM reroute: `TailZ117`
-`sixContactMin_of_open110` calls `TailZ116` `sixContactMin_of_open109`, which calls
-`HDec.HSyn.sixContactMin_of_open104_cmj` in `ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean`,
-where `HDec.HSyn.openResearchLeaves80_of_OpenResearchLeaves83_cmj` fills `y3FullThreeRepZ30` by
-`SmoothNormal.y3FullThreeRepZ30_of_printed_raynaud`. That filler goes through this directory:
+From `TailZ114` on, the route reaches the same Raynaud filler through copy chains:
+`HDec.HSyn.openResearchLeaves80_of_OpenResearchLeaves83_cmj`
+(`ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean`) fills `y3FullThreeRepZ30` by
+`SmoothNormal.y3FullThreeRepZ30_of_printed_raynaud`, and at 682898088 the route of `frozenTarget`
+(`TailZ118.lean`, through `ModuliHolReroute/Chain1.lean`) uses its copy
+`openResearchLeaves80_of_OpenResearchLeaves83_cmj_vk` (`VonKanelReroute/Chain7.lean`), which does
+the same. That filler goes through this directory:
 
 - `BuzzardXDV15/Bridge.lean`: `XDV15.b1_of_literal` uses `buzzardFrameRepTorsor5_of_milne`.
   `b1Prime_of_literal` (`BuzzardXDV15.lean`) passes it `GeomCard5`, which
@@ -109,10 +111,10 @@ where `HDec.HSyn.openResearchLeaves80_of_OpenResearchLeaves83_cmj` fills `y3Full
 ## What is assumed
 
 `buzzardFrameRepTorsor5_of_milne`, `geomCard5_of_rem84` and `iota_injective` take two named
-Props between them, both fields of the newest bundle `HDec.HSyn.OpenResearchLeaves88`
-(`ZInQKernel/OneProof/H/TailZ117.lean`), which is the hypothesis `r` of
-`ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`); `docs/one-proof/OPEN.md` lists
-both as open leaves. No generation up to `TailZ117` removes either field.
+Props between them, both fields of `HDec.HSyn.OpenResearchLeaves89`
+(`ZInQKernel/OneProof/H/TailZ118.lean`), the hypothesis `r` of `ZInQ.OneProof.frozenTarget`
+(`ZInQKernel/OneProof/Main.lean`) at 682898088; `docs/one-proof/OPEN.md` lists both as open leaves
+there.
 
 1. `MilneRem84` (`Defs.lean`, field `milneTorsionCount`): Milne, Remark 8.4 with Thm 8.2, at
    `g = 2`: at a geometric point whose characteristic does not divide `n`, the `n`-torsion of a

@@ -20,8 +20,11 @@ in this directory's `cmFibreSplit_of` and `cmMatrixUnitSplit_of`. `TailZ114.lean
 conversion `HDec.HSyn.openResearchLeaves65_of_OpenResearchLeaves66_ds_vp_cmj`
 (`CMjReroute/Chain3.lean`). `TailZ116.lean` builds its generation on that chain's
 `OpenResearchLeaves83CMJ` (its `sixContactMin_of_open109` calls `sixContactMin_of_open104_cmj`),
-and `TailZ117.lean`, which `ZInQKernel/OneProof/Main.lean` imports, builds on `TailZ116`. So on the
-route of `frozenTarget` the CM split comes from `cmFibreSplitBL_of_liveInputs_nos`, which re-runs
+and the later generations build on `TailZ116`; at 682898088 the route from `TailZ118.lean`
+(through `ModuliHolReroute/Chain1.lean`) uses the copy
+`openResearchLeaves65_of_OpenResearchLeaves66_ds_vp_cmj_vk` (`VonKanelReroute/Chain7.lean`), with
+the same filler. So on the route of `frozenTarget` the CM split comes from
+`cmFibreSplitBL_of_liveInputs_nos`, which re-runs
 the proof of `cmFibreSplit_of` keeping the fibre data (`CMjReroute.cmFibreSplitBL_of`,
 `CMjReroute/SplitBL.lean`); `TailZ92`'s conversion stays imported as history. No hypothesis of
 `frozenTarget` is a statement of this directory.
@@ -113,7 +116,8 @@ Modules outside the directory that import it (`scratch/` aside): the umbrella;
   `Y3ToP1j`). Later generations remove all six from the bundles (the "Fields removed" lines of
   `TailZ97`, `TailZ99`, `TailZ102`, `TailZ109` and `TailZ112`; on the copy chain that the route of
   `frozenTarget` follows, `TailZ116` fills `deligneCanonicalModelY3EveryPrint` with
-  `DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_milne`), and none of them is a hypothesis
+  `DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_milne`, and from `TailZ118` on with
+  `DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_hol`), and none of them is a hypothesis
   of `frozenTarget`. `docs/one-proof/OPEN.md` lists the statements still open.
 * **The supplier on the route of `frozenTarget`.**
   `CMjReroute.cmFibreSplitBL_of_liveInputs_nos` takes the same six inputs and calls

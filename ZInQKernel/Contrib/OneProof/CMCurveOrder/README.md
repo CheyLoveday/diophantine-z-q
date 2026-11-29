@@ -19,11 +19,12 @@ only by `R6U.lean` and `Fold.lean`. The chain reaches the directory through
 `OneProof/H/TailZ92.lean` and `CMjReroute/LiveBL.lean`. `TailZ92` removes the bundle field
 `cmFibreSplit` and fills it with `cmFibreSplit_of_liveInputs_nos` (`CMCurveOrderLiveNOS.lean`);
 the copy chains `DS965Reroute/Chain4.lean` and `VpDualMerge/Chain.lean` fill it the same way.
-From `TailZ114` on, the route under `Main.lean` (`TailZ114` to `TailZ117`, with `TailZ116` folding
-onto the copy chain's bundle `HDec.HSyn.OpenResearchLeaves83CMJ`) fills the field in
-`CMjReroute/Chain3.lean` with `HDec.CMBranch.CMjReroute.cmFibreSplitBL_of_liveInputs_nos`
-(`CMjReroute/LiveBL.lean`, imported by `CMjReroute/Chain1.lean`). Both suppliers get the curve
-order as `cmCurveOrder_of_324 (cmCurveOrder324_of hHF)`.
+From `TailZ114` on, the route under `Main.lean` (with `TailZ116` folding onto the copy chain's
+bundle `HDec.HSyn.OpenResearchLeaves83CMJ`) fills the field in `CMjReroute/Chain3.lean` with
+`HDec.CMBranch.CMjReroute.cmFibreSplitBL_of_liveInputs_nos` (`CMjReroute/LiveBL.lean`, imported by
+`CMjReroute/Chain1.lean`); at 682898088 the route reaches the same filler in the copy
+`openResearchLeaves65_of_OpenResearchLeaves66_ds_vp_cmj_vk` (`VonKanelReroute/Chain7.lean`). Both
+suppliers get the curve order as `cmCurveOrder_of_324 (cmCurveOrder324_of hHF)`.
 
 All declarations below are in the namespace `HDec.CMBranch.FibreSplit` unless a prefix is given.
 
@@ -96,19 +97,21 @@ None of the three modules contains `sorry` or declares an `axiom`.
     `SZRaynaud.silverbergZarhinThm33_proof`.
   - `SilverbergZarhinThm35`: removed by `TailZ102`, filled by
     `SZRaynaud.silverbergZarhinThm35_of_sz34` from the leaf `silverbergZarhinThm34`; `TailZ117`
-    fills that leaf by `ZInQ.OneProof.SZ34Printed.silverbergZarhinThm34_of_printed` from the open
-    leaf `silverbergZarhinThm34Printed`.
+    fills that leaf by `ZInQ.OneProof.SZ34Printed.silverbergZarhinThm34_of_printed` from the leaf
+    `silverbergZarhinThm34Printed`.
   - `Y3FullThreeRepZ30`: removed by `TailZ109`; after `TailZ110` and `TailZ111` it is filled by
-    `Y3Buzzard.SmoothNormal.y3FullThreeRepZ30_of_printed_raynaud` from the open leaves
+    `Y3Buzzard.SmoothNormal.y3FullThreeRepZ30_of_printed_raynaud` from the leaves
     `buzzardXDV15Lit`, `milneProp207At3`, `milneTorsionCount`, `buzzardLemma22Full5`,
     `milneThm125Pts`, `milneZeroPreservingHomLN`, `egaIV1757SmoothNormal`,
     `raynaudLNM119Normal` and `milneProp207At5`.
   - `DeligneCanonicalModelY3EveryPrint`: removed by `TailZ112` (filled there by
     `DelignePS.deligneCanonicalModelY3EveryPrint_of_prints`); on the route under `Main.lean`,
     `TailZ116` fills it by `DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_milne` from the
-    open leaves `voightQMComplexModuliPrint`, `boutotCarayolPolarizationPrint`,
+    leaves `voightQMComplexModuliPrint`, `boutotCarayolPolarizationPrint`,
     `boutotCarayolRepresentabilityPrint`, `milneShimuraFamilyPrint` and
-    `milneCanonicalModelPrint`.
+    `milneCanonicalModelPrint`; `TailZ118` replaces the third and fourth by `moduliMapHolomorphic`,
+    and its route fills the field by `DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_hol`
+    (`ModuliHolReroute/Chain1.lean`).
   - `Y3ToP1j`: removed by `TailZ99`, filled by `Y3P1j.y3ToP1j_of_printed_moduli` from
     `y3FullThreeRepZ30` and `deligneCanonicalModelY3EveryPrint`.
 
