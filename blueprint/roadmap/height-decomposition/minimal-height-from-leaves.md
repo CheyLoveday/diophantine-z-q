@@ -20,8 +20,8 @@ theory they come from ([Shimura curves of discriminant 6](shimura-curves/README.
 from the literature, twenty-six are published statements, some of them specialized or weakened; and
 three are consequences of published theorems, which take further theorems to reach from the print.
 The project's strict convention, which counts a published statement only once its reading against
-the print and its review are complete and find it in its printed form, counts twenty-two of the
-twenty-nine as published (twenty-five without the strictest reading of three flagged statements).
+the print and its review are complete and find it in its printed form, counts twenty-one of the
+twenty-nine as published (twenty-five without the strictest reading of four flagged statements).
 None of the twenty-nine is proved here.
 
 The proof follows the manuscript's proof of its Theorem 4.1 at the one instance the main theorem
