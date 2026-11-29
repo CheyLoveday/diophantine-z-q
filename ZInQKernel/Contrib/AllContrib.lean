@@ -3863,3 +3863,5 @@ import ZInQKernel.Contrib.OneProof.SerreTate.WeierstrassMinimal
 import ZInQKernel.Contrib.OneProof.DelignePrintShapedMilne.HolInversion
 import ZInQKernel.Contrib.OneProof.SerreTate.TraceOfTate
 import ZInQKernel.Contrib.OneProof.CasselsIV.ReadilyFollows
+import ZInQKernel.Contrib.OneProof.RowsEga1757Bz22.BuzzardLemma22
+import ZInQKernel.Contrib.OneProof.RowsEga1757Bz22.EGAIV1757

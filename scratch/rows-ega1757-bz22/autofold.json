@@ -1,0 +1,7 @@
+{"name": "rows-ega1757-bz22",
+ "imports": ["ZInQKernel.Contrib.OneProof.RowsEga1757Bz22.EGAIV1757",
+             "ZInQKernel.Contrib.OneProof.RowsEga1757Bz22.BuzzardLemma22"],
+ "discharges": [
+  {"field": "egaIV1757SmoothNormal", "proof": "_root_.Y3Buzzard.SmoothNormal.egaIV17_5_7_proof"},
+  {"field": "buzzardLemma22Full5", "proof": "_root_.Y3Buzzard.buzzardLemma22Full5_of_xdv15 {n}.buzzardXDV15Lit {n}.milneProp207At5 {n}.milneTorsionCount"}
+ ]}
