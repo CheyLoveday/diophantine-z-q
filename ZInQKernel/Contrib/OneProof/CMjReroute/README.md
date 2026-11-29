@@ -47,7 +47,13 @@ conversion `openResearchLeaves83CMJ_of_OpenResearchLeaves87` fills the field by
 `DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_milne` from `voightQMComplexModuliPrint`,
 `boutotCarayolPolarizationPrint`, `boutotCarayolRepresentabilityPrint`, `milneShimuraFamilyPrint` and
 `milneCanonicalModelPrint`; the same fold removed `cornutVatsalCMReciprocityPrint` and `fineModuliCanonicalModelGlue`
-from the rows. One call site, `exists_deligneCore` (`WitnessMatch.lean`), takes the statement at the printed witness
+from the rows. From vonkanel-modulihol-1129 (`TailZ118`) on, the route enters the von Känel
+copy of this chain (`sixContactMin_of_open104_cmj_vk`, `VonKanelReroute/`) through
+`ModuliHolReroute/Chain1.lean`, whose conversion
+`openResearchLeaves83CMJ_of_OpenResearchLeaves87_vk_h` fills the field by
+`DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_hol` from `voightQMComplexModuliPrint`,
+`boutotCarayolPolarizationPrint`, `moduliMapHolomorphic` and `milneCanonicalModelPrint`.
+One call site, `exists_deligneCore` (`WitnessMatch.lean`), takes the statement at the printed witness
 of `y3FullThreeRepZ30` and transports to the CM branch's witness the clauses it then uses:
 
 | clause of `Y3Hodge.DeligneBodyAtPM` / `ModuliAtUnitsHP` | where | how |
