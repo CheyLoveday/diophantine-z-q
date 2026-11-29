@@ -23,7 +23,7 @@ The skeptic's first pass had only the kernel `#print` of the row's own definitio
 
 | Item | Copy | SHA-256 |
 | --- | --- | --- |
-| von Känel, FMS 9 (2021) e39, 29 pp., DOI 10.1017/fms.2021.29 | the publisher's version of record, CC BY 4.0 | `5749ce3a371c571655b44174e2a0d65c2e53dc179f518f0e52d585ff73da46f9` |
+| von Känel, FMS 9 (2021) e39, 29 pp., DOI 10.1017/fms.2021.29 | the publisher's version of record, CC BY 4.0 (fetched against the host's robots rule; no longer cited, see §7) | `5749ce3a371c571655b44174e2a0d65c2e53dc179f518f0e52d585ff73da46f9` |
 | the row, `ZInQKernel/Contrib/OneProof/VonKanelJ1/Print.lean` at `dbe19b27` | | `f843a4bbd1defe1c44ee0a08266c07c2e16d42f77bf007f2e163df93df402821` |
 
 Pages read: pp. 4–6, 8–9, 11 and 13.
@@ -119,3 +119,23 @@ The lower bound −g log(2π) in Javanpeykar's Theorem 1.1.1 is a weaker constan
 3. **Sign.** Read literally, (i/2)^g ∫ α∧ᾱ carries a sign (−1)^{g(g−1)/2}. Both papers mean the positive norm.
 
 **Effect on the rating.** The normalization half of the strictest residual (§4) is cleared (ruling 2026-11-29, by the coordinating AI agent under the maintainer's delegation); notes 2 and 3 are recorded as non-blocking. The other half, that the J₀ step cites [38, (5.1)] with the arithmetic implicit, stands until it is closed.
+
+## 7. Addendum (2026-11-29): custody of the copy
+
+**The copy read above is no longer cited.** The version of record read in §1 and §6 (sha256 `5749ce3a371c571655b44174e2a0d65c2e53dc179f518f0e52d585ff73da46f9`) was fetched on 2026-11-28 from cambridge.org through the Crossref link, without reading robots.txt first. cambridge.org's robots rule bars our agent, so the fetch was a slip, and that copy is withdrawn. The article is licensed CC BY 4.0, so the licence permits using its text; only the fetch broke the access rule.
+
+**No lawful host of the version of record was found.** A custody search on 2026-11-29, which read robots.txt first on every host and never contacted cambridge.org, recorded each URL, HTTP status and robots.txt line in a ledger:
+- the author's page (rafaelvonkanel.github.io) links only to the publisher;
+- YMSC MathSciDoc has no record;
+- OpenAlex lists the publisher and DOAJ only (no repository full text);
+- CORE has a metadata record without full text; Europe PMC has none; Semantic Scholar gives the publisher URL only;
+- stopped by robots.txt or by the host: BASE (robots.txt disallows Meta-ExternalAgent), zenodo (403), HAL (proxy 503), OpenAIRE (503), ScienceDirect (403, for the author's 2024 paper).
+
+**The only lawful text is arXiv 1310.7263v2** (23 March 2014, 75 pp., no journal reference, sha256 `2e6e88830180df251caee30a1838a292601c18fa4b912d092a4bee281c85dc93`), read through arxiv.org/abs and /pdf with the 15-second crawl delay. It precedes acceptance (the article was published on 19 May 2021). Compared with every quotation in the readings:
+- **matches:** the statement of Lemma 4.1, which is Lemma 5.2 there (p. 30), word for word; (4.1) = (5.10) and (4.2) = (5.11) (pp. 29–30); Javanpeykar's inequality, the model X(Γ) over Q̄, J(Γ) = Pic⁰(X(Γ)), the ramification sentence and "the stable Faltings height defined in Section 2" (pp. 29–30); the logarithm convention (p. 9); §2.1, with the metric (i/2)^g ∫ α∧ᾱ, the independence of L′, h_F(0) = 0, (2.2) and the shift h_F = h_B − (g/2) log π (pp. 10–11);
+- **wording differs:** "well-defined, since"; "semi-stable"; "We denote by 𝒜 the Néron model"; arXiv prints log|ω/αω| where the readings quote log|ω/αO_K|;
+- **absent:** the definition J₀(N) = J(Γ₀(N)) (arXiv defines J₀(N) in its §5.2), and the p. 9 proof details: the reduction by [16, p. 108], the sentence "On combining (4.2) with [38, (5.1)] and ∏_{p|N}(1 + 1/p) ≤ 1 + log N", and the [16, §3.9] formulas.
+
+No independent record names "Lemma 4.1": arXiv 2109.07917 and arXiv 2411.17930 cite the article without lemma numbers.
+
+**Effect on the rating** (ruling 2026-11-29, by the coordinating AI agent under the maintainer's delegation). The strict LEAF stands, on the text of the version of record, which its licence permits us to use. Under the strictest reading the row is GLUE again: neither the numbering nor the published text is confirmed from a lawful copy (R1), so the strictest LEAF recorded after §6 and #284 is reverted. §6's normalization comparison also holds against arXiv v2's §2.1, and #284 still checks the J₀ arithmetic from (4.1), (4.2) and the Diamond–Shurman formulas; the p. 9 sentence that #284 closes is attested only in the version of record.

@@ -69,10 +69,11 @@ The independent records of the number, banked with the citation evidence (all PD
 
 The number is informative because the only public preprint containing the theorem, arXiv math/0102179v3 (October 2001), numbers it Théorème 0.6 (Théorème 5.19 in the body). Its Théorème 0.7 is a different statement: Sen's theorem, which is Théorème 0.8 in the author copy. Both citations agree with the author copy, not with the preprint.
 
-**Corroboration.** Three further published records number neighbouring statements as the author copy does, not as the preprint:
+**Corroboration.** Two further published records number neighbouring statements as the author copy does, not as the preprint:
 - Marmora, Doc. Math. 9 (2004), p. 422: "[3, 5.20]" for the N_dR functor. In the preprint, 5.20 is André's theorem.
-- Nakamura, Compositio Math. 145 (2009), p. 899: "Sen's theorem [Ber02, Proposition 5.24]". The preprint has 5.22.
 - Berger's own erratum, Astérisque 319 (2008), Appendice B, pp. 36–37: « Démonstration du lemme 5.27 » (the preprint has 5.25), keyed to the journal pages ("p.229 l.3", "Diagramme p. 271").
+
+*Records note (2026-11-29).* A third corroboration, Nakamura, Compositio Math. 145 (2009), p. 899, was dropped: its copy did not come from a host that permits automated access, and the article is not openly licensed. It carried no weight in the rating, which rests on the two refereed citations above.
 
 **An outlier.** Kedlaya, Ann. of Math. 160 (2004), p. 181, cites the journal paper as "[Bg, Lemme V.14]", a number that matches neither version. Third-party citations can therefore carry numbering that is not final.
 

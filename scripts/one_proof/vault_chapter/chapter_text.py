@@ -515,7 +515,10 @@ Känel proves the lemma from Javanpeykar's Theorem 1.1.1, the bound for curves w
 this statement replaces, and the index and genus formulas of Diamond and Shurman, through his
 (4.2). His proof leaves two steps implicit: that Javanpeykar's height has the normalization of §2.1,
 which a reading of Javanpeykar's definitions confirms, and the arithmetic of the step for $J_0(N)$,
-which is proved in Lean from the formulas he cites. Javanpeykar's theorem thus implies the statement mathematically,
+which is proved in Lean from the formulas he cites. No lawful copy of the published version was
+found, and the only lawful text, a 2014 preprint, numbers the lemma 5.2 and lacks those details,
+so the strictest count does not count the statement as published. Javanpeykar's theorem thus
+implies the statement mathematically,
 which is not proved here; the statement covers only the three modular families and does not imply
 Javanpeykar's. The proof reads only the bound for models of $X_1(N)$: with the existence of Néron
 models, Faltings' invariance of the height of a semistable Néron model under extension of the base
