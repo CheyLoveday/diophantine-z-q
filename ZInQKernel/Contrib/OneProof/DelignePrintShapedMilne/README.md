@@ -26,7 +26,8 @@ fills the field `deligneCanonicalModelY3EveryPrint` of `HDec.HSyn.OpenResearchLe
 
 ## Main results
 
-The declarations of `Bridges.lean` and `Prints.lean` are in namespace `DelignePSMilne`; those of
+The declarations of `Bridges.lean`, `Prints.lean` and `ModuliHol.lean` are in namespace
+`DelignePSMilne`; those of
 `Datum.lean` and `Freeness.lean` are in `DelignePSMilne.Datum` and `DelignePSMilne.Freeness`. No
 file of the directory contains `sorry` or an `axiom` declaration.
 
@@ -52,6 +53,13 @@ file of the directory contains `sorry` or an `axiom` declaration.
 * `agree_of_witness`: for a witness and such a `Ψ`, if `P` is a moduli object of `[z, g]`, `Q` one
   of `[z', g']`, and `Q` is a base change of `P` along `σ : ℂ ≃+* ℂ`, then
   `galPt σ (Ψ z g) = Ψ z' g'`. This is the hypothesis of M2 on the action of `Aut(ℂ)`.
+* `ModuliHol.lean`: the Prop `ModuliMapHolomorphic` says that for every witness `(Y, Φ)` and every
+  `Ψ` as in `holFamily_of_prints`, the map `τ ↦ Ψ(τ, g)` is holomorphic for every `g`. T2c″ and M1
+  together imply it (`moduliMapHolomorphic_of_prints`, by `holFamily_of_prints`).
+  `deligneCanonicalModelY3EveryPrint_of_hol` derives `Y3Hodge.DeligneCanonicalModelY3EveryPrint`
+  from T2a, T2c′, `ModuliMapHolomorphic` and M2, and
+  `deligneCanonicalModelY3EveryPrint_of_milne_hol` recovers the discharge from the five Props
+  through it.
 * `Datum.lean` (namespace `DelignePSMilne.Datum`), for `B = (2, -3)_ℚ` (`LeafQM.B`), its embedding
   `ι = BPAnalytic.QM.iota : B → M₂(ℝ)`, the involution `x* = RvQMPolar.dag x = μ⁻¹ x̄ μ` with
   `μ = 2j + ij`, and `S = Sd = diag(2 - √2, 6 + 3√2)`:
@@ -84,11 +92,16 @@ file of the directory contains `sorry` or an `axiom` declaration.
 | `Freeness.lean` | `Datum` | freeness of the action of `B^×` at level `K₃` |
 | `Prints.lean` | `DelignePrintShaped.Assembly` | the Props M1, T2c″, M2 with prints, identifications, dropped clauses |
 | `Bridges.lean` | `Prints`, `GAGAMorphism` | `compare_iso_P`, base change, holomorphy, `Aut(ℂ)`, the discharge |
+| `ModuliHol.lean` | `Bridges` | `ModuliMapHolomorphic`, `moduliMapHolomorphic_of_prints`, `deligneCanonicalModelY3EveryPrint_of_hol`, `deligneCanonicalModelY3EveryPrint_of_milne_hol` |
 
 `Datum.lean` and `Freeness.lean` are not imported by `Prints.lean`, `Bridges.lean` or any module
-outside the directory. The docstring of `MilneCanonicalModelPrint` cites
-`DelignePSMilne.Datum.exists_rat_trace_iota` for `E(G, X) = ℚ`, and `Freeness.lean` proves the
-freeness behind step 2 of the derivation listed in the docstring of `MilneShimuraFamilyPrint`.
+outside the directory. `ModuliHol.lean` is imported by `ZInQKernel/Contrib/AllContrib.lean` and by
+`ModuliHolReroute/Chain1.lean`, a copy of the top of the live chain in which the one field
+`moduliMapHolomorphic` replaces `boutotCarayolRepresentabilityPrint` and `milneShimuraFamilyPrint`;
+the live chain uses `deligneCanonicalModelY3EveryPrint_of_milne`. The docstring of
+`MilneCanonicalModelPrint` cites `DelignePSMilne.Datum.exists_rat_trace_iota` for `E(G, X) = ℚ`, and
+`Freeness.lean` proves the freeness behind step 2 of the derivation listed in the docstring of
+`MilneShimuraFamilyPrint`.
 
 ## What is assumed
 
