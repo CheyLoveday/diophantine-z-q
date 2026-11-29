@@ -200,6 +200,11 @@ to the row as stated, by the delta note (§2).
   clear it (DECISIONS, 2026-11-29: a step that a print's proof leaves implicit leaves the strictest residual once it is
   a Lean theorem).
 
+**Later (2026-11-29).** The fourth residual is closed: `ZInQ.CasselsIV.Readily.cassels_thm11_criterion`
+(`ZInQKernel/Contrib/OneProof/CasselsIV/ReadilyFollows.lean`, #324, landed in ec1668d8) proves the criterion for
+every m > 0 from Lemma 4.1 for every prime q (p. 104, the sufficiency direction), the finiteness of Ш / qШ
+(footnote 26) and skew-symmetry. The strictest rating stays GLUE on the first three residuals.
+
 The fidelity lens and the red team also note that the inference "Ш / qШ finite, hence Ц(q) finite" is terse; the red
 team checks that it holds for a torsion group. This concerns the proof, not the row.
 
@@ -252,7 +257,7 @@ does not depend on it, and it leaves the claim as it is.
 
 ## 12. What a later edition should change
 
-1. A Lean lemma for the step from a prime q to a general m (p. 105), which would clear that residual.
+1. A Lean lemma for the step from a prime q to a general m (p. 105), which would clear that residual (done: #324).
 2. A reading of Paper III, Theorem 7.1 (the sufficiency half) and Lemma 3.1, and of Lang–Tate's finiteness step, from
    lawful copies.
 3. The note in `cassels-tate-pairing.md` that Cassels 1962 was not read can point here.
