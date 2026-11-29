@@ -714,9 +714,10 @@ Darmon-Diamond-Taylor, *Fermat's Last Theorem*, Current Developments in Mathemat
 volumes' pages were not compared). Decisions R6 and R8 of 2026-11-28 (delegated; docs/DECISIONS.md) admit this copy
 and this kind of reading.
 
-Sources read: DDT 2007 revision pp. 1, 10, 26-27, 31, 33, 37, 46, 50-54, 84-87, 158-166; Detinko-Flannery,
-*Computing in nilpotent matrix groups*, LMS J. Comput. Math. 9 (2006) 104-134, the publisher's PDF (SHA-256
-6762520dd6f032f882a7d67b509c360619c6c2111142d44c27e43097d4fcf421), pp. 104, 106. Lean read at main 99177965, with
+Sources read: DDT 2007 revision pp. 1, 10, 26-27, 31, 33, 37, 46, 50-54, 84-87, 158-166; Pálfy, *Three remarks on
+absolutely solvable groups*, Beiträge Algebra Geom. 50 (2009) 533-540, the journal's PDF from the EMIS mirror at
+maths.tcd.ie (SHA-256 a78628070cbd90a820dded1eb0e418ae336eadc80a3531c58dfbbd185201ffc3), pp. 533-534 (14.4 records the copy it
+replaces). Lean read at main 99177965, with
 kernel printouts of every constant in the statement (SHA-256 7a62a863…), of the new subspace (SHA-256 40e99f50…), and
 of the helpers it uses (SHA-256 3d71b9ca… and f2df9d55…).
 
@@ -724,6 +725,7 @@ of the helpers it uses (SHA-256 3d71b9ca… and f2df9d55…).
 | --- | --- | --- | --- | --- |
 | U26 | the row against DDT Thm 3.1 (a)-(d), §2.1, §3.1 | FWC, MAJOR | FWC, MINOR | FWC, MAJOR |
 | U27 | (A) Tau Ceti's new subspace against DDT Def. 1.21; (B) "absolutely irreducible" | FWC, MINOR | FWC, MINOR | FWC, MAJOR (A; MINOR after the follow-up printout) |
+| U29 | "absolutely irreducible" re-sourced (replaces U27 item B) | FWC, MINOR | FWC, MINOR | FWC, MINOR |
 
 ### 14.1 Unit U26: no clause stronger than the print; two open points
 
@@ -776,15 +778,16 @@ default value (background; the tree has no lemma for it). Follow-up verdicts: fi
 MINOR. What stays open is minor: the reliance on DDT's Theorem 1.22 (cited in the print, not proved in Lean), and the
 unprinted bodies of the Hecke and character-space operators and of `CuspForm.translate`.
 
-(B) Detinko-Flannery (p. 106): "If G is irreducible as a subgroup of GL(n, E) for every extension field E of F, then G
-is absolutely irreducible", and, on the same page, the equivalence with irreducibility over `F̄`. Under the first
-definition, DDT's (c) with `G = ρ(G_ℚ)` gives the row's clause as the case `E = F` (no argument); under the second, the
-step is the proved `irreducible_of_absIrreducible`. All three readers agree.
+(B) The definition of "absolutely irreducible" first read here, in Detinko-Flannery, was withdrawn with its copy
+(see 14.4). Its replacement (unit U29) is Pálfy, p. 534: "a representation is called absolutely irreducible if it
+remains irreducible over any extension field". Under this definition DDT's (c), with `ρ` valued in `GL₂(K′)` and
+`K′ ≅ K_{f,λ}`, gives the row's clause as the case `E = K′` (no argument); under the other standard definition,
+irreducibility over the algebraic closure, the step is the proved `irreducible_of_absIrreducible`.
 
 ### 14.3 Rating
 
 Decisions of 2026-11-28 (delegated): (c) is read under the definition "irreducible over every extension field"
-(Detinko-Flannery, p. 106), so the row is a direct instance with weakenings of DDT Thm 3.1 (a), (c), (d) with the
+(Pálfy, Beiträge Algebra Geom. 50 (2009), p. 534), so the row is a direct instance with weakenings of DDT Thm 3.1 (a), (c), (d) with the
 §3.1 set-up and §2's conductor (dropped: (b), (e)-(g) and integrality); DDT proves (d) by precise citation. Rated
 published, LEAF (strict). GLUE under the strictest reading, with two residuals: Thm 3.1's number is not independently
 confirmed for the printed volumes (zbMATH 0877.11035 gives no theorem numbers; Barnet-Lamb, Gee and Geraghty cite
@@ -804,6 +807,34 @@ the journal-text decision of 2026-11-28 this clears the first residual; the prin
 (d) is printed as "The conductor N(ρ) is the prime-to-ℓ-part of N" (p. 86 of the revision). Its unfolding through the
 conductor exponents of section 2 (p. 54) is part of the reading, and the local Langlands characterization belongs to
 DDT's proof (p. 87, from Carayol's Théorème (A)), so the second residual stands.
+
+### 14.4 Unit U29 (2026-11-29): the definition re-sourced
+
+The definition of "absolutely irreducible" in 14.2(B) was first read in Detinko-Flannery, *Computing in nilpotent matrix
+groups*, LMS J. Comput. Math. 9 (2006) 104-134, p. 106, in a copy fetched once from the publisher's site on 2026-11-28
+against that site's robots rule. The article is not openly licensed (© the authors), so the copy was withdrawn on
+2026-11-29 and the definition re-sourced to P. P. Pálfy, *Three remarks on absolutely solvable groups*, Beiträge zur
+Algebra und Geometrie / Contributions to Algebra and Geometry 50 (2009), no. 2, 533-540 (Heldermann Verlag): the
+journal's PDF as served by the EMIS electronic library mirror at maths.tcd.ie, fetched once after reading that host's
+robots.txt (SHA-256 a78628070cbd90a820dded1eb0e418ae336eadc80a3531c58dfbbd185201ffc3; printed page = PDF page + 532).
+On p. 534: "As it is well known, a representation is called absolutely irreducible if it remains irreducible over any
+extension field."
+
+| Unit | Question | Fidelity | Skeptic | Red team |
+| --- | --- | --- | --- | --- |
+| U29 | Pálfy's definition, and DDT 3.1(c) read under it, against the row's clause | FWC, MINOR | FWC, MINOR | FWC, MINOR |
+
+All three readers find that the sentence states the every-extension definition ("any" read universally, as the paper's
+own use on the same page requires), that the copy is the journal's typeset version (header and publisher's footer on
+pp. 533-534), and that DDT's (c) under this definition gives the row's irreducibility over `K_{f,λ}` as the case
+`E = K′`, with `K′ ≅ K_{f,λ}` from U26 and no further argument. The row never mentions the algebraic closure, so the
+equivalence of the two standard definitions is not needed; it would be needed only to call the tree's fuller
+transcription `CarayolDDT31` equivalent to (c). The caveats, all minor: the sentence is a recalled standard definition
+in the introduction rather than a numbered one; counting `K′` as an extension of itself is the usual convention (and
+the proved `irreducible_of_absIrreducible` covers a reader who allows only proper extensions); the paper works with
+finite groups over prime fields, while the sentence itself carries no restriction on the group or the field; and that
+the journal is refereed is not shown on the two pages (it is a refereed journal). Quotes were checked against the text
+layer; the publisher's © and one elided Lean quote were checked by hand.
 
 ## 15. Addendum (2026-11-29): the family row against Milne's Corvallis paper, unit U28, and the merge into the moduli-map row
 

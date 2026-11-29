@@ -21,7 +21,7 @@ that replaces an older one says so, and the older line stays.
 - 2026-11-28 (delegated): A term that a print uses without defining it may be read under a standard definition printed
   in a refereed source that was itself read, with its locator and sha256 in the flag; a row that is then the print's
   statement specialized is a direct instance (first: `carayolThmAFrob`, "absolutely irreducible" under the definition
-  of Detinko–Flannery, LMS J. Comput. Math. 9 (2006), p. 106).
+  of Pálfy, Beiträge Algebra Geom. 50 (2009), p. 534).
 - 2026-11-28 (delegated): A proof by precise citation of its main input meets the proof condition of the
   Darmon–Diamond–Taylor line in the strict count; standard steps it leaves implicit are recorded as the row's
   strictest residual (first: `carayolThmAFrob`, Darmon–Diamond–Taylor 3.1(d) from Carayol's Théorème (A)).
