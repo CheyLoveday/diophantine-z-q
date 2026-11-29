@@ -268,7 +268,7 @@ DelignePSMilne.ModuliMapHolomorphic
 
 ### pazukiCor13Upper
 
-* Bundle field `HDec.HSyn.OpenResearchLeaves89.pazukiCor13Upper`; kind **consequence**, strict **GLUE**, strictest **GLUE**; flag: re-rated 11-16 under the dictionary ruling (dictionary pass, rater and skeptic): analytic principal polarizations of C^2/Lambda read as algebraic (A, L) through Appell-Humbert/Lefschetz with GAGA and NS(A_Qbar) = NS(A_C); the weak IsUniformization hypothesis needs clauses => biholomorphic (lead ruling (c)).
+* Bundle field `HDec.HSyn.OpenResearchLeaves89.pazukiCor13Upper`; kind **consequence**, strict **GLUE**, strictest **GLUE**; flag: re-rated 11-16 under the dictionary ruling (dictionary pass, rater and skeptic): analytic principal polarizations of C^2/Lambda read as algebraic (A, L) through Appell-Humbert/Lefschetz with GAGA and NS(A_Qbar) = NS(A_C); the weak IsUniformization hypothesis needs clauses => biholomorphic (lead ruling (c)); re-root check 11-29 (docs/research/pazuki-cor13-reroot-1129.md): a direct instance of Cor. 1.3(2) at algebraic (A, L) fails on the consumer (the live instance supplies analytic period data along Shimura's family, with no polarization on the fibre) and on expressibility (theta structures and Pazuki's algebraic theta height are not in Lean); no re-root.
 * Source: Pazuki, Bull. SMF 140 (2012) Cor. 1.3(2), upper half (read by the audit; RISK: Pazuki's level-2 coordinates, height-split §8)
 * packet [R5](#packet-r5); label long-pole (statement checks first; Lean only at Mathlib scale); tier T4 (model triage, unreviewed); discussion: [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85).
 * Human readings recorded: none.
@@ -1170,4 +1170,4 @@ ZInQ.Manuscript.PoleS12.HRankTwist.Local.TateThm2
 | cmHeight62 | proof | Claude Code lanes, at Jack's request | yes | https://github.com/Deicyde/diophantine-z-q/pull/252 |
 
 
-<!-- render stamp: claims-free 538d2be4288c85ed, output 63ac35af57ab6535 -->
+<!-- render stamp: claims-free d3b99d52b664f4bb, output e65e27a7d7c0b06f -->
