@@ -3859,3 +3859,4 @@ import ZInQKernel.Contrib.OneProof.HRankTwist.BCDTCuspBound
 import ZInQKernel.Contrib.OneProof.SerreTate.TorsionFreeKernel
 import ZInQKernel.Contrib.OneProof.SerreTate.WeierstrassSingular
 import ZInQKernel.Contrib.OneProof.CasselsIV.RowsFold
+import ZInQKernel.Contrib.OneProof.SerreTate.WeierstrassMinimal
