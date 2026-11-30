@@ -100,10 +100,74 @@ So clause (a), the row's clause, rests on Proposition 1.5, whose proof is cited 
 
 **Scout note (2026-11-29).** Printed proofs of Tate's Proposition 1.5 (Tate's uniformization as DDT state it, E(Q̄_p) ≅ (Q̄_p^×/q^ℤ)(δ) as G_p-modules) were sought in lawful copies (2026-11-29). Serre, Invent. Math. 15 (1972), n° 1.12, p. 276 (with footnote 3), and Raynaud, Actes ICM 1970, t. 1, 473–477, state it and cite Roquette, Ogg (Amer. J. Math. 89 (1967), §II) and Serre's *Abelian l-adic representations* (pp. IV-29–37); Mumford, Compositio Math. 24 (1972), does not prove the genus-one case. Roquette, *Analytic theory of elliptic functions over local fields*, Hamburger Math. Einzelschriften N.F. 1 (1970), read in the author-hosted copy, proves the split case including G_{Q_p}-equivariance (V, p. 19, with Remarks 2–3, pp. 22–23; VII, p. 31; VIIIa, p. 33; A1, Remark 3, pp. 77–78); the non-split case (the δ-twisted action and its descent, and the criterion relating the Hasse invariant to split or non-split reduction, which Serre cites only to Ogg) is not proved in any lawful copy found. The strictest residual (the citation of Proposition 1.5 to [Si2], ch. V) is unchanged.
 
-## 8. Rating
+## 8. Split case: Roquette 1970 and the Lean bridge (2026-11-29)
+
+**The only consumer.** At main ef9db7fa, the only consumer of `DDTProp212a` in `frozenTarget`'s closure is `localMult_holds` (HRankV1/LocalMult.lean), together with `LocalMult.clauseB_hyps_inhabited` in the same file. Both apply the row only at δ = 1, for split multiplicative reduction, and the skeleton applies it at p = 3. This was checked by an environment query on the Skeleton/LocalMult closure. Above that closure it was read from the source: HRankV1/Assembly.lean, CasselsIV/RowsFold.lean and Main.lean each pass the row on once.
+
+**Roquette 1970.** P. Roquette, *Analytic theory of elliptic functions over local fields*, Hamburger Math. Einzelschriften N.F. 1, Vandenhoeck & Ruprecht, Göttingen 1970, read in the author's copy (sha256 `432ccb4af025b52fa05ea423b368d3b4be7629537e9fcae0b4be5a70c08e4f2f`). The imprint, p. 2, reads "Hamburger Mathematische Einzelschriften / Neue Folge · Heft 1" and "© Vandenhoeck & Ruprecht in Göttingen 1970". No ISBN is printed; as a volume of an edited series it counts under the Books line. Book page p is PDF page ⌊p/2⌋ + 1.
+
+- The setting (p. 5) is any complete non-archimedean valued field K.
+- V (p. 19), with Remarks 2–3 (pp. 22–23): C⁰ ≅ K̄^×/q as G-modules, for infinite algebraic extensions too.
+- VII (p. 31): for every j with |j| > 1 there is exactly one q with 0 < |q| < 1 and j = j(q).
+- VIII (p. 32): the Hasse invariant γ(q) of F_K(q) is trivial.
+- VIIIa (p. 33): F ≅ F_K(q) over K if and only if (i) F has a prime divisor of degree 1, (ii) |j| > 1 and (iii) the Hasse invariant γ of F is trivial.
+- (13) (p. 71), for char K ≠ 2, 3 and j ≠ 0, 12³: γ ≡ −½ g₂/g₃ mod K^{×2}; with 12g₂ = c₄ and 216g₃ = c₆ this is −9c₄/c₆ ≡ −c₄/c₆; (44) (p. 76) confirms it.
+- No reduction type appears in these statements.
+
+**Steps by status.** The split case of clause (a), with δ = 1:
+
+| Step | Content | Status |
+| --- | --- | --- |
+| T0 | DDT's "split" (the tangent slopes at the node are defined over F_p, p. 20) is Mathlib's `HasSplitMultiplicativeReduction` | reading step (ii) of row R2, unchanged |
+| T1 | multiplicative reduction gives j non-integral, \|j\|_p > 1 (Roquette's condition (ii)) | printed in DDT, p. 20 |
+| T2 | split multiplicative reduction gives γ ≡ −c₄/c₆ a square in Q_p^× (Roquette's condition (iii)) | not proved in a lawful copy (Serre, Invent. Math. 15 (1972), p. 276 with fn. 3, states it and cites Ogg); the Lean theorem B1 below, p odd |
+| T3 | E ≅ F_K(q) over K = Q_p, with q unique and 0 < \|q\| < 1 | printed in Roquette: VIIIa, p. 33, with VII, p. 31, VIII, p. 32, (13), p. 71, and (44), p. 76 |
+| T4 | Roquette's period q is DDT's Tate period (1.1.3) | reading step: both are the unique q with j = j(q) and \|q\| < 1 (Roquette, VII, p. 31; DDT, p. 19) |
+| T5 | C⁰_{K̄}(q) ≅ K̄^×/q^ℤ as G_K-modules | printed in Roquette: V, p. 19, with Remarks 2–3, pp. 22–23 |
+| T6 | E(K̄) ≅ C⁰_{K̄}(E), G-equivariantly, by P ↦ [P − O], for the chord-and-tangent law | F2 below: not printed in Roquette, whose p. 19 only remarks that C⁰_K(q) can be regarded as the group of K-rational points of the Jacobian of F_K(q) |
+| T7 | Proposition 1.5, split case: Φ : Q̄_p^×/q^ℤ ≅ E(Q̄_p) with σΦ(x) = Φ(σx) | T1–T6 together: printed in Roquette, given T1 and B1, up to F2 |
+| T8 | restriction to ℓⁿ-torsion and to the Tate module, T_ℓE ≅ T_ℓ(Q̄_p^×/q^ℤ), with E(Q̄)[ℓⁿ] = E(Q̄_p)[ℓⁿ] through the decomposition map | the sketch's "follows directly"; the decomposition step is reading step (iv) of row R2 |
+| T9 | the exact sequence 0 → μ_{ℓⁿ} → (Q̄_p^×/q^ℤ)[ℓⁿ] → ℤ/ℓⁿ → 0, G-equivariant since q ∈ Q_p, and in the limit 0 → ℤ_ℓ(1) → T_ℓ → ℤ_ℓ → 0 | stated without proof (see below) |
+| T10 | an adapted basis gives ρ_{E,ℓ}\|G_p ∼ (ε_ℓ ∗; 0 1) | linear algebra; not printed |
+| T11 | for ℓ ≠ p, codim V^{I_p} = 1: ε_ℓ is trivial on I_p and ∗ is not, since v_p(q) > 0 makes Q_p^{ur}(q^{1/ℓⁿ}) ramified for large n | stated without proof (see below) |
+| T12 | ∫₀^∞ codim V^{I_p^u} du = 0: for u > 0, I_p^u lies in the wild inertia group, a pro-p group, whose image in the unipotent group {(1 ∗; 0 1)} ≅ ℤ_ℓ is trivial | stated without proof (see below) |
+| T13 | δ = 1, so ⊗ δ is trivial | printed in DDT, p. 57 |
+
+DDT p. 20 prints T1. T2 is the Lean theorem B1, `ZInQ.HRankTwist.SplitTate.isSquare_neg_c₄_div_c₆_and_one_lt_norm_j_of_hasSplitMultiplicativeReduction` (HRankTwist/SplitTateHypotheses.lean; p odd; #340, landed in e9d79577). Hence Proposition 1.5's split case, T7, is printed in Roquette, up to F2.
+
+**Three-lens reading (2026-11-29).** Three independent AI lenses, on three model families, read the split case of clause (a) against the authors' 2007 revision (sha256 `254f6e29957f9521…`) and Roquette:
+
+- fidelity: MATCHES AFTER STATED READING STEPS;
+- skeptic: MATCHES AFTER STATED READING STEPS, with T11 MAJOR at the strictest reading (inertia moves a q-root, so codim V^{I_p} = 1);
+- red team: CONSEQUENCE, 0 blocking. F1: the proof on p. 58 is labelled a sketch. F2: the G-equivariant group isomorphism E(Q̄_p) ≅ C⁰ for the chord-and-tangent law is not printed in Roquette. F3: the global-to-local identifications are reading step (iv).
+
+No counterexample was found. The orientation and ε were checked, and ε⁻¹ and the transpose are not conjugate. A computer check of B1 at p = 3, mod 27, found 0 counterexamples among 1,594,323 split tuples.
+
+**Print search for T8–T12.** No lawful print proves them. They are printed with proof only in Serre, *Abelian l-adic representations and elliptic curves* (1968), Appendix A.1 to Ch. IV, pp. IV-29–37, of which no lawful copy was found. These state them only:
+
+- Katz–Mazur, *Arithmetic Moduli of Elliptic Curves*, Ann. of Math. Studies 108 (1985), §8.8, T.3 and T.4, pp. 258–259, over ℤ((q)): "One knows ([Roq], [De-Ra], [K-2])" (sha256 `2210407d59475f8c…`);
+- Serre, Invent. Math. 15 (1972): p. 276 (§1.12) and p. 296 (Lemme 2, case v₃)) take the exact sequence from *Abelian l-adic representations*, p. IV-31; Proposition 13 (pp. 276–277) and the criterion on p. 277 ("il est facile", cf. p. IV-37) concern the mod p representation (sha256 `cfa08081727dfdeb…`);
+- Serre, Sém. Delange–Pisot–Poitou 11 (1969/70), exp. 19: (8), p. 19-05, and §2.4 b), p. 19-09, "ε = 1, δ = 0, f = 1" (sha256 `7ed71db99ff8cf5e…`);
+- Tate, Invent. Math. 23 (1974), p. 191 (sha256 `982250c8b3e2b5d6…`).
+
+**Prepared, not folded.** A narrowing of the row to the split case: a row at δ = 1 for p odd, with an adapter from `DDTProp212a`, drafted and compiled outside the repository. It would not change the strictest rating while T8–T12 and F2 stand.
+
+**Parked.** A Lean closure of T8–T12 and F2, about 2–4k lines: the G-module Q̄_p^×/q^ℤ and its Kummer sequence, the ramification of Q_p^{ur}(q^{1/ℓⁿ}), pro-p wild inertia against the unipotent ℤ_ℓ, and Abel–Jacobi over Q̄_p.
+
+**Note.** The docstring of `DDTProp212a` (HRankTwist/LocalPrints.lean, l. 94) cites p. 50 for I_p^u, which DDT define on p. 51.
+
+**Residuals.** The ratings are unchanged: strict LEAF, strictest GLUE. The strictest residuals are now:
+
+1. the non-split case: Proposition 1.5 rests only on "[Si2], ch. V" (§7), and the only consumer does not use this case;
+2. the split case: Proposition 1.5 is printed in Roquette, given DDT p. 20 and B1, up to F2;
+3. both cases: T8–T12 appear only in the p. 58 sketch and are printed with proof only in Serre's *Abelian l-adic representations*, App. A.1 to Ch. IV, of which no lawful copy was found.
+
+For the split case, the citation of Proposition 1.5 to [Si2], ch. V is replaced by Roquette's printed proof, given B1.
+
+## 9. Rating
 
 | Field | Strict | Strictest | Note |
 | --- | --- | --- | --- |
-| `ddtProp212a` | LEAF | GLUE | the numbering residual is closed by two independent refereed citations of the 1997 printing (§3); strictest residual: clause (a)'s input, Tate's Proposition 1.5, is proved only by reference to a whole chapter, [Si2] ch. V (§7); the 1995 pages were not compared (a note) |
+| `ddtProp212a` | LEAF | GLUE | the numbering residual is closed by two independent refereed citations of the 1997 printing (§3); strictest residuals (§8): (1) the non-split case, where Tate's Proposition 1.5 is proved only by reference to a whole chapter, [Si2] ch. V (§7); (2) the split case, where Proposition 1.5 is printed in Roquette (1970), given DDT p. 20 and the Lean theorem B1, up to F2; (3) both cases: T8–T12, printed with proof only in Serre's *Abelian l-adic representations*, App. A.1 to Ch. IV (no lawful copy); the 1995 pages were not compared (a note) |
 
 The counts do not change.
