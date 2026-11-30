@@ -30,7 +30,7 @@ and R2–R6a in `ZInQKernel/Contrib/OneProof/HRankTwist/LocalPrints.lean`.
 | R1 | LEAF | GLUE | (i′) the choice of K: Bump–Friedberg–Hoffstein's Theorem (ii), whose reduction to the sign −1 on p. 544 needs a repair not printed there, Waldspurger [37] having no lawful copy; (ii′) the step from P_K to P = P_K + P̄_K, through π∘w_N = π + T with T torsion, not printed; D𝕋, the identification of the Hecke correspondences (2.3) with the classical Hecke operators, asserted on pp. 230 and 306 without proof; the repair of the decomposition on p. 308 (§4). The newform match was closed, and the period identity of p. 312 left the residuals, on 2026-11-29 |
 | R2 | LEAF | GLUE | the number 2.12, supported for the 1995 printing only by neighbouring numbers that [DFG] cites |
 | R3 | LEAF | LEAF | none: [30] read; (a), potential good reduction from integral j, closed as a reading argument from [O74], [N64] and [30]; (b), the finite-order lemma, proved in Lean (#309, landed in 82fc3e00); (c) closed by the inertia route, with the Lean theorems of #311, landed in b95e5907 and #312, landed in 6e160052 (§6) |
-| R4 | LEAF | LEAF | none: (v′), the existence of the unramified character χ, is proved in Lean (#298) |
+| R4 | LEAF | GLUE | the steps DDT's proof of (e) leaves implicit, as recorded for `carayolThmAFrob`: the local Langlands correspondence at the special π_p, named on p. 87 without a reference, and the identification of ρ_f with Carayol's σ^λ(π_p) (corrected 2026-11-30, at the depth own source only); (v′), the existence of the unramified character χ, is proved in Lean (#298) |
 | R5 | LEAF | LEAF | none |
 | R6S′ | LEAF | GLUE | the cited material of MG, not read and with no lawful copy found, the definition of the Frobenius element (MG, p. I−7) included. [30] was read, and the passage from unit Δ to its good reduction closed (#311, landed in b95e5907), on 2026-11-29 |
 | R6a | LEAF | LEAF | none; D3 ([T66] p. 138) is the row's accepted step |
@@ -354,7 +354,7 @@ and [W85] (§1).
   P = P_K + P̄_K ∈ E(ℚ). The relation P̄_K = P_K + (torsion), which gives P = 2P_K + (torsion) and ĥ(P) = 4ĥ(P_K) ≠ 0,
   follows from the printed actions of complex conjugation and w_N on Heegner pairs (Ch. II §1, pp. 235–236) and
   f|w_N = f (p. 312) only through π∘w_N = π + T on E with T torsion (Manin–Drinfeld, pp. 232, 306), which is not
-  printed. Verdicts: fidelity and skeptic close (ii) for clause 1) with that sub-step; red team DOES NOT CLOSE. Rated
+  printed. (Note added on 2026-11-30: on p. 306 Gross–Zagier cite "the Manin-Drinfeld theorem ([4], Cor. 3.6)", and p. 232 states without citation that "the cuspidal divisor (0)−(∞) has finite order in J(ℚ)". Their [4] (p. 318) is B. J. Birch, N. Stephens, Heegner's construction of points on the curve y² = x³ − 1728e², Séminaire de Théorie des Nombres, Paris 1981–82, Progress in Math. 38 (1983) 1–19, which p. 269 cites for numerical work, so the citation may be a print slip. The nearest entry is [41], Y. Manin, Parabolic points and zeta functions of modular curves, Izv. Akad. Nauk SSSR 6 (1972) (p. 320); entries [39]–[41] follow [38] out of alphabetical order, so "[4]" for "[41]" would be a dropped digit. The Drinfeld entries, [9] (Elliptic modules) and [40] (Coverings of p-adic symmetric regions), are other papers. Neither [4] nor [41] was read.) Verdicts: fidelity and skeptic close (ii) for clause 1) with that sub-step; red team DOES NOT CLOSE. Rated
   as a strictest residual, an implicit step.
 - **(iii), the newform match: closed as a reading step, on the standard of R5 (§8).** Gross–Zagier's "vector space of
   new forms of weight 2 on Γ₀(N) [1, 34]" (p. 229) cites [1], Atkin–Lehner, and [34], Swinnerton-Dyer and Birch,
@@ -487,12 +487,12 @@ p. 497, dém. du th. 2)".
 with [S72] pp. 293–294 and 311–312. Every fact that §5.6 a) attributes to [30] is in [30], at the cited place and under
 hypotheses that Serre's setting meets (a discrete valuation with perfect residue field, l different from the residue
 characteristic):
-- the image of inertia is finite under potential good reduction: Theorem 2 (i), p. 496, from Theorem 1;
-- one kernel N for all l: Theorem 2 (ii), p. 496, proved on pp. 496–497; N acts trivially on every E_n with p ∤ n, in
+- the image of inertia is finite under potential good reduction: Theorem 2 (i), p. 496, from Theorem 1 (note added on 2026-11-30: "Assertion (i) is a trivial consequence of Theorem 1", p. 496, and (i) is an equivalence, so it uses Theorem 1 in both directions and rests on the sentence of p. 494 cited to [13], which was not read);
+- one kernel N for all l: Theorem 2 (ii), p. 496, proved on pp. 496–497 (note added on 2026-11-30: the proof rests on "Theorem 1 shows that the abelian variety A′ = A ×_K K′ has good reduction at v if and only if G_{K′} is contained in the kernel of ρ_l", p. 496, which uses Theorem 1 in both directions and so the sentence of p. 494 cited to [13], which was not read); N acts trivially on every E_n with p ∤ n, in
   one line from N ⊆ ker ρ_l and the maps T_l(A) → A_{l^k};
 - the inertia group of K(A_m)/K is I(v̄)/N for every m ≥ 3 prime to p: Corollary 2 (a), p. 497, which gives
   ker(I_p → Aut E_n) ⊆ N for n ≥ 3;
-- N ≠ I_p when E is not semi-stable at p: by Theorem 1, (c)⇒(a), p. 493 (proved on pp. 494–496), a trivial action of
+- N ≠ I_p when E is not semi-stable at p: by Theorem 1, (c)⇒(a), p. 493 (proved on pp. 494–496, through (b′)⇒(a), whose printed proof ends with the sentence of p. 494 cited to [13], which was not read; noted 2026-11-30), a trivial action of
   inertia on T_l would give good reduction; (c) below says how this reaches the row's Weierstrass model;
 - "([30], p. 498, cor. 3)" and "([30], p. 497, dém. du th. 2)" are exact. Φ_p ≅ Gal(L/ℚ_{p,nr}) needs Corollary 3's
   henselian base with algebraically closed residue field, and the embedding in Aut(Ẽ) is a short derivation from the
@@ -518,7 +518,7 @@ Three steps are not proved in [30]. All three are now closed.
 
   The first wording of step 3 went through [30]'s sentence on p. 494 that good reduction holds "if and only if A_v is
   proper over O_v, i.e., is an abelian scheme over O_v (cf. [13, loc. cit.])", which [30] cites to Mumford's
-  *Geometric invariant theory* and does not prove; the lenses replaced it by Lemmas 1 and 2 and Theorem 1. The
+  *Geometric invariant theory* and does not prove; the lenses replaced it by Lemmas 1 and 2 and Theorem 1. (Corrected on 2026-11-30: the replacement does not avoid that sentence. [30] prints (b)⇒(a) of Theorem 1 only through (b′)⇒(a), p. 495, whose last lines are "To prove (a), it remains to show that A_v itself is proper over O_v. This follows from:" Lemma 3; good reduction in the sense of p. 492 then follows from the properness of A_v only by the sentence of p. 494 cited to [13]. The proof of (a)⇒(b) on p. 495 ("if A has good reduction at v, Ã is an abelian variety") uses the same sentence in the other direction. [13], D. Mumford, Geometric Invariant Theory, Ergebnisse der Math. 34, Springer 1965 (p. 516), was not read.) The
   reading step that [N64]'s 𝒢_p0 is [30]'s Ã° and [O74]'s A°₀ is closed by printed cross-references: [30] p. 494,
   "Let A_v be the Néron minimum model of A relative to v (cf. [14, Ch. II])", [14] being [N64]; [O74] p. 176, which
   says A₀ is "denoted by Ã in [17]", [17] being [30]; and [O74] p. 180, which gives "Néron, table on pages 124/125"
@@ -551,7 +551,7 @@ every premise be printed, the remainders being the glue listed as notes; the two
 step and close the reading step.
 
 **Rating.** LEAF in both readings: the statement exactly as printed, after the stated reading steps. [30] proves what
-§5.6 a) cites to it, (a) is closed as a reading argument from printed statements, (b) is a Lean theorem, and (c) is
+§5.6 a) cites to it, (a) is closed as a reading argument from printed statements (note added on 2026-11-30: its last step, Theorem 1 (b)⇒(a), has a printed proof that rests on the sentence of [30] p. 494 cited to [13], which was not read; see (a) above), (b) is a Lean theorem, and (c) is
 not needed on the inertia route, whose model transfer is proved in Lean (#311, #312). Earlier
 the same day the row was strictest GLUE, its statement then cited to [30], not read.
 
@@ -629,7 +629,7 @@ newforms, characters, diamond operators, conductors and the Galois, inertia and 
 refereed citation, as for row `carayolThmAFrob`: Wake and Wang-Erickson, *Adv. Math.* 380 (2021) 107543, cite
 "[DDT94, Thm. 3.1]" for clauses (a), (c), (e) and (f) (read in arXiv:1804.06400v3, p. 16; entry [DDT94], p. 48).
 
-**Rating.** LEAF in both readings: Thm 3.1 (a) and both sentences of (e) in the printed existence form, after the
+**Rating.** (Corrected on 2026-11-30, at the depth own source only: strict LEAF, strictest GLUE. DDT's precise citation of Carayol's Théorème (A) is trusted at this depth, but the steps its proof of (e) leaves implicit are strictest residuals under the decisions of 2026-11-28 on implicit steps and of 2026-11-29 on proof and outline, as for `carayolThmAFrob`: the local Langlands correspondence, which p. 87 names without a reference ("this result and the local Langlands correspondence characterize ρ|G_p in terms of ψ|G_p and the L- and ε-factors at p of twists of f"), at the special π_p of the first sentence of (e), and the identification of ρ_f with Carayol's σ^λ(π_p). The rating of 2026-11-29 follows.) LEAF in both readings: Thm 3.1 (a) and both sentences of (e) in the printed existence form, after the
 stated reading steps, with (v′) proved in Lean as
 `ZInQ.Manuscript.PoleS12.HRankTwist.LocalChiGeneral.DDTThm31ae_existsChi_forall` (#298). Before that proof the row
 counted GLUE in the strictest reading.
@@ -749,7 +749,7 @@ fixed by the printed pages. The split statement read here raised MINOR items onl
 ainsi que MG, p. IV−5)" is attached to the exceptional set S_E, and its precise form, "Plus précisément, si v ∈ Σ − S_E,
 et si l ≠ p_v, la représentation ρ_l est non ramifiée en v", is [30] §1, Theorem 1, (a)⇔(c), p. 493: "(a) A has good
 reduction at v. … (c) T_l(A) is unramified at v.", for a perfect residue field and l different from its characteristic,
-proved on pp. 494–496. The row's first conjunct is (a)⇒(c); the converse, that S_E is exactly the exceptional set, is
+proved on pp. 494–496 (note added on 2026-11-30: both directions of that proof use the sentence of p. 494, "The abelian variety A has good reduction at v if and only if A_v is proper over O_v, i.e., is an abelian scheme over O_v (cf. [13, loc. cit.])", which [30] cites to Mumford's Geometric Invariant Theory [13] without proof: (a)⇒(b) through "if A has good reduction at v, Ã is an abelian variety", and (b′)⇒(a) through "To prove (a), it remains to show that A_v itself is proper over O_v" (both p. 495); [13] was not read). The row's first conjunct is (a)⇒(c); the converse, that S_E is exactly the exceptional set, is
 not stated. [30] does not print the polynomial 1 − Tr(F_v)T + NvT², which the remark cites to MG, nor its determinant:
 its Theorem 3, p. 499, gives integral coefficients independent of l and roots of absolute value (Nv)^{1/2}, using
 Weil. It does print D3 at a place of good reduction (above). Verdicts: fidelity CLEARS the [30] part; skeptic and red
@@ -761,7 +761,7 @@ needs only the discriminant criterion and the reading step on 𝒢_p0 (§6). A u
 reduction, by `ZInQ.SerreTate.weierstrass_isUnit_Δ_iff_reduction_nonsingular` (#311, landed in b95e5907). So the equation is in
 [N64]'s case a) (p. 92), its group is the curve itself (Prop. 3 a), p. 93), and it is "elle-même p-simple
 p-minimale" (p. 101). By the reading step its identity component is [30]'s Ã°, an elliptic curve, and [30] Lemmas 1
-and 2 (pp. 494–495) make every E_m with p ∤ m unramified, which is Theorem 1 (b), so (a) holds. The three lenses of
+and 2 (pp. 494–495) make every E_m with p ∤ m unramified, which is Theorem 1 (b), so (a) holds. (Note added on 2026-11-30: "so (a) holds" is Theorem 1 (b)⇒(a), whose printed proof ends with the sentence of p. 494 cited to [13], which was not read, and going on from (a) to the row's conclusion through (a)⇒(b) uses the same sentence in the other direction. The conclusion, ρ_l unramified at v, also follows from (b) directly: p. 494 prints "Hence (b) ⇒ (c) ⇒ (b′)", which does not use that sentence.) The three lenses of
 the reading argument in §6 read this route, which narrowed to the discriminant criterion and the reading step.
 
 **Rating.** Strict LEAF: the trace clause of §4.1, Remarques 2) at K = ℚ, after the stated reading steps. Strictest
@@ -798,7 +798,7 @@ concurred and one narrowed it to the steps this proof supplies. The Lean proof s
 
 **Display (28).** It is printed, but outside the theorem. Its first identity is justified on the page: for a 2 × 2
 matrix, det(1 − MX) = 1 − (tr M)X + (det M)X². The ingredients are:
-- det φ_l = deg φ (p. 186: "… gives φ_l t₁ ∧ φ_l t₂ = (deg φ)(t₁ ∧ t₂), i.e., det φ_l = deg φ");
+- det φ_l = deg φ (p. 186: "Naturally φ′ is adjoint to φ with respect to the e_m-pairings, so we have φ_l t₁ ∧ t₂ = t₁ ∧ φ′_l t₂ in the sense of (24). Replacing t₂ by φ_l t₂ and using φ′φ = deg φ gives φ_l t₁ ∧ φ_l t₂ = (deg φ)(t₁ ∧ t₂), i.e., det φ_l = deg φ"); here (24) is the identification Λ²_{Z_l} T_l(E) ≃ T_l(μ), obtained by passage to the limit over m = lⁿ from Weil's e_m-pairing e_m: E_m(K_s) × E_m(K_s) → μ_m(K_s) (23); p. 186 states the pairing, (24) and the adjointness without proof or reference, and φ′φ = deg φ is one of the rules (22) of p. 185, which the print grants (Corrected on 2026-11-30: the quote formerly began "… gives", which dropped the adjointness sentence and the use of φ′φ = deg φ);
 - f_l(X) = X² − (Tr φ)X + (deg φ);
 - deg π = q (p. 187).
 

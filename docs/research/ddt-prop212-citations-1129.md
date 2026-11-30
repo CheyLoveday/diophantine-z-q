@@ -119,7 +119,7 @@ So clause (a), the row's clause, rests on Proposition 1.5, whose proof is cited 
 | Step | Content | Status |
 | --- | --- | --- |
 | T0 | DDT's "split" (the tangent slopes at the node are defined over F_p, p. 20) is Mathlib's `HasSplitMultiplicativeReduction` | reading step (ii) of row R2, unchanged |
-| T1 | multiplicative reduction gives j non-integral, \|j\|_p > 1 (Roquette's condition (ii)) | printed in DDT, p. 20 |
+| T1 | multiplicative reduction gives j non-integral, \|j\|_p > 1 (Roquette's condition (ii)) | the Lean theorem B1 below, p odd (its conjunct 1 < ‖j‖); DDT, p. 20, states it without proof |
 | T2 | split multiplicative reduction gives γ ≡ −c₄/c₆ a square in Q_p^× (Roquette's condition (iii)) | not proved in a lawful copy (Serre, Invent. Math. 15 (1972), p. 276 with fn. 3, states it and cites Ogg); the Lean theorem B1 below, p odd |
 | T3 | E ≅ F_K(q) over K = Q_p, with q unique and 0 < \|q\| < 1 | printed in Roquette: VIIIa, p. 33, with VII, p. 31, VIII, p. 32, (13), p. 71, and (44), p. 76 |
 | T4 | Roquette's period q is DDT's Tate period (1.1.3) | reading step: both are the unique q with j = j(q) and \|q\| < 1 (Roquette, VII, p. 31; DDT, p. 19) |
@@ -133,7 +133,7 @@ So clause (a), the row's clause, rests on Proposition 1.5, whose proof is cited 
 | T12 | ∫₀^∞ codim V^{I_p^u} du = 0: for u > 0, I_p^u lies in the wild inertia group, a pro-p group, whose image in the unipotent group {(1 ∗; 0 1)} ≅ ℤ_ℓ is trivial | stated without proof (see below) |
 | T13 | δ = 1, so ⊗ δ is trivial | printed in DDT, p. 57 |
 
-DDT p. 20 prints T1. T2 is the Lean theorem B1, `ZInQ.HRankTwist.SplitTate.isSquare_neg_c₄_div_c₆_and_one_lt_norm_j_of_hasSplitMultiplicativeReduction` (HRankTwist/SplitTateHypotheses.lean; p odd; #340, landed in e9d79577). Hence Proposition 1.5's split case, T7, is printed in Roquette, up to F2.
+T1 and T2 are both the Lean theorem B1, `ZInQ.HRankTwist.SplitTate.isSquare_neg_c₄_div_c₆_and_one_lt_norm_j_of_hasSplitMultiplicativeReduction` (HRankTwist/SplitTateHypotheses.lean; p odd; #340, landed in e9d79577): for a Weierstrass curve over Q_p with split multiplicative reduction, its conclusion is `IsSquare (-W.c₄ / W.c₆) ∧ 1 < ‖W.j‖`. DDT p. 20 states T1 ("If E has multiplicative reduction, then j ∈ Q_p is non-integral") without proof or citation. Hence Proposition 1.5's split case, T7, is printed in Roquette, up to F2. (Corrected on 2026-11-30: B1 proves T1 as well as T2; the T1 row above, residual 2 below and the §9 note were changed to match.)
 
 **Three-lens reading (2026-11-29).** Three independent AI lenses, on three model families, read the split case of clause (a) against the authors' 2007 revision (sha256 `254f6e29957f9521…`) and Roquette:
 
@@ -159,8 +159,9 @@ No counterexample was found. The orientation and ε were checked, and ε⁻¹ an
 **Residuals.** The ratings are unchanged: strict LEAF, strictest GLUE. The strictest residuals are now:
 
 1. the non-split case: Proposition 1.5 rests only on "[Si2], ch. V" (§7), and the only consumer does not use this case;
-2. the split case: Proposition 1.5 is printed in Roquette, given DDT p. 20 and B1, up to F2;
+2. the split case: Proposition 1.5 is printed in Roquette, given B1 (p odd), which proves T1 and T2, up to F2;
 3. both cases: T8–T12 appear only in the p. 58 sketch and are printed with proof only in Serre's *Abelian l-adic representations*, App. A.1 to Ch. IV, of which no lawful copy was found.
+4. p = 2 (added 2026-11-30): B1 and the split-case closure cover odd p only. At p = 2 the split case rests on two statements printed without proof: T1 (DDT, p. 20) and T2 (Serre, Invent. Math. 15 (1972), p. 276 with fn. 3, which cites Ogg).
 
 For the split case, the citation of Proposition 1.5 to [Si2], ch. V is replaced by Roquette's printed proof, given B1.
 
@@ -168,6 +169,6 @@ For the split case, the citation of Proposition 1.5 to [Si2], ch. V is replaced 
 
 | Field | Strict | Strictest | Note |
 | --- | --- | --- | --- |
-| `ddtProp212a` | LEAF | GLUE | the numbering residual is closed by two independent refereed citations of the 1997 printing (§3); strictest residuals (§8): (1) the non-split case, where Tate's Proposition 1.5 is proved only by reference to a whole chapter, [Si2] ch. V (§7); (2) the split case, where Proposition 1.5 is printed in Roquette (1970), given DDT p. 20 and the Lean theorem B1, up to F2; (3) both cases: T8–T12, printed with proof only in Serre's *Abelian l-adic representations*, App. A.1 to Ch. IV (no lawful copy); the 1995 pages were not compared (a note) |
+| `ddtProp212a` | LEAF | GLUE | the numbering residual is closed by two independent refereed citations of the 1997 printing (§3); strictest residuals (§8): (1) the non-split case, where Tate's Proposition 1.5 is proved only by reference to a whole chapter, [Si2] ch. V (§7); (2) the split case, where Proposition 1.5 is printed in Roquette (1970), given the Lean theorem B1 (p odd), which proves T1 and T2, up to F2; (3) both cases: T8–T12, printed with proof only in Serre's *Abelian l-adic representations*, App. A.1 to Ch. IV (no lawful copy); (4) p = 2, where the split case rests on T1 and T2 printed without proof, B1 covering odd p only (added 2026-11-30); the 1995 pages were not compared (a note) |
 
 The counts do not change.

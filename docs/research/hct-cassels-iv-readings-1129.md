@@ -308,3 +308,69 @@ adversarial AI lenses on three model families read the page images against the f
   pairing, with steps left as "one checks".
 - **Rating unchanged:** strict LEAF, strictest GLUE. Residual 1 (Paper III, the sufficiency half of Theorem 7.1) stays
   in any case.
+
+## 14. Addendum (2026-11-30): Milne's Arithmetic Duality Theorems, Chapter I, as a re-root and for residuals 1-3
+
+Chapter I of J. S. Milne, *Arithmetic Duality Theorems*, 2nd ed., BookSurge 2006, ISBN 1-4196-4274-X, was read in the
+author's posted copy described in §13 (printed page = PDF page − 8), for two questions: whether section 6 gives the row
+as printed, so that the row could be re-rooted on it, and what the book prints for residuals 1-3 of §7. Three
+adversarial AI lenses on three model families read the page images and agree on every verdict below; they differ only
+in rating detail.
+
+- **(a) Section 6 is not a printed re-root of Theorem 1.1 as formalized.** No result of §6 gives
+  `ZInQ.Manuscript.SelmerTwoPower.CasselsIVThm11Elliptic`, and no combination of them does as printed:
+  - The pairing that Theorem 6.13 (p. 82) shows nondegenerate is (6.9) (pp. 78-79), and its alternation is not
+    proved. Remark 6.10(b) (p. 79) states it for the homomorphism φ_D of a K-rational divisor D and says only "See
+    Tate 1962, Thm 3.3. This can be proved by identifying the pairing defined in (6.9) with that defined in (6.11)
+    below". Remark 6.11 proves alternation for its homogeneous-space pairing and ends "We leave it to the reader to
+    check that this pairing agrees with that defined in (6.9)." (p. 81).
+  - (6.9) is constructed at one level m, on Ш(K, A)_m × Ш(K, A^t)_m (p. 79). No compatibility between the levels is
+    printed, so no single pairing on all of Ш is constructed.
+  - The proof of 6.13(a) (pp. 88-89) applies Lemma 6.17 to classes of every order and passes to the limit over the
+    powers of m. The printed proof of 6.17 (p. 88) takes b₁ ∈ H¹(G_S, A_{m²}) mapping to a₁, where ma₁ = a; such a b₁
+    exists only when ma = 0.
+- **(b) Remark 6.18, as stated, fails for the finite S of Lemmas 6.15-6.17.** The remark (p. 89) reads "If A has
+  dimension one and m is prime, then Ш²_S(K, A_m) = 0 (see 9.6)". In the proof of 6.13(a), S is any set satisfying
+  the conditions of the first paragraph of §6, and "We always take it to be finite" (p. 86). For such an S the
+  vanishing can fail:
+  - Take K = ℚ, E: y² = x(x² + 39x + 2), m = 2 and S = {∞, 2, 17, 89}. The discriminant of E is 2⁶·17·89, so S
+    contains ∞, the primes of bad reduction and the primes dividing m.
+  - The points of order 2 other than (0, 0) have x² + 39x + 2 = 0, of discriminant 39² − 8 = 1513 = 17·89, so they
+    are defined over ℚ(√1513) and exchanged by its non-trivial automorphism. With M₁ = ⟨(0, 0)⟩ ≅ ℤ/2, the sequence
+    0 → M₁ → E[2] → ℤ/2 → 0 has connecting map 1 ↦ χ₁₅₁₃, the quadratic character of ℚ(√1513), which is unramified
+    outside S.
+  - Let c ∈ H¹(G_S, E[2]) be the image of χ₁₇ ∈ H¹(G_S, M₁), the quadratic character of ℚ(√17). Then c ≠ 0, since
+    χ₁₇ is neither 0 nor χ₁₅₁₃.
+  - At each v ∈ S the local image c_v vanishes as soon as 17 or 89 is a square in ℚ_v, because χ₁₇ then restricts to
+    0 or to the restriction of χ₁₅₁₃. And 17 is a square in ℝ, in ℚ₂ (17 ≡ 1 mod 8) and in ℚ₈₉ ((17/89) = (89/17) =
+    (4/17) = 1), while 89 ≡ 4 mod 17 is a square in ℚ₁₇.
+  - So 0 ≠ c ∈ Ш¹_S(ℚ, E[2]). The Weil pairing identifies E[2] with its dual Hom(E[2], μ₂), so Theorem 4.10(a)
+    (pp. 56-57) makes Ш²_S(ℚ, E[2]) dual to Ш¹_S(ℚ, E[2]), and Ш²_S(ℚ, E[2]) ≠ 0.
+  - This computation was checked by hand, not by machine.
+- **(c) Residual 2.** The book prints that Ш(K, A)_m is finite (Remark 6.7, p. 77), not that Ш/qШ is. The chain is
+  Corollary 4.15 (p. 62), whose degree-one case rests on Lemma 4.9 (p. 56), proved by "a well known consequence of
+  Hermite's theorem (see, for example, Serre 1964, pII-48)", which was not read; Proposition 6.4 (p. 75); and
+  Corollary 6.6 (pp. 76-77), from Proposition 6.5 (pp. 75-76), which uses Proposition 3.8 (pp. 46-47) and Lemma 6.1
+  (p. 73), both resting on further citations that were not read. Two algebraic steps from Ш(K, A)_q finite to Ш/qШ
+  finite are not printed: the structure of Ш(K, A)(q), which Remark 6.7 asserts without proof ("Consequently, …
+  extensions of finite groups by divisible groups"), and Ш/qШ ≅ Ш(q)/qШ(q) ≅ F/qF, with F the quotient of Ш(q) by its
+  divisible part. Both could be proved in Lean.
+- **(d) Residual 3.** Cassels's nine class field theory inputs (C1-C9, on pp. 96, 101, 106, 107, 108 and 110) against
+  the book:
+  - C1 (H² of the idele classes is Q/Z, pp. 96, 101) and C5 (the local invariant, p. 108) are stated without proof in
+    Example 1.6 (c) and (b) (p. 19), which cite Tate 1967a, §11, and Serre 1967a, §1; neither was read.
+  - C2 (a locally trivial class in H² is trivial, p. 106) follows from Example 4.11(i) (pp. 57-58), which uses
+    Chebotarev's theorem without a citation and Theorem 4.10(a). C7 (the sum of the local invariants of a global
+    cocycle, p. 108) follows from Theorem 4.10(b). C9 (l(ξ, η) = Σ γ_p, p. 110) follows from Example 1.6(c), with one
+    unstated step.
+  - C8 (the sufficiency half of Lemma 6.2, p. 108) is Lemma 6.15 (pp. 86-87); see (e).
+  - C3 (the local cup product as the Hilbert norm residue symbol, pp. 106-107; Remark 2.5(b), p. 29, gives only the
+    tame formula), C4 (the existence of β, p. 107) and C6 (the local pairing is trivial on M_p ⊗ M_p, p. 108) are not
+    printed in the book as Cassels uses them.
+  - Corollaries 4.18 and 4.21, listed in §13, are not used by Cassels; they serve the book's own pairings (6.9), (6.11)
+    and (6.12). So the list in §13 is not the set of inputs that Cassels uses.
+- **(e) Residual 1 narrows.** Lemma 6.15 (pp. 86-87) prints with proof, for a finite S, the sufficiency half of
+  Cassels's Lemma 6.2 (Paper III, Theorem 7.1), after stated reading steps. Its proof rests on Theorem 4.10(b) and on
+  a local compatibility between the Kummer maps and local duality that the book does not print (Paper III, Lemma 3.1).
+  So residual 1 narrows, from Paper III to Lemma 6.15, Theorem 4.10(b) and that compatibility, but does not clear.
+- **Rating unchanged:** strict LEAF, strictest GLUE.
