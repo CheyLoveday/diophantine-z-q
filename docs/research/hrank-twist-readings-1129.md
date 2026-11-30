@@ -634,6 +634,33 @@ stated reading steps, with (v′) proved in Lean as
 `ZInQ.Manuscript.PoleS12.HRankTwist.LocalChiGeneral.DDTThm31ae_existsChi_forall` (#298). Before that proof the row
 counted GLUE in the strictest reading.
 
+**Known lawful route for (e) at F = ℚ (2026-11-30).** Carayol's Théorème (A) at F = ℚ rests on [D.2] (see the rating
+above); Casselman (Math. Ann. 201, p. 313) also notes that the case is "apparently taken care of by the unpublished
+results of Deligne". [L.1] (Antwerp II, LNM 349) was not read: no lawful copy was reachable. A lawful route that avoids
+[D.2] and [L.1] is recorded here as an unprinted assembly:
+- (S1) Choose a totally real cyclic cubic field L in which p splits completely, and let Π = BC_L(π_f). Π is cuspidal by
+  Langlands, *Base Change for GL(2)*, Lemma 11.3(b) and Prop. 11.4 (split places, §8, pp. 87–89), read in the author's
+  retypeset copy.
+- (S2) Apply Carayol's Théorème (B) over L. There F ≠ ℚ, so §§1–11 apply without [D.2]; use it at a prime p′ | p, where
+  L_p′ = ℚ_p and Π_p′ = π_p.
+- (S3) Chebotarev density compares the result with ρ_f and gives local–global compatibility at p up to
+  semisimplification.
+- (S4) For η ∉ {1, ε} and ℓ ≠ p, H¹(G_ℚp, K′(η)) = 0, which forces both printed shapes of (e). This is a textbook fact
+  (DDT, Thm 2.17, p. 60, with a limit step).
+- (S5) The dictionary ρ_f ≅ (σ^λ)^∨ and χ(Frob_p) = a_p: a local U_p/Iwahori computation, not printed in the sources
+  read.
+
+Three independent AI lenses found S1–S4 supported after stated steps. On S5 they split: two judge it an elementary local
+computation, one a research gap. Under the reading standard the route does not change the rating: (i) the assembly is
+not a printed theorem, so it would have to be closed in Lean; (ii) S5 is contested; (iii) the second sentence of (e),
+with ψ ramified at p, inherits through Carayol's 10.6 and 11.1(a) a lemma of Brylinski's appendix whose proof was
+omitted at the referee's request (p. 463), while the first sentence uses 11.1(b), which rests only on 5.6.1 and 6.7;
+(iv) the type of π_p at p ∥ N rests on Casselman's conductor facts, and Casselman begins one proof, calls another "quite
+classical", defers the rest to Jacquet–Langlands and gives Theorem 4 as an outline: research facts, not textbook ones.
+Also unprinted: Π_∞ = D_{2,0}^{⊗3} and the λ bookkeeping. The conductor compatibility of the local Langlands
+correspondence, like the comparison of the Galois and Weil–Deligne conductors recorded above, bears only on (d), which
+the row does not state.
+
 ## 8. R5 · `alThm3` ([AL] Thm 3)
 
 **Print, p. 147.** Theorem 3, verified against the image. Every clause is stated:
