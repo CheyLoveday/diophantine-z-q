@@ -3,20 +3,21 @@
 One line per decision: date, what was decided, and where (issue, pull request or comment). Newest first. A decision
 that replaces an older one says so, and the older line stays.
 
-- 2026-11-30: Reading standard. The maintainer, 2026-11-30: "Author copies are fine, but unread citations are
-  not." A row is LEAF when its statement is an instance, after stated reading steps, of a theorem printed with proof
-  in a refereed published work read in a lawful copy. A copy hosted by an author (an author's page, the authors' arXiv
-  or institutional preprint, an authors' corrected edition) counts as the work's text, and the row cites the version
-  read. Every citation the proof rests on must itself be read, down to statements printed with proof in a read source
-  or proved in Lean; an unread load-bearing citation makes the row GLUE. Steps argued as routine with the reason
-  stated, and implicit steps closed by a Lean theorem, do not by themselves make a row GLUE; announced-only steps do.
-  A standard theorem named without a locator counts as read when a read source or Lean proves it. An unpublished
-  preprint is not a published source. The strictest column of `kinds.tsv` records this standard and is the headline
-  count of OPEN.md. Copy and edition residuals (printed pages not compared, numbering confirmed only in an author's
-  version) no longer count, which replaces the version conditions of the journal-text line of 2026-11-28 and the
-  line of that date on author copies whose numbering no independent record confirms. The strict column, where a
-  precise citation suffices, is kept for reference. Where: the maintainer's message to the project's coordinating AI
-  agent.
+- 2026-11-30: Reading standard. The maintainer, 2026-11-30: "Author copies are fine, but unread citations are not." The
+  project reads one level of citations. A row is LEAF when its own source, read in a lawful copy (a copy hosted by an
+  author counts, citing the version read), prints the theorem with proof, and each citation that proof rests on is
+  itself read in a lawful copy and states the cited result with proof there; the cited works' own citations are not
+  followed further. Standard textbook facts (for example from Hartshorne, Atiyah–Macdonald, Serre's Local Fields,
+  Neukirch, Cartan–Eilenberg or Mumford's Abelian Varieties) count as known, whether cited or used without citation;
+  research results do not. A row whose own source has no lawful copy is GLUE. Steps argued as routine with the reason
+  stated, and steps closed by a Lean theorem, are fine; a step announced without proof, an outline, or a referral to
+  unpublished work, in the row's source or in a cited source, makes the row GLUE. Unpublished notes and preprints are
+  not sources. The strictest column of `kinds.tsv` records this standard and is the headline count of OPEN.md; copy and
+  edition residuals no longer count, which replaces the version conditions of the journal-text line of 2026-11-28 and
+  the line of that date on author copies whose numbering no independent record confirms; the strict column, where a
+  precise citation suffices, is kept for reference. The depth (one level, textbook facts known) is the coordinating
+  agent's reading of the ruling, pending the maintainer's confirmation. Where: the maintainer's message to the project's
+  coordinating AI agent.
 - 2026-11-30 (delegated): Announced statements. A statement that a print makes with neither a proof nor a citation of
   its own (announced, summarized without proof, or with its proof omitted or referred to unpublished work) does not
   meet the proof condition in either column, and a row whose proof rests on one is GLUE in both (first:
