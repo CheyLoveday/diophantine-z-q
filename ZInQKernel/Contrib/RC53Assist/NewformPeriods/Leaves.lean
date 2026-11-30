@@ -31,8 +31,8 @@ The Faltings reading below is a page-image reading (not human-certified); its qu
 
 A special case, in consequence form (the setting on p. 525, Theorem 1 on p. 526).
 
-**What the Lean leaf keeps** (special case `Γ = Γ₀(M)`, `K = ℚ`, so the only embedding of `K` into
-`ℂ` is the identity and `dim A = 1`): for every normalized full Hecke eigenform `g ∈ S₂(Γ₀(M))` with rational
+**What the Lean leaf keeps** (special case `Γ = Γ₀(M)`, `K = ℚ`, with one embedding into `ℂ`,
+`dim A = 1`): for every normalized full Hecke eigenform `g ∈ S₂(Γ₀(M))` with rational
 coefficients `b`, there are an elliptic curve `A/ℚ` (a Weierstrass equation, `A.IsElliptic`) and a
 point `(x, y)` of `A` over `ℚ(j, j_M) ⊆ ℚ((q))` with `x` nonconstant (the composite of the canonical
 map at the cusp `∞` with `ν`), such that the pull-back of `ω_A = dx/(2y + a₁x + a₃)` is a complex
