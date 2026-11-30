@@ -134,3 +134,17 @@ the row keeps its rating while that check is pending.
 
 Both rows are rated LEAF (strict and strictest), with flags recording the instance, the lenses and the ruling.
 The strict count of the H hypotheses goes from 4/15 to 6/13 (19 hypotheses, after the Conrad App. B and `dsThm965AtPrimes` folds).
+
+## 6. The unpublished Emerton citation, replaced (2026-11-30)
+
+Since 2026-11-30 `panThm104F` is GLUE in both columns (docs/one-proof/kinds.tsv), which supersedes §5 for this row.
+Lemma 3.5.9 (p. 31) cites Emerton's unpublished 2011 draft, Prop. 3.1.3, and only the use on p. 32 needs it. A
+published source supplies that use: Emerton, Locally analytic vectors in representations of locally p-adic analytic
+groups, Memoirs Amer. Math. Soc. 248 (2017), no. 1175, Prop. 6.2.9 (pp. 119–120, author copy): "any continuous
+G-equivariant map between admissible continuous G-representations is strict". Since both Banach spaces are admissible
+and the map has dense image (p. 31), strictness makes the image complete, hence closed, so the map is surjective; this
+gives the admissible quotient used for block membership on p. 32. The use on p. 31 (the injection of Hom spaces) needs
+only density. Schneider–Teitelbaum, Israel J. Math. 127 (2002), Thm 3.5 with Prop. 1.3, gives an independent route;
+the 2011 draft itself acknowledges this for A = O (Rem. 3.1.5, p. 15). This removes the dependence on the unpublished
+draft. Theorem 1.0.4's other dependencies are not re-read here, and the theorem is still assembled in one sentence (p.
+5).
