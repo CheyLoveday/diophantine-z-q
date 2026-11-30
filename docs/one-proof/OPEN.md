@@ -13,7 +13,7 @@ Each hypothesis is a Lean `Prop`; proving one in Lean, or reducing it to stateme
 removes it. See
 [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute and check a proof.
 
-**Headline count: 11 LEAF / 27 GLUE** of the 38 open hypotheses (8/21 in the H part, 3/6 outside it), under the reading standard of 2026-11-30 (docs/DECISIONS.md): a LEAF is a theorem printed with proof in a refereed published work read in a lawful copy, an author's copy included, whose cited results are read one level down or proved in Lean, standard textbook facts counting as known. Readings pending: `vonKanelLemma41Print`.
+**Headline count: 12 LEAF / 26 GLUE** of the 38 open hypotheses (9/20 in the H part, 3/6 outside it), under the reading standard of 2026-11-30 (docs/DECISIONS.md): a LEAF is a theorem printed with proof in a refereed published work read in a lawful copy, an author's copy included, whose cited results are read one level down or proved in Lean, standard textbook facts counting as known. Readings pending: `vonKanelLemma41Print`.
 
 **29 hypotheses of the H part** (in the bundles `OpenAddedLeaves31`, `OpenResearchLeaves89`), plus nine hypotheses outside the H part (`hRC`, `hCT`, `bcdtThmAPrinted`, `gzThm73NonTorsionAtLevel`, `ddtProp212a`, `serre1972Sec56a`, `ddtThm31ae`, `alThm3`, `tate1974Thm2`, from which Lean proves pole completeness, Theorem 5.2 of the 11/5 manuscript), listed at the end.
 
@@ -115,7 +115,7 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 * [`bergerSurveyF`](#bergersurveyf) (GLUE): L. Berger, Représentations p-adiques et équations différentielles, Invent. Math. 148 (2002), 219-284 (DOI 10.1007/s002220100202), Théorème 0.7, p. 6 of the author's post-referee copy (Mai 2002), proved as Corollaire 5.22, p. 52, with §1.1 p. 8 and §1.2 pp. 10-11 (the manuscript's citation, tex 739-741, bibitem berger2002); its number in the journal confirmed by Diamond-Flach-Guo, Ann. Sci. ÉNS 37 (2004), p. 669, and Ohkubo, Algebra Number Theory 7 (2013), p. 1978; definitions: Fontaine, Astérisque 223 (1994), Exp. III 1.8.5 pp. 134-135 and 5.6.1 p. 166, Exp. II 4.2.4-4.2.5 p. 86; corroborating basis form: Colmez, Astérisque 319 (2008), 117-186, Théorème 0.1 p. 118 (ColmezThm01 in Contrib/OneProof/PanBergerRefereed.lean); IsPstF (dimension form, BergerBst.IsAdmissible) over BstFOf in Contrib/OneProof/PanBergerFontaine.lean
 * [`panThm104F`](#panthm104f) (GLUE): Pan, The Fontaine-Mazur conjecture in the residually reducible case, arXiv:1901.07166v2 (the version the manuscript cites; the version read), Thm 1.0.4 with Conj. 1.0.1, pp. 5 and 2; published J. Amer. Math. Soc. 35 (2022), 1031-1169 (DOI 10.1090/jams/991), where it is Theorem 1.0.4 (zbMATH Open, Zbl 1502.11062; journal pages not compared); Fontaine, Astérisque 223 (1994), Exp. II §3.1 p. 81 and §4.2 p. 86, Exp. III 1.8.5 pp. 134-135 and 5.6.1 p. 166; PanThm104F in Contrib/OneProof/PanBergerRefereed.lean (= PanDict.PanPrintedF)
 * [`fontaine1982HTAbVar`](#fontaine1982htabvar) (GLUE; strictest): Fontaine, Formes différentielles et modules de Tate des variétés abéliennes sur les corps locaux, Invent. Math. 65 (1982), 379-409, Théorème 2 (Tate, Raynaud) and its proof, p. 388 (standing hypotheses 0.1 p. 379, §1.1 p. 381, §3 p. 387; T_p(X), 3.1 p. 388); Fontaine1982HTAbVar in Contrib/OneProof/TatePrints/Rows.lean
-* [`milneThm71Projective`](#milnethm71projective) (GLUE; strictest): J. S. Milne, Abelian varieties, in G. Cornell, J. H. Silverman (eds.), Arithmetic Geometry (Storrs 1984), Springer 1986, 103-150, section 7, Theorem 7.1 (author's retyped edition, p. 10; definitions p. 2-3); EGA II, Publ. Math. IHES 8 (1961), (4.1.1), (4.1.3.1), pp. 71-72
+* [`milneThm71Projective`](#milnethm71projective) (LEAF): J. S. Milne, Abelian varieties, in G. Cornell, J. H. Silverman (eds.), Arithmetic Geometry (Storrs 1984), Springer 1986, 103-150, section 7, Theorem 7.1 (author's retyped edition, p. 10; definitions p. 2-3); EGA II, Publ. Math. IHES 8 (1961), (4.1.1), (4.1.3.1), pp. 71-72
 * [`colmez1992DeRhamAbVarModel`](#colmez1992derhamabvarmodel) (GLUE; strictest): P. Colmez, Périodes p-adiques des variétés abéliennes, Math. Ann. 292 (1992), 629-644, Théorème 5.2 (i)-(ii), p. 639 (setting p. 638; B+_DR p. 632; proof pp. 639-641)
 
 ## Index
@@ -124,7 +124,6 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [`colmez1992DeRhamAbVarModel`](#colmez1992derhamabvarmodel) | added | published | GLUE | note, strictest | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
 | [`fontaine1982HTAbVar`](#fontaine1982htabvar) | added | published | GLUE | note, strictest | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
-| [`milneThm71Projective`](#milnethm71projective) | added | published | GLUE | note, strictest | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
 | [`afConradThm514`](#afconradthm514) | research | published | GLUE | note |  |  | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | open |
 | [`bergerSurveyF`](#bergersurveyf) | research | published | GLUE | note | long-pole | T4 | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/231)) |
 | [`boutotCarayolPolarizationPrint`](#boutotcarayolpolarizationprint) | research | published | GLUE | note, strictest |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
@@ -143,6 +142,7 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 | [`raynaudLNM119Normal`](#raynaudlnm119normal) | research | published | GLUE | unread |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`silverbergZarhinThm34Printed`](#silverbergzarhinthm34printed) | research | published | GLUE | note, strictest | good-first |  | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
 | [`vonKanelLemma41Print`](#vonkanellemma41print) | research | published | GLUE | note, strictest | long-pole | T4 | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
+| [`milneThm71Projective`](#milnethm71projective) | added | published | LEAF | note | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
 | [`egaIV1757SmoothNormal`](#egaiv1757smoothnormal) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`egaIV_9_7_7_OL`](#egaiv_9_7_7_ol) | research | published | LEAF | note | long-pole | T4 | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
 | [`milneProp207At3`](#milneprop207at3) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
@@ -194,20 +194,6 @@ DeRhamScholze.TatePrints.Fontaine1982HTAbVar
 > variety A of dimension g over a finite extension F of ℚ_p, Hom_{G_F}(V_p(A), ℂ_p(1)) and
 > Hom_{G_F}(V_p(A), ℂ_p) both have dimension g over F (`htF (A.galRep p) i`, i = 1, 0). The equality with g is
 > printed in the proof on p. 388 ("chacune de ces dimensions est égale à d"); the maps ρ¹_X, ρ⁰_X are dropped.
-
-### milneThm71Projective
-
-* Bundle field `HDec.HSyn.OpenAddedLeaves31.milneThm71Projective`; kind **published**, strict **LEAF**, strictest **GLUE**; flag: reading at one level, textbook facts known (2026-11-30): GLUE: the step 'the proof that it separates tangents is similar' (p. 114) is announced without proof; adversarial AI reading 11-27 (docs/research/tate-prints-adversarial-readings.md, section 6, unit U20; three independent lenses on three model families from the page images of the author's retyped edition (2022, numbering unchanged; PDF SHA-256 bffdf81c57c77420b5454b31270007989d12f332abea62424be15c424079fc7c) and of the EGA II scan, with kernel printouts, every quote checked mechanically): fidelity and red team FAITHFUL WITH CAVEATS (MINOR), skeptic FAITHFUL WITH CAVEATS (MAJOR: the finite-type bridge, fixed in the docstring); no mismatch: direct instance on fields in universe 0 of Milne (1986) Thm 7.1, 'Every abelian variety is projective', p. 10 of that edition, with 'projective' a very ample linear system (Hartshorne II 7.8.2) and P^N_K the base change of P^N_Z (EGA II (4.1.1), (4.1.3.1)); the pages of the 1986 printing were not compared; LEAF by the maintainer's ruling of 2026-11-27 (Milne's Storrs article published) on this reading.
-* Source: J. S. Milne, Abelian varieties, in G. Cornell, J. H. Silverman (eds.), Arithmetic Geometry (Storrs 1984), Springer 1986, 103-150, section 7, Theorem 7.1 (author's retyped edition, p. 10; definitions p. 2-3); EGA II, Publ. Math. IHES 8 (1961), (4.1.1), (4.1.3.1), pp. 71-72
-* packet [R7](#packet-r7); label long-pole (statement checks first; Lean only at Mathlib scale); tier T4 (model triage, unreviewed); discussion: [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84).
-* Human readings recorded: none.
-* Status: open.
-
-```lean
-ZInQ.Contrib.ColmezProperModel.MilneThm71Projective
-```
-
-> y3-printed, Milne, Abelian varieties, in Arithmetic Geometry (Storrs 1984), Springer 1986, Thm 7.1 (p. 10 of the author's retyped edition): every abelian variety over a field K has a closed immersion over K into P^N_Z x_{Spec Z} Spec K for some N. With the scheme-theoretic closure in P^N over O_F it gives a proper model of every abelian variety over a finite extension of Q_p (ZInQ.Contrib.ColmezProperModel.properModelExists_of_milne). One of the two rows that replace colmez1992DeRhamAbVar (ZInQ.Contrib.ColmezProperModel.colmez1992DeRhamAbVar_of_model_milne).
 
 ### afConradThm514
 
@@ -543,6 +529,20 @@ VonKanelJ1.vonKanelLemma41Print
 ```
 
 > von Känel, The effective Shafarevich conjecture for abelian varieties of GL2-type, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8, as printed: for every N >= 1, h_F(J_0(N)) <= 7*10^7 (N log N)^6, h_F(J_1(N)) <= 17*10^3 N^12 and h_F(J(N)) <= 17*10^3 N^18, with h_F the stable Faltings height of section 2.1, p. 5 (Néron model over a field of semistable reduction, metric (i/2)^g int alpha wedge alpha-bar, h_F(0) = 0; VonKanelJ1.IsStableFaltingsHeight, a word-for-word copy of HeightSplit.IsStableFaltingsHeight), J_0(N) and J_1(N) Jacobians over Q and J(N) a Jacobian over a number field, of models characterized by their function fields. Replaces javanpeykarThm111An by a re-root: the chain reads it only as G0Split.JavanpeykarJ1, filled at gen 8 by VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F with Néron-model existence, faltingsSemistableHeightBC and the semistable reduction theorem, for the consumer CMBranch.nonCMBranch_of_u_y3c_nos; the old row implies it mathematically (not in Lean), and it does not imply the old row.
+
+### milneThm71Projective
+
+* Bundle field `HDec.HSyn.OpenAddedLeaves31.milneThm71Projective`; kind **published**, strict **LEAF**, strictest **LEAF**; flag: reading at one level, textbook facts known (2026-11-30): LEAF: Thm 7.1's proof is complete one level down; the tangent-separation step is the point argument with one stated change, and the descent to any field is printed (p. 114); adversarial AI reading 11-27 (docs/research/tate-prints-adversarial-readings.md, section 6, unit U20; three independent lenses on three model families from the page images of the author's retyped edition (2022, numbering unchanged; PDF SHA-256 bffdf81c57c77420b5454b31270007989d12f332abea62424be15c424079fc7c) and of the EGA II scan, with kernel printouts, every quote checked mechanically): fidelity and red team FAITHFUL WITH CAVEATS (MINOR), skeptic FAITHFUL WITH CAVEATS (MAJOR: the finite-type bridge, fixed in the docstring); no mismatch: direct instance on fields in universe 0 of Milne (1986) Thm 7.1, 'Every abelian variety is projective', p. 10 of that edition, with 'projective' a very ample linear system (Hartshorne II 7.8.2) and P^N_K the base change of P^N_Z (EGA II (4.1.1), (4.1.3.1)); the pages of the 1986 printing were not compared; LEAF by the maintainer's ruling of 2026-11-27 (Milne's Storrs article published) on this reading; reading at the one-level standard (2026-11-30): Milne, Abelian varieties (1986), author copy (sha256 86259344…, printed = PDF + 102), Thm 7.1 and proof pp. 113–114, read by three lenses on three model families: fidelity FAITHFUL WITH CAVEATS (MINOR), skeptic PROOF COMPLETE, red team COMPLETE WITH CAVEATS (MINOR); the tangent step (‘similar’, p. 114) is routine with one stated change (the other translates avoid the point; the multiplicity-one component through it fixes the tangent space), and the descent from k̄ to k is printed as facts (a)–(d) on p. 114 and assembled routinely; citations: Remark 6.9 (p. 112, read), Hartshorne II 7.8.2 and Ex. II.7.5 (textbook); two cosmetic misprints on p. 113; rated LEAF under the one-level standard.
+* Source: J. S. Milne, Abelian varieties, in G. Cornell, J. H. Silverman (eds.), Arithmetic Geometry (Storrs 1984), Springer 1986, 103-150, section 7, Theorem 7.1 (author's retyped edition, p. 10; definitions p. 2-3); EGA II, Publ. Math. IHES 8 (1961), (4.1.1), (4.1.3.1), pp. 71-72
+* packet [R7](#packet-r7); label long-pole (statement checks first; Lean only at Mathlib scale); tier T4 (model triage, unreviewed); discussion: [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84).
+* Human readings recorded: none.
+* Status: open.
+
+```lean
+ZInQ.Contrib.ColmezProperModel.MilneThm71Projective
+```
+
+> y3-printed, Milne, Abelian varieties, in Arithmetic Geometry (Storrs 1984), Springer 1986, Thm 7.1 (p. 10 of the author's retyped edition): every abelian variety over a field K has a closed immersion over K into P^N_Z x_{Spec Z} Spec K for some N. With the scheme-theoretic closure in P^N over O_F it gives a proper model of every abelian variety over a finite extension of Q_p (ZInQ.Contrib.ColmezProperModel.properModelExists_of_milne). One of the two rows that replace colmez1992DeRhamAbVar (ZInQ.Contrib.ColmezProperModel.colmez1992DeRhamAbVar_of_model_milne).
 
 ### egaIV1757SmoothNormal
 
@@ -1171,4 +1171,4 @@ ZInQ.Manuscript.PoleS12.HRankTwist.Local.TateThm2
 | cmHeight62 | proof | Claude Code lanes, at Jack's request | yes | https://github.com/Deicyde/diophantine-z-q/pull/252 |
 
 
-<!-- render stamp: claims-free 166cd103be8af9b7, output fe51f968127e6262 -->
+<!-- render stamp: claims-free 6d339c9b5bd12dc5, output c37abf2d404142a3 -->
