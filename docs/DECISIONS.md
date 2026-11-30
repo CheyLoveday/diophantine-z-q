@@ -15,7 +15,8 @@ that replaces an older one says so, and the older line stays.
   count of OPEN.md. Copy and edition residuals (printed pages not compared, numbering confirmed only in an author's
   version) no longer count, which replaces the version conditions of the journal-text line of 2026-11-28 and the
   line of that date on author copies whose numbering no independent record confirms. The strict column, where a
-  precise citation suffices, is kept for reference.
+  precise citation suffices, is kept for reference. Where: the maintainer's message to the project's coordinating AI
+  agent.
 - 2026-11-30 (delegated): Announced statements. A statement that a print makes with neither a proof nor a citation of
   its own (announced, summarized without proof, or with its proof omitted or referred to unpublished work) does not
   meet the proof condition in either column, and a row whose proof rests on one is GLUE in both (first:
