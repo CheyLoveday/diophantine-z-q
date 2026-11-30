@@ -21,8 +21,8 @@ numbers. This project checks that proof in the Lean 4 proof assistant, with the 
 - Blueprint site: https://deicyde.github.io/diophantine-z-q/ (since fork PR #123, redeployed after each passing build
   of main that a push started).
 
-The open statements of the current proof (generated from docs/one-proof/OPEN.md; the strict count and glue are defined
-in the Glossary at the end):
+The open statements of the current proof (generated from docs/one-proof/OPEN.md; the headline count, the strict count
+and glue are defined in the Glossary at the end):
 
 <!-- open-count:begin -->
 **Headline count: 7 LEAF / 31 GLUE** of the 38 open hypotheses (5/24 in the H part, 2/7 outside it), under the reading standard of 2026-11-30 (docs/DECISIONS.md): a LEAF is a theorem printed with proof in a refereed published work read in a lawful copy, an author's copy included, whose cited results are read one level down or proved in Lean, standard textbook facts counting as known. Readings pending: `vonKanelLemma41Print`.
@@ -51,9 +51,10 @@ in the Glossary at the end):
 - **Reduced in Lean:** H follows from 29 statements that are still open, and Lean proves every step from them to H
   (`HDec.HSyn.sixContactMin_of_open111`, the H part of `ZInQ.OneProof.frozenTarget`). By the project's ratings, most
   of them are published theorems (some specialized or weakened) and the rest are consequences of published theorems.
-  The block above gives the split, and how many count as published under the strict count, which also requires that
-  a reader has checked the statement against the printed page. Since 2026-11-26, with no human reader available, an
-  adversarial AI reading stands in for the human one (docs/DECISIONS.md).
+  The block above gives the split, and how many are literature leaves under the headline count (the reading standard
+  of 2026-11-30) and under the strict count, kept for reference; both require that a reader has checked the statement
+  against the printed page. Since 2026-11-26, with no human reader available, an adversarial AI reading stands in for
+  the human one (docs/DECISIONS.md).
 - **Open:** the 29 statements behind H and the 9 other hypotheses from which, with `carayolThmAFrob`, Lean proves
   pole completeness: the manuscript's Theorem 5.3, Cassels's Theorem 1.1, and the seven printed theorems.
 
@@ -151,11 +152,11 @@ Each entry's Source line in docs/one-proof/OPEN.md names its print.
 AI models have read the open statements against named copies of their sources (docs/one-proof/reviews.tsv; for some rows
 the copy is an author version or a preprint, which the row's edition column names). A row with no reading on record,
 such as one whose copy was withdrawn, is flagged unread in docs/one-proof/kinds.tsv and in OPEN.md. Several statements
-were restated to their printed form after a reading (among them Gaudron–Rémond's Theorem 1.4). A statement counts as
-published under the strict count only once a reader has checked it against the page; with no human reader available, an
-adversarial AI reading in three independent lenses against a named copy of the print stands in for the human one (since
-2026-11-26). Many ratings, among them most of the recent ones, were made by the coordinating AI agent under the
-maintainer's delegation, which he confirmed on 2026-11-29 (docs/DECISIONS.md); the rated_by column of
+were restated to their printed form after a reading (among them Gaudron–Rémond's Theorem 1.4). A statement counts as a
+literature leaf, in the headline count or the strict count, only once a reader has checked it against the page; with no
+human reader available, an adversarial AI reading in three independent lenses against a named copy of the print stands
+in for the human one (since 2026-11-26). Many ratings, among them most of the recent ones, were made by the coordinating
+AI agent under the maintainer's delegation, which he confirmed on 2026-11-29 (docs/DECISIONS.md); the rated_by column of
 docs/one-proof/kinds.tsv says which. Apart from the AI readings, contributors have posted statement checks on
 https://github.com/Deicyde/diophantine-z-q/issues/14, which docs/one-proof/credits.tsv credits; two of them, of Fowler's
 Proposition 2.7 (then the field `fowlerProp27`) and of `cmjDegree` against the publisher's PDF (2026-11-18), were made
@@ -330,11 +331,18 @@ of a statement against its source counts for more: see docs/one-proof/STATEMENT-
   of Silverman's *The Arithmetic of Elliptic Curves*, 2nd ed., Appendix C, Evidence 16.5.5, p. 453.
 - **Published / consequence:** a statement printed in the literature, possibly specialized, or one that follows from a
   printed theorem, or from the manuscript's own text, by an argument not yet in Lean.
-- **Strict count:** counts a statement as published only if it is a refereed theorem in its printed form (or a direct
-  instance of it) and a reader has checked it against the printed page; since 2026-11-26, with no human reader
-  available, an adversarial AI reading in three independent lenses stands in for the human one. The generated block
-  applies the strictest-reading flags (docs/one-proof/kinds.tsv, column `strictest`); its counts in parentheses,
-  without those flags, are column `strict`. In the index table of docs/one-proof/OPEN.md, the column headed "strict"
-  shows the strictest reading; each entry's line gives both.
-- **Glue:** in the strict count, every statement not counted as published; as a kind, an argument connecting
+- **Headline count:** the reading standard of 2026-11-30 (docs/DECISIONS.md). A statement is a literature leaf (LEAF)
+  when its own source, a refereed published work read in a lawful copy (an author's copy included), prints it with
+  proof, and each citation that proof rests on is itself read in a lawful copy and states the cited result with proof
+  there, or is proved in Lean; the cited works' own citations are not followed further, and standard textbook facts
+  count as known. Reading one level of citations, with textbook facts known, is the coordinating AI agent's reading of
+  the maintainer's ruling, pending his confirmation. The generated block's headline gives this count, recorded in
+  docs/one-proof/kinds.tsv, column `strictest`; in the index table of docs/one-proof/OPEN.md, the column headed "strict"
+  shows it, and each entry's line gives both counts.
+- **Strict count:** kept for reference. It counts a statement as published only if it is a refereed theorem in its
+  printed form (or a direct instance of it), proved there or by a precise citation of a refereed source, and a reader
+  has checked it against the printed page; since 2026-11-26, with no human reader available, an adversarial AI reading
+  in three independent lenses stands in for the human one. The block's "Strict column" line gives it, from
+  docs/one-proof/kinds.tsv, column `strict`.
+- **Glue:** in either count, every statement not counted as a literature leaf; as a kind, an argument connecting
   statements, which the project must prove in Lean (no open statement has this kind now).
