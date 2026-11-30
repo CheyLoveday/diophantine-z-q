@@ -875,9 +875,13 @@ Deligne's letter [D.2] do not count, and the steps that DDT's own proof of (d) l
 decisions of 2026-11-28 on implicit steps and of 2026-11-29 on proof and outline: the conductor compatibility of the
 local Langlands correspondence at the special π_p, and the identification of ρ_f with σ^λ(π_p). At one level with
 textbook facts known (the reading of 2026-11-30, pending the maintainer's confirmation), the outline and [D.2] count
-as well. The rating stays LEAF in the strict count and GLUE in the strictest. Row R4 (`ddtThm31ae`), whose clause (e)
-DDT proves on the same page, carries the same steps and the same citation (docs/research/hrank-twist-readings-1129.md,
-§7).
+as well, and so do the implicit steps at every π_p, since the scout note's closures rest in part on works that DDT
+does not cite (Tunnell, Casselman). The rating stays LEAF in the strict count and GLUE in the strictest. A step leaves
+the residual, and the row is re-rated, if a reading shows it to be a standard textbook fact (for instance Casselman's
+conductor theorem as printed in a standard text), or, in the strict column, covered by the precise citation of
+Théorème (A). Row R4 (`ddtThm31ae`), whose clause (e) DDT proves on the same page, carries the same citation and the
+same steps as they bear on (e); the comparison of the Galois and Weil–Deligne conductors concerns (d), which R4 does
+not state (docs/research/hrank-twist-readings-1129.md, §7).
 
 ### 14.4 Unit U29 (2026-11-29): the definition re-sourced
 
