@@ -13,7 +13,7 @@ Each hypothesis is a Lean `Prop`; proving one in Lean, or reducing it to stateme
 removes it. See
 [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute and check a proof.
 
-**Headline count: 13 LEAF / 25 GLUE** of the 38 open hypotheses (10/19 in the H part, 3/6 outside it), under the reading standard of 2026-11-30 (docs/DECISIONS.md): a LEAF is a theorem printed with proof in a refereed published work read in a lawful copy, an author's copy included, whose cited results are read one level down or proved in Lean, standard textbook facts counting as known. Readings pending: `vonKanelLemma41Print`.
+**Headline count: 14 LEAF / 24 GLUE** of the 38 open hypotheses (11/18 in the H part, 3/6 outside it), under the reading standard of 2026-11-30 (docs/DECISIONS.md): a LEAF is a theorem printed with proof in a refereed published work read in a lawful copy, an author's copy included, whose cited results are read one level down or proved in Lean, standard textbook facts counting as known. Readings pending: `vonKanelLemma41Print`.
 
 **29 hypotheses of the H part** (in the bundles `OpenAddedLeaves31`, `OpenResearchLeaves89`), plus nine hypotheses outside the H part (`hRC`, `hCT`, `bcdtThmAPrinted`, `gzThm73NonTorsionAtLevel`, `ddtProp212a`, `serre1972Sec56a`, `ddtThm31ae`, `alThm3`, `tate1974Thm2`, from which Lean proves pole completeness, Theorem 5.2 of the 11/5 manuscript), listed at the end.
 
@@ -114,7 +114,7 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 * [`modularHTCoeff`](#modularhtcoeff) (GLUE): Hodge-Tate clause: G. Faltings, Hodge-Tate structures and modular forms, Math. Ann. 278 (1987), 133-149, Theorem 7, p. 149, with V_k and the semistable models of section 4 b), p. 144, Theorem 6, pp. 146-147, and section 4 e), pp. 148-149 (every level, weight >= 2); trace clause: A. J. Scholl, Motives for modular forms, Invent. Math. 100 (1990), 419-430, Theorem 1.2.4(i), p. 421, proof 4.2.0-4.2.2, pp. 428-429 (weight >= 3, every level), from P. Deligne, Formes modulaires et representations l-adiques, Sem. Bourbaki 355 (1969), Lect. Notes in Math. 179 (1971), 139-172, Theoreme 4.9, p. 167; all clauses for V_{F_lambda}(f), not all proved: K. Kato, Asterisque 295 (2004), 117-290, 8.3 (pp. 181-182), (9.2.2) and 9.4 (pp. 187-188), 11.3 (pp. 204-205), (13.13.1) (p. 233), 14.10 (p. 240); reports: R. Taylor, Galois representations, Ann. Fac. Sci. Toulouse Math. (6) 13 (2004), 73-119, Theorem 3.6, p. 101; Gee, Essent. Number Theory 1 (2022), Fact 4.20 (arXiv:2202.05818v2, p. 28); not read: T. Saito, Invent. Math. 129 (1997), 607-620, and Tsuji (1999) (no lawful or author copy); read: Saito's announcement, RIMS Kôkyûroku 998 (1997), 126-131 (no Hodge-Tate clause)
 * [`bergerSurveyF`](#bergersurveyf) (GLUE): L. Berger, Représentations p-adiques et équations différentielles, Invent. Math. 148 (2002), 219-284 (DOI 10.1007/s002220100202), Théorème 0.7, p. 6 of the author's post-referee copy (Mai 2002), proved as Corollaire 5.22, p. 52, with §1.1 p. 8 and §1.2 pp. 10-11 (the manuscript's citation, tex 739-741, bibitem berger2002); its number in the journal confirmed by Diamond-Flach-Guo, Ann. Sci. ÉNS 37 (2004), p. 669, and Ohkubo, Algebra Number Theory 7 (2013), p. 1978; definitions: Fontaine, Astérisque 223 (1994), Exp. III 1.8.5 pp. 134-135 and 5.6.1 p. 166, Exp. II 4.2.4-4.2.5 p. 86; corroborating basis form: Colmez, Astérisque 319 (2008), 117-186, Théorème 0.1 p. 118 (ColmezThm01 in Contrib/OneProof/PanBergerRefereed.lean); IsPstF (dimension form, BergerBst.IsAdmissible) over BstFOf in Contrib/OneProof/PanBergerFontaine.lean
 * [`panThm104F`](#panthm104f) (GLUE): Pan, The Fontaine-Mazur conjecture in the residually reducible case, arXiv:1901.07166v2 (the version the manuscript cites; the version read), Thm 1.0.4 with Conj. 1.0.1, pp. 5 and 2; published J. Amer. Math. Soc. 35 (2022), 1031-1169 (DOI 10.1090/jams/991), where it is Theorem 1.0.4 (zbMATH Open, Zbl 1502.11062; journal pages not compared); Fontaine, Astérisque 223 (1994), Exp. II §3.1 p. 81 and §4.2 p. 86, Exp. III 1.8.5 pp. 134-135 and 5.6.1 p. 166; PanThm104F in Contrib/OneProof/PanBergerRefereed.lean (= PanDict.PanPrintedF)
-* [`fontaine1982HTAbVar`](#fontaine1982htabvar) (GLUE; strictest): Fontaine, Formes différentielles et modules de Tate des variétés abéliennes sur les corps locaux, Invent. Math. 65 (1982), 379-409, Théorème 2 (Tate, Raynaud) and its proof, p. 388 (standing hypotheses 0.1 p. 379, §1.1 p. 381, §3 p. 387; T_p(X), 3.1 p. 388); Fontaine1982HTAbVar in Contrib/OneProof/TatePrints/Rows.lean
+* [`fontaine1982HTAbVar`](#fontaine1982htabvar) (LEAF): Fontaine, Formes différentielles et modules de Tate des variétés abéliennes sur les corps locaux, Invent. Math. 65 (1982), 379-409, Théorème 2 (Tate, Raynaud) and its proof, p. 388 (standing hypotheses 0.1 p. 379, §1.1 p. 381, §3 p. 387; T_p(X), 3.1 p. 388); Fontaine1982HTAbVar in Contrib/OneProof/TatePrints/Rows.lean
 * [`milneThm71Projective`](#milnethm71projective) (LEAF): J. S. Milne, Abelian varieties, in G. Cornell, J. H. Silverman (eds.), Arithmetic Geometry (Storrs 1984), Springer 1986, 103-150, section 7, Theorem 7.1 (author's retyped edition, p. 10; definitions p. 2-3); EGA II, Publ. Math. IHES 8 (1961), (4.1.1), (4.1.3.1), pp. 71-72
 * [`colmez1992DeRhamAbVarModel`](#colmez1992derhamabvarmodel) (GLUE; strictest): P. Colmez, Périodes p-adiques des variétés abéliennes, Math. Ann. 292 (1992), 629-644, Théorème 5.2 (i)-(ii), p. 639 (setting p. 638; B+_DR p. 632; proof pp. 639-641)
 
@@ -123,7 +123,6 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 | hypothesis | bundle | kind | strict | flag class | label | tier | area | human reads | status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [`colmez1992DeRhamAbVarModel`](#colmez1992derhamabvarmodel) | added | published | GLUE | note, strictest | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
-| [`fontaine1982HTAbVar`](#fontaine1982htabvar) | added | published | GLUE | note, strictest | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
 | [`afConradThm514`](#afconradthm514) | research | published | GLUE | note |  |  | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | open |
 | [`bergerSurveyF`](#bergersurveyf) | research | published | GLUE | note | long-pole | T4 | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/231)) |
 | [`buzzardLemma22Full5`](#buzzardlemma22full5) | research | published | GLUE | note, strictest |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
@@ -141,6 +140,7 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 | [`raynaudLNM119Normal`](#raynaudlnm119normal) | research | published | GLUE | unread |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`silverbergZarhinThm34Printed`](#silverbergzarhinthm34printed) | research | published | GLUE | note, strictest | good-first |  | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
 | [`vonKanelLemma41Print`](#vonkanellemma41print) | research | published | GLUE | note, strictest | long-pole | T4 | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
+| [`fontaine1982HTAbVar`](#fontaine1982htabvar) | added | published | LEAF | note | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
 | [`milneThm71Projective`](#milnethm71projective) | added | published | LEAF | note | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
 | [`boutotCarayolPolarizationPrint`](#boutotcarayolpolarizationprint) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`egaIV1757SmoothNormal`](#egaiv1757smoothnormal) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
@@ -176,24 +176,6 @@ ZInQ.Contrib.ColmezProperModel.Colmez1992DeRhamAbVarModel
 ```
 
 > y3-printed, Colmez, Math. Ann. 292 (1992), Theoreme 5.2 (i)-(ii), p. 639, in the setting of p. 638: for every proper model of an abelian variety A over the integers of a finite extension F of Q_p, the p-adic period pairing exists on the Tate module of the model's O_{C_p}-points, with values in Colmez's B+_DR (as built on p. 632), compatible with Galois and non-degenerate on the T_p side after extending scalars to B_DR. Given a proper model for every A it is equivalent to the row as stated (ZInQ.Contrib.ColmezProperModel.colmez1992DeRhamAbVar_iff_model). One of the two rows that replace colmez1992DeRhamAbVar.
-
-### fontaine1982HTAbVar
-
-* Bundle field `HDec.HSyn.OpenAddedLeaves31.fontaine1982HTAbVar`; kind **published**, strict **LEAF**, strictest **GLUE**; flag: reading at one level, textbook facts known (2026-11-30): GLUE: rests on Serre, Driebergen, prop. 4 (p. 388) and Tate, Driebergen, prop. 8 (p. 394): research, no lawful copy known; adversarial AI reading 11-26 (docs/research/tate-prints-adversarial-readings.md; three independent lenses on three model families from the page images: fidelity PASS, skeptic PASS, red team PASS, no blocking item): Fontaine, Invent. Math. 65 (1982), Théorème 2 (Tate, Raynaud), with the dimension count printed in its proof, p. 388, at K a finite extension of Q_p; whose K is complete, discretely valued, of characteristic 0, with perfect residue field of characteristic p (§1.1 p. 381, §3 p. 387; no reduction hypothesis), in dimension form: dim_K Hom_{Z_p[G]}(T_p(X), C(i)) = d for i = 1, 0, with T_p(X) = Hom_Z(Q_p/Z_p, X(K̄)) (3.1 p. 388, the K̄-points as in the row) and M(i) = M ⊗ T^{⊗i} (0.1 p. 379); read as htF (A.galRep p) i over F' = fieldF p F (a Z_p[G]-map from T_p to the Q_p-space C(i) is a G_F-map from V_p; C(1) is C with σ acting by χ(σ)σ, the sign checked against §1.7 p. 383); recorded non-blocking points: (1) '= g' is printed in the proof on p. 388 ('chacune de ces dimensions est égale à d', the deduction of Thm 2 from Thm 2'), not in the boxed statement, from which it also follows with dim H^0(X, Ω) = dim H^1(X, O_X) = d; (2) the maps ρ^1_X, ρ^0_X, their canonicity and functoriality are dropped; (3) the Fontaine locator is p. 388 (Thm 2 and its proof); general rule (the maintainer 11-26): with no human reader available an adversarial AI reading may stand in for the human reading (evidence AI-READ); LEAF on the lead's row ruling 2026-11-26 (cmjDegreePrint precedent: a sentence printed in a refereed paper counts), quote check passed 2026-11-26 against the hashed copy (page render); with colmez1992DeRhamAbVar it gives VpDualDeRhamAbVar (vpDual_of_colmezFontaine, #213); replaces scholzeH1AbVar and t10TateDuality.
-* Source: Fontaine, Formes différentielles et modules de Tate des variétés abéliennes sur les corps locaux, Invent. Math. 65 (1982), 379-409, Théorème 2 (Tate, Raynaud) and its proof, p. 388 (standing hypotheses 0.1 p. 379, §1.1 p. 381, §3 p. 387; T_p(X), 3.1 p. 388); Fontaine1982HTAbVar in Contrib/OneProof/TatePrints/Rows.lean
-* packet [R7](#packet-r7); label long-pole (statement checks first; Lean only at Mathlib scale); tier T4 (model triage, unreviewed); discussion: [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84).
-* Human readings recorded: none.
-* Status: open.
-
-```lean
-DeRhamScholze.TatePrints.Fontaine1982HTAbVar
-```
-
-> Fontaine, Formes différentielles et modules de Tate des variétés abéliennes sur les corps locaux,
-> Invent. Math. 65 (1982), 379-409, Théorème 2 (Tate, Raynaud), p. 388, in dimension form: for an abelian
-> variety A of dimension g over a finite extension F of ℚ_p, Hom_{G_F}(V_p(A), ℂ_p(1)) and
-> Hom_{G_F}(V_p(A), ℂ_p) both have dimension g over F (`htF (A.galRep p) i`, i = 1, 0). The equality with g is
-> printed in the proof on p. 388 ("chacune de ces dimensions est égale à d"); the maps ρ¹_X, ρ⁰_X are dropped.
 
 ### afConradThm514
 
@@ -515,6 +497,24 @@ VonKanelJ1.vonKanelLemma41Print
 ```
 
 > von Känel, The effective Shafarevich conjecture for abelian varieties of GL2-type, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8, as printed: for every N >= 1, h_F(J_0(N)) <= 7*10^7 (N log N)^6, h_F(J_1(N)) <= 17*10^3 N^12 and h_F(J(N)) <= 17*10^3 N^18, with h_F the stable Faltings height of section 2.1, p. 5 (Néron model over a field of semistable reduction, metric (i/2)^g int alpha wedge alpha-bar, h_F(0) = 0; VonKanelJ1.IsStableFaltingsHeight, a word-for-word copy of HeightSplit.IsStableFaltingsHeight), J_0(N) and J_1(N) Jacobians over Q and J(N) a Jacobian over a number field, of models characterized by their function fields. Replaces javanpeykarThm111An by a re-root: the chain reads it only as G0Split.JavanpeykarJ1, filled at gen 8 by VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F with Néron-model existence, faltingsSemistableHeightBC and the semistable reduction theorem, for the consumer CMBranch.nonCMBranch_of_u_y3c_nos; the old row implies it mathematically (not in Lean), and it does not imply the old row.
+
+### fontaine1982HTAbVar
+
+* Bundle field `HDec.HSyn.OpenAddedLeaves31.fontaine1982HTAbVar`; kind **published**, strict **LEAF**, strictest **LEAF**; flag: reading at one level, textbook facts known (2026-11-30): LEAF: both Driebergen citations are proved in Fontaine, Astérisque 295 (2004); adversarial AI reading 11-26 (docs/research/tate-prints-adversarial-readings.md; three independent lenses on three model families from the page images: fidelity PASS, skeptic PASS, red team PASS, no blocking item): Fontaine, Invent. Math. 65 (1982), Théorème 2 (Tate, Raynaud), with the dimension count printed in its proof, p. 388, at K a finite extension of Q_p; whose K is complete, discretely valued, of characteristic 0, with perfect residue field of characteristic p (§1.1 p. 381, §3 p. 387; no reduction hypothesis), in dimension form: dim_K Hom_{Z_p[G]}(T_p(X), C(i)) = d for i = 1, 0, with T_p(X) = Hom_Z(Q_p/Z_p, X(K̄)) (3.1 p. 388, the K̄-points as in the row) and M(i) = M ⊗ T^{⊗i} (0.1 p. 379); read as htF (A.galRep p) i over F' = fieldF p F (a Z_p[G]-map from T_p to the Q_p-space C(i) is a G_F-map from V_p; C(1) is C with σ acting by χ(σ)σ, the sign checked against §1.7 p. 383); recorded non-blocking points: (1) '= g' is printed in the proof on p. 388 ('chacune de ces dimensions est égale à d', the deduction of Thm 2 from Thm 2'), not in the boxed statement, from which it also follows with dim H^0(X, Ω) = dim H^1(X, O_X) = d; (2) the maps ρ^1_X, ρ^0_X, their canonicity and functoriality are dropped; (3) the Fontaine locator is p. 388 (Thm 2 and its proof); general rule (the maintainer 11-26): with no human reader available an adversarial AI reading may stand in for the human reading (evidence AI-READ); LEAF on the lead's row ruling 2026-11-26 (cmjDegreePrint precedent: a sentence printed in a refereed paper counts), quote check passed 2026-11-26 against the hashed copy (page render); with colmez1992DeRhamAbVar it gives VpDualDeRhamAbVar (vpDual_of_colmezFontaine, #213); replaces scholzeH1AbVar and t10TateDuality; reading at the one-level standard (2026-11-30): Fontaine (1982), Thm 2 and 2′, read on GDZ; its two citations without lawful copies are read in the same author's published Astérisque 295 (2004): Serre's Driebergen prop. 4 (used on p. 388, only for Thm 2′ ⇒ Thm 2: dim Hom_G(T, C) + dim Hom_G(T, C(1)) ≤ rank T) is the Hodge–Tate dimension bound proved there (p. 44 and Thm 4.1(1), pp. 76–77, via Props 2.1 and 2.8), and Tate's Driebergen prop. 8 (used on p. 394 for C(1)^{G_L} = 0, load-bearing for Lemma 2 (3.8)) is proved there in Ch. 1 (pp. 12–25, attributed to Tate on p. 12) and Lemma 6.4(i) (p. 108); the vanishing uses the true cyclotomic character (p. 44), not only a shrinking of G_{K,r}; Fontaine's other citations are textbook or context; one reader and one cross-family lens agree; rated LEAF under the one-level standard.
+* Source: Fontaine, Formes différentielles et modules de Tate des variétés abéliennes sur les corps locaux, Invent. Math. 65 (1982), 379-409, Théorème 2 (Tate, Raynaud) and its proof, p. 388 (standing hypotheses 0.1 p. 379, §1.1 p. 381, §3 p. 387; T_p(X), 3.1 p. 388); Fontaine1982HTAbVar in Contrib/OneProof/TatePrints/Rows.lean
+* packet [R7](#packet-r7); label long-pole (statement checks first; Lean only at Mathlib scale); tier T4 (model triage, unreviewed); discussion: [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84).
+* Human readings recorded: none.
+* Status: open.
+
+```lean
+DeRhamScholze.TatePrints.Fontaine1982HTAbVar
+```
+
+> Fontaine, Formes différentielles et modules de Tate des variétés abéliennes sur les corps locaux,
+> Invent. Math. 65 (1982), 379-409, Théorème 2 (Tate, Raynaud), p. 388, in dimension form: for an abelian
+> variety A of dimension g over a finite extension F of ℚ_p, Hom_{G_F}(V_p(A), ℂ_p(1)) and
+> Hom_{G_F}(V_p(A), ℂ_p) both have dimension g over F (`htF (A.galRep p) i`, i = 1, 0). The equality with g is
+> printed in the proof on p. 388 ("chacune de ces dimensions est égale à d"); the maps ρ¹_X, ρ⁰_X are dropped.
 
 ### milneThm71Projective
 
@@ -1171,4 +1171,4 @@ ZInQ.Manuscript.PoleS12.HRankTwist.Local.TateThm2
 | cmHeight62 | proof | Claude Code lanes, at Jack's request | yes | https://github.com/Deicyde/diophantine-z-q/pull/252 |
 
 
-<!-- render stamp: claims-free a61c3042cbf622d3, output 8721fae77cfeb35e -->
+<!-- render stamp: claims-free b7854e7877cf783b, output c0537f9451040935 -->
