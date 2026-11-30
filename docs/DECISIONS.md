@@ -26,9 +26,9 @@ that replaces an older one says so, and the older line stays.
   not sources. The strictest column of `kinds.tsv` records this standard and is the headline count of OPEN.md; copy and
   edition residuals no longer count, which replaces the version conditions of the journal-text line of 2026-11-28 and
   the line of that date on author copies whose numbering no independent record confirms; the strict column, where a
-  precise citation suffices, is kept for reference. The depth (one level, textbook facts known) is the coordinating
-  agent's reading of the ruling, pending the maintainer's confirmation. Where: the maintainer's message to the project's
-  coordinating AI agent.
+  precise citation suffices, is kept for reference. The depth (one level, textbook facts known) was the coordinating
+  agent's reading of the ruling; the maintainer confirmed it the same day. Where: the maintainer's message to the
+  project's coordinating AI agent, and his answer that day to a project AI agent's question on the depth.
 - 2026-11-30 (delegated): Announced statements. A statement that a print makes with neither a proof nor a citation of
   its own (announced, summarized without proof, or with its proof omitted or referred to unpublished work) does not
   meet the proof condition in either column, and a row whose proof rests on one is GLUE in both (first:

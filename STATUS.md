@@ -336,8 +336,8 @@ of a statement against its source counts for more: see docs/one-proof/STATEMENT-
   refereed published work read in a lawful copy (an author's copy included), prints it with proof, and each citation
   that proof rests on is itself read in a lawful copy and states the cited result with proof there, or is proved in
   Lean. Taking this to mean one level of citations (the cited works' own citations are not followed), with standard
-  textbook facts counting as known, is the coordinating AI agent's reading of the ruling, pending the maintainer's
-  confirmation. The generated block's headline gives this count, recorded in docs/one-proof/kinds.tsv, column
+  textbook facts counting as known, is the coordinating AI agent's reading of the ruling, since confirmed by the
+  maintainer. The generated block's headline gives this count, recorded in docs/one-proof/kinds.tsv, column
   `strictest`. In the index table of docs/one-proof/OPEN.md, the column headed "strict" shows the row's rating in this
   count; each entry's line gives the row's rating in both counts, labelled "strictest" (this count) and "strict" (the
   strict count).

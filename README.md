@@ -122,7 +122,7 @@ hypotheses it names exists.
   work, read in a lawful copy (an author's copy included), prints it with proof and each citation that proof rests on is
   itself read in a lawful copy that states the cited result with proof, or is proved in Lean; every other statement is
   glue. Taking this to mean one level of citations, with standard textbook facts counting as known, is the coordinating
-  AI agent's reading of the ruling, pending the maintainer's confirmation. Many ratings, among them those of the eight
+  AI agent's reading of the ruling, since confirmed by the maintainer. Many ratings, among them those of the eight
   published statements outside the height estimate, were made by the project's AI agents under the maintainer's
   delegation, which he confirmed on 2026-11-29 ([`docs/DECISIONS.md`](docs/DECISIONS.md)); the `rated_by` column of
   [`docs/one-proof/kinds.tsv`](docs/one-proof/kinds.tsv) names who made each. [`STATUS.md`](STATUS.md) gives the
