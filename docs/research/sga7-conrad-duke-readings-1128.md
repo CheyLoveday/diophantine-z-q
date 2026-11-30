@@ -81,6 +81,12 @@ Silverberg–Zarhin restate the theorem as their Theorem 3.4 (pp. 405–406), ci
 - Row ⇒ leaf: semistability passes between Néron models.
 - Leaf ⇒ row: Néron models exist over every prolongation, by the existence theorem proved in the tree.
 
+**Re-sourcing search at the one-level standard (2026-11-30).** Since 2026-11-30 the row is LEAF in the strict column and GLUE in the strictest (docs/one-proof/kinds.tsv): SGA 7 I, Exp. IX was read only in a third-party scan, and the proof of Thm 3.6 (p. 351) is not read; this supersedes the row's line in §5. The row needs potential semistable reduction after one finite Galois extension, at all prolongations of an arbitrary discrete valuation ring, for every given Néron model.
+- Silverberg–Zarhin, Ann. Inst. Fourier 45 (1995), Thm 3.4 (pp. 405–406) states exactly this, but its proof is "See Proposition 3.6 of [7]" (SGA 7 IX, Thm 3.6).
+- Oort, Good and stable reduction of abelian varieties, Manuscripta Math. 11 (1974), Cor. 4.2 (p. 192), after Thm 4.1 (pp. 192–196) and the orthogonality theorem Thm 3.1 (pp. 181–191), is restricted to perfect residue fields (p. 171), and its orthogonality proof rests on Raynaud, Lecture Notes in Math. 119, VIII 2.3 (p. 120), a research citation with no lawful copy; Fossum–Iversen Prop. 7 (p. 189) is also cited.
+- Conrad's treatment (Thm 4.2, Prop. 6.5) has the full scope but is in unpublished seminar notes.
+- No lawful print with proof reaches the row at one level. A weakening to perfect residue fields would not help, since Oort's proof would still rest on Raynaud.
+
 ## 3. `afConradThm514` (Conrad, Theorem 5.14)
 
 The three lenses read the statement as first written (`AfConradShimura.lean`, SHA-256 `add144816fef0416d2a3f6fee19078a81bbae7f1e0b893ee67117e8df3a7c420`). The final text, at `e13af8719` (SHA-256 `e4e8fcba9ec79329589f9c9a41b0b8e7d1c6c847b73164412f5b0635a6522a0a`), changes how the polynomial and Mathlib's instance arguments are written. A fourth reading compared the two texts and found them **equivalent and exact**. The final text compiles in the hosted discharge check: `afCharpolyDS965_of_conrad` assumes only `AfConradThm514`, with the standard axioms.
