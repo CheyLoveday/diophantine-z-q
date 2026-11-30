@@ -356,8 +356,8 @@ def render(m):
         f'**Headline count: {head["LEAF"]} LEAF / {head["GLUE"]} GLUE** of the {len(all_fields)} open hypotheses '
         f'({strictest["LEAF"]}/{strictest["GLUE"]} in the H part, {head_top["LEAF"]}/{head_top["GLUE"]} outside it), '
         'under the reading standard of 2026-11-30 (docs/DECISIONS.md): a LEAF is a theorem printed with proof in a '
-        "refereed published work read in a lawful copy, an author's copy included, with every citation its proof "
-        'rests on read or proved in Lean.'
+        "refereed published work read in a lawful copy, an author's copy included, whose cited results are read one "
+        'level down or proved in Lean, standard textbook facts counting as known.'
         + (f' Readings pending: {", ".join(f"`{f}`" for f in pending)}.' if pending else ''),
         '',
         f'**{n} hypotheses of the H part** (in the bundles '
