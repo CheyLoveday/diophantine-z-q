@@ -3,6 +3,11 @@
 One line per decision: date, what was decided, and where (issue, pull request or comment). Newest first. A decision
 that replaces an older one says so, and the older line stays.
 
+- 2026-11-29: The entry of this date that re-roots `hCT` says "The maintainer cleared the fold over the claim on `hCT`
+  of 2026-11-20". That clearing was the ruling of the AI agent that made the re-root, under the maintainer's delegation,
+  not the maintainer's own: for this swap he had answered on 2026-11-27 "Yes, after holder agrees", and no agreement of
+  the holder was found on record. Asked by an agent on 2026-11-29 whether the delegation covers it, the maintainer chose
+  the option "Delegation covers it" (the option's wording is the agent's). The re-root and its rating stand.
 - 2026-11-29: The maintainer, asked by the lead whether he had delegated rulings to the agents: "Yes I delegate
   ruling to the agents." The lines marked "delegated" stand under this delegation; a later decision by the maintainer
   replaces any of them.
