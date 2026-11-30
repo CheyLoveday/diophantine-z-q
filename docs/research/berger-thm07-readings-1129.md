@@ -86,3 +86,29 @@ The number is informative because the only public preprint containing the theore
 | `bergerSurveyF` | LEAF | LEAF | a direct instance of Théorème 0.7 after the reading steps of §3; the author copy's numbering confirmed by two independent refereed records (§4); the journal pages not compared |
 
 The rating is a records change only: the field and its statement are unchanged.
+
+## 6. The D_st identification at the one-level standard (2026-11-30)
+
+Since 2026-11-30 the row is GLUE in both columns (docs/one-proof/kinds.tsv), which supersedes the table of §5. The row's
+source is Berger, Représentations p-adiques et équations différentielles (Invent. Math. 148, 2002); in the May 2002
+author copy, §1.2, p. 11 reads "La définition de B_st donnée ci-dessus est légèrement différente de celle de Fontaine,
+mais le foncteur D_st est le même", without proof.
+
+A composite route exists:
+- Berger 2002, Prop. 3.4 (p. 28) and Thm 3.6 (p. 29) prove the comparison between the B_max-logarithmic, B̃-logarithmic
+  and Robba-ring descriptions; their outside inputs are Fontaine, Exposé II, §4.3.2 (the logarithm) and
+  Cherbonnier–Colmez, Cor. III.5.2 (overconvergence).
+- On Fontaine's side, Berger, Astérisque 319 (2008), §V.3(1), p. 35 states the formula; Colmez, Astérisque 290 (Bourbaki
+  exp. 897), p. 59, note 6 gives the finite-dimensional Frobenius argument; Colmez, Astérisque 319, p. 159 prints the
+  common logarithmic core of B_max⁺[u] and B_cris⁺[u]. With the same logarithm, φ(B_max[w]) ⊂ B_cris[w] ⊂ B_max[w] and φ
+  bijective on finite-dimensional Galois periods give the same D_st.
+- Berger's erratum (Astérisque 319, p. 37) corrects the normalization of N, which does not affect dimensions.
+
+Two residuals remain:
+1. The coefficient-ring inclusions φ(B_max⁺) ⊂ B_cris⁺ ⊂ B_max⁺ are only announced (Colmez 1998, §III.2, p. 24; Fontaine
+   1994, p. 84, "On vérifie facilement"). The binomial and completion check is a reconstruction, not a reading, and its
+   expositions are lecture notes and drafts, not textbooks.
+2. Berger's Thm 0.7 rests on André's theorem (Thm 5.19), cited, not proved (p. 50); at one level, André's paper needs a
+   lawful copy.
+
+The row can be reopened if a lawful print of the inclusions and a copy of André's paper are found.
