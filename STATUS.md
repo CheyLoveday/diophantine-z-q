@@ -25,9 +25,11 @@ The open statements of the current proof (generated from docs/one-proof/OPEN.md;
 in the Glossary at the end):
 
 <!-- open-count:begin -->
+**Headline count: 26 LEAF / 12 GLUE** of the 38 open hypotheses (21/8 in the H part, 5/4 outside it), under the reading standard of 2026-11-30 (docs/DECISIONS.md): a LEAF is a theorem printed with proof in a refereed published work read in a lawful copy, an author's copy included, with every citation its proof rests on read or proved in Lean. Readings pending: `vonKanelLemma41Print`.
+
 **29 hypotheses of the H part** (in the bundles `OpenAddedLeaves31`, `OpenResearchLeaves89`), plus nine hypotheses outside the H part (`hRC`, `hCT`, `bcdtThmAPrinted`, `gzThm73NonTorsionAtLevel`, `ddtProp212a`, `serre1972Sec56a`, `ddtThm31ae`, `alThm3`, `tate1974Thm2`, from which Lean proves pole completeness, Theorem 5.2 of the 11/5 manuscript), listed at the end of docs/one-proof/OPEN.md.
 
-* **Strict count: 21 published / 8 glue** (the strictest flagged reading; 25/4 without the four strictest-reading flags).
+* **Strict column** (kept for reference; a precise citation of a refereed source meets the proof condition): 32 LEAF / 6 GLUE (24/5 in the H part, 8/1 outside it).
 * By kind: consequence 3, published 26.
 * Generated from docs/one-proof/OPEN.md by scripts/one_proof/render_open.py.
 <!-- open-count:end -->

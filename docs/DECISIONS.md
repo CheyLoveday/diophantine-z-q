@@ -3,6 +3,29 @@
 One line per decision: date, what was decided, and where (issue, pull request or comment). Newest first. A decision
 that replaces an older one says so, and the older line stays.
 
+- 2026-11-30: Reading standard. The maintainer, 2026-11-30: "Author copies are fine, but unread citations are
+  not." A row is LEAF when its statement is an instance, after stated reading steps, of a theorem printed with proof
+  in a refereed published work read in a lawful copy. A copy hosted by an author (an author's page, the authors' arXiv
+  or institutional preprint, an authors' corrected edition) counts as the work's text, and the row cites the version
+  read. Every citation the proof rests on must itself be read, down to statements printed with proof in a read source
+  or proved in Lean; an unread load-bearing citation makes the row GLUE. Steps argued as routine with the reason
+  stated, and implicit steps closed by a Lean theorem, do not by themselves make a row GLUE; announced-only steps do.
+  A standard theorem named without a locator counts as read when a read source or Lean proves it. An unpublished
+  preprint is not a published source. The strictest column of `kinds.tsv` records this standard and is the headline
+  count of OPEN.md. Copy and edition residuals (printed pages not compared, numbering confirmed only in an author's
+  version) no longer count, which replaces the version conditions of the journal-text line of 2026-11-28 and the
+  line of that date on author copies whose numbering no independent record confirms. The strict column, where a
+  precise citation suffices, is kept for reference.
+- 2026-11-30 (delegated): Announced statements. A statement that a print makes with neither a proof nor a citation of
+  its own (announced, summarized without proof, or with its proof omitted or referred to unpublished work) does not
+  meet the proof condition in either column, and a row whose proof rests on one is GLUE in both (first:
+  `afConradThm514`, whose Theorem 5.14 rests on Conrad's Theorem 5.8, a summary without proof, and Theorem 5.1, whose
+  proof is omitted and referred to unpublished work).
+- 2026-11-30 (delegated): Naturality. A naturality that a print does not state, such as compatibility with
+  restriction, corestriction or conjugation where the print states functoriality only in the module over a fixed
+  field, is a consequence step, to be proved in Lean or read in another print, not a reading step (first: the local
+  duality isomorphism of Neukirch–Schmidt–Wingberg, p. 379 of the authors' corrected edition v2.3, stated
+  functorially in the module at a fixed local field, behind `NSWDualQ2`).
 - 2026-11-30 (delegated): Dictionary prints. A second print used only as the dictionary between a row's print and
   its Lean formulation keeps the row a direct instance after reading steps, as Néron's Chapter III (good reduction of
   the Néron model against the smooth Weierstrass model) did for `R3` and `R6S′`; its statements are read by three

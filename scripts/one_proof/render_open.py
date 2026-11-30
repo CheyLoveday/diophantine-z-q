@@ -307,7 +307,6 @@ def render(m):
     strict = Counter(kinds[f]['strict'] for f in h_fields)
     strictest = Counter(kinds[f]['strictest'] for f in h_fields)
     by_kind = Counter(kinds[f]['kind'] for f in h_fields)
-    n_flags = sum(1 for f in h_fields if kinds[f]['strict'] != kinds[f]['strictest'])
     claims_url = issue_url(iss['claims_issue'])
     checks_ref = iss.get('statement_checks_issue') or ''
 
@@ -347,16 +346,29 @@ def render(m):
         ref = iss.get('packet_issues', {}).get(p) or checks_ref or iss['claims_issue']
         return f'[{ref.split("/")[0]} #{ref.split("#")[1]}]({issue_url(ref)})'
 
+    all_fields = h_fields + tops
+    head = Counter(kinds[f]['strictest'] for f in all_fields)
+    head_top = Counter(kinds[f]['strictest'] for f in tops)
+    strict_all = Counter(kinds[f]['strict'] for f in all_fields)
+    strict_top = Counter(kinds[f]['strict'] for f in tops)
+    pending = [f for f in all_fields if 'audit pending' in kinds[f]['flag']]
     count_lines = [
+        f'**Headline count: {head["LEAF"]} LEAF / {head["GLUE"]} GLUE** of the {len(all_fields)} open hypotheses '
+        f'({strictest["LEAF"]}/{strictest["GLUE"]} in the H part, {head_top["LEAF"]}/{head_top["GLUE"]} outside it), '
+        'under the reading standard of 2026-11-30 (docs/DECISIONS.md): a LEAF is a theorem printed with proof in a '
+        "refereed published work read in a lawful copy, an author's copy included, with every citation its proof "
+        'rests on read or proved in Lean.'
+        + (f' Readings pending: {", ".join(f"`{f}`" for f in pending)}.' if pending else ''),
+        '',
         f'**{n} hypotheses of the H part** (in the bundles '
         f'`{"`, `".join(sorted({h["bundle"] for h in hyps if h["bundle"] != "frozenTarget"}))}`), '
         f'plus {words(len(tops))} hypothes{"is" if len(tops) == 1 else "es"} outside the H part '
         f'(`{"`, `".join(tops)}`, from which Lean proves pole completeness, Theorem 5.2 of the 11/5 manuscript), '
         f'listed at the end.',
         '',
-        f'* **Strict count: {strictest["LEAF"]} published / {strictest["GLUE"]} glue** (the strictest flagged reading; '
-        + (f'{strict["LEAF"]}/{strict["GLUE"]} without the {words(n_flags)} strictest-reading '
-           f'flag{"s" if n_flags != 1 else ""}).' if n_flags else 'no hypothesis carries a strictest-reading flag).'),
+        f'* **Strict column** (kept for reference; a precise citation of a refereed source meets the proof '
+        f'condition): {strict_all["LEAF"]} LEAF / {strict_all["GLUE"]} GLUE ({strict["LEAF"]}/{strict["GLUE"]} in '
+        f'the H part, {strict_top["LEAF"]}/{strict_top["GLUE"]} outside it).',
     ]
 
     out = []
@@ -587,8 +599,8 @@ def render(m):
         pw.append('')
     pages = '\n'.join(pw)
 
-    status_lines = [count_lines[0].replace('listed at the end.', 'listed at the end of docs/one-proof/OPEN.md.')] \
-        + count_lines[1:]
+    status_lines = [line.replace('listed at the end.', 'listed at the end of docs/one-proof/OPEN.md.')
+                    for line in count_lines]
     status_block = '\n'.join([ST_BEGIN] + status_lines +
                              [f'* By kind: ' + ', '.join(f'{k} {v}' for k, v in sorted(by_kind.items())) + '.',
                               '* Generated from docs/one-proof/OPEN.md by scripts/one_proof/render_open.py.', ST_END])
