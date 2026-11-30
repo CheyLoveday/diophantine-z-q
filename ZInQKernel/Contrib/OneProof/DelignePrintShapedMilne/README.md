@@ -96,9 +96,13 @@ file of the directory contains `sorry` or an `axiom` declaration.
 | `Prints.lean` | `DelignePrintShaped.Assembly` | the Props M1, T2c″, M2 with prints, identifications, dropped clauses |
 | `Bridges.lean` | `Prints`, `GAGAMorphism` | `compare_iso_P`, base change, holomorphy, `Aut(ℂ)`, the discharge |
 | `ModuliHol.lean` | `Bridges` | `ModuliMapHolomorphic`, `moduliMapHolomorphic_of_prints`, `deligneCanonicalModelY3EveryPrint_of_hol`, `deligneCanonicalModelY3EveryPrint_of_milne_hol` |
+| `HolInversion.lean` | none (Mathlib only) | inversion of injective holomorphic maps: open mapping (`isOpen_image`), holomorphic inverse (`differentiableAt_invFunOn`, `deriv_ne_zero`), the one-variable statements `biholomorphic_onto_image` and `exists_inverse`, and on one-dimensional complex manifolds `range_mem_nhds_and_mdifferentiableAt` and `exists_homeomorph_of_bijective` |
 
 `Datum.lean` and `Freeness.lean` are not imported by `Prints.lean`, `Bridges.lean` or any module
-outside the directory. `ModuliHol.lean` is imported by `ZInQKernel/Contrib/AllContrib.lean`, by
+outside the directory. `HolInversion.lean` (namespace `DelignePSMilne.HolInversion`) proves that a
+bijective holomorphic map of one-dimensional complex manifolds is biholomorphic; only
+`ZInQKernel/Contrib/AllContrib.lean` imports it.
+`ModuliHol.lean` is imported by `ZInQKernel/Contrib/AllContrib.lean`, by
 `ModuliHolReroute/Chain1.lean`, a copy of the top of the chain in which the one field
 `moduliMapHolomorphic` replaces `boutotCarayolRepresentabilityPrint` and `milneShimuraFamilyPrint`,
 and by `ZInQKernel/OneProof/H/TailZ118.lean`, which puts that copy on the route. The docstring of

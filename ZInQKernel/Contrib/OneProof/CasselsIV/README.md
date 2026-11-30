@@ -1,7 +1,9 @@
 # `hCT` as a single-print row: Cassels (1962), Theorem 1.1
 
-Additive evidence for the root hypothesis `hCT` of `ZInQ.OneProof.frozenTarget`
-(`ZInQ.Manuscript.PoleS12.CasselsTatePairingCurves`). Nothing here changes an existing statement.
+The row of the root hypothesis `hCT` of `ZInQ.OneProof.frozenTarget`. At ee1636b8c, `hCT` has type
+`SelmerTwoPower.CasselsIVThm11Elliptic` (`Row.lean`); the re-root `f8f806da7` replaced
+`ZInQ.Manuscript.PoleS12.CasselsTatePairingCurves` by it. Nothing here changes an existing
+statement.
 
 Print: J. W. S. Cassels, *Arithmetic on curves of genus 1. IV. Proof of the Hauptvermutung*,
 J. reine angew. Math. 211 (1962), 95–112, Theorem 1.1, p. 95, with §3 (viii), p. 104. A legal copy
@@ -22,13 +24,33 @@ page images rendered at 150 dpi.
     CasselsTatePairingCurvesPS`.
   - `PoleS12.SilvermanRank.poleCompleteness_of_rankOne_casselsIV`: the consumer
     `poleCompleteness_of_rankOne_PS` fed by it.
+- `RowsFold.lean`
+  - `PoleS12.SilvermanRank.poleCompleteness_of_pointHyp_casselsIV`: the proof of
+    `SilvermanRank.poleCompleteness_of_pointHyp` (`Contrib/OneProof/SilvermanPointHyp.lean`), with
+    Lemma 5.4 at the curves `E_ℓ` from Theorem 1.1 (`casselsTatePairingCurvesPS_of_casselsIV`, then
+    `lemma54At_of_casselsTatePairingPS`) in place of `lemma54At_of_casselsTatePairing`.
+  - `PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV`: `HRankV1.poleCompleteness_of_rows`
+    (`Contrib/OneProof/HRankV1/Assembly.lean`) with its Cassels–Tate input
+    `CasselsTatePairingCurves` replaced by `CasselsIVThm11Elliptic`.
+  - At ee1636b8c, `ZInQKernel/OneProof/Main.lean` and `ZInQKernel/Contrib/AllContrib.lean`
+    import it.
+- `ReadilyFollows.lean` (imports Mathlib only; namespace `ZInQ.CasselsIV.Readily`)
+  - `criterion_of_lemma41`: for an abelian group `S` with a pairing `l : S →+ S →+ ℚ/ℤ` such that
+    `l ξ ξ = 0`, `S/qS` is finite for every prime `q`, and the divisibility direction of Lemma 4.1
+    (p. 104) holds for every prime `q`, the criterion of Theorem 1.1: for `m > 0`, if `l ξ η = 0`
+    for every `ξ` with `m • ξ = 0`, then `η = m • H` for some `H`. This is the step "It now
+    readily follows" of p. 105, proved by another route: prime powers by induction, then Bezout.
+  - `cassels_thm11_criterion`: the same with a torsion hypothesis natural for Ш, which the proof
+    does not use.
+  - Only `ZInQKernel/Contrib/AllContrib.lean` imports it.
 - `FoldCheck.lean`: `ZInQ.OneProof.CasselsIV.frozenTarget_with_casselsIV`, the body of
   `frozenTarget` at its base (`TailZ106`, bundle `OpenResearchLeaves78`, top
   `sixContactMin_of_open99`) with `hCT : CasselsIVThm11Elliptic`. It imports `Main`'s import list
   at that base, not `Main`.
 
-Every declaration has a `#print axioms` line. Expected axioms: `propext`, `Classical.choice`,
-`Quot.sound`.
+Every declaration of `Row.lean`, `Glue.lean` and `FoldCheck.lean` has a `#print axioms` line;
+`RowsFold.lean` and `ReadilyFollows.lean` have none. Expected axioms: `propext`,
+`Classical.choice`, `Quot.sound`.
 
 ## The statement
 
@@ -73,13 +95,15 @@ is the alternating property, and the row states it as `∀ ξ, l ξ ξ = 0`.
   divisibility. Getting the current row's clause "kernel ⊆ `divisiblePart`" from Theorem 1.1 would
   need `Ш[q]` or `Ш/qШ` finite; this file does not attempt it.
 
-## Fold plan
+## The re-root
 
-- Restate the root binder `hCT` of `ZInQ.OneProof.frozenTarget` from
+- `f8f806da7` restated the root binder `hCT` of `ZInQ.OneProof.frozenTarget` from
   `PoleS12.CasselsTatePairingCurves` to `SelmerTwoPower.CasselsIVThm11Elliptic`.
-- Route it through `casselsTatePairingCurvesPS_of_casselsIV` and `poleCompleteness_of_rankOne_PS`,
-  exactly as `frozenTarget_with_casselsIV` does.
-- One hypothesis replaces one, so the count is unchanged.
+- At ee1636b8c, `frozenTarget` obtains pole completeness from
+  `HRankV1.poleCompleteness_of_rows_casselsIV` (`RowsFold.lean`). `frozenTarget_with_casselsIV`
+  (`FoldCheck.lean`) routes the same row the older way, through
+  `casselsTatePairingCurvesPS_of_casselsIV` and `poleCompleteness_of_rankOne_PS`.
+- One hypothesis replaced one, so the count was unchanged.
 - The new row is a direct instance of one refereed print. It quantifies over all elliptic curves
   over `ℚ`, as the print does, not only over the curves `E_ℓ`.
 - Neither row is shown to imply the other in the tree (from Theorem 1.1 to "kernel ⊆
@@ -89,11 +113,9 @@ is the alternating property, and the row states it as `∀ ξ, l ξ ξ = 0`.
   (`casselsTatePairingCurvesPS_of_casselsIV` shows this row implies it at `E_ℓ`); this row is the
   more direct single-print instance.
 
-**Holder.** `hCT` is held by an outside contributor. The request on #158 asks them to agree to
-restating it to the Poonen–Stoll form `PoleS12.CasselsTatePairingCurvesPS` (#207); it does not
-name `CasselsIVThm11Elliptic`. Restating `hCT` to this row needs the holder's agreement to this
-row specifically, and the fold waits for it. Folding into `Main.lean` is integrator work and is not
-done here.
+**Holder.** `hCT` is claimed by an outside contributor (`docs/one-proof/claims.tsv`); #158 is
+their parallel Lean decomposition. The re-root to this row is `f8f806da7`; `docs/DECISIONS.md`
+records it, and its reading is `docs/research/hct-cassels-iv-readings-1129.md`.
 
 ## Reading notes
 
