@@ -13,7 +13,7 @@ Each hypothesis is a Lean `Prop`; proving one in Lean, or reducing it to stateme
 removes it. See
 [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute and check a proof.
 
-**Headline count: 12 LEAF / 26 GLUE** of the 38 open hypotheses (9/20 in the H part, 3/6 outside it), under the reading standard of 2026-11-30 (docs/DECISIONS.md): a LEAF is a theorem printed with proof in a refereed published work read in a lawful copy, an author's copy included, whose cited results are read one level down or proved in Lean, standard textbook facts counting as known. Readings pending: `vonKanelLemma41Print`.
+**Headline count: 13 LEAF / 25 GLUE** of the 38 open hypotheses (10/19 in the H part, 3/6 outside it), under the reading standard of 2026-11-30 (docs/DECISIONS.md): a LEAF is a theorem printed with proof in a refereed published work read in a lawful copy, an author's copy included, whose cited results are read one level down or proved in Lean, standard textbook facts counting as known. Readings pending: `vonKanelLemma41Print`.
 
 **29 hypotheses of the H part** (in the bundles `OpenAddedLeaves31`, `OpenResearchLeaves89`), plus nine hypotheses outside the H part (`hRC`, `hCT`, `bcdtThmAPrinted`, `gzThm73NonTorsionAtLevel`, `ddtProp212a`, `serre1972Sec56a`, `ddtThm31ae`, `alThm3`, `tate1974Thm2`, from which Lean proves pole completeness, Theorem 5.2 of the 11/5 manuscript), listed at the end.
 
@@ -126,7 +126,6 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 | [`fontaine1982HTAbVar`](#fontaine1982htabvar) | added | published | GLUE | note, strictest | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
 | [`afConradThm514`](#afconradthm514) | research | published | GLUE | note |  |  | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | open |
 | [`bergerSurveyF`](#bergersurveyf) | research | published | GLUE | note | long-pole | T4 | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/231)) |
-| [`boutotCarayolPolarizationPrint`](#boutotcarayolpolarizationprint) | research | published | GLUE | note, strictest |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`buzzardLemma22Full5`](#buzzardlemma22full5) | research | published | GLUE | note, strictest |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`buzzardXDV15Lit`](#buzzardxdv15lit) | research | published | GLUE | note, strictest |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`carayolThmAFrob`](#carayolthmafrob) | research | published | GLUE | note, strictest | long-pole | T4 | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-6998146928)) |
@@ -143,6 +142,7 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 | [`silverbergZarhinThm34Printed`](#silverbergzarhinthm34printed) | research | published | GLUE | note, strictest | good-first |  | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
 | [`vonKanelLemma41Print`](#vonkanellemma41print) | research | published | GLUE | note, strictest | long-pole | T4 | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
 | [`milneThm71Projective`](#milnethm71projective) | added | published | LEAF | note | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
+| [`boutotCarayolPolarizationPrint`](#boutotcarayolpolarizationprint) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`egaIV1757SmoothNormal`](#egaiv1757smoothnormal) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`egaIV_9_7_7_OL`](#egaiv_9_7_7_ol) | research | published | LEAF | note | long-pole | T4 | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
 | [`milneProp207At3`](#milneprop207at3) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
@@ -229,20 +229,6 @@ HDec.PkgI4.PanDict.BergerSurveyF
 > Théorème 0.1, prints the basis form, which implies this field
 > (PanBergerRefereed.bergerSurveyF_of_colmez); the converse needs the G_K-regularity of B_st, which
 > is not proved, so ColmezThm01 is not a replacement at the same count.
-
-### boutotCarayolPolarizationPrint
-
-* Bundle field `HDec.HSyn.OpenResearchLeaves89.boutotCarayolPolarizationPrint`; kind **published**, strict **LEAF**, strictest **GLUE**; flag: reading at one level, textbook facts known (2026-11-30): GLUE: the existence of the *-polarization is cited to Milne 1979, Lemma 1.1 (read; it treats an abstract lattice only) or to Boutot [Bo], Publ. Math. Univ. Paris VII (no lawful copy known); Sous-lemme 1.7 is closed by a Lean proof under review; adversarial AI reading 11-27 (docs/research/y3-adversarial-readings.md, section 12, unit U18; three independent lenses on three model families from the page images of numdam's scan of the volume (PDF SHA-256 2a9aa0b0a046cb37e4d6b6ccc06dfaa00f10d90223ac9d2cb94918d069295119), with kernel printouts): fidelity and red team FAITHFUL WITH CAVEATS (MINOR), skeptic FAITHFUL WITH CAVEATS (MAJOR: wording, fixed); no mismatch: direct instance at S = Spec C, U = U(3), t = mu of Boutot-Carayol, Proposition (1.5), 'Alors il existe sur A une *-polarisation principale. Une telle polarisation est unique.', p. 129, a polarization read as a principal Riemann form (Appell-Humbert, background); existence up to Q^x cited in the article, principality proved in sketch; Asterisque 196-197 ruled published by the maintainer on 2026-11-28; LEAF by the maintainer's ruling on this reading.
-* Source: J.-F. Boutot, H. Carayol, Uniformisation p-adique des courbes de Shimura, Asterisque 196-197 (1991), 45-158, Ch. III, 0.5 (p. 127), 1.5 and Proposition (1.5) (p. 129), Lemme 1.6 and Sous-lemme 1.7 (p. 130)
-* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
-* Human readings recorded: none.
-* Status: open.
-
-```lean
-DelignePS.BoutotCarayolPolarizationPrint
-```
-
-> y3-printed, Boutot-Carayol, Asterisque 196-197 (1991), III, Proposition (1.5), p. 129, over C at U = U(3): every complex QM abelian surface with full level-3 structure has a principal *-polarization (t = mu = 2j + ij), read as a principal Riemann form of type mu (DelignePS.HasPrincipalRiemannMu). One of the five inputs of DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_milne.
 
 ### buzzardLemma22Full5
 
@@ -543,6 +529,20 @@ ZInQ.Contrib.ColmezProperModel.MilneThm71Projective
 ```
 
 > y3-printed, Milne, Abelian varieties, in Arithmetic Geometry (Storrs 1984), Springer 1986, Thm 7.1 (p. 10 of the author's retyped edition): every abelian variety over a field K has a closed immersion over K into P^N_Z x_{Spec Z} Spec K for some N. With the scheme-theoretic closure in P^N over O_F it gives a proper model of every abelian variety over a finite extension of Q_p (ZInQ.Contrib.ColmezProperModel.properModelExists_of_milne). One of the two rows that replace colmez1992DeRhamAbVar (ZInQ.Contrib.ColmezProperModel.colmez1992DeRhamAbVar_of_model_milne).
+
+### boutotCarayolPolarizationPrint
+
+* Bundle field `HDec.HSyn.OpenResearchLeaves89.boutotCarayolPolarizationPrint`; kind **published**, strict **LEAF**, strictest **LEAF**; flag: reading at one level, textbook facts known (2026-11-30): LEAF, re-sourced: the row's statement is printed with proof in Voight, Quaternion Algebras (GTM 288), author copy v1.0.7u, Prop. 43.6.28 ¶¶1–2, Remark 43.6.27, Lemmas 43.6.16, 43.6.22, 43.6.23 (pp. 806–808), with one routine rescaling (a unit of norm −1, Ex. 28.6.5); Boutot–Carayol Prop. (1.5) (p. 129), which makes the polarization principal only via the sketched Lemme 1.6, is no longer relied on; adversarial AI reading 11-27 (docs/research/y3-adversarial-readings.md, section 12, unit U18; three independent lenses on three model families from the page images of numdam's scan of the volume (PDF SHA-256 2a9aa0b0a046cb37e4d6b6ccc06dfaa00f10d90223ac9d2cb94918d069295119), with kernel printouts): fidelity and red team FAITHFUL WITH CAVEATS (MINOR), skeptic FAITHFUL WITH CAVEATS (MAJOR: wording, fixed); no mismatch: direct instance at S = Spec C, U = U(3), t = mu of Boutot-Carayol, Proposition (1.5), 'Alors il existe sur A une *-polarisation principale. Une telle polarisation est unique.', p. 129, a polarization read as a principal Riemann form (Appell-Humbert, background); existence up to Q^x cited in the article, principality proved in sketch; Asterisque 196-197 ruled published by the maintainer on 2026-11-28; LEAF by the maintainer's ruling on this reading; Voight's Prop. 43.6.28 gives Λ = ι_∞(O)x (p. 808; its polarization hypothesis is not used in ¶¶1–2) and Remark 43.6.27 treats an unpolarized surface; Lemma 43.6.16 (pp. 806–807) makes ±E_τ a Riemann form for every non-real τ, Lemma 43.6.22 makes it principal and Lemma 43.6.23 compatible with μ; the routine step outside print: x₂ ≠ 0 and τ = x₁/x₂ non-real, moved to the upper half-plane by a unit of norm −1 (Ex. 28.6.5, p. 477); Milne 1979, pp. 168–170 corroborates that the complex structure is a B-linear conjugate of the reference one; Boutot–Carayol p. 129 cites ‘[Mi], Lemma 1.1 ou [Bo] §8’ only for existence and uniqueness up to a rational scale; one reader and one cross-family lens agree; in Voight's author copy, ‘Exercise 7.3’ in 43.6.28 points to Exercise 7.6 (p. 116), and the step ‘By Lemma 43.4.17’ is not needed; version-of-record page numbers for Lemmas 43.6.22–43.6.23 are estimated, not checked.
+* Source: J.-F. Boutot, H. Carayol, Uniformisation p-adique des courbes de Shimura, Asterisque 196-197 (1991), 45-158, Ch. III, 0.5 (p. 127), 1.5 and Proposition (1.5) (p. 129), Lemme 1.6 and Sous-lemme 1.7 (p. 130); re-sourced 2026-11-30: J. Voight, Quaternion Algebras, GTM 288, author copy v1.0.7u, Prop. 43.6.28 ¶¶1–2, Remark 43.6.27, Lemmas 43.6.16, 43.6.22, 43.6.23 (pp. 806–808), Ex. 28.6.5 (p. 477)
+* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
+* Human readings recorded: none.
+* Status: open.
+
+```lean
+DelignePS.BoutotCarayolPolarizationPrint
+```
+
+> y3-printed, Boutot-Carayol, Asterisque 196-197 (1991), III, Proposition (1.5), p. 129, over C at U = U(3): every complex QM abelian surface with full level-3 structure has a principal *-polarization (t = mu = 2j + ij), read as a principal Riemann form of type mu (DelignePS.HasPrincipalRiemannMu). One of the five inputs of DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_milne.
 
 ### egaIV1757SmoothNormal
 
@@ -1171,4 +1171,4 @@ ZInQ.Manuscript.PoleS12.HRankTwist.Local.TateThm2
 | cmHeight62 | proof | Claude Code lanes, at Jack's request | yes | https://github.com/Deicyde/diophantine-z-q/pull/252 |
 
 
-<!-- render stamp: claims-free 2e8a0105ff437266, output 0636679551073f4b -->
+<!-- render stamp: claims-free 2f5e59c342f907ad, output dac9f93b37b3c855 -->
