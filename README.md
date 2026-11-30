@@ -117,16 +117,17 @@ hypotheses it names exists.
   Darmon–Diamond–Taylor (`carayolThmAFrob`, one of the 29), give a point of infinite order on each `E_ℓ` of analytic
   rank one. On 2026-11-29 eight printed theorems replaced Silverman's forward rank-one implication, and Lean then proved
   one of them from another. AI raters classed most of the 29 as published theorems and the rest as consequences of
-  published theorems. The headline count follows the maintainer's reading standard of 2026-11-30: a statement is a
-  literature leaf when a refereed published work, read in a lawful copy (an author's copy included), prints it with
-  proof and each result that proof rests on is read in the same way or proved in Lean, standard textbook facts counting
-  as known; every other statement is glue. Reading one level of citations, with textbook facts known, is the
-  coordinating AI agent's reading of that ruling, pending the maintainer's confirmation. Many ratings, among them those
-  of the eight published statements outside the height estimate, were made by the coordinating AI agent under the
-  maintainer's delegation, which he confirmed on 2026-11-29 ([`docs/DECISIONS.md`](docs/DECISIONS.md)).
-  [`STATUS.md`](STATUS.md) gives the headline count and keeps the earlier strict count, where a precise citation
-  suffices, for reference; the live list, with each statement's source, rating and holder, is
-  [`docs/one-proof/OPEN.md`](docs/one-proof/OPEN.md).
+  published theorems. The headline count follows the reading standard of 2026-11-30, from the maintainer's ruling
+  "Author copies are fine, but unread citations are not": a statement is a literature leaf when a refereed published
+  work, read in a lawful copy (an author's copy included), prints it with proof and each citation that proof rests on is
+  itself read in a lawful copy that states the cited result with proof, or is proved in Lean; every other statement is
+  glue. Taking this to mean one level of citations, with standard textbook facts counting as known, is the coordinating
+  AI agent's reading of the ruling, pending the maintainer's confirmation. Many ratings, among them those of the eight
+  published statements outside the height estimate, were made by the project's AI agents under the maintainer's
+  delegation, which he confirmed on 2026-11-29 ([`docs/DECISIONS.md`](docs/DECISIONS.md)); the `rated_by` column of
+  [`docs/one-proof/kinds.tsv`](docs/one-proof/kinds.tsv) names who made each. [`STATUS.md`](STATUS.md) gives the
+  headline count and, for reference, the strict column, where a precise citation of a refereed source suffices; the live
+  list, with each statement's source, rating and holder, is [`docs/one-proof/OPEN.md`](docs/one-proof/OPEN.md).
 - **Progress:** 30 open hypotheses on 2026-11-17, 33 on 2026-11-18, 31 on 2026-11-19, 25 at the end of 2026-11-20,
   24 from 2026-11-21 to 2026-11-25, 33 at the end of 2026-11-27, 32 at the end of 2026-11-28, and 38 now. The count
   falls when a hypothesis is proved, and can rise when one is restated as the printed statements it rests on or when
