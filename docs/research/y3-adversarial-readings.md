@@ -728,6 +728,23 @@ Boutot-Carayol scan, whose text layer is garbled, were checked by hand on the pa
 Ratings: T2c″ and M2 LEAF and T2c′ LEAF (the maintainer ruled the Clay volume and Astérisque 196-197 published on
 2026-11-28, and the readings found no mismatch); M1 GLUE (a consequence).
 
+**Re-sourcing search for M2 at the one-level standard (2026-11-30).** Since 2026-11-30 M2 (`milneCanonicalModelPrint`)
+is GLUE in both columns: the cited PEL paragraph (pp. 354-355) is an outline (docs/one-proof/kinds.tsv). No published
+print states and proves the row's statement.
+- Deligne, *Travaux de Shimura* (Séminaire Bourbaki, exp. 389): Thm 4.21 (p. 152), "Le modèle M(Gp, h₀) construit en
+  4.17 est un modèle canonique", is for the Siegel datum only, with a sketched proof. It rests on Thm 4.19
+  (Shimura–Taniyama, p. 151: "On renvoie à [16] pour la démonstration") and on Mumford, Math. Ann. 181. Cor. 5.4, 5.5
+  and 5.7 (pp. 155–156) give functoriality, uniqueness, and existence for subdata, with Prop. 5.3 left to the reader.
+  Passing from 4.21 to the row would be a derivation (embedding the quaternionic datum into a Siegel datum at small
+  level, the row's equivariance hypothesis, CM reciprocity pulled back), not a reading.
+- Milne's own papers only assert the statement: Points on Shimura varieties mod p (1979), p. 172, "Moreover it is
+  known that S_Q is the canonical model", with no citation; Milne–Shih, Conjugates of Shimura varieties (1982), Remark
+  2.4, p. 296, pointing to Deligne's Corvallis paper; Canonical models of (mixed) Shimura varieties (1990), Example
+  5.4(b), p. 339, a survey.
+- Deligne's Corvallis paper has no lawful copy reachable.
+- The main theorem of complex multiplication (Shimura–Taniyama) is a research theorem and is not exempt as textbook
+  content, even where printed in monographs.
+
 ## 14. Addendum (2026-11-28): carayolThmAFrob against Darmon-Diamond-Taylor, units U26-U27
 
 The row `carayolThmAFrob` (`CarayolRefold.CarayolThmAFrob`, `ZInQKernel/Contrib/OneProof/CarayolRefold.lean`) states,
