@@ -1,6 +1,6 @@
 # theta-glue: `ThetaEightSquare` proved; `QMThetaSymmetricCurve` reduced to Lin–Yang plus exact algebra
 
-Task theta-glue, 2026-11-14/15. Base e667561d (wip/w62). Lean: `scratch/theta-glue/ThetaGlue.lean`
+Task theta-glue, 2026-11-14/15. Base e667561d (the 2026-11-14 integration branch, merged into main as e38375b36). Lean: `scratch/theta-glue/ThetaGlue.lean`
 (imports `ZInQKernel.OneProof.H.TailA`); development file `scratch/theta-glue/Dup.lean`; exact algebra
 and numerics in `scratch/theta-glue/py/` (pure Python with `fractions`; sympy is not installed on this
 host and there is no network); generator `scratch/theta-glue/gen/gen_igusa.py`; results log

@@ -1,6 +1,6 @@
 # rcleaves-scan-1128 results log
 
-Base: main 4cf2d1088910d977abc50cd341cc07b794ec1336. Branch wip/rcleaves-scan-1128.
+Base: main 4cf2d1088910d977abc50cd341cc07b794ec1336. Branch: the scan's own work branch (rcleaves-scan-1128), landed with the type checks in 639e40a6b55e.
 
 ## Inputs
 

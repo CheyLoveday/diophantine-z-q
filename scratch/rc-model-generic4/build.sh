@@ -4,7 +4,7 @@ read l1 _ < /proc/loadavg
 avail=$(free -g | awk '/Mem:/{print $7}')
 echo "load=$l1 avail=${avail}G"
 if (( ${l1%.*} > 120 )) || (( avail < 20 )); then echo "BLOCKED by host thresholds"; exit 3; fi
-cd /home/jackmccarthy/dzq-wt/rc-model-generic4
+cd "$(dirname "$0")/../.."
 OUT=/tmp/rcmg4-build.out
 LEAN_NUM_THREADS=4 timeout ${TMO:-3000} systemd-run --user --scope -q -p CPUQuota=1600% -p MemoryMax=60G nice lake build "$@" > $OUT 2>&1
 rc=$?

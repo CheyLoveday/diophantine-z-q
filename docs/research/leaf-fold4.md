@@ -1,6 +1,6 @@
 # leaf-fold4: the results since leaf-fold3, folded into one statement of what is still open
 
-Task leaf-fold4, 2026-11-13. Base 8ec80711 (fork main after w47), with origin/wip/leaf-fold3 (f7951690),
+Task leaf-fold4, 2026-11-13. Base 8ec80711 (fork main after the 2026-11-13 integration), with the leaf-fold3 work branch (f7951690),
 period-glue (7e1531df), zariski-conn (3802f2bc), t5-torsion (58ac8d0b), homlattice (89a1fc02),
 kerwild-fix (f596943a), frobchain-contrib (f4bf0b72) and hecke-rest (6c2c1d76) merged; spread-out
 (aa304ed7) was already in the base. origin/wip/t40-clash (46595da1) was merged at 18:35 when its report

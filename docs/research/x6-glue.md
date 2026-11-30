@@ -1,6 +1,6 @@
 # x6-glue: `r1r2` and `x6ConicModel` from published-form leaves; Elkies' equations as a scheme statement
 
-Task x6-glue, 2026-11-14. Base e38375b3 (wip/w62). Lean: `scratch/x6-glue/` (results log `log.md`).
+Task x6-glue, 2026-11-14. Base e38375b3 (main after the 2026-11-14 integration). Lean: `scratch/x6-glue/` (results log `log.md`).
 No file under `ZInQKernel/`, `blueprint/`, or another task's notes or scratch was edited. Model work, no human
 review.
 

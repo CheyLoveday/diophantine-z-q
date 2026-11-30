@@ -7,7 +7,7 @@ in `docs/research/` when there is one; `docs/research/README.md` indexes those n
 says what is still open.
 
 Generated at f70ec251: the purpose and role come from an AI read of each directory at
-integration w47 where that read exists, otherwise from the note's title or the directory's own README or log.
+main 8ec807114 (the 2026-11-13 integration) where that read exists, otherwise from the note's title or the directory's own README or log.
 Model work, no human review.
 
 | directory | files | purpose | role | note |

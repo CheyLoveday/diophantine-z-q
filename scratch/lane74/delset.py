@@ -1,7 +1,7 @@
-import json,sys
-g=json.load(open('/home/jackmccarthy/lane74-tools/g0.json'))
+import json,os,sys
+g=json.load(open(os.path.expanduser('~/lane74-tools/g0.json')))
 imp=g['imp']; mods=set(imp)
-H=set(json.load(open('/home/jackmccarthy/lane74-tools/H.json')))
+H=set(json.load(open(os.path.expanduser('~/lane74-tools/H.json'))))
 def under(p): return {m for m in mods if m==p or m.startswith(p+'.')}
 D=set()
 D|=under('ZInQKernel.RouteK'); D.discard('ZInQKernel.RouteK.Selmer.CharSum')
@@ -40,6 +40,6 @@ print('forced (beyond named + cop):')
 for m in sorted(forced): print('  ',m, [i for i in imp[m] if i in D][:3])
 print('protected importers:')
 for m,b in sorted(findings.items()): print('  ',m,b[:6], len(b))
-json.dump(sorted(D),open('/home/jackmccarthy/lane74-tools/D.json','w'))
+json.dump(sorted(D),open(os.path.expanduser('~/lane74-tools/D.json'),'w'))
 print('cop list:'); 
 for m in sorted(cop): print('  ',m)

@@ -1,6 +1,6 @@
 # gap-triage: what to attack next among the open statements of `ZInQ.OneProof.frozenTarget`
 
-Task gap-triage, 2026-11-14/15. Base e38375b3 (w62: 59 bundle fields + 6 top statements). The next integration
+Task gap-triage, 2026-11-14/15. Base e38375b3 (main after the 2026-11-14 integration: 59 bundle fields + 6 top statements). The next integration
 origin/wip/w63 (b5ff0474, 61 fields) was read with `git show` wherever it changes a field. Read-only triage: the only
 Lean written is two probe files, `scratch/gap-triage/GlueProbe.lean` and `VerifyProbe.lean`, which compile (exit 0)
 against a build of e38375b3. The table with one row per statement is `scratch/gap-triage/triage.tsv` (generator

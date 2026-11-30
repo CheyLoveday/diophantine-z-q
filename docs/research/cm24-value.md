@@ -1,6 +1,6 @@
 # cm24-value: the field `igusaCMValue24` is a theorem
 
-Task cm24-value, 2026-11-14. Base e38375b3 (wip/w62). Lean: `scratch/cm24-value/` (results log `log.md`,
+Task cm24-value, 2026-11-14. Base e38375b3 (main after the 2026-11-14 integration). Lean: `scratch/cm24-value/` (results log `log.md`,
 compile log `compile.out`, script `chk.sh`); numerics and certificates: `scratch/cm24-value/py/`. No file under
 `ZInQKernel/`, `blueprint/`, or another task's notes or scratch was edited. This is model work with no human review.
 
