@@ -870,12 +870,14 @@ modifications of its own arguments that it calls "faciles et toujours contenues 
 locator in [L.1] beyond "à la fin de l'article" for the proposition of 11.4 (p. 451). The row's print is DDT, whose
 proof of (d) cites Théorème (A) precisely, so the strict rating stands; the outline belongs to the strictest residual.
 
-Depth: own source only (2026-11-30). At this depth a precise citation in the row's own print is trusted, so Deligne's
-letter [D.2] and the outline at F = ℚ leave the strictest residual. The steps that DDT's own proof of (d) leaves
-implicit stay in it, under the decisions of 2026-11-28 on implicit steps and of 2026-11-29 on proof and outline: the
-conductor compatibility of the local Langlands correspondence at the special π_p, and the identification of ρ_f with
-σ^λ(π_p). The rating stays LEAF in the strict count and GLUE in the strictest. Row R4 (`ddtThm31ae`), whose clause (e)
-DDT proves on the same page, carries the same steps (docs/research/hrank-twist-readings-1129.md, §7).
+Strict column (2026-11-30). In the strict column, where a precise citation suffices, Carayol's outline at F = ℚ and
+Deligne's letter [D.2] do not count, and the steps that DDT's own proof of (d) leaves implicit remain, under the
+decisions of 2026-11-28 on implicit steps and of 2026-11-29 on proof and outline: the conductor compatibility of the
+local Langlands correspondence at the special π_p, and the identification of ρ_f with σ^λ(π_p). At one level with
+textbook facts known (the reading of 2026-11-30, pending the maintainer's confirmation), the outline and [D.2] count
+as well. The rating stays LEAF in the strict count and GLUE in the strictest. Row R4 (`ddtThm31ae`), whose clause (e)
+DDT proves on the same page, carries the same steps and the same citation (docs/research/hrank-twist-readings-1129.md,
+§7).
 
 ### 14.4 Unit U29 (2026-11-29): the definition re-sourced
 
