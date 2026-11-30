@@ -3,6 +3,17 @@
 One line per decision: date, what was decided, and where (issue, pull request or comment). Newest first. A decision
 that replaces an older one says so, and the older line stays.
 
+- 2026-11-30 (delegated): Re-root of `raynaudLNM119Normal` (design B) dropped. Replacing the universal-abelian-scheme
+  descent by the curve quotient X₃₅/G₅ plus a valuative-criterion good-reduction argument (with Serre–Tate 1968, Cor.
+  2(b)) serves the integral readers of `Y3FullThreeRepZ30` but not its generic-fibre fine-moduli readers
+  (`y3RepresentableQ_of_z30`, `y3FineModuliAbP_of_z30`: the Y₃ → ℙ¹_j chain and the CM degree step). No live row
+  supplies fine moduli over ℚ: `moduliMapHolomorphic` assumes it, and the Boutot–Carayol representability row was
+  retired at TailZ118. Restoring it would add a Boutot–Carayol 1.4 row, which rests on Boutot 1979 (no lawful copy) and
+  so enters GLUE. A descent through a G₅-equivariant relatively ample bundle would add at least two Lean rows, since the
+  library has no line bundles, ampleness or relative Proj. Neither the row count nor the GLUE count would fall, so
+  `raynaudLNM119Normal` and `egaIV1757SmoothNormal` stay. Lever: a lawful copy of Boutot 1979 would flip
+  `buzzardXDV15Lit`, `buzzardLemma22Full5` and `boutotCarayolPolarizationPrint`, and make a Boutot–Carayol 1.4 row
+  viable.
 - 2026-11-30: Reading standard. The maintainer, 2026-11-30: "Author copies are fine, but unread citations are not." The
   project reads one level of citations. A row is LEAF when its own source, read in a lawful copy (a copy hosted by an
   author counts, citing the version read), prints the theorem with proof, and each citation that proof rests on is
