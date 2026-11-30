@@ -883,6 +883,15 @@ Théorème (A). Row R4 (`ddtThm31ae`), whose clause (e) DDT proves on the same p
 same steps as they bear on (e); the comparison of the Galois and Weil–Deligne conductors concerns (d), which R4 does
 not state (docs/research/hrank-twist-readings-1129.md, §7).
 
+Narrowing (2026-11-30). For the special case of (d), the conductor computation (1 if χ is unramified, 2a(χ) if χ is
+ramified) is a reading argument: Carayol 6.6 (pp. 431–432) prints the correspondence χ.Sp ↦ χ⁻¹.Sp(2), and Casselman,
+p. 306, completes it. The identification of σ^λ(χ⁻¹.Sp(2)) with the non-split λ-adic extension is accepted as a
+reading step (Carayol's usage, p. 432, Remarque). At one level the residual is therefore Carayol's Théorème (A) at F =
+ℚ, an outline resting on Deligne's unpublished letter [D.2], together with the implicit steps outside the special case
+(the identification of ρ_f with σ^λ(π_p), and the other local types). A lawful route that avoids [D.2] is recorded as
+an unprinted assembly, not yet scoped (docs/research/hrank-twist-readings-1129.md, §7). The rating does not change:
+LEAF in the strict count, GLUE in the strictest.
+
 ### 14.4 Unit U29 (2026-11-29): the definition re-sourced
 
 The definition of "absolutely irreducible" in 14.2(B) was first read in Detinko-Flannery, *Computing in nilpotent matrix
