@@ -18,8 +18,9 @@ The chain uses the first two. In `Contrib/OneProof/PoleCompletenessFromRCGenuine
 `PoleS12.SilvermanRank.poleCompleteness_of_pointHyp_casselsIV`
 (`Contrib/OneProof/CasselsIV/RowsFold.lean`) passes it to `PoleRC.poleCompleteness_of_crm`, and at
 ee1636b8c `ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`) obtains pole completeness
-from that theorem through `PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV` (same file). The
-earlier routes pass it the same way: `SilvermanRank.poleCompleteness_of_rankOne`
+from that theorem through `PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV` (also
+`Contrib/OneProof/CasselsIV/RowsFold.lean`). The earlier routes pass it the same way:
+`SilvermanRank.poleCompleteness_of_rankOne`
 (`Contrib/OneProof/SilvermanRankOne.lean`) before the rank fold (8fa746089), and
 `SilvermanRank.poleCompleteness_of_pointHyp` (`Contrib/OneProof/SilvermanPointHyp.lean`) until
 the Cassels IV re-root (f8f806da7).

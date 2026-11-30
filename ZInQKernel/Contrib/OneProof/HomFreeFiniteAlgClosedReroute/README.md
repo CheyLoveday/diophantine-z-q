@@ -89,7 +89,10 @@ Outside the directory (`scratch/` excluded), `Consumers` is imported by the umbr
 ## What the results assume and leave open
 
 - **Hypotheses.** The `Consumers` lemmas that read T6 take `HomFreeFiniteC` as a hypothesis,
-  together with their originals' other hypotheses. The umbrella's bundles carry it until
+  together with their originals' other hypotheses. Five of them (`com_int_of_end0_quat_hf`,
+  `tateHom_injective_hf`, `four_le_finrank_hf`, `finrank_le_baseChange_hf` and `finrank_end0_hf`)
+  also take a ring homomorphism `σ` to `ℂ`, which their originals in `TailC.lean` and
+  `TailF.lean` lack. The umbrella's bundles carry it until
   `openTextbookLeaves13_of_OpenTextbookLeaves14_hf`, which takes it from
   `uniformizationLeafAll_proof` and the field `mumfordTorsionAlgClosed` of `OpenTextbookLeaves14HF`.
   `sixContactMin_of_open40_hf` takes the bundles `OpenResearchLeaves29`, `OpenTextbookLeaves14HF`

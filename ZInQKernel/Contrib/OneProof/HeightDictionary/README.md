@@ -97,8 +97,9 @@ and `PrintedStableHeight.lean` import the umbrella module.
 
 - **Hypotheses.** The identification takes `AnalyticUniformizationUnique` and `UniformizationDim`
   (the converse also `NeronMetrizable`); the umbrella's docstrings name T35 as their source. The
-  unprimed `_of_printed` theorems discharge the first two from `UniformizationLeafAll` and
-  `MumfordTorsionAlgClosed`.
+  four unprimed row theorems (`bostLowerBound_of_printed`, `gaudronRemondThm14_of_printed`,
+  `javanpeykarBound_of_printed` and `pazukiCor13Upper_of_printed`) discharge the first two from
+  `UniformizationLeafAll` and `MumfordTorsionAlgClosed`.
 - **Leaves.** `BostLowerBoundPrinted`, `GaudronRemondThm14Printed`, `JavanpeykarBoundPrinted` and
   `PazukiCor13UpperPrinted` are Props, not proved here. `BostLowerBoundPrinted` uses Deligne's
   normalization `h_D = h_F + (g/2) log π`.
