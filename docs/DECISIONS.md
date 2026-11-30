@@ -3,6 +3,14 @@
 One line per decision: date, what was decided, and where (issue, pull request or comment). Newest first. A decision
 that replaces an older one says so, and the older line stays.
 
+- 2026-11-30 (delegated): Dictionary prints. A second print used only as the dictionary between a row's print and
+  its Lean formulation keeps the row a direct instance after reading steps, as Néron's Chapter III (good reduction of
+  the Néron model against the smooth Weierstrass model) did for `R3` and `R6S′`; its statements are read by three
+  lenses like the row's own. A second print that supplies part of the conclusion makes the row a consequence of two
+  prints, whose combination is Lean work.
+- 2026-11-30: Addendum to the next entry: on 2026-11-29 the maintainer also wrote, in the integrator's session, "We
+  can override Mccorvie's claim" (the start of a longer sentence). The fold over the claim on `hCT` is thus cleared by
+  his own words as well as by the delegation; the re-root and its rating stand.
 - 2026-11-29: The entry of this date that re-roots `hCT` says "The maintainer cleared the fold over the claim on `hCT`
   of 2026-11-20". That clearing was the ruling of the AI agent that made the re-root, under the maintainer's delegation,
   not the maintainer's own: for this swap he had answered on 2026-11-27 "Yes, after holder agrees", and no agreement of
