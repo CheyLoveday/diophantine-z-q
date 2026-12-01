@@ -13,11 +13,11 @@ Each hypothesis is a Lean `Prop`; proving one in Lean, or reducing it to stateme
 removes it. See
 [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute and check a proof.
 
-**Headline count: 15 LEAF / 23 GLUE** of the 38 open hypotheses (12/17 in the H part, 3/6 outside it), under the reading standard of 2026-11-30 (docs/DECISIONS.md): a LEAF is a theorem printed with proof in a refereed published work read in a lawful copy, an author's copy included, whose cited results are read one level down or proved in Lean, standard textbook facts counting as known. Readings pending: `vonKanelLemma41Print`.
+**Headline count: 16 LEAF / 22 GLUE** of the 38 open hypotheses (13/16 in the H part, 3/6 outside it), under the reading standard of 2026-11-30 (docs/DECISIONS.md): a LEAF is a theorem printed with proof in a refereed published work read in a lawful copy, an author's copy included, whose cited results are read one level down or proved in Lean, standard textbook facts counting as known. Readings pending: `vonKanelLemma41Print`.
 
 **29 hypotheses of the H part** (in the bundles `OpenAddedLeaves31`, `OpenResearchLeaves89`), plus nine hypotheses outside the H part (`hRC`, `hCT`, `bcdtThmAPrinted`, `gzThm73NonTorsionAtLevel`, `ddtProp212a`, `serre1972Sec56a`, `ddtThm31ae`, `alThm3`, `tate1974Thm2`, from which Lean proves pole completeness, Theorem 5.2 of the 11/5 manuscript), listed at the end.
 
-* **Strict column** (kept for reference; a precise citation of a refereed source meets the proof condition): 28 LEAF / 10 GLUE (20/9 in the H part, 8/1 outside it).
+* **Strict column** (kept for reference; a precise citation of a refereed source meets the proof condition): 29 LEAF / 9 GLUE (21/8 in the H part, 8/1 outside it).
 * LEAF means a published, refereed theorem stated over genuine definitions in its printed form, or a direct
   instance of it (a special case that needs no argument). GLUE is everything else: a consequence of one theorem,
   a composite of several, project glue, or a leaf whose published form is still pending a reading (`kinds.tsv`,
@@ -123,7 +123,6 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 | hypothesis | bundle | kind | strict | flag class | label | tier | area | human reads | status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [`colmez1992DeRhamAbVarModel`](#colmez1992derhamabvarmodel) | added | published | GLUE | note, strictest | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
-| [`afConradThm514`](#afconradthm514) | research | published | GLUE | note |  |  | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | open |
 | [`bergerSurveyF`](#bergersurveyf) | research | published | GLUE | note | long-pole | T4 | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/231)) |
 | [`buzzardXDV15Lit`](#buzzardxdv15lit) | research | published | GLUE | note, strictest |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`carayolThmAFrob`](#carayolthmafrob) | research | published | GLUE | note, strictest | long-pole | T4 | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-6998146928)) |
@@ -141,6 +140,7 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 | [`vonKanelLemma41Print`](#vonkanellemma41print) | research | published | GLUE | note, strictest | long-pole | T4 | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
 | [`fontaine1982HTAbVar`](#fontaine1982htabvar) | added | published | LEAF | note | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
 | [`milneThm71Projective`](#milnethm71projective) | added | published | LEAF | note | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
+| [`afConradThm514`](#afconradthm514) | research | published | LEAF | note |  |  | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | open |
 | [`boutotCarayolPolarizationPrint`](#boutotcarayolpolarizationprint) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`buzzardLemma22Full5`](#buzzardlemma22full5) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`egaIV1757SmoothNormal`](#egaiv1757smoothnormal) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
@@ -176,20 +176,6 @@ ZInQ.Contrib.ColmezProperModel.Colmez1992DeRhamAbVarModel
 ```
 
 > y3-printed, Colmez, Math. Ann. 292 (1992), Theoreme 5.2 (i)-(ii), p. 639, in the setting of p. 638: for every proper model of an abelian variety A over the integers of a finite extension F of Q_p, the p-adic period pairing exists on the Tate module of the model's O_{C_p}-points, with values in Colmez's B+_DR (as built on p. 632), compatible with Galois and non-degenerate on the T_p side after extending scalars to B_DR. Given a proper model for every A it is equivalent to the row as stated (ZInQ.Contrib.ColmezProperModel.colmez1992DeRhamAbVar_iff_model). One of the two rows that replace colmez1992DeRhamAbVar.
-
-### afConradThm514
-
-* Bundle field `HDec.HSyn.OpenResearchLeaves89.afConradThm514`; kind **published**, strict **GLUE**, strictest **GLUE**; flag: reading at one level, textbook facts known (2026-11-30): GLUE: Conrad's appendix omits the proof of Theorem 5.1, deferring it to unpublished work [18]; Theorem 5.2, Lemmas 5.4 and 5.7 and Theorem 5.8 are stated without proof; Corollary 5.3 and Lemma 5.11 are outlines; reading of 2026-11-30 under the reading standard (docs/DECISIONS.md): Theorem 5.14's proof rests on Lemma 5.11 (an outline) and Theorem 5.12, which invokes Theorem 5.8, a summary without proof; that in turn rests on Corollary 5.3 (an outline) and Theorem 5.1, whose proof is omitted and referred to an unpublished work; the Poincaré reducibility step cites Mumford, Abelian Varieties, p. 173, which was not read, with no lawful copy known; the earlier residual (the journal numbering confirmed only by the authors' versions) no longer counts; statement reading: adversarial AI reading 11-28 (docs/research/sga7-conrad-duke-readings-1128.md section 3; three independent lenses on three model families from the authors' revised version, sha256 e1bf2b5cd14de064…): fidelity EXACT MATCH, skeptic EXACT MATCH, red team MATCHES AFTER STATED WEAKENINGS, no blocking item; a fourth reading of the final text (instance binders, esPoly): EQUIVALENT AND EXACT; weakenings: the clause dim A_f = [K_f:Q] is dropped, and X_1(N), J, (T_p)_*, <d>_*, A_f and theta are characterized inputs; conventions checked: the pushforward Hecke action of Def. 5.6, the diamond through the lower-right entry, arithmetic Frobenius, the factor order Q_l ⊗ K_f; N >= 2 against Conrad's N >= 5 adds no cases (S_2(Gamma_1(N)) = 0 for N < 5, p. 63); equivalent to the replaced field in Lean (afCharpolyDS965_iff_conrad), whose human reading (HUMAN-READ, zachbaugher, #14 comment 7121091136) rated Diamond-Shurman's print a consequence.
-* Source: B. Conrad, The Shimura construction in weight 2, appendix to K. A. Ribet and W. A. Stein, Lectures on Serre's conjectures, in Arithmetic Algebraic Geometry (Park City, 1999), IAS/Park City Math. Ser. 9, AMS (2001), 143-232, Theorem 5.14, with Definition 5.13, Definition 5.6 and N >= 5 (p. 63), read in the authors' revised version (2010; p. 73 of the appendix) and checked against their version of 15 April 2003, which agree on the theorem's text and number; the manuscript cites Diamond-Shurman, GTM 228, Theorem 9.6.5, p. 404
-* discussion: [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37).
-* Human readings recorded: none.
-* Status: open.
-
-```lean
-AfTateLam.Conrad.AfConradThm514
-```
-
-> Conrad, The Shimura construction in weight 2, appendix to Ribet-Stein, Lectures on Serre's conjectures, IAS/Park City Math. Ser. 9 (2001), Theorem 5.14 (Shimura) without the clause dim A_f = [K_f:Q]: V_l(A_f) is free of rank 2 over Q_l ⊗ K_f, and Frobenius at p not dividing Nl has characteristic polynomial X^2 - (1 ⊗ a_p(f))X + 1 ⊗ p chi(p)
 
 ### bergerSurveyF
 
@@ -507,6 +493,20 @@ ZInQ.Contrib.ColmezProperModel.MilneThm71Projective
 ```
 
 > y3-printed, Milne, Abelian varieties, in Arithmetic Geometry (Storrs 1984), Springer 1986, Thm 7.1 (p. 10 of the author's retyped edition): every abelian variety over a field K has a closed immersion over K into P^N_Z x_{Spec Z} Spec K for some N. With the scheme-theoretic closure in P^N over O_F it gives a proper model of every abelian variety over a finite extension of Q_p (ZInQ.Contrib.ColmezProperModel.properModelExists_of_milne). One of the two rows that replace colmez1992DeRhamAbVar (ZInQ.Contrib.ColmezProperModel.colmez1992DeRhamAbVar_of_model_milne).
+
+### afConradThm514
+
+* Bundle field `HDec.HSyn.OpenResearchLeaves89.afConradThm514`; kind **published**, strict **LEAF**, strictest **LEAF**; flag: reading at one level, textbook facts known (2026-12-01): LEAF: re-sourced to Ribet, Math. Ann. 253 (1980), §4, pp. 50–51 (GDZ scan, sha256 4f9429f0…), which states the row in trace/determinant form over E⊗Q_l "because of the Eichler-Shimura relation (see [15, Sect. 1] and [18, Chap. 7])" ([15] = Shimura, Ann. of Math. 95 (1972); [18] = Shimura 1971), standard content by the ruling of 2026-12-01; three lenses 12-01 MATCHES WITH CAVEATS (fidelity and red team none blocking; skeptic: model/operator dictionary not re-read); reading steps: Shimura's (E,P) model, arithmetic Frobenius, ε = χ, E = K_f, charpoly ⇔ trace/det (Lean); weakenings: unramifiedness, dim A_f, N ≥ 2; earlier reading at one level (2026-11-30), of Conrad's appendix: GLUE: Conrad's appendix omits the proof of Theorem 5.1, deferring it to unpublished work [18]; Theorem 5.2, Lemmas 5.4 and 5.7 and Theorem 5.8 are stated without proof; Corollary 5.3 and Lemma 5.11 are outlines; reading of 2026-11-30 under the reading standard (docs/DECISIONS.md): Theorem 5.14's proof rests on Lemma 5.11 (an outline) and Theorem 5.12, which invokes Theorem 5.8, a summary without proof; that in turn rests on Corollary 5.3 (an outline) and Theorem 5.1, whose proof is omitted and referred to an unpublished work; the Poincaré reducibility step cites Mumford, Abelian Varieties, p. 173, which was not read, with no lawful copy known; the earlier residual (the journal numbering confirmed only by the authors' versions) no longer counts; statement reading: adversarial AI reading 11-28 (docs/research/sga7-conrad-duke-readings-1128.md section 3; three independent lenses on three model families from the authors' revised version, sha256 e1bf2b5cd14de064…): fidelity EXACT MATCH, skeptic EXACT MATCH, red team MATCHES AFTER STATED WEAKENINGS, no blocking item; a fourth reading of the final text (instance binders, esPoly): EQUIVALENT AND EXACT; weakenings: the clause dim A_f = [K_f:Q] is dropped, and X_1(N), J, (T_p)_*, <d>_*, A_f and theta are characterized inputs; conventions checked: the pushforward Hecke action of Def. 5.6, the diamond through the lower-right entry, arithmetic Frobenius, the factor order Q_l ⊗ K_f; N >= 2 against Conrad's N >= 5 adds no cases (S_2(Gamma_1(N)) = 0 for N < 5, p. 63); equivalent to the replaced field in Lean (afCharpolyDS965_iff_conrad), whose human reading (HUMAN-READ, zachbaugher, #14 comment 7121091136) rated Diamond-Shurman's print a consequence.
+* Source: K. A. Ribet, Twists of modular forms and endomorphisms of abelian varieties, Math. Ann. 253 (1980) 43–62, §4, pp. 50–51, read in the GDZ scan (sha256 4f9429f0…); re-sourced 2026-12-01 from: B. Conrad, The Shimura construction in weight 2, appendix to K. A. Ribet and W. A. Stein, Lectures on Serre's conjectures, in Arithmetic Algebraic Geometry (Park City, 1999), IAS/Park City Math. Ser. 9, AMS (2001), 143-232, Theorem 5.14, with Definition 5.13, Definition 5.6 and N >= 5 (p. 63), read in the authors' revised version (2010; p. 73 of the appendix) and checked against their version of 15 April 2003, which agree on the theorem's text and number; the manuscript cites Diamond-Shurman, GTM 228, Theorem 9.6.5, p. 404
+* discussion: [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37).
+* Human readings recorded: none.
+* Status: open.
+
+```lean
+AfTateLam.Conrad.AfConradThm514
+```
+
+> Conrad, The Shimura construction in weight 2, appendix to Ribet-Stein, Lectures on Serre's conjectures, IAS/Park City Math. Ser. 9 (2001), Theorem 5.14 (Shimura) without the clause dim A_f = [K_f:Q]: V_l(A_f) is free of rank 2 over Q_l ⊗ K_f, and Frobenius at p not dividing Nl has characteristic polynomial X^2 - (1 ⊗ a_p(f))X + 1 ⊗ p chi(p)
 
 ### boutotCarayolPolarizationPrint
 
@@ -1171,4 +1171,4 @@ ZInQ.Manuscript.PoleS12.HRankTwist.Local.TateThm2
 | cmHeight62 | proof | Claude Code lanes, at Jack's request | yes | https://github.com/Deicyde/diophantine-z-q/pull/252 |
 
 
-<!-- render stamp: claims-free a6bdd80ebee114cc, output c121f0b54771fe10 -->
+<!-- render stamp: claims-free 96951ca9248bd04c, output f698984df41a6840 -->
