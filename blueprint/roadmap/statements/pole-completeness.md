@@ -39,7 +39,7 @@ These steps make up Elliot's route to the pole input. The congruent-number route
 same theorem, uses another polynomial, with the factors $A+e$ and $Az^2+eH$ and the congruent number curves
 $y^2=x(x-\ell)(x+\ell)$. Its pole completeness is proved from the certified rank hypothesis CR₃
 ([pole completeness from certified rank](../route-k/README.md)). The project used that polynomial here until
-fork issues #76 and #77; the route's Lean is kept at the tag `route-k-final` and pinned upstream in
+fork issues #76 and #77; the route's Lean is kept at the tag route-k-final and pinned upstream in
 elliotglazer/diophantine-z-q.
 
 ## Depends on
