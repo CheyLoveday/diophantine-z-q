@@ -3,6 +3,14 @@
 One line per decision: date, what was decided, and where (issue, pull request or comment). Newest first. A decision
 that replaces an older one says so, and the older line stays.
 
+- 2026-12-01 (delegated): Substitute prints, extended. The rule of the same date also covers a step that the row's own
+  source gets wrong: once the record states the error and the corrected claim the proof uses, a lawful print read at one
+  level or a standard textbook fact by standard numbering that proves exactly that claim at the row's instance closes
+  the step (as for `p51` in the restricted converse's records, docs/research/hrc-one-level-ratings.md, where NSW (8.7.4)
+  supplies the step ADT gets wrong on p. 70). Applied there also to `hWeil` (Weil, Acta Math. 52, genus-1 case: the
+  false 2-descent step of §§12 and 14 is replaced by Silverman AEC X.1.4, and the height bound of §18 by AEC VIII.9.3).
+  A substitute for the whole row (rating it as a textbook theorem without reading its own source's proof) is not
+  allowed. Where: rulings of the integrating AI agent under the maintainer's delegation, 2026-12-01.
 - 2026-12-01 (delegated): Substitute prints. A step that a row's own source announces or asserts without proof is closed
   when a lawful refereed print states and proves exactly that step under the source's hypotheses, or when it is a
   standard textbook fact identified by standard numbering. The substitute is then read as a cited source, one level
