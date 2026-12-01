@@ -106,8 +106,8 @@ structure OpenResearchLeaves75DSCMJ_vk : Prop where
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
   /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
-    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
-    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    (`VonKanelJ1.vonKanelLemma41Print`): the bound for the stable Faltings height of `J₁(N)`
+    (its second bound). Replaces the Javanpeykar row; read at the gen-8 hand-off through
     `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- Silverberg-Zarhin, Semistable reduction and torsion subgroups of abelian varieties, Ann.
@@ -290,8 +290,8 @@ structure OpenResearchLeaves76DSCMJ_vk : Prop where
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
   /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
-    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
-    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    (`VonKanelJ1.vonKanelLemma41Print`): the bound for the stable Faltings height of `J₁(N)`
+    (its second bound). Replaces the Javanpeykar row; read at the gen-8 hand-off through
     `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- y3-route-a, the manuscript's own conclusion (diophantine_zq.tex L473-477; one object: the
@@ -454,8 +454,8 @@ structure OpenResearchLeaves77DSCMJ_vk : Prop where
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
   /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
-    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
-    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    (`VonKanelJ1.vonKanelLemma41Print`): the bound for the stable Faltings height of `J₁(N)`
+    (its second bound). Replaces the Javanpeykar row; read at the gen-8 hand-off through
     `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- y3-route-a, the manuscript's own conclusion (diophantine_zq.tex L473-477; one object: the
@@ -634,8 +634,8 @@ structure OpenResearchLeaves78CMJ_vk : Prop where
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
   /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
-    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
-    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    (`VonKanelJ1.vonKanelLemma41Print`): the bound for the stable Faltings height of `J₁(N)`
+    (its second bound). Replaces the Javanpeykar row; read at the gen-8 hand-off through
     `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- y3-route-a, the manuscript's own conclusion (diophantine_zq.tex L473-477; one object: the
@@ -1185,8 +1185,8 @@ structure OpenResearchLeaves79CMJ_vk : Prop where
   BostGR9.grBostBound_of_sec9Printed and BostGR9.r21_of_grBost' (R21). -/
   gaudronRemondSec9LowerAnSS : _root_.ZInQ.BostGR9.GaudronRemondSec9LowerAnSS
   /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
-    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
-    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    (`VonKanelJ1.vonKanelLemma41Print`): the bound for the stable Faltings height of `J₁(N)`
+    (its second bound). Replaces the Javanpeykar row; read at the gen-8 hand-off through
     `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- y3-route-a, the manuscript's own conclusion (diophantine_zq.tex L473-477; one object: the
@@ -1373,8 +1373,8 @@ structure OpenResearchLeaves80CMJ_vk : Prop where
   structure, reciprocity at CM points of H -/
   deligneCanonicalModelY3EveryPrint : _root_.Y3Hodge.DeligneCanonicalModelY3EveryPrint
   /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
-    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
-    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    (`VonKanelJ1.vonKanelLemma41Print`): the bound for the stable Faltings height of `J₁(N)`
+    (its second bound). Replaces the Javanpeykar row; read at the gen-8 hand-off through
     `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- y3-route-a, the manuscript's own conclusion (diophantine_zq.tex L473-477; one object: the
@@ -1583,8 +1583,8 @@ structure OpenResearchLeaves83CMJ_vk : Prop where
   structure, reciprocity at CM points of H -/
   deligneCanonicalModelY3EveryPrint : _root_.Y3Hodge.DeligneCanonicalModelY3EveryPrint
   /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
-    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
-    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    (`VonKanelJ1.vonKanelLemma41Print`): the bound for the stable Faltings height of `J₁(N)`
+    (its second bound). Replaces the Javanpeykar row; read at the gen-8 hand-off through
     `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- carirr-refold, consequence of Darmon-Diamond-Taylor 1997 Thm 3.1 (proved:

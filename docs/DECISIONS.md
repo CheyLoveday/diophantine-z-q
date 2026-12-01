@@ -14,6 +14,17 @@ that replaces an older one says so, and the older line stays.
   `raynaudLNM119Normal` and `egaIV1757SmoothNormal` stay. Lever: a lawful copy of Boutot 1979 would flip
   `buzzardXDV15Lit` and `buzzardLemma22Full5`, and make a Boutot–Carayol 1.4 row viable
   (`boutotCarayolPolarizationPrint` is re-sourced to Voight the same day).
+  Reopening condition (recorded 2026-11-30): a regular-base route would replace only `locProjNormal_of_raynaud` and keep
+  the existing descent. Its only consumer, finite sets in affine opens for the universal abelian scheme over the regular
+  X₃₅, needs a relatively ample line bundle on that scheme. The argument: an ample line bundle on the generic fibre,
+  extended by closure of divisors on the regular total space; ampleness on every fibre by constancy of the Euler
+  characteristic, Riemann–Roch for abelian varieties, semicontinuity and the effective-divisor criterion; relative
+  ampleness (EGA III 4.7.1); then descent along the finite étale G₅-quotient with the G₅-linearized product of
+  translates (SGA 1 VIII 7.7). Both `raynaudLNM119Normal` and `egaIV1757SmoothNormal` would go. As of 2026-11-30, the
+  library has no line bundles, ampleness, relative Proj or coherent cohomology. The held vendored tree has Pic over a
+  base, the relative Picard sheaf, relative coherent cohomology with flat base change and an open locus of locally free
+  direct images, but no relative ampleness and no quasi-projective morphisms. So the route is library-scale; reopen it
+  when the library gains relative ampleness and its link to projective embeddings.
 - 2026-11-30: Reading standard. The maintainer, 2026-11-30: "Author copies are fine, but unread citations are not." The
   project reads one level of citations. A row is LEAF when its own source, read in a lawful copy (a copy hosted by an
   author counts, citing the version read), prints the theorem with proof, and each citation that proof rests on is

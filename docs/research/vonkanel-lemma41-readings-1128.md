@@ -169,3 +169,5 @@ was found, and the residual stands.
 - The printed proof has three non-routine gaps: p. 111, pp. 119–122 and pp. 114–115, as in the row's flag. Repairs exist but are unprinted.
 - No later author version exists (arXiv 1403.6404 v1 only, posted before publication), and ANT has no corrigendum.
 - The row stays GLUE.
+
+2026-11-30: PR #363 narrows the row to the J₁(N) bound and removes the definitions `fieldX0`, `IsX0Model`, `IsJ0`, `fieldX`, `IsXModel`, `IsJ` and `kernelPoly`, which had no other users; the residual is Javanpeykar's Theorem 1.1.1 (three printed gaps).
