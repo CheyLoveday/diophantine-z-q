@@ -58,8 +58,6 @@ structure GenusLeaves77 where
   cmField : ∀ (N : ℕ) [NeZero N], CMScope.CMFieldOfDefinitionScoped (X0Branch.model N)
   /-- The dictionary between CM lattices and CM elliptic curves. -/
   cmDict : Ms7Mx.R6b.CMLatticeDictionary
-  /-- As `GenusLeaves.latticeNoCM`. -/
-  latticeNoCM : LatticeMultiplierNoCM
 
 /-- **The genus leaves of the earlier editions from those of edition MS7.7** (PROVED):
 `faltingsIsogeny` and `cmJ` are the proved consequences. -/
@@ -73,6 +71,5 @@ theorem GenusLeaves77.toGenusLeaves (L : GenusLeaves77) : GenusLeaves where
   elkik := L.elkik
   cmField := L.cmField
   cmJ := Ms7Mx.R6b.cmjInteger_of_dictionary L.cmDict
-  latticeNoCM := L.latticeNoCM
 
 end ZInQ.Contrib.OneProof.Ms77Final

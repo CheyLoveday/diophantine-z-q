@@ -3,6 +3,7 @@ import ZInQKernel.Contrib.OneProof.RC.KappaRational2.Consumers
 import ZInQKernel.Contrib.OneProof.RC.ElkikMD.Reduction
 import ZInQKernel.Contrib.OneProof.RC.Wiring.Leaves
 import ZInQKernel.Contrib.RC53Assist.NewformGlues.AllPrints
+import ZInQKernel.Contrib.OneProof.Ms7Mx.R6b.Ecurve
 
 /-!
 # The printed leaves of the genus instance and the curve data they give
@@ -21,8 +22,9 @@ ring-class selectors are obtained here from printed statements:
   then rational by construction;
 * **modularity in newform form**: BCDT with the three print fields of `RCLeaves`
   (`modularNewform_of_printed`);
-* **non-CM**: `j(E_ℓ) = 35152/9` is not an integer (`PrintsArith.curve_hasNoCM`, from the GLUE
-  `CMjInteger`), with the analytic dictionary `LatticeMultiplierNoCM` below;
+* **non-CM**: `j(E_ℓ) = 35152/9` is not an algebraic integer, so every period lattice of `E_ℓ` is
+  non-CM (`R6b.isNonCMLattice_Ecurve_proved`, PROVED); the analytic dictionary
+  `LatticeMultiplierNoCM` below is kept, but it is no longer a field of the leaves;
 * **`hElkikMD`**: Elkik's theorem (`ElkikPrint.ManinDrinfeldTorsion`, Astérisque 183 (1990),
   Théorème p. 59) at the rational scale (`J0Cusps.hElkikMD_atScale`); no Birch–Manin input is
   used for this field;
@@ -81,8 +83,8 @@ the kinds are those of the statements' own docstrings):
   `Pic⁰(X_Γ)`, at `Γ = Γ₀(N)` and the classes `[c(r)] − [∞]`;
 * `cmField`: the field of definition of the CM points on the split modular curve (GLUE, unread;
   candidate Gross, *Heegner points on X₀(N)* (1984), §1);
-* `cmJ`: rational CM `j`-invariants are integers (GLUE, Milne MF v1.31, Corollary 12.15, p. 125);
-* `latticeNoCM`: the analytic dictionary `LatticeMultiplierNoCM` (GLUE). -/
+* `cmJ`: rational CM `j`-invariants are integers (GLUE, Milne MF v1.31, Corollary 12.15, p. 125).
+-/
 structure GenusLeaves where
   P : Prints
   shimuraEmbeddings : ZInQ.Contrib.RC53Assist.NewformGlueG0.Descent.Shimura1973EmbeddedEigenforms
@@ -95,7 +97,6 @@ structure GenusLeaves where
   elkik : ∀ (N : ℕ) [NeZero N], ElkikPrint.ManinDrinfeldTorsion N (J0Cusps.algebraicCuspClass N)
   cmField : ∀ (N : ℕ) [NeZero N], CMScope.CMFieldOfDefinitionScoped (X0Branch.model N)
   cmJ : PrintsArith.CMjInteger
-  latticeNoCM : LatticeMultiplierNoCM
 
 namespace GenusLeaves
 
@@ -152,9 +153,10 @@ theorem hElkikMD_of_leaves (L : GenusLeaves) {ℓ : ℕ} (hℓ : 0 < ℓ) (C : C
     rwa [hfg] at this
   exact J0Cusps.hElkikMD_atScale (L.elkik (newformLevel (Ecurve ℓ))) hg hgp C.hLat hκ ⟨C.κ, rfl⟩
 
-/-- The lattice of the curve data is non-CM (PROVED). -/
-theorem CurveData.hNC (L : GenusLeaves) {ℓ : ℕ} (hℓ : 0 < ℓ) (C : CurveData ℓ) :
+/-- The lattice of the curve data is non-CM (PROVED from `j(E_ℓ) = 35152/9`, without the leaves;
+the leaves argument is kept for the existing call sites). -/
+theorem CurveData.hNC (_L : GenusLeaves) {ℓ : ℕ} (hℓ : 0 < ℓ) (C : CurveData ℓ) :
     IsNonCMLattice C.Lat :=
-  isNonCMLattice_Ecurve L.cmJ L.latticeNoCM hℓ C.hLat
+  ZInQ.Contrib.OneProof.Ms7Mx.R6b.isNonCMLattice_Ecurve_proved hℓ C.hLat
 
 end ZInQ.Manuscript.RC.GenusData
