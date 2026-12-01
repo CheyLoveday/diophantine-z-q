@@ -1,5 +1,5 @@
 import ZInQKernel.Contrib.OneProof.RC.Even.AppEYNonzeroAnn
-import ZInQKernel.Contrib.OneProof.RC.Even.AppEKato134iZDXi
+import ZInQKernel.Contrib.OneProof.RC.Even.AppEKato134iZD
 
 /-!
 # Theorem 5.3, Lane RC11-even, App E lane (c): Kato 13.4 (i) at `χ_odd` from the annihilator form

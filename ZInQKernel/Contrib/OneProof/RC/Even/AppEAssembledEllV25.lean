@@ -1,5 +1,6 @@
 import ZInQKernel.Contrib.OneProof.RC.Even.AppEAssembledEllNoCM
 import ZInQKernel.Contrib.OneProof.RC.Even.AppEEllKatoConstituentNT
+import ZInQKernel.Contrib.OneProof.RC.Even.AppEAssembledEllV24
 
 /-!
 # Theorem 5.3, App E for `E_ℓ`: the assembled boundary (version 2.5, draft)

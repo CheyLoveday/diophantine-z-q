@@ -1,4 +1,6 @@
-import ZInQKernel.Contrib.OneProof.K16InertiaH1Field
+import ZInQKernel.Contrib.OneProof.K16InertiaH1
+import ZInQKernel.Contrib.OneProof.TwoAdicInertiaFrobenius
+import ZInQKernel.Contrib.OneProof.TwoAdicInertiaSquareRoots
 
 /-!
 # K16 lane L4: the tame relation for a Frobenius lift

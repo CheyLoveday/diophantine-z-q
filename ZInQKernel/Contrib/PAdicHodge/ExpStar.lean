@@ -1,4 +1,4 @@
-import ZInQKernel.Contrib.PAdicHodge.BlochKato
+import ZInQKernel.Contrib.PAdicHodge.ContH1
 
 /-!
 # Kato's dual exponential `exp*`

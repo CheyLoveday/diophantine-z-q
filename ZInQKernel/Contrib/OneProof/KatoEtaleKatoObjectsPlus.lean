@@ -1,4 +1,5 @@
 import ZInQKernel.Contrib.OneProof.KatoEtaleKatoObjects
+import ZInQKernel.Contrib.OneProof.KatoEtaleDeltaCohomology
 
 /-! # Kato's global objects (part 2: the `e₊`-component)
 

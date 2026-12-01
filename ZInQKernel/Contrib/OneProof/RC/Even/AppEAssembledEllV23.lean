@@ -1,5 +1,6 @@
 import ZInQKernel.Contrib.OneProof.RC.Even.AppEAssembledEllAnn
-import ZInQKernel.Contrib.OneProof.RC.Even.AppEControlExactE
+import ZInQKernel.Contrib.OneProof.EtaleGaloisExactE
+import ZInQKernel.Contrib.OneProof.RC.Even.AppEControlPartCZero
 
 /-!
 # Theorem 5.3, App E for `E_ℓ`: the assembled boundary (version 2.3)

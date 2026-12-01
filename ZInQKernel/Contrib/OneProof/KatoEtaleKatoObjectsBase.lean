@@ -1,4 +1,4 @@
-import ZInQKernel.Contrib.OneProof.KatoEtaleRealBridge
+import ZInQKernel.Contrib.OneProof.KatoDeltaComponent
 import ZInQKernel.Contrib.OneProof.KatoEtaleKatoForm
 
 /-! # Kato's global objects: base definitions

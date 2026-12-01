@@ -5,7 +5,6 @@ import ZInQKernel.Contrib.OneProof.RC.Even.AppEOuterLamGroup
 import ZInQKernel.Contrib.OneProof.GaloisSixTermWitness
 import ZInQKernel.Contrib.OneProof.RC.Even.EllGlobalTorsBound
 import ZInQKernel.Contrib.OneProof.RC.Even.AppEOuterLamHalf
-import ZInQKernel.Contrib.OneProof.RC.Even.AppEOuterLamGroupHalf
 
 /-!
 # Theorem 5.3, App E for `E_ℓ`: `const` and `zero_iff` from one canonical six-term witness

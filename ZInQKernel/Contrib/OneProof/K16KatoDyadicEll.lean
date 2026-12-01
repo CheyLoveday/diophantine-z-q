@@ -1,5 +1,5 @@
 import ZInQKernel.Contrib.OneProof.K16KatoDyadic
-import ZInQKernel.Contrib.OneProof.K16KatoPlaceMatch2
+import ZInQKernel.Contrib.OneProof.K16KatoPlacePrime
 
 /-! # The `E_ℓ` place matching with the dyadic part of `χ_x`
 

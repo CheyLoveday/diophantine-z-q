@@ -2,9 +2,8 @@ import ZInQKernel.Contrib.OneProof.RC.Even.AppEAssembledEllGen
 import ZInQKernel.Contrib.OneProof.RC.Even.AppEAssembledEllConst
 import ZInQKernel.Contrib.OneProof.RC.Even.AppEAssembledEll
 import ZInQKernel.Contrib.OneProof.RC.Even.AppECommonModelRest
-import ZInQKernel.Contrib.OneProof.RC.Even.AppEOuterLamGroupHalf
+import ZInQKernel.Contrib.OneProof.RC.Even.K15AllIdentifications
 import ZInQKernel.Contrib.OneProof.RC.Even.AppEYNonzeroEll
-import ZInQKernel.Contrib.OneProof.RC.Even.EllPrimeAdapter
 import ZInQKernel.Contrib.OneProof.RC.Even.FamilyCharConductorFam
 import ZInQKernel.Contrib.OneProof.RC.Even.LamHalfKrull
 import ZInQKernel.Contrib.OneProof.KatoEtaleEllLoc

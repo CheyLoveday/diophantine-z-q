@@ -1,5 +1,4 @@
 import ZInQKernel.Contrib.OneProof.RC.Even.AppEControlDiscBridge
-import ZInQKernel.Contrib.OneProof.EtaleGaloisDecompGvS
 
 /-!
 # Theorem 5.3, Lane RC11-even, App E lane (d): the restriction bridge

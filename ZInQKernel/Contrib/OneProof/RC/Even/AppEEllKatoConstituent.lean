@@ -9,7 +9,6 @@ import ZInQKernel.Contrib.OneProof.RC.Even.AppEExpStarKernel
 import ZInQKernel.Contrib.OneProof.RC.Even.AppEExpStarSixTerm
 import ZInQKernel.Contrib.OneProof.RC.Even.KatoSignLinkProof
 import ZInQKernel.Contrib.OneProof.RC.Even.AppEKatoThm97Lvl
-import ZInQKernel.Contrib.OneProof.RC.Even.EllLocalTwoBK
 import ZInQKernel.Contrib.OneProof.RC.Even.ExpStarSquareClass
 import ZInQKernel.Contrib.OneProof.RC.Even.ExpStarLocalTwoII5
 import ZInQKernel.Contrib.OneProof.RC.Even.AppEEllKatoLevel

@@ -1,4 +1,6 @@
-import ZInQKernel.Contrib.OneProof.RC.Even.AppEAssembledEllV24
+import ZInQKernel.Contrib.OneProof.EtaleGaloisExactE
+import ZInQKernel.Contrib.OneProof.RC.Even.AppEAssembledEllNative
+import ZInQKernel.Contrib.OneProof.RC.Even.AppEControlPartCZero
 import ZInQKernel.Contrib.OneProof.RC.Even.AppEPosWire
 
 /-!

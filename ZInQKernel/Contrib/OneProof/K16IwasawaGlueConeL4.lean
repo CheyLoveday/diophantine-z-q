@@ -3,6 +3,7 @@ import ZInQKernel.Contrib.OneProof.K16LocalConeLevelLamN
 import ZInQKernel.Contrib.OneProof.KatoOddPlaceTwistedActive
 import ZInQKernel.Contrib.OneProof.KatoOddPlaceInertiaCohomologyOne
 import ZInQKernel.Contrib.OneProof.IwasawaLimitConeDataActivePow
+import ZInQKernel.Contrib.OneProof.K16LocalConeLevelLamTransH1
 
 /-! # K16 cone data from the glue: L4's level identifications, the active summands, and the
 finiteness-free variant

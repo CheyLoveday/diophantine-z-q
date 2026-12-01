@@ -1,5 +1,4 @@
 import ZInQKernel.Contrib.OneProof.K16IwasawaGlueApprox
-import ZInQKernel.Contrib.OneProof.K16IwasawaGlueGapAL4
 
 /-! # Approximate level data for the Gap A instance from L4-side level maps
 

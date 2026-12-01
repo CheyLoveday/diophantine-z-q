@@ -1,4 +1,4 @@
-import ZInQKernel.Contrib.OneProof.RC.Even.Ed5eV212RootsSC
+import ZInQKernel.Contrib.OneProof.KatoEtaleLocalCoefficient
 
 /-! # Transitivity of coinduction and Shapiro versus relative corestriction (abstract part)
 

@@ -1,5 +1,5 @@
 import ZInQKernel.Contrib.OneProof.K16KatoZetaData
-import ZInQKernel.Contrib.OneProof.K16KatoE1Receiver
+import ZInQKernel.Contrib.OneProof.K16KatoE1Cone
 
 /-! # (E.1) and the receiver's `hE1` for the data-only node `KatoZetaData`
 

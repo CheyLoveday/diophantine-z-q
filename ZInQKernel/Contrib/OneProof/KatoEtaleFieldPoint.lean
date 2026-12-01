@@ -1,4 +1,3 @@
-import ZInQKernel.Contrib.OneProof.KatoEtaleRestrictionEquivalence
 import ZInQKernel.Contrib.OneProof.KatoEtaleClosedPointStalkUnit
 import ZInQKernel.Contrib.OneProof.EtaleFieldGalois
 

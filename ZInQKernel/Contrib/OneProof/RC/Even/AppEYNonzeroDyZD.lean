@@ -1,5 +1,6 @@
 import ZInQKernel.Contrib.OneProof.K16KatoDyadic
-import ZInQKernel.Contrib.OneProof.RC.Even.AppEYNonzeroCharsZD
+import ZInQKernel.Contrib.OneProof.RC.Even.AppEKatoTwistShared
+import ZInQKernel.Contrib.OneProof.RC.Even.AppEYNonzeroPrinted
 import ZInQKernel.Contrib.OneProof.RC.Even.AppEKatoCharsDy
 
 /-!

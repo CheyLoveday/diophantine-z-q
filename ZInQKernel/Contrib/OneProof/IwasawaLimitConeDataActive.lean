@@ -1,4 +1,5 @@
-import ZInQKernel.Contrib.OneProof.IwasawaLimitConeDataCyc
+import ZInQKernel.Contrib.OneProof.IwasawaLimitConeData
+import ZInQKernel.Contrib.OneProof.IwasawaLimitCycKappa
 import Mathlib.LinearAlgebra.TensorProduct.Prod
 
 /-!

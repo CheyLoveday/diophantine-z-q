@@ -1,4 +1,5 @@
-import ZInQKernel.Contrib.OneProof.RC.Even.AppEAssembledEllV13
+import ZInQKernel.Contrib.OneProof.RC.Even.AppEAssembledEllV11
+import ZInQKernel.Contrib.OneProof.RC.Even.AppETwoTermDetFree
 import ZInQKernel.Contrib.OneProof.RC.Even.AppEControlStep5V2
 import ZInQKernel.Contrib.OneProof.RC.Even.EllE1NoCMPrinted
 

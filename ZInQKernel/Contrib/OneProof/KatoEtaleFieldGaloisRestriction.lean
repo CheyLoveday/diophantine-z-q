@@ -1,5 +1,6 @@
 import ZInQKernel.Contrib.OneProof.KatoEtaleFieldPoint
 import ZInQKernel.Contrib.OneProof.HochschildSerreSubgroupCoh
+import ZInQKernel.Contrib.OneProof.KatoEtaleRestrictionEquivalence
 
 /-! # The étale inverse image along a map of fields with isomorphic Galois groups
 

@@ -1,4 +1,7 @@
 import ZInQKernel.Contrib.OneProof.RC.Even.K16KatoGenRes
+import ZInQKernel.Contrib.OneProof.KatoEtaleKatoNaturalT
+import ZInQKernel.Contrib.OneProof.KatoEtaleLocalCoefficient
+import ZInQKernel.Contrib.OneProof.KatoK16HqUSheafH
 
 /-! # Kato's groups `H¹(𝓞_K[1/2], j_* 𝔄)` and restriction to the generic point
 

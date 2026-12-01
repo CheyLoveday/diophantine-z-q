@@ -1,7 +1,7 @@
 module
 
 public import ZInQKernel.Contrib.OneProof.ProcyclicFrobeniusSequence
-public import ZInQKernel.Contrib.OneProof.FiniteFieldGaloisCohomology
+public import ZInQKernel.Contrib.OneProof.FiniteFieldGaloisProcyclic
 
 /-! # Two-term model of the cohomology of a procyclic group in degrees 0 and 1
 

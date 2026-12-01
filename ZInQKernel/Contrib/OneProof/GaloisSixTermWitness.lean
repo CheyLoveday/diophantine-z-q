@@ -1,4 +1,4 @@
-import ZInQKernel.Contrib.OneProof.GaloisCentralEllExposed
+import ZInQKernel.Contrib.OneProof.ShaPairingNaturalProof
 
 /-! # The canonical six-term witness of a constituent
 

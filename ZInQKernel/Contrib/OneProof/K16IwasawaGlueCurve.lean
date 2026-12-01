@@ -1,6 +1,6 @@
 import ZInQKernel.Contrib.OneProof.K16IwasawaGlueSystem
 import ZInQKernel.Contrib.OneProof.K16BadPlaceFrobTLevel
-import ZInQKernel.Contrib.OneProof.K16PlaceInvLiftTrans
+import ZInQKernel.Contrib.OneProof.K16PlaceInvLift
 
 /-! # The L4 place data from a `2`-adic lattice at every deleted odd place
 

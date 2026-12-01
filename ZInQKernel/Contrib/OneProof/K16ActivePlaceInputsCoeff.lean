@@ -1,5 +1,4 @@
 import ZInQKernel.Contrib.OneProof.K16CycProjBridge
-import ZInQKernel.Contrib.OneProof.K16ActivePlaceErrorShape
 
 /-! # The coefficient `P_n = ℤ/2ⁿ[Γ_n]` of the active-place error modules
 

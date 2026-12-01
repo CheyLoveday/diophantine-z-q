@@ -1,7 +1,6 @@
 import ZInQKernel.Contrib.OneProof.K16MjConcCoker
 import ZInQKernel.Contrib.OneProof.K16MjConcRibet
 import ZInQKernel.Contrib.OneProof.K16ConcDet
-import ZInQKernel.Contrib.OneProof.MjTorsionFreeGlue
 
 /-! # Torsion-freeness of `Mj` for the concrete K16 cone
 

@@ -1,4 +1,6 @@
-import ZInQKernel.Contrib.OneProof.RC.Even.AppEAssembledEllV24
+import ZInQKernel.Contrib.OneProof.EtaleGaloisExactE
+import ZInQKernel.Contrib.OneProof.RC.Even.AppEAssembledEllNative
+import ZInQKernel.Contrib.OneProof.RC.Even.AppEControlPartCZero
 
 /-!
 # Theorem 5.3, App E for `E_ℓ`: versions 2.3 and 2.4 with the no-CM input in its open-image form

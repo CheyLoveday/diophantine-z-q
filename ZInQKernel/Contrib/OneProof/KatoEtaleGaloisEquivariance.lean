@@ -1,4 +1,4 @@
-import ZInQKernel.Contrib.OneProof.KatoEtaleGaloisTrace
+import ZInQKernel.Contrib.OneProof.KatoEtaleGaloisDecomp
 import ZInQKernel.Contrib.OneProof.KatoEtaleTraceProps
 import ZInQKernel.Contrib.OneProof.KatoEtaleR1ShapiroSquare
 

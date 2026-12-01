@@ -1,5 +1,8 @@
 import ZInQKernel.Contrib.OneProof.RC.Even.K16KatoNorm812Cyc
 import ZInQKernel.Contrib.OneProof.RC.Even.K16KatoNorm812Coind
+import ZInQKernel.Contrib.OneProof.K16KatoSpLvlN
+import ZInQKernel.Contrib.OneProof.RC.Even.AppEE9KC2
+import ZInQKernel.HDecomp.Objects
 
 /-! # `K_n = ℚ(ζ_{2^{n+2}})` inside `ℚ(μ_{2^{n+2} D})`, and the Galois group of the extension
 

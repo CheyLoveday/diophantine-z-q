@@ -1,4 +1,5 @@
 import ZInQKernel.Contrib.OneProof.RC.Even.AppEAssembledEllNative
+import ZInQKernel.Contrib.OneProof.RC.Even.AppEAssembledEllV23
 
 /-!
 # Theorem 5.3, App E for `E_ℓ`: the assembled boundary (version 2.4)

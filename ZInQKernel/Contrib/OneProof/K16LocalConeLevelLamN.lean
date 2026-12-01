@@ -1,4 +1,4 @@
-import ZInQKernel.Contrib.OneProof.K16LocalConeLevelLamTransH1
+import ZInQKernel.Contrib.OneProof.K16LocalConeLevelLam
 
 /-!
 # K16 lane L4, edition 4: the `Λ`-linear level identifications with no naturality hypothesis

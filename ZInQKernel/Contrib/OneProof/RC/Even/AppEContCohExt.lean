@@ -1,4 +1,4 @@
-import ZInQKernel.Contrib.OneProof.HochschildSerreExtInjRes
+import ZInQKernel.Contrib.OneProof.HochschildSerreExt
 import ZInQKernel.Contrib.TauCeti.RepresentationTheory.Homological.ContCohomology.CocycleComparison
 import ZInQKernel.Contrib.TauCeti.RepresentationTheory.Homological.ContCohomology.DegreeZero
 

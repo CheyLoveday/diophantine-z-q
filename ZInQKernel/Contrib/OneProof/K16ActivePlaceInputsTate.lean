@@ -1,4 +1,4 @@
-import ZInQKernel.Contrib.OneProof.K16ActivePlaceErrorShape
+import ZInQKernel.Contrib.OneProof.HochschildSerreDiscrete
 
 /-! # The coefficient `N_n = T/2ⁿT` of the active-place error modules
 

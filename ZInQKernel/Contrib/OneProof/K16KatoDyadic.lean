@@ -1,6 +1,5 @@
 import ZInQKernel.Contrib.OneProof.K16KatoPsiH
 import ZInQKernel.Contrib.OneProof.K16KatoZDE1
-import ZInQKernel.Contrib.OneProof.K16KatoE1Ell
 
 /-! # The dyadic part of `χ_x`: characters through `(ℤ/8)ˣ` and the twist `τ_ψ` on Euler factors
 

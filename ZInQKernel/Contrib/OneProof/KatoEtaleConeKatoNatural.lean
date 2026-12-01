@@ -1,4 +1,5 @@
-import ZInQKernel.Contrib.OneProof.KatoEtaleConeKatoAtPrime
+import ZInQKernel.Contrib.OneProof.KatoEtaleConeKato
+import ZInQKernel.Contrib.OneProof.KatoEtaleConeKatoPrime
 import ZInQKernel.Contrib.OneProof.KatoEtaleConeKatoNaturalAlg
 
 /-! # The K16 cone in Kato's terms, natural action, linear forms

@@ -1,4 +1,5 @@
 import ZInQKernel.Contrib.OneProof.K16KatoZDE1
+import ZInQKernel.Contrib.OneProof.K16KatoFrobCyc
 
 /-! # The twisted (K8) classes and their norm relation (Kato's (13.1.1) for `T(χ)`)
 

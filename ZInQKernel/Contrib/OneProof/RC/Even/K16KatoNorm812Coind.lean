@@ -1,4 +1,5 @@
-import ZInQKernel.Contrib.OneProof.RC.Even.Ed5eV212RootsSC
+import ZInQKernel.Contrib.OneProof.K16KatoShapiro
+import ZInQKernel.Contrib.TauCeti.Topology.Algebra.ContinuousMonoidHom.Basic
 
 /-! # The Shapiro model `T ⊗ ℤ₂[(ℤ/D)ˣ]` mod `2^k` is the coinduced module
 

@@ -1,5 +1,4 @@
 import ZInQKernel.Contrib.OneProof.IwasawaLimitCycKappa
-import ZInQKernel.Contrib.OneProof.K16ActivePlaceErrorShape
 import ZInQKernel.Contrib.OneProof.K16BadPlaceStructure
 import ZInQKernel.Contrib.OneProof.K16ActivePlaceInputsK
 

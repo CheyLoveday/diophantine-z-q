@@ -2,7 +2,7 @@ import ZInQKernel.Contrib.OneProof.K16ConcDet
 import ZInQKernel.Contrib.OneProof.K16CoeffMilne
 import ZInQKernel.Contrib.OneProof.K16QuadCharPlaceUnram
 import ZInQKernel.Contrib.OneProof.K16LegendreFrob
-import ZInQKernel.Contrib.OneProof.K16CoeffMilneC
+import ZInQKernel.Contrib.OneProof.RC.Even.EllMilneConstrainedDefs
 
 /-! # Local determinants of the concrete cone at good places, from Milne's nodes (generic curve)
 
