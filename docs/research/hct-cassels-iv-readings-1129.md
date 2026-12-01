@@ -383,3 +383,5 @@ The row stays GLUE, with no lawful substitute. It needs an alternating biadditiv
 - **Tate**, ICM 1962 (pp. 288–295). An announcement that attributes Thms 3.2 and 3.3 to Cassels IV, without proofs.
 
 Combining these would be an outline: Flach's Thm 1, an unprinted identification of Flach's pairing with Poonen–Stoll's, Poonen–Stoll's "One checks" propositions 32–34, and Thm 5.
+
+The rating at the one-level standard is in docs/research/hct-one-level-reading.md (2026-12-01).

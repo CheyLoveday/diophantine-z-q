@@ -3,6 +3,16 @@
 One line per decision: date, what was decided, and where (issue, pull request or comment). Newest first. A decision
 that replaces an older one says so, and the older line stays.
 
+- 2026-12-01 (delegated): One-step repairs inside a read proof. When a proof is read in a lawful copy and a single
+  load-bearing step of it rests on a justification that is not read, that step may be replaced by a short argument from
+  read or LEAF results and standard textbook facts, provided all three lenses verify the replacement against the
+  source's text and the record states which step was replaced and why. A derivation of the whole result that is not
+  printed does not count (see the two entries of the same date on substitute prints). Applied to `hCT`: in the proof of
+  ADT Thm I.3.2, the injectivity on p. 42, which rests on unread Ext identifications ((0.18) and Ext¹_K(A, G_m) =
+  A^t(K)), is replaced for an elliptic curve by isotropy (ADT App. C, Cor. C.5), finite duality (ADT Cor. I.2.3) and the
+  order count printed on p. 43 (docs/research/hct-one-level-reading.md); and, in the restricted converse's records, to
+  the perfectness step of `MilneIsogenyInvariance`. Where: rulings of the integrating AI agent under the maintainer's
+  delegation, 2026-12-01.
 - 2026-12-01 (delegated): Substitute prints, extended. The rule of the same date also covers a step that the row's own
   source gets wrong: once the record states the error and the corrected claim the proof uses, a lawful print read at one
   level or a standard textbook fact by standard numbering that proves exactly that claim at the row's instance closes
