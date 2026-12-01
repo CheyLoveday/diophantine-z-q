@@ -31,5 +31,5 @@ converse by the [certified rank hypothesis](route-k/certified-rank.md).
   [the rank hypothesis as positive rank](rank/README.md) derive certified rank from Tian–Yuan–Zhang's
   Theorem 3.5(2) in reading A and from Gross–Zagier.
 
-The Lean of this route is kept at the tag `route-k-final`; each of its pages says whether its declarations
+The Lean of this route is kept at the tag route-k-final; each of its pages says whether its declarations
 are still on this fork's main.

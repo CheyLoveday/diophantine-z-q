@@ -1,6 +1,6 @@
 # Partition sums with marked blocks
 
-> **Partly removed from the Lean development.** Some Lean declarations of this page were removed from this fork's main with the congruent-number route (fork issue #77; they are at the tag `route-k-final`): `ZInQ.RouteK.Rank5b.Sec3.markW'`, `ZInQ.RouteK.Rank5b.Sec3.class73_eq_marked`. The page belongs to the congruent-number route; [Elliot's route](../../main/main-theorem.md) is the other route to the same theorem.
+> **Partly removed from the Lean development.** Some Lean declarations of this page were removed from this fork's main with the congruent-number route (fork issue #77; they are at the tag route-k-final). The page belongs to the congruent-number route; [Elliot's route](../../main/main-theorem.md) is the other route to the same theorem.
 
 Let $a,y,z$ be bits on a finite set $V$, and let $w_7,w_3,w_1$ be the block weights: $w_c(B)$ is
 $g(B)$ if $B$ has class $c$ and $0$ otherwise.
@@ -23,6 +23,11 @@ $\prod_Bg(B)$; for any other partition every marked product vanishes. (2) If $\p
 block of class $7$ and the others of class $3$, the only marked choice with nonzero product is that
 block, and the product is $\prod_Bg(B)$. Otherwise a nonzero marked product would make $B_7$ a block
 of class $7$ and all other blocks of class $3$, which is excluded.
+
+## Lean
+
+Removed from this fork's main with the congruent-number route and kept at the tag `route-k-final`:
+`ZInQ.RouteK.Rank5b.Sec3.markW'`, `ZInQ.RouteK.Rank5b.Sec3.class73_eq_marked`.
 
 ## Depends on
 
