@@ -2,7 +2,7 @@ import ZInQKernel.HDecomp.Faltings.H5Neron
 import ZInQKernel.Contrib.HeightBC.Main
 import ZInQKernel.HDecomp.ModCurves.Leaves
 
-/-! # von Känel's Lemma 4.1: heights of the Jacobians of `X₀(N)`, `X₁(N)`, `X(N)`
+/-! # von Känel's Lemma 4.1: the height of the Jacobian of `X₁(N)`
 
 **Source.** R. von Känel, *The effective Shafarevich conjecture for abelian varieties of
 `GL₂`-type*, Forum of Mathematics, Sigma 9 (2021), e39, 29 pp., DOI 10.1017/fms.2021.29
@@ -16,9 +16,10 @@ proof, p. 9; the stable Faltings height `h_F`, §2.1, p. 5; the curves `X(Γ)` a
   Néron model over a number field where the abelian variety has semistable reduction, metric
   `(i/2)^g ∫ α ∧ ᾱ`), restated word for word from the tree's published-height predicate of the
   height-split rows, over the kernel's objects. The leaves SS1, SS2 are restated the same way.
-* §2: the modular curves. `X₁(N)` is the tree's `LeafModCurves.IsX1Model`; `X₀(N)` and `X(N)` are
-  new predicates on the same model (function field over `ℚ(j)` inside `\overline{ℚ(j)}`).
-* §3: the row `vonKanelLemma41Print`, all three bounds as printed.
+* §2: the modular curve `X₁(N)` (the tree's `LeafModCurves.IsX1Model`) and its Jacobian
+  (`LeafModCurves.IsJ1`).
+* §3: the row `vonKanelLemma41Print`: the `J₁(N)` bound of Lemma 4.1, the second of its three
+  printed bounds and the only one the consumer reads.
 * §4: the consumer interface `JavanpeykarJ1Restated` (the body of the H chain's `JavanpeykarJ1`
   over the same kernel definitions) and the glue `javanpeykarJ1_of_vonKanelLemma41`.
 
@@ -125,53 +126,9 @@ def SemistableNeronBaseChange : Prop :=
       ∃ 𝒰 𝒱 : GroupModel A L', IsBaseChangeOf 𝒱 𝒩 ∧ IsOpenSubgroupModel 𝒰 𝒩' ∧
         IsOpenSubgroupModel 𝒰 𝒱
 
-/-! ## §2. The modular curves `X₀(N)`, `X₁(N)`, `X(N)` and their Jacobians -/
+/-! ## §2. The modular curve `X₁(N)` and its Jacobian -/
 
-open LeafModCurves (Qj Kbar EjBar xCoord fieldX1 IsCurve SpecQ RatPt IsJacobian IsX1Model IsJ1)
-
-open Classical in
-/-- The kernel polynomial `∏ (T − x(kP))` over the nonzero multiples `kP`, `0 < k < ord P`, of a
-point `P` of `E_j` over `\overline{ℚ(j)}`. -/
-def kernelPoly (P : EjBar.toAffine.Point) : Polynomial Kbar :=
-  ∏ k ∈ (Finset.range (addOrderOf P)).filter (fun k => k • P ≠ 0),
-    (Polynomial.X - Polynomial.C (xCoord (k • P)))
-
-/-- **`ℚ(X₀(N))`**: the field generated over `ℚ(j)` by the coefficients of the kernel polynomial
-of the cyclic subgroup `⟨P⟩`, for `P` of exact order `N`. It is the fixed field of the
-stabilizer of `⟨P⟩` in `Gal(ℚ(j)(E_j[N])/ℚ(j))`, i.e. the field of the moduli problem
-`(E, C)`, `C` cyclic of order `N`, which is the function field of `X₀(N)` over `ℚ`. -/
-def fieldX0 (P : EjBar.toAffine.Point) : IntermediateField Qj Kbar :=
-  IntermediateField.adjoin Qj (Set.range (kernelPoly P).coeff)
-
-/-- **`X` is a model of `X₀(N)` over `ℚ`**, on the model of `LeafModCurves.IsX1Model`: a smooth
-proper geometrically connected integral curve over `ℚ` whose function field is isomorphic to
-`fieldX0 P` for a point `P` of exact order `N` of `E_j`. -/
-def IsX0Model (N : ℕ) (X : Over SpecQ) : Prop :=
-  IsCurve X ∧ ∃ (_ : IsIntegral X.left) (P : EjBar.toAffine.Point), addOrderOf P = N ∧
-    Nonempty (X.left.functionField ≃+* fieldX0 P)
-
-/-- **`J` is `J₀(N)`**: the Jacobian of some model of `X₀(N)` over `ℚ` with some rational base
-point (on the model of `LeafModCurves.IsJ1`). -/
-def IsJ0 (N : ℕ) (J : PkgI3.AbVar ℚ) : Prop :=
-  ∃ (X : Over SpecQ) (P₀ : RatPt X) (aj : X ⟶ J.X), IsX0Model N X ∧ IsJacobian X P₀ J aj
-
-/-- **`ℚ(j)(x(E_j[N]))`**: the field generated over `ℚ(j)` by the `x`-coordinates of the
-`N`-torsion of `E_j`. Its field of constants is `ℚ(ζ_N)`, and over it this is the function field
-of the curve of `Γ(N)`. -/
-def fieldX (N : ℕ) : IntermediateField Qj Kbar :=
-  IntermediateField.adjoin Qj {y | ∃ Q : EjBar.toAffine.Point, N • Q = 0 ∧ y = xCoord Q}
-
-/-- **`X` is a model of `X(N)` over the number field `K`**: a smooth proper geometrically
-connected integral curve over `K` whose function field is isomorphic to `ℚ(j)(x(E_j[N]))`
-(then `K` is isomorphic to the field of constants `ℚ(ζ_N)`). -/
-def IsXModel (N : ℕ) (K : Type) [Field K] (X : Over (Spec (CommRingCat.of K))) : Prop :=
-  IsCurve X ∧ ∃ (_ : IsIntegral X.left), Nonempty (X.left.functionField ≃+* fieldX N)
-
-/-- **`J` is `J(N)`**: the Jacobian of some model of `X(N)` over a number field `K` with some
-`K`-rational base point. -/
-def IsJ (N : ℕ) (K : Type) [Field K] (J : PkgI3.AbVar K) : Prop :=
-  ∃ (X : Over (Spec (CommRingCat.of K))) (P₀ : 𝟙_ (Over (Spec (CommRingCat.of K))) ⟶ X)
-    (aj : X ⟶ J.X), IsXModel N K X ∧ IsJacobian X P₀ J aj
+open LeafModCurves (IsJ1)
 
 /-! ## §3. The row -/
 
@@ -180,20 +137,16 @@ integer, then `h_F(J₀(N)) ≤ 7 · 10⁷ (N log N)⁶`, `h_F(J₁(N)) ≤ 17 �
 `h_F(J(N)) ≤ 17 · 10³ N¹⁸`." Here `J₀(N) = J(Γ₀(N))`, `J₁(N) = J(Γ₁(N))`, `J(N) = J(Γ(N))`,
 `J(Γ) = Pic⁰(X(Γ))` for `X(Γ)` the smooth projective connected model over `ℚ̄` of the modular
 curve of `Γ` (§4, p. 8), and `h_F` is the stable Faltings height of §2.1 (p. 5), with
-`h_F(0) = 0`. Over the tree's objects:
-* `J₀(N)`, `J₁(N)`: Jacobians over `ℚ` of models over `ℚ` of `X₀(N)`, `X₁(N)` (`IsJ0`, `IsJ1`);
-* `J(N)`: the Jacobian over a number field `K` of a model of `X(N)` over `K` (`IsJ`);
+`h_F(0) = 0`. The row records the second bound only, the one the consumer reads. Over the
+tree's objects:
+* `J₁(N)`: the Jacobian over `ℚ` of a model over `ℚ` of `X₁(N)` (`IsJ1`);
 * `h_F`: `IsStableFaltingsHeight` (the paper's definition; a stable height, so the value for a
   model over a number field is the value for its base change to `ℚ̄`);
 * `log`: `Real.log`. -/
 def vonKanelLemma41Print : Prop :=
   ∀ N : ℕ, 1 ≤ N →
-    (∀ J : PkgI3.AbVar ℚ, IsJ0 N J → ∀ x : ℝ, IsStableFaltingsHeight J x →
-      x ≤ 7 * 10 ^ 7 * ((N : ℝ) * Real.log N) ^ 6) ∧
-    (∀ J : PkgI3.AbVar ℚ, IsJ1 N J → ∀ x : ℝ, IsStableFaltingsHeight J x →
-      x ≤ 17 * 10 ^ 3 * (N : ℝ) ^ 12) ∧
-    (∀ (K : Type) [Field K] [NumberField K] (J : PkgI3.AbVar K), IsJ N K J →
-      ∀ x : ℝ, IsStableFaltingsHeight J x → x ≤ 17 * 10 ^ 3 * (N : ℝ) ^ 18)
+    ∀ J : PkgI3.AbVar ℚ, IsJ1 N J → ∀ x : ℝ, IsStableFaltingsHeight J x →
+      x ≤ 17 * 10 ^ 3 * (N : ℝ) ^ 12
 
 /-! ## §4. The consumer and the glue -/
 
@@ -275,7 +228,7 @@ theorem deligne_shift_absorbed (N g : ℕ) (hN : 1 ≤ N) (hg : (g : ℝ) ≤ (N
     linarith
   nlinarith
 
-/-- **Glue: the row gives the consumer's `J₁(N)` bound.** From the second clause of Lemma 4.1,
+/-- **Glue: the row gives the consumer's `J₁(N)` bound.** From the `J₁(N)` bound of Lemma 4.1,
 the identification of the kernel's height with the printed one (N1, SS1, SS2), and
 `17·10³ ≤ 13·10⁶`. -/
 theorem javanpeykarJ1_of_vonKanelLemma41 (h : vonKanelLemma41Print)
@@ -283,7 +236,7 @@ theorem javanpeykarJ1_of_vonKanelLemma41 (h : vonKanelLemma41Print)
     (hSS2 : SemistableNeronBaseChange) : JavanpeykarJ1Restated := by
   intro N hN J hJ _ _ _ x hx
   have hx' : IsStableFaltingsHeight J x := isStableFaltingsHeight_of_eq hN1 hSS1 hSS2 J x hx
-  exact ((h N hN).2.1 J hJ x hx').trans (constant_le N)
+  exact (h N hN J hJ x hx').trans (constant_le N)
 
 end VonKanelJ1
 

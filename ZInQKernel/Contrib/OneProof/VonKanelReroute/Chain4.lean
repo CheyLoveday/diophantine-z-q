@@ -154,8 +154,8 @@ structure OpenResearchLeaves60_y3x6NOSDS_vk : Prop where
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
   /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
-    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
-    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    (`VonKanelJ1.vonKanelLemma41Print`): the bound for the stable Faltings height of `J₁(N)`
+    (its second bound). Replaces the Javanpeykar row; read at the gen-8 hand-off through
     `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- Silverberg-Zarhin, Semistable reduction and torsion subgroups of abelian varieties, Ann.
@@ -390,8 +390,8 @@ structure OpenResearchLeaves59_y3x6NOSDS_vk : Prop where
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
   /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
-    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
-    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    (`VonKanelJ1.vonKanelLemma41Print`): the bound for the stable Faltings height of `J₁(N)`
+    (its second bound). Replaces the Javanpeykar row; read at the gen-8 hand-off through
     `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- Silverberg-Zarhin, Semistable reduction and torsion subgroups of abelian varieties, Ann.
@@ -637,8 +637,8 @@ structure OpenResearchLeaves54SFU_y3x6NOSDS_vk : Prop where
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
   /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
-    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
-    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    (`VonKanelJ1.vonKanelLemma41Print`): the bound for the stable Faltings height of `J₁(N)`
+    (its second bound). Replaces the Javanpeykar row; read at the gen-8 hand-off through
     `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- y3-p1j (leaf, kind consequence, flag ELLIOT): the manuscript's map `Y₃ → P¹_j`
@@ -685,8 +685,8 @@ structure OpenResearchLeaves36EBCFSFU_y3x6NOSDS_vk : Prop where
     replaces `r21`. -/
   bostLowerBound : _root_.ZInQ.HeightSplit.GRBostBound
   /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
-    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
-    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    (`VonKanelJ1.vonKanelLemma41Print`): the bound for the stable Faltings height of `J₁(N)`
+    (its second bound). Replaces the Javanpeykar row; read at the gen-8 hand-off through
     `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- height-split, H-18: the upper half of Pazuki 2012 Cor. 1.3(2), replaces `r22`. -/
@@ -820,8 +820,8 @@ structure OpenResearchLeaves35EBCFSFU_y3x6NOSDS_vk : Prop where
     replaces `r21`. -/
   bostLowerBound : _root_.ZInQ.HeightSplit.GRBostBound
   /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
-    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
-    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    (`VonKanelJ1.vonKanelLemma41Print`): the bound for the stable Faltings height of `J₁(N)`
+    (its second bound). Replaces the Javanpeykar row; read at the gen-8 hand-off through
     `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- height-split, H-18: the upper half of Pazuki 2012 Cor. 1.3(2), replaces `r22`. -/
