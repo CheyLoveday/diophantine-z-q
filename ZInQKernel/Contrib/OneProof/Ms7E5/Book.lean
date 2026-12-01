@@ -50,6 +50,9 @@ Kinds: definitions (re-cited GLUE readings), PROVED adapter.
 
 namespace ZInQ.Contrib.OneProof.Ms7E5.Book
 
+open ZInQ.Contrib.RC53Assist.DerivedKummerActual.FiniteLocalDegreeBound
+  (milneFiniteDegreeBoundPrint_proof)
+
 /-- **GLUE: a consequence of Milne, ADT, I.4.10(a)–(c)** (the displayed sequence, p. 57), through
 the steps 1, 2 and 4 of the module docstring: the top cohomology of the compact cone of `res_S`
 with coefficients `ℤ₂(1)` is `ℤ₂`, and each single place's `H²(K_v, ℤ₂(1))` maps isomorphically
@@ -66,8 +69,10 @@ models over `ℤ₂`. The proposition is the tree's `NekovarIntegralGlobalDualit
 def MilneGlobalDualityPrint : Prop :=
   ZInQ.Contrib.RC53Assist.IntegralDuality.NekovarIntegralGlobalDuality
 
-/-- **The nine book statements with the two duality fields re-cited to Milne** (the other seven
-fields are those of `Wiring.CalibrationBookProps`, with its citations). Kind: definition. -/
+/-- **The nine book statements with the two duality fields re-cited to Milne** (six other fields
+are those of `Wiring.CalibrationBookProps`, with its citations; the field `milneFiniteDegreeBound`
+is the finite higher-degree bound, which the tree proves as `milneFiniteDegreeBoundPrint_proof`
+and no longer lists in `Wiring.CalibrationBookProps`). Kind: definition. -/
 structure CalibrationBookPropsM : Prop where
   milneLocalDuality : ZInQ.Contrib.RC53Assist.DerivedKummer.MilneLocalDualityPrint
   milneFiniteLocalDuality : ZInQ.Contrib.RC53Assist.DerivedKummer.MilneFiniteLocalDualityPrint
@@ -87,7 +92,6 @@ theorem CalibrationBookPropsM.toBook (B : CalibrationBookPropsM) :
     ZInQ.Manuscript.RC.Wiring.CalibrationBookProps where
   milneLocalDuality := B.milneLocalDuality
   milneFiniteLocalDuality := B.milneFiniteLocalDuality
-  milneFiniteDegreeBound := B.milneFiniteDegreeBound
   milneLocalFiniteness := B.milneLocalFiniteness
   milneGlobalFiniteness := B.milneGlobalFiniteness
   milneGlobalDimensionTwo := B.milneGlobalDimensionTwo
@@ -99,7 +103,8 @@ theorem CalibrationBookPropsM.toBook (B : CalibrationBookPropsM) :
 theorem calibrationBookPropsM_iff :
     CalibrationBookPropsM ↔ ZInQ.Manuscript.RC.Wiring.CalibrationBookProps :=
   ⟨CalibrationBookPropsM.toBook, fun B =>
-    ⟨B.milneLocalDuality, B.milneFiniteLocalDuality, B.milneFiniteDegreeBound,
+    ⟨B.milneLocalDuality, B.milneFiniteLocalDuality,
+      milneFiniteDegreeBoundPrint_proof,
       B.milneLocalFiniteness, B.milneGlobalFiniteness, B.milneGlobalDimensionTwo,
       B.milneLocalDimensionTwo, B.nekovarCompactLocality, B.nekovarGlobalDuality⟩⟩
 
