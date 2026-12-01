@@ -3,7 +3,7 @@ import ZInQKernel.Contrib.OneProof.Ms7E23.Leaves
 import ZInQKernel.Contrib.OneProof.Ms7E23.Nsw752
 
 /-!
-# Adapter: `IwasawaGenerators` from the Jannsen–Wingberg print and NSW (7.5.1)–(7.5.2)
+# Adapter: `IwasawaGenerators` from the print row `JannsenWingbergThm2` and NSW (7.5.1)–(7.5.2)
 
 `exists_triple_of_JW` runs the bridge at a `p`-adic field `K` with `p ≠ 2`:
 
@@ -34,7 +34,7 @@ theorem residue_char_data (K : Type) [Field K] [ValuativeRel K] [TopologicalSpac
   rw [Nat.card_eq_fintype_card, hn]
   exact ⟨hp, dvd_pow_self _ n.ne_zero, pow_ne_zero _ hp.ne_zero⟩
 
-/-- **The bridge at a `p`-adic field, `p ≠ 2`**: from the Jannsen–Wingberg print and the
+/-- **The bridge at a `p`-adic field, `p ≠ 2`**: from the print row `JannsenWingbergThm2` and the
 tame-structure leaf, an arithmetic Frobenius lift `φ` and an inertia element `σ` with the EXACT
 relation `φ σ φ⁻¹ = σ ^ q`, and a closed normal pro-`p` subgroup `P ≤ I_K` with
 `I_K = closure(⟨σ⟩ P)`. -/
@@ -68,8 +68,9 @@ theorem exists_triple_of_JW (hJW : JannsenWingbergThm2) (hT : TameQuotientNSW)
       ((isProPQuot_of_isProP hPp).map_equiv e) hNH hNH' (hTq.map_equiv e)
   exact ⟨φ, σ', V, hφ, hσ', hrel', hVn, hVc, hVp, hVI, hcl⟩
 
-/-- **Adapter**: the Jannsen–Wingberg print (narrowed) and the NSW (7.5.1)–(7.5.2) leaf give
-the restricted-converse input `IwasawaGenerators`, by the Lean bridge. -/
+/-- **Adapter**: the print row `JannsenWingbergThm2` (NSW Ch. VII §5) and the
+NSW (7.5.1)–(7.5.2) leaf give the restricted-converse input `IwasawaGenerators`, by the Lean
+bridge. -/
 theorem iwasawa_of_JW (hJW : JannsenWingbergThm2) (hT : TameStructureNSW752) :
     IwasawaGenerators := by
   intro K _ _ w h2
