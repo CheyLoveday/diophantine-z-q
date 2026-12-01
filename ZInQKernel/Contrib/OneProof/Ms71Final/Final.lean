@@ -88,7 +88,6 @@ replaced by `carayolE : Ms7E14.CarayolThmAJointDetE` (Carayol 1986, Théorème (
 representation over a completion of a finite extension of the coefficient field). -/
 structure ModularGaloisLeavesE : Prop where
   coeffFinite : DSCoeffExt.EigenformCoeffFieldFinite
-  eichlerShimura : EichlerShimuraWt2
   carayolE : Ms7E14.CarayolThmAJointDetE
   thetaProduct : ShimuraThetaProduct
   newformBasis : AtkinLehnerLiBasis
@@ -98,7 +97,6 @@ structure ModularGaloisLeavesE : Prop where
 `K_{f,λ}` is `Ms7E16.carayolThmAJointDet_iff_E`). -/
 theorem ModularGaloisLeavesE.toMGL (h : ModularGaloisLeavesE) : ModularGaloisLeaves where
   coeffFinite := h.coeffFinite
-  eichlerShimura := h.eichlerShimura
   carayol := Ms7E16.carayolThmAJointDet_iff_E.mpr h.carayolE
   thetaProduct := h.thetaProduct
   newformBasis := h.newformBasis
@@ -108,7 +106,6 @@ theorem ModularGaloisLeavesE.toMGL (h : ModularGaloisLeavesE) : ModularGaloisLea
 theorem modularGaloisLeavesE_iff : ModularGaloisLeavesE ↔ ModularGaloisLeaves :=
   ⟨ModularGaloisLeavesE.toMGL, fun h =>
     { coeffFinite := h.coeffFinite
-      eichlerShimura := h.eichlerShimura
       carayolE := Ms7E16.carayolThmAJointDet_iff_E.mp h.carayol
       thetaProduct := h.thetaProduct
       newformBasis := h.newformBasis

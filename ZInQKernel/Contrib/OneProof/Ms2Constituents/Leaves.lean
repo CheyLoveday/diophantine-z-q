@@ -16,10 +16,6 @@ copy of the printed text in this lane.
 * `coeffFinite` — `K_f` is a number field: Shimura, *Introduction to the Arithmetic Theory of
   Automorphic Functions* (1971), Thm 3.52 with §3.5; Diamond–Shurman, GTM 228, Thm 6.5.1 for
   weight two. This is the existing leaf `DSCoeffExt.EigenformCoeffFieldFinite`, reused.
-* `eichlerShimura` — existence of `ρ_{f,λ}` for a weight-two normalized eigenform with
-  nebentypus: Shimura (1971), Thm 7.14 (Eichler–Shimura); Diamond–Shurman, Thm 9.5.4. Printed
-  form: unramified outside `Nℓ`, and the characteristic polynomial of an arithmetic Frobenius at
-  `p ∤ Nℓ` is `X² − a_p X + χ(p) p` (`EichlerShimuraWt2`).
 * `carayol` — local structure at the bad primes: Carayol 1986, Théorème A, the existing joint
   leaf `BridgeB.CarayolThmAJointDet`, reused.
 * `thetaProduct` — Shimura, *On modular forms of half integral weight*, Ann. of Math. 97 (1973),
@@ -37,10 +33,11 @@ copy of the printed text in this lane.
 
 PROVED here: a Tau Ceti newform is a normalized eigenform in Diamond–Shurman's sense
 (`isNormalizedEigenformDS_newform`), and the existing determinant leaf
-`Leaves.CarayolThmADeterminant`, used by `MsEvenModel.BridgeA`, follows from the bundle
-through Eichler–Shimura alone (`carayolThmADeterminant_of_eichlerShimura`,
-`ModularGaloisLeaves.carayolThmADeterminant`), so the representation of a cuspidal constituent
-is the `ρ_{f,λ}` of the printed theorem and not a free choice.
+`Leaves.CarayolThmADeterminant`, used by `MsEvenModel.BridgeA`, follows from the bundle through
+the joint Carayol leaf (`ModularGaloisLeaves.carayolThmADeterminant`). The statement
+`EichlerShimuraWt2` (Shimura (1971), Thm 7.14; Diamond–Shurman, Thm 9.5.4) is kept as a
+definition with its consequence `carayolThmADeterminant_of_eichlerShimura`; it is not a field of
+the bundle.
 -/
 
 noncomputable section
@@ -277,7 +274,6 @@ def EisensteinBasisWt2 : Prop :=
 module docstring for the printed sources). -/
 structure ModularGaloisLeaves : Prop where
   coeffFinite : DSCoeffExt.EigenformCoeffFieldFinite
-  eichlerShimura : EichlerShimuraWt2
   carayol : BridgeB.CarayolThmAJointDet
   thetaProduct : ShimuraThetaProduct
   newformBasis : AtkinLehnerLiBasis
@@ -288,9 +284,9 @@ namespace ModularGaloisLeaves
 variable (h : ModularGaloisLeaves)
 include h
 
-/-- The determinant leaf used by `MsEvenModel.BridgeA`, from Eichler–Shimura (PROVED). -/
+/-- The determinant leaf used by `MsEvenModel.BridgeA`, from the joint Carayol leaf (PROVED). -/
 theorem carayolThmADeterminant : Leaves.CarayolThmADeterminant :=
-  carayolThmADeterminant_of_eichlerShimura h.eichlerShimura
+  BridgeB.carayolThmADeterminant_of_joint (BridgeB.carayolThmAJoint_of_det h.carayol)
 
 /-- The coefficient field of a newform of weight two is a number field (PROVED from
 `coeffFinite`). -/
