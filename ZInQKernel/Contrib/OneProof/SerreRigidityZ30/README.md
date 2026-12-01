@@ -31,15 +31,18 @@ At b9d94c034 the route of `ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Mai
 `HDec.HSyn.sixContactMin_of_open111` (`ZInQKernel/OneProof/H/TailZ118.lean`) through
 `../ModuliHolReroute/Chain1.lean` to
 `HDec.HSyn.openResearchLeaves80_of_OpenResearchLeaves83_cmj_vk` (`../VonKanelReroute/Chain7.lean`),
-which fills the field `y3FullThreeRepZ30` of `HDec.HSyn.OpenResearchLeaves80CMJ_vk`, a copy of
-`OpenResearchLeaves80`, with `SmoothNormal.y3FullThreeRepZ30_of_printed_raynaud`. So on that route
+which fills the field `y3FullThreeRepZ30` of `HDec.HSyn.OpenResearchLeaves80CMJ_vk`, a rerouted
+variant of `OpenResearchLeaves80` with the same `y3FullThreeRepZ30` field, with
+`SmoothNormal.y3FullThreeRepZ30_of_printed_raynaud`. So on that route
 the chain uses `serreRigidityFibreZ30_of_printed` and `hfix_z30` from this directory, and
 `TailZ110`'s filler `y3FullThreeRepZ30_of_printed_xdv15` is off it.
 
 Outside the directory, `../RowsEga1757Bz22/BuzzardLemma22.lean` imports `Leaves.lean`, and
 `../BuzzardXDV15.lean` and `../SmoothNormal/ChainFSA.lean` import the umbrella
-`../SerreRigidityZ30.lean`; no module under `ZInQKernel/OneProof/` imports any of these modules
-directly.
+`../SerreRigidityZ30.lean`; no module under `ZInQKernel/OneProof/` imports `ThreeAdic.lean`,
+`Leaves.lean`, `Rigidity.lean`, `Chain.lean` or the umbrella directly (`TailZ110` imports
+`../BuzzardXDV15.lean`, and `TailZ111` imports `../SmoothNormal/Raynaud.lean`, which reaches the
+umbrella through `Projective.lean` and `ChainFSA.lean`).
 
 ## Main results
 

@@ -18,10 +18,12 @@ the umbrella and `NeronDVR/EtaleNeighborhoods.lean` imports `NeronDedekind.Near`
 `StrictHenselization.lean`,
 `NeronDVR.neronSchemeExtensionDedekind_of_strictHenselizationDescent` applies
 `neronSchemeExtensionDedekind_of_dvr`; in `NeronDVR/RelativeSquareReduction.lean`,
-`NeronDVR.neronSchemeExtensionDedekind_of_relativeSquare` calls that theorem, and
-`NeronDVR.neronSchemeExtensionDedekind_proof` (`NeronDVR/RelativeSquare.lean`) applies it to
-`NeronDVR.relativeSquareStrictNeron`. `EtaleNeighborhoods.lean` uses the prime-avoidance lemma
-`NeronExtDedekind.exists_avoid` in `NeronSH.Dn_isPrincipalOpen`.
+`NeronDVR.neronSchemeExtensionDedekind_of_relativeSquare` calls
+`neronSchemeExtensionDedekind_of_strictHenselizationDescent`, and
+`NeronDVR.neronSchemeExtensionDedekind_proof` (`NeronDVR/RelativeSquare.lean`) applies
+`neronSchemeExtensionDedekind_of_relativeSquare` to `NeronDVR.relativeSquareStrictNeron`.
+`EtaleNeighborhoods.lean` uses the prime-avoidance lemma `NeronExtDedekind.exists_avoid` in
+`NeronSH.Dn_isPrincipalOpen`.
 
 `ZInQKernel/OneProof/H/TailZ50.lean` made `neronSchemeExtensionDedekind` a field of the research
 bundle (`OpenResearchLeaves31`, in place of `mumfordGroupLawConn`).

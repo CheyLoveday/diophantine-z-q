@@ -112,9 +112,13 @@ proof of each step, and the readings of both leaves. `docs/research/javanpeykar-
 
 ## How the chain uses it
 
-No Lean module under `ZInQKernel/` outside this directory and its umbrella names
-`javanpeykarBound_of_printed`, `javanpeykarBound_of_printed_stichtenoth`, `JavanpeykarPrinted` or
-`ConstantFieldExtensionUnramified`. The three files are imported only by the umbrella, and the only
+No Lean declaration under `ZInQKernel/` outside this directory and its umbrella uses
+`JavanpeykarDict.javanpeykarBound_of_printed`,
+`JavanpeykarDict.javanpeykarBound_of_printed_stichtenoth`, `JavanpeykarDict.JavanpeykarPrinted` or
+`JavanpeykarDict.ConstantFieldExtensionUnramified`
+(`ZInQ.HeightDict` and `ZInQ.HeightFix` declare separate theorems with the short name
+`javanpeykarBound_of_printed`, and `JavanpeykarFix.lean` mentions `JavanpeykarPrinted` only in its
+docstring). Outside this directory, the three files are imported only by the umbrella, and the only
 module under `ZInQKernel/` that imports the umbrella is
 `ZInQKernel/Contrib/OneProof/JavanpeykarFix/Basic.lean`. It reuses the glue:
 `JavanpeykarFix.isBelyiFunction_baseChange_full` calls `transcendental_ι`, `belyi_unram` and
