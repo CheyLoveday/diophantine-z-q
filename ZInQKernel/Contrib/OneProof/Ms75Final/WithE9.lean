@@ -12,14 +12,16 @@ The producer's no-chain cores `noChain` (any `NoChainCore`) are replaced by the 
 cores `Ms7Mx.E9.noChainProducer` (tex 4142–4155, 4391–4451), from:
 
 * `hsplit`: the moving primes of the chosen character split (tex 3566, 3677), kind M;
-* `pins`: the start pairing of `C_∅` at every stage (tex 3705–3876), kind M;
-* `hS`: the local count of Milne ADT I Lemma 3.3, p. 41 (`Ms7Mx.E9.MilneADT_I_3_3_count`), a print.
+* `pins`: the start pairing of `C_∅` at every stage (tex 3705–3876), kind M.
 
 The produced core family then carries its genuine pins (`Ms7Mx.E9.coreGenuine9Of`).
 
 * `CoreInputsMS75WithE9`, `CoreInputsMS75WithE9.toCore` (definitions);
 * `coreGenuine9_withE9` (definition): the genuine pins of the produced core family;
 * **`restrictedConverseGenuine_of_leavesMS75WithE9`** (PROVED).
+
+Edition 2: the field `hS` is removed (the no-chain prints no longer take the local count), and
+`hsplit` takes the companion fact, as the no-chain producer now asks.
 -/
 
 noncomputable section
@@ -47,11 +49,11 @@ open ZInQ.Contrib.OneProof.Ms6Final.EmptyChain
 open ZInQ.Contrib.OneProof.Ms7Final.Conj (h410OfGD)
 open ZInQ.Contrib.OneProof.Ms71Final.Conj (coreFamily6_ofGapsMS71 producer_hS2N producer_hN)
 open ZInQ.Contrib.OneProof.CommonCoordinateLeaf.StartShape (MovingPrimesSplit)
-open ZInQ.Contrib.OneProof.Ms7Mx.E9 (MilneADT_I_3_3_count StartPin0 noChainPresOf coreNCI
+open ZInQ.Contrib.OneProof.Ms7Mx.E9 (StartPin0 noChainPresOf coreNCI
   noChainProducer ncPrints coreGenuine9Of)
 
 /-- **The inputs of the core producer with the genuine no-chain cores** (definition, data): the
-fields of `CoreInputsMS75` with `noChain` replaced by `hsplit`, `pins` and the print `hS`. -/
+fields of `CoreInputsMS75` with `noChain` replaced by `hsplit` and `pins`. -/
 structure CoreInputsMS75WithE9 (D₀ : ∀ ℓ : ℕ, ℤ → WData ℓ) (kSel : ℕ → ℤ → ℤ)
     (serre : ZInQ.Manuscript.RC.PrintsArith.SerreThm3)
     (cmj : ZInQ.Manuscript.RC.PrintsArith.CMjInteger) (milne : MilneADT_I_2_8)
@@ -86,8 +88,8 @@ structure CoreInputsMS75WithE9 (D₀ : ∀ ℓ : ℕ, ℤ → WData ℓ) (kSel :
           (producer_hS2N bcdt D₀ kSel ℓ h hadm) (producer_hN hM ℓ hadm)
           hFa hc hU (Ms7E11.hconj_proved D₀ kSel serre cmj ℓ h hadm F hc)).r 3) ⊕ Unit)
   /-- MANUSCRIPT (tex 3566, 3677): the moving primes of the chosen character split -/
-  hsplit : ∀ (ℓ : ℕ) (h : ℤ) (hadm : Adm ℓ) (F : Family)
-      (hc : CharOver serre cmj hadm.1 (idxDataK D₀ kSel ℓ h).toRCData.kfin F),
+  hsplit : ∀ (ℓ : ℕ) (h : ℤ) (hadm : Adm ℓ) (_ : CompanionFact (idxDataK D₀ kSel ℓ h).toRCData)
+      (F : Family) (hc : CharOver serre cmj hadm.1 (idxDataK D₀ kSel ℓ h).toRCData.kfin F),
       MovingPrimesSplit (coreCharK hc).toFamily
   /-- MANUSCRIPT (tex 3705–3876): the start pairing of `C_∅` at every stage -/
   pins : ∀ (ℓ : ℕ) (h : ℤ) (hadm : Adm ℓ) (hcf : CompanionFact (idxDataK D₀ kSel ℓ h).toRCData)
@@ -97,8 +99,6 @@ structure CoreInputsMS75WithE9 (D₀ : ∀ ℓ : ℕ, ℤ → WData ℓ) (kSel :
       (h0 : unusedAt F x = ∅),
       letI := pkg2_elliptic hadm.1
       ∀ s, StartPin0 (noChainPresOf (coreNCI bcdt hM ℓ h hadm hcf F hFa hc x h0)) s
-  /-- PRINT: Milne ADT I, Lemma 3.3, p. 41 (the local index count) -/
-  hS : MilneADT_I_3_3_count
 
 
 variable {D₀ : ∀ ℓ : ℕ, ℤ → WData ℓ} {kSel : ℕ → ℤ → ℤ}
@@ -119,14 +119,14 @@ def CoreInputsMS75WithE9.toCore
   ccl := K.ccl
   EM := K.EM
   σB := K.σB
-  noChain := noChainProducer bcdt hM (ncPrints hGD h51 milne h23 hlcd hloc hglob K.hS) K.ccl
+  noChain := noChainProducer bcdt hM (ncPrints hGD h51 milne h23 hlcd hloc hglob) K.ccl
     K.hsplit K.pins
 
 /-- **The genuine pins of the produced core family** (definition, `Ms7Mx.E9.coreGenuine9Of`). -/
 def coreGenuine9_withE9 (iwasawa : IwasawaGenerators)
     (K : CoreInputsMS75WithE9 D₀ kSel serre cmj milne bcdt hM hGD h51 h23 hlcd hloc hglob) :
     Ms7E9.CoreGenuine9 (coreMS75 iwasawa K.toCore) :=
-  coreGenuine9Of (iwasawa := iwasawa) bcdt hM hGD h51 h23 hlcd hloc hglob K.hS K.ccl
+  coreGenuine9Of (iwasawa := iwasawa) bcdt hM hGD h51 h23 hlcd hloc hglob K.ccl
     (Ms7Mx.chainsE10_of_emptyModels milne (h410OfGD hGD) h51 h23 hlcd hloc hglob
       (producer_hS2N bcdt D₀ kSel) (producer_hN hM) K.ccl
       (Ms7E11.hconj_proved D₀ kSel serre cmj) K.EM)

@@ -1,5 +1,5 @@
 import ZInQKernel.Contrib.OneProof.Ms7Mx.E9.NoChain.Residual
-import ZInQKernel.Contrib.OneProof.Ms7Mx.E9.NoChain.CountLeaf
+import ZInQKernel.Contrib.OneProof.Ms7Mx.EM.MattuckCount
 
 /-!
 # The two shape counts of the padless `C_∅`
@@ -12,16 +12,15 @@ The starting-state shape needs, for the residual ranks `hⁿ` of `C_∅`, Euler 
 (`h⁰ + h² = h¹ + h³`) and `h⁰ < h¹`. The tree derives both for its staged `C_∅`
 (`StartShape.staged_heul`, `staged_hh`) from the prints, the residual Kummer count and the
 splitting of the moving primes, and the residual Kummer count from the local count. Here the same
-for the padless `C_∅`, with the local count from Milne ADT I Lemma 3.3, p. 41 (Lutz, Thm I/II, for
-odd `p`), stated as the count leaf `MilneADT_I_3_3_count`:
+for the padless `C_∅`, with the local count from the tree's proved Mattuck theorem
+(`EM.localKummerCount_cubicTwist`: the local twists have integral coefficients):
 
-* `ncStH_ne_zero`, `localKummerCount_ncTwist` (PROVED from `MilneADT_I_3_3_count`): Mattuck's count
+* `ncStH_ne_zero`, `localKummerCount_ncTwist` (PROVED): Mattuck's count
   `#E^{(h)}(K_w)/2 = 2^{2+d_w}` at every place;
 * `ncTwoTorsionRational` (PROVED): the local twists have rational `2`-torsion;
-* **`ncKummerResidualCount`** (PROVED from `MilneADT_I_3_3_count`): `h¹ = h⁰ + d_w` for the residual
+* **`ncKummerResidualCount`** (PROVED): `h¹ = h⁰ + d_w` for the residual
   Kummer condition at every place of `S₀(s)` above `2N`;
-* **`nc_counts`**, **`nc_heul`**, **`nc_h0_lt_h1_of_full`** (PROVED from the prints and
-  `MilneADT_I_3_3_count`);
+* **`nc_counts`**, **`nc_heul`**, **`nc_h0_lt_h1_of_full`** (PROVED from the prints);
 * `two_le_full_nc` (PROVED): the places above a split moving prime are two full places.
 
 Kinds: PROVED.
@@ -72,50 +71,13 @@ theorem ncStH_ne_zero : (stH (Fam := F) (x := x) (C := C)) ≠ 0 := by
 
 include N in
 /-- **Mattuck's count for the local twist at every place** (tex 4551–4556):
-`#E^{(h)}(K_w)/2 = 2^{2+d_w}`. Kind: PROVED from `MilneADT_I_3_3_count`. -/
-theorem localKummerCount_ncTwist (hS : MilneADT_I_3_3_count) (w : HeightOneSpectrum (𝓞 C.K)) :
+`#E^{(h)}(K_w)/2 = 2^{2+d_w}`. Kind: PROVED (the tree's Mattuck theorem, through
+`EM.localKummerCount_cubicTwist`). -/
+theorem localKummerCount_ncTwist (w : HeightOneSpectrum (𝓞 C.K)) :
     LocalKummerCount (localTwist (stW (ℓ := ℓ) (C := C))
-      (stH (Fam := F) (x := x) (C := C)) w) (twoDeg w) := by
-  have hW := stW_eq_cubic (ℓ := ℓ) (C := C)
-  have hh := ncStH_ne_zero N
-  have hl : (ℓ : C.K) ≠ 0 := Nat.cast_ne_zero.2 ell_ne_zero
-  set h := (stH (Fam := F) (x := x) (C := C)) with hhdef
-  let ι := algebraMap C.K (w.adicCompletion C.K)
-  have hι : Function.Injective ι := ι.injective
-  have hd : DistinctRoots (ι (h * 0)) (ι (h * (ℓ : C.K))) (ι (h * (-3 * (ℓ : C.K)))) := by
-    refine ⟨hι.ne ?_, hι.ne ?_, hι.ne ?_⟩
-    · rw [mul_zero]
-      exact (mul_ne_zero hh hl).symm
-    · rw [mul_zero]
-      exact (mul_ne_zero hh (mul_ne_zero (by norm_num) hl)).symm
-    · intro he
-      have : (4 : C.K) * (h * ℓ) = 0 := by linear_combination he
-      exact mul_ne_zero (by norm_num) (mul_ne_zero hh hl) this
-  have e1 : (localTwist (stW (ℓ := ℓ) (C := C)) h w).a₁ = 0 := by
-    simp only [localTwist, twistK]
-  have e3 : (localTwist (stW (ℓ := ℓ) (C := C)) h w).a₃ = 0 := by
-    simp only [localTwist, twistK]
-  have e2 : (localTwist (stW (ℓ := ℓ) (C := C)) h w).a₂ =
-      -(ι (h * 0) + ι (h * (ℓ : C.K)) + ι (h * (-3 * (ℓ : C.K)))) := by
-    simp only [ι, localTwist, twistK, hW, cubicCurve, WeierstrassCurve.b₂,
-      WeierstrassCurve.baseChange, WeierstrassCurve.map, map_mul, map_add, map_neg, map_zero,
-      map_ofNat, map_natCast]
-    ring
-  have e4 : (localTwist (stW (ℓ := ℓ) (C := C)) h w).a₄ =
-      ι (h * 0) * ι (h * (ℓ : C.K)) + ι (h * 0) * ι (h * (-3 * (ℓ : C.K))) +
-        ι (h * (ℓ : C.K)) * ι (h * (-3 * (ℓ : C.K))) := by
-    simp only [ι, localTwist, twistK, hW, cubicCurve, WeierstrassCurve.b₄,
-      WeierstrassCurve.baseChange, WeierstrassCurve.map, map_mul, map_add, map_neg, map_zero,
-      map_ofNat, map_natCast]
-    ring
-  have e6 : (localTwist (stW (ℓ := ℓ) (C := C)) h w).a₆ =
-      -(ι (h * 0) * ι (h * (ℓ : C.K)) * ι (h * (-3 * (ℓ : C.K)))) := by
-    simp only [ι, localTwist, twistK, hW, cubicCurve, WeierstrassCurve.b₆,
-      WeierstrassCurve.baseChange, WeierstrassCurve.map, map_mul, map_add, map_neg, map_zero,
-      map_ofNat, map_natCast]
-    ring
-  have := isElliptic_of_roots _ e1 e3 e2 e4 e6 hd
-  exact localKummerCount_of_count hS w _ (card_torsTwo_eq_four _ e1 e3 e2 e4 e6 hd)
+      (stH (Fam := F) (x := x) (C := C)) w) (twoDeg w) :=
+  ZInQ.Contrib.OneProof.Ms7Mx.EM.localKummerCount_cubicTwist (Nat.cast_ne_zero.2 ell_ne_zero) _
+    stW_eq_cubic (F.h x) (ncStH_ne_zero N) w
 
 omit [(Ecurve ℓ).IsElliptic] in
 /-- **The `2`-torsion of the local twist is rational** at every place (tex 1765–1767).
@@ -156,8 +118,8 @@ theorem ncStd_U_eq (j : ℕ) (v : Places C.K (N.S₀ (j + 1))) (hP : v.1 ∈ pla
 /-- **The residual Kummer count of the padless `C_∅`** (tex 3413–3438, 4551–4556): at every
 positive stage and every place of `S₀` above `2N`, the residual standard old (Kummer) condition has
 `h¹ = h⁰ + d_w`. The proof of `KummerFree.stagedKummerResidualCount_of_local` over `S₀(s)`.
-Kind: PROVED from `MilneADT_I_3_3_count`. -/
-theorem ncKummerResidualCount (hS : MilneADT_I_3_3_count) (j : ℕ) (v : Places C.K (N.S₀ (j + 1)))
+Kind: PROVED. -/
+theorem ncKummerResidualCount (j : ℕ) (v : Places C.K (N.S₀ (j + 1)))
     (hP : v.1 ∈ placesTwoN C.K ℓ) :
     KummerResidualCount (ncStd N (j + 1) j v).U (twoDeg v.1) := by
   unfold KummerResidualCount
@@ -193,7 +155,7 @@ theorem ncKummerResidualCount (hS : MilneADT_I_3_3_count) (j : ℕ) (v : Places 
     (N.mcoefBasis (j + 1) (j + 1)).mapCoeffs (stageEquiv (j + 1)) (fun _ _ => rfl)
   exact residual_kummer_count (k := Acoef (j + 1)) (m := 2 ^ (j + 1))
     (dvd_pow_self 2 (Nat.succ_ne_zero j)) (ncTwoTorsionRational v.1)
-    (show Nat.card _ = 2 ^ (2 + twoDeg v.1) from localKummerCount_ncTwist N hS v.1)
+    (show Nat.card _ = 2 ^ (2 + twoDeg v.1) from localKummerCount_ncTwist N v.1)
     (ncIota N (j + 1) j v) (ncIota_smul N (j + 1) j v)
     (coef_span _ (RingEquiv.refl _) Θ hΘ ψe _ hιeq)
     (fun i => (pb.basis.coord i).toAddMonoidHom)
@@ -263,11 +225,11 @@ theorem nc_totallyComplex (hk0 : D.kfin < 0) : IsTotallyComplex C.K :=
 
 /-- **The two counts at a positive stage** (tex 4519–4575): for the reference complex of
 `C_∅` at the stage `j + 1`, `h⁰ + h² = h¹ + h³` and `2 · #{full places} ≤ h¹ − h⁰ + 2`.
-Kind: PROVED from the prints and `MilneADT_I_3_3_count`. -/
+Kind: PROVED from the prints. -/
 theorem nc_counts (h410 : MilneADT_I_4_10_totallyComplex)
     (h51 : MilneADT_I_5_1_totallyComplex) (h28 : MilneADT_I_2_8) (h23 : MilneADT_I_2_3_trivial)
     (hlcd : MilneLocalDimensionTwo) (hloc : MilneLocalFiniteness) (hglob : MilneGlobalFiniteness)
-    (hS : MilneADT_I_3_3_count) (hK2 : Module.finrank ℚ C.K = 2) (hk0 : D.kfin < 0) (j : ℕ)
+    (hK2 : Module.finrank ℚ C.K = 2) (hk0 : D.kfin < 0) (j : ℕ)
     (hSfin : (N.S₀ (j + 1)).Finite) :
     ncRefRk N j 0 + ncRefRk N j 2 = ncRefRk N j 1 + ncRefRk N j 3 ∧
       2 * ({v : Places C.K (N.S₀ (j + 1)) | v.1 ∈ N.S₀ (j + 1) ∧
@@ -279,14 +241,14 @@ theorem nc_counts (h410 : MilneADT_I_4_10_totallyComplex)
     (nc_totallyComplex N hk0) hSfin (nc_two_mem_S₀ N j) (placesTwoN C.K ℓ) nc_two_mem_twoN
     (fun v _ hP => ncStd_full N j v hP) (fun v _ hP => ncStd_term N j v hP)
     (fun v _ _ n => ncStd_finite N hloc hlcd j v n)
-    (fun v _ hP => ncKummerResidualCount N hS j v hP)
+    (fun v _ hP => ncKummerResidualCount N j v hP)
 
 /-- **Euler characteristic zero at every stage** (tex 4519–4575) for the residual ranks of the
-padless `C_∅`. Kind: PROVED from the prints and `MilneADT_I_3_3_count`. -/
+padless `C_∅`. Kind: PROVED from the prints. -/
 theorem nc_heul (h410 : MilneADT_I_4_10_totallyComplex)
     (h51 : MilneADT_I_5_1_totallyComplex) (h28 : MilneADT_I_2_8) (h23 : MilneADT_I_2_3_trivial)
     (hlcd : MilneLocalDimensionTwo) (hloc : MilneLocalFiniteness) (hglob : MilneGlobalFiniteness)
-    (hS : MilneADT_I_3_3_count) (hK2 : Module.finrank ℚ C.K = 2) (hk0 : D.kfin < 0)
+    (hK2 : Module.finrank ℚ C.K = 2) (hk0 : D.kfin < 0)
     (hSfin : ∀ s, (N.S₀ s).Finite) (s : ℕ) :
     resRk (fun s => cx0 N s) s 0 + resRk (fun s => cx0 N s) s 2 =
       resRk (fun s => cx0 N s) s 1 + resRk (fun s => cx0 N s) s 3 := by
@@ -297,19 +259,19 @@ theorem nc_heul (h410 : MilneADT_I_4_10_totallyComplex)
       resRk_nc_eq_ref N hloc hglob hlcd j (hSfin (j + 1)),
       resRk_nc_eq_ref N hloc hglob hlcd j (hSfin (j + 1)),
       resRk_nc_eq_ref N hloc hglob hlcd j (hSfin (j + 1))]
-    exact (nc_counts N h410 h51 h28 h23 hlcd hloc hglob hS hK2 hk0 j (hSfin (j + 1))).1
+    exact (nc_counts N h410 h51 h28 h23 hlcd hloc hglob hK2 hk0 j (hSfin (j + 1))).1
 
 /-- **`h⁰ < h¹` at a positive stage with two full places** (tex 4519–4575). Kind: PROVED from the
-prints and `MilneADT_I_3_3_count`. -/
+prints. -/
 theorem nc_h0_lt_h1_of_full (h410 : MilneADT_I_4_10_totallyComplex)
     (h51 : MilneADT_I_5_1_totallyComplex) (h28 : MilneADT_I_2_8) (h23 : MilneADT_I_2_3_trivial)
     (hlcd : MilneLocalDimensionTwo) (hloc : MilneLocalFiniteness) (hglob : MilneGlobalFiniteness)
-    (hS : MilneADT_I_3_3_count) (hK2 : Module.finrank ℚ C.K = 2) (hk0 : D.kfin < 0) (j : ℕ)
+    (hK2 : Module.finrank ℚ C.K = 2) (hk0 : D.kfin < 0) (j : ℕ)
     (hSfin : (N.S₀ (j + 1)).Finite)
     (hfull : 2 ≤ {v : Places C.K (N.S₀ (j + 1)) | v.1 ∈ N.S₀ (j + 1) ∧
       v.1 ∉ placesTwoN C.K ℓ}.ncard) :
     resRk (fun s => cx0 N s) (j + 1) 0 < resRk (fun s => cx0 N s) (j + 1) 1 := by
-  have h := (nc_counts N h410 h51 h28 h23 hlcd hloc hglob hS hK2 hk0 j hSfin).2
+  have h := (nc_counts N h410 h51 h28 h23 hlcd hloc hglob hK2 hk0 j hSfin).2
   rw [resRk_nc_eq_ref N hloc hglob hlcd j hSfin, resRk_nc_eq_ref N hloc hglob hlcd j hSfin]
   have : (2 : ℤ) ≤ {v : Places C.K (N.S₀ (j + 1)) | v.1 ∈ N.S₀ (j + 1) ∧
       v.1 ∉ placesTwoN C.K ℓ}.ncard := by

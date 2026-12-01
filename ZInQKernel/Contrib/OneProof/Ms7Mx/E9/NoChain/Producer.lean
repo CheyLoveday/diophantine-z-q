@@ -20,9 +20,10 @@ character), tex 3705–3876 (the start pairing), tex 4391–4451 (the retained m
   `coreFamily6_ofGapsMS71 … noChainProducer …`: `PUnit` at chain slots, `noChainGenuineOf` at the
   no-chain slots.
 
-The two named inputs, both kind M: `hsplit` (the moving primes of the chosen character split in
-`K`; tex 3566, 3677: `r` is good, hence Frobenius at `r` fixes `√k`) and `pins` (the start
-pairing of `C_∅` at every stage; tex 3705–3876, 4150).
+The two inputs `hsplit` (the moving primes of the chosen character split in `K`; tex 3566, 3677:
+`r` is good, hence Frobenius at `r` fixes `√k`; it carries the companion fact, which every use
+has in scope) and `pins` (the start pairing of `C_∅` at every stage; tex 3705–3876, 4150) are
+discharged in `NoChain/ProducerProved.lean`.
 
 Kinds: definitions and PROVED.
 -/
@@ -76,20 +77,21 @@ abbrev coreNCI (bcdt : ZInQ.Manuscript.PoleS12.BCDTThmA)
 theorem ncPrints (hGD : ZInQ.Contrib.RC53Assist.CalibrationShape.MilneGlobalDimensionTwo)
     (h51 : MilneADT_I_5_1_totallyComplex) (milne : MilneADT_I_2_8)
     (h23 : MilneADT_I_2_3_trivial) (hlcd : MilneLocalDimensionTwo)
-    (hloc : MilneLocalFiniteness) (hglob : MilneGlobalFiniteness) (hS : MilneADT_I_3_3_count) :
+    (hloc : MilneLocalFiniteness) (hglob : MilneGlobalFiniteness) :
     NoChainPrints :=
-  ⟨h410OfGD hGD, h51, milne, h23, hlcd, hloc, hglob, hS⟩
+  ⟨h410OfGD hGD, h51, milne, h23, hlcd, hloc, hglob⟩
 
 /-- **The genuine no-chain cores**, of the EXACT type of the `noChain` binder of
 `Ms71Final.Conj.coreFamily6_ofGapsMS71` (tex 4150, 4391–4451): at every core address with
 `U_x = ∅` the `NoChainCore` of the retained models of `C_∅`. Inputs: the producer's prints and
-Cai–Chen–Liu data, the local count of Milne ADT I Lemma 3.3, p. 41 (in `pr`), and the named
-inputs `hsplit` and `pins` (kind M).
+Cai–Chen–Liu data (the local count is the tree's proved Mattuck theorem), and the inputs
+`hsplit` and `pins` (discharged in `NoChain/ProducerProved.lean`).
 Kind: definition. -/
 def noChainProducer (bcdt : ZInQ.Manuscript.PoleS12.BCDTThmA)
     (hM : ZInQ.Manuscript.RC.PrintsAnalytic.ModularNewform) (pr : NoChainPrints)
     (ccl : ∀ (ℓ : ℕ) (h : ℤ) (hadm : Adm ℓ), CCLData (coreCoefK D₀ kSel ℓ h hadm.1))
-    (hsplit : ∀ (ℓ : ℕ) (h : ℤ) (hadm : Adm ℓ) (F : Family)
+    (hsplit : ∀ (ℓ : ℕ) (h : ℤ) (hadm : Adm ℓ)
+      (_ : CompanionFact (idxDataK D₀ kSel ℓ h).toRCData) (F : Family)
       (hc : CharOver serre cmj hadm.1 (idxDataK D₀ kSel ℓ h).toRCData.kfin F),
       MovingPrimesSplit (coreCharK hc).toFamily)
     (pins : ∀ (ℓ : ℕ) (h : ℤ) (hadm : Adm ℓ) (hcf : CompanionFact (idxDataK D₀ kSel ℓ h).toRCData)
@@ -109,7 +111,7 @@ def noChainProducer (bcdt : ZInQ.Manuscript.PoleS12.BCDTThmA)
   fun ℓ h hadm hcf F hFa hc x h0 =>
     letI := pkg2_elliptic hadm.1
     noChainCoreOf (coreNCI bcdt hM ℓ h hadm hcf F hFa hc x h0) (ccl ℓ h hadm) hcf
-      (fun t => coreHrkK hc t) (pins ℓ h hadm hcf F hFa hc x h0) pr (hsplit ℓ h hadm F hc)
+      (fun t => coreHrkK hc t) (pins ℓ h hadm hcf F hFa hc x h0) pr (hsplit ℓ h hadm hcf F hc)
       famU famU_le
 
 /-- **The genuine pins of the core family with the genuine no-chain cores** (tex 4150,
@@ -121,7 +123,7 @@ def coreGenuine9Of {milne : MilneADT_I_2_8} {iwasawa : IwasawaGenerators}
     (hGD : ZInQ.Contrib.RC53Assist.CalibrationShape.MilneGlobalDimensionTwo)
     (h51 : MilneADT_I_5_1_totallyComplex)
     (h23 : MilneADT_I_2_3_trivial) (hlcd : MilneLocalDimensionTwo)
-    (hloc : MilneLocalFiniteness) (hglob : MilneGlobalFiniteness) (hS : MilneADT_I_3_3_count)
+    (hloc : MilneLocalFiniteness) (hglob : MilneGlobalFiniteness)
     (ccl : ∀ (ℓ : ℕ) (h : ℤ) (hadm : Adm ℓ), CCLData (coreCoefK D₀ kSel ℓ h hadm.1))
     (E : ZInQ.Contrib.OneProof.Ms7E10.ChainsE10 milne
       (h410OfGD hGD) h51 h23 hlcd hloc hglob (producer_hS2N bcdt D₀ kSel) (producer_hN hM) ccl
@@ -148,7 +150,8 @@ def coreGenuine9Of {milne : MilneADT_I_2_8} {iwasawa : IwasawaGenerators}
           hloc hglob hcf (producer_hS2N bcdt D₀ kSel ℓ h hadm) (producer_hN hM ℓ hadm)
           hFa hc hU (ZInQ.Contrib.OneProof.Ms7E11.hconj_proved D₀ kSel serre cmj ℓ h hadm F hc)).r
           3) ⊕ Unit))
-    (hsplit : ∀ (ℓ : ℕ) (h : ℤ) (hadm : Adm ℓ) (F : Family)
+    (hsplit : ∀ (ℓ : ℕ) (h : ℤ) (hadm : Adm ℓ)
+      (_ : CompanionFact (idxDataK D₀ kSel ℓ h).toRCData) (F : Family)
       (hc : CharOver serre cmj hadm.1 (idxDataK D₀ kSel ℓ h).toRCData.kfin F),
       MovingPrimesSplit (coreCharK hc).toFamily)
     (pins : ∀ (ℓ : ℕ) (h : ℤ) (hadm : Adm ℓ) (hcf : CompanionFact (idxDataK D₀ kSel ℓ h).toRCData)
@@ -159,7 +162,7 @@ def coreGenuine9Of {milne : MilneADT_I_2_8} {iwasawa : IwasawaGenerators}
       letI := pkg2_elliptic hadm.1
       ∀ s, StartPin0 (noChainPresOf (coreNCI bcdt hM ℓ h hadm hcf F hFa hc x h0)) s) :
     CoreGenuine9 (coreFamily6_ofGapsMS71 (iwasawa := iwasawa) bcdt hM hGD h51 h23 hlcd hloc hglob
-      ccl E σB (noChainProducer bcdt hM (ncPrints hGD h51 milne h23 hlcd hloc hglob hS) ccl hsplit
+      ccl E σB (noChainProducer bcdt hM (ncPrints hGD h51 milne h23 hlcd hloc hglob) ccl hsplit
         pins)) := by
   intro ℓ h hadm hcf F hFa hc x
   letI := pkg2_elliptic hadm.1

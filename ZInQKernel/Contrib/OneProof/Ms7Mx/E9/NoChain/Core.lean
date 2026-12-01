@@ -122,8 +122,8 @@ structure StartPin0 (N : NoChainPres C D F x G.toFamily) (s : ℕ) : Type 1 wher
   hzP : (selCx R.DPp).d 1 2 rfl R.zP = 0
 
 /-- **The named prints used by the models**: Milne ADT I.4.10, I.5.1, I.2.8, I.2.3, local
-dimension two, local and global finiteness, and the local count of Milne ADT I Lemma 3.3,
-p. 41 (with Lutz Thm I/II for odd `p`). Kind: definition. -/
+dimension two, local and global finiteness (the local count is the tree's proved Mattuck theorem,
+not a print). Kind: definition. -/
 structure NoChainPrints : Prop where
   h410 : MilneADT_I_4_10_totallyComplex
   h51 : MilneADT_I_5_1_totallyComplex
@@ -132,7 +132,6 @@ structure NoChainPrints : Prop where
   hlcd : MilneLocalDimensionTwo
   hloc : MilneLocalFiniteness
   hglob : MilneGlobalFiniteness
-  hS : MilneADT_I_3_3_count
 
 /-- A starting state with its class and functional replaced (the retraction and the matrices
 kept). Kind: definition. -/
@@ -205,7 +204,7 @@ include cd hcomp hrk P pr hsplit hU in
 theorem exists_ncShape : ∃ m : ℕ × ℕ × ℕ, ∀ᶠ s in (U : Filter ℕ),
     0 < s ∧ Nonempty (CMState m.1 m.2.1 m.2.2 (cx0 (noChainPresOf I) s) 0) := by
   obtain ⟨m0, m1, m2, h⟩ := exists_cx0_st0 (noChainPresOf I) pr.h410 pr.h51 pr.h28 pr.h23
-    pr.hlcd pr.hloc pr.hglob pr.hS hcomp.1 (nc_fixed_finite I) (nc_support I) hsplit
+    pr.hlcd pr.hloc pr.hglob hcomp.1 (nc_fixed_finite I) (nc_support I) hsplit
     {s : ℕ | 0 < s} U (fun _ hs => hs) (nc_pos_eventually U hU) (ncZ I cd hcomp hrk)
     (ncZ_closed I cd hcomp hrk) (ncLam I P) (ncLam_closed I P)
   exact ⟨(m0, m1, m2), h⟩

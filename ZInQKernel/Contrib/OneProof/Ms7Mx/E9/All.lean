@@ -1,5 +1,6 @@
 import ZInQKernel.Contrib.OneProof.Ms7Mx.E9.NoChain.Producer
 import ZInQKernel.Contrib.OneProof.Ms7Mx.E9.NoChain.Sat
+import ZInQKernel.Contrib.OneProof.Ms7Mx.E9.NoChain.ProducerProved
 
 /-!
 # MS7 item 2, part A: the genuine no-chain cores (lane E9)

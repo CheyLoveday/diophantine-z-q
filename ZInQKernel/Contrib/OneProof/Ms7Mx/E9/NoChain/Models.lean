@@ -22,7 +22,7 @@ input is discharged for `Y s = C_∅ = Ms7E9.cx0 N s`:
 * **`ncResidualBound`** (PROVED from the prints): with `S₀(s) ⊆ S₁ ∪ {v ∣ r_s}`, `S₁` finite, one
   bound for every stage and degree;
 * **`nc_flat`** (PROVED): the terms of `C_∅` are free, hence flat;
-* **`exists_cx0_st0`** (PROVED from the prints and `MilneADT_I_3_3_count`): starting states of
+* **`exists_cx0_st0`** (PROVED from the prints): starting states of
   one shape for `C_∅` at `U`-many stages, with the prescribed class and functional, for split
   moving primes.
 
@@ -298,11 +298,11 @@ theorem nc_flat (s : ℕ) [NeZero s] (hS₀ : (N.S₀ s).Finite) (n : ℤ) :
 no-chain presentation with `k < 0`, `S₀(s) ⊆ S₁ ∪ {v ∣ r_s}` (`S₁` finite) and split moving
 primes, for every prescribed cycle `z` and closed functional `λ`, there are ranks `m₀, m₁, m₂` and
 starting states `CMState m₀ m₁ m₂ (C_∅ at s) 0` with these `z, λ` at `U`-many stages of `G`.
-Kind: PROVED from the named prints and `MilneADT_I_3_3_count`. -/
+Kind: PROVED from the named prints. -/
 theorem exists_cx0_st0 (h410 : MilneADT_I_4_10_totallyComplex)
     (h51 : MilneADT_I_5_1_totallyComplex) (h28 : MilneADT_I_2_8) (h23 : MilneADT_I_2_3_trivial)
     (hlcd : MilneLocalDimensionTwo) (hloc : MilneLocalFiniteness) (hglob : MilneGlobalFiniteness)
-    (hS : MilneADT_I_3_3_count) (hk0 : D.kfin < 0) {S₁ : Set (HeightOneSpectrum (𝓞 C.K))}
+    (hk0 : D.kfin < 0) {S₁ : Set (HeightOneSpectrum (𝓞 C.K))}
     (hS₁ : S₁.Finite) (hsub : ∀ s, N.S₀ s ⊆ S₁ ∪ placesOf C.K (Ψ.r s : ℤ))
     (hsplit : MovingPrimesSplit Ψ) (G : Set ℕ) (U : Ultrafilter ℕ) (hpos : ∀ s ∈ G, 0 < s)
     (hG : ∀ᶠ s in (U : Filter ℕ), s ∈ G)
@@ -318,12 +318,12 @@ theorem exists_cx0_st0 (h410 : MilneADT_I_4_10_totallyComplex)
     (fun s _ _ n => nc_flat N s (hSfin s) n)
     (fun s _ _ m => ?_) (fun s _ n => hB s n) (fun s hs m hm => ?_)
     (Eventually.of_forall fun s =>
-      nc_heul N h410 h51 h28 h23 hlcd hloc hglob hS hK2 hk0 hSfin s)
+      nc_heul N h410 h51 h28 h23 hlcd hloc hglob hK2 hk0 hSfin s)
     (by
       filter_upwards [hG] with s hs
       obtain ⟨j, rfl⟩ := Nat.exists_eq_add_of_lt (hpos s hs)
       rw [Nat.zero_add]
-      exact nc_h0_lt_h1_of_full N h410 h51 h28 h23 hlcd hloc hglob hS hK2 hk0 j
+      exact nc_h0_lt_h1_of_full N h410 h51 h28 h23 hlcd hloc hglob hK2 hk0 j
         (hSfin (j + 1)) (two_le_full_nc N hsplit (j + 1) (hSfin (j + 1))))
     z hz lam hlam
   · obtain ⟨j, rfl⟩ : ∃ j, s = j + 1 := Nat.exists_eq_succ_of_ne_zero (NeZero.ne s)
