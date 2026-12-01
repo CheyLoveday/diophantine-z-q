@@ -511,7 +511,19 @@ Three steps are not proved in [30]. All three are now closed.
      model in case a), b) or one of (c1)–(c8). Column 5 of the table, pp. 124–125, gives G_a for 𝒢_p0 in every case
      (c), which step 1 excludes. Prop. 5, p. 96 (residue characteristic 2 on p. 97), gives v(j) = −m < 0 in case b),
      which integral j excludes. So the curve over K′ is in case a), and its group is the curve itself (Prop. 3 a),
-     p. 93; p. 101).
+     p. 93; p. 101). (Note added on 2026-11-30, from page images of [N64]: the table is n° 17, pp. 123–125, and
+     summarises nos 9–15, the cases of the proof of Theorem 1 ("les résultats de la discussion intervenant dans la
+     démonstration du théorème 1", p. 123); n° 16, pp. 122–123, proves the global Theorem 2 and is not summarised.
+     Column 5, the structure of 𝒢_p0(A), is derived in the text for (b_m), p. 105, (c1) and (c2), p. 106, (c4),
+     p. 108, and (c8), p. 122, and only asserted for (c3), p. 107, and (c5_m), p. 112, by analogy with (c2) and (c4),
+     and for (c6), p. 115, and (c7), p. 118, with "encore". The derivations for (b_m), (c1), (c2) and (c4) rest on
+     Prop. 3 (n° 5, p. 93), and those for (b_m), (c2) and (c4) also on the asserted step that the k-isomorphism of A
+     onto the model maps 𝒮(A⁰) p-isomorphically onto the identity component of 𝒮(A_*⁰); the derivation for (c8)
+     rests on the remark that ₁C₀⁰ is the only simple component of A_*⁰ (p. 122). The p-minimality computation for
+     (c8) in residue characteristic 2 is not printed: "on doit examiner à part le cas où k⁰ est de caractéristique 2"
+     (p. 122). Misprints: p. 101, "d'après la proposition 4" for Prop. 5, p. 96; p. 102, "la proposition 2 du n° 5"
+     for n° 3; p. 123, equation (1), "αXZ" for αX²Z; p. 125, case (c8), "v(Δ) = 5" for v(γ) = 5, as in the heading
+     of n° 15.)
   3. [30] Lemma 1, pp. 494–495, Lemma 2, p. 495, and Theorem 1 (b)⇒(a), pp. 493–496: the identity component of the
      special fibre is an elliptic curve, so every E_m with p ∤ m is unramified over K′, and E has good reduction over
      K′ in [30]'s sense.
@@ -538,7 +550,7 @@ Three steps are not proved in [30]. All three are now closed.
   for N ≠ I_p, and the inertia route gives N ≠ I_p without it. If N were I_p, inertia would act trivially on every
   E_n with p ∤ n. Then for a prime ℓ ≠ p prime to the order of the component group (Lemma 1, pp. 494–495), Lemma 2,
   p. 495, would put E[ℓ] in the identity component of the special fibre with rank 2, which by [N64]'s table is
-  neither G_m nor G_a; so the p-standard model would be in case a), with nonsingular reduction. Its discriminant
+  neither G_m nor G_a (column 5; see the note of 2026-11-30 under (a)); so the p-standard model would be in case a), with nonsingular reduction. Its discriminant
   would then be a unit, by `ZInQ.SerreTate.weierstrass_isUnit_Δ_iff_reduction_nonsingular` (#311, landed in b95e5907). That
   equation is a change of variables of the given one, so `ZInQ.SerreTate.weierstrass_hasGoodReduction_minimal_iff`
   (#312, landed in 6e160052) would give the minimal model good reduction, which contradicts the hypothesis that E is
@@ -787,7 +799,7 @@ an equation that is minimal with a unit discriminant at p. The dictionary (c) of
 needs only the discriminant criterion and the reading step on 𝒢_p0 (§6). A unit discriminant gives nonsingular
 reduction, by `ZInQ.SerreTate.weierstrass_isUnit_Δ_iff_reduction_nonsingular` (#311, landed in b95e5907). So the equation is in
 [N64]'s case a) (p. 92), its group is the curve itself (Prop. 3 a), p. 93), and it is "elle-même p-simple
-p-minimale" (p. 101). By the reading step its identity component is [30]'s Ã°, an elliptic curve, and [30] Lemmas 1
+p-minimale" (p. 101; note added on 2026-11-30: p. 101 calls case a) "évident" and cites nothing for it; the corollary of Prop. 2 (n° 3), which the text uses for m = 1 on p. 103 and for (c1) on p. 106, supports it; see also the note on [N64] in §6, (a)). By the reading step its identity component is [30]'s Ã°, an elliptic curve, and [30] Lemmas 1
 and 2 (pp. 494–495) make every E_m with p ∤ m unramified, which is Theorem 1 (b), so (a) holds. (Note added on 2026-11-30: "so (a) holds" is Theorem 1 (b)⇒(a), whose printed proof ends with the sentence of p. 494 cited to [13], which was not read, and going on from (a) to the row's conclusion through (a)⇒(b) uses the same sentence in the other direction. The conclusion, ρ_l unramified at v, also follows from (b) directly: p. 494 prints "Hence (b) ⇒ (c) ⇒ (b′)", which does not use that sentence.) The three lenses of
 the reading argument in §6 read this route, which narrowed to the discriminant criterion and the reading step.
 
