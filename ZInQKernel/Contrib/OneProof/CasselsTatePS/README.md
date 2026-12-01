@@ -101,7 +101,8 @@ not that of `frozenTarget` at b9d94c034, which takes the bundles `OpenResearchLe
 
 * Nothing here proves that a Cassels–Tate pairing exists. Every theorem takes the printed form or
   the row as a hypothesis; `poleCompleteness_of_rankOne_PS` also takes `hRC` and `hRank`, and
-  `FoldCheck.lean` the bundles named above.
+  the two `FoldCheck.lean` theorems also take `OpenResearchLeaves78`, `OpenTextbookLeaves18`,
+  `OpenAddedLeaves29`, `hRC` and `hRank : SilvermanAEC_C_16_5_5_RankOne`.
 * `CasselsTatePairingPS` is a reading of Poonen–Stoll: the pairing on `Ш_nd = Ш/Ш_div` is pulled
   back to `Ш`; at `g = 1` the class `c` of Corollary 12 is `Pic⁰ = 0`, so the modified pairing
   `⟨ , ⟩^c` of Theorem 8 is `⟨ , ⟩`; and `M_div` is defined element-wise on p. 1112, as the

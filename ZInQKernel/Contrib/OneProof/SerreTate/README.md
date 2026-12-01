@@ -11,9 +11,10 @@ passes the result as the argument `serre1972Sec41Rem2Trace` of
 `ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV`
 (`ZInQKernel/Contrib/OneProof/CasselsIV/RowsFold.lean`), which supplies pole completeness to
 `frozenTarget`. So at b9d94c034 Serre's trace formula is not a hypothesis of `frozenTarget`;
-Tate's theorem is. Neither proposition is a field of the H bundles: both enter `frozenTarget` as
-root arguments, outside the `ZInQKernel/OneProof/H/TailZ<N>.lean` generations (at b9d94c034
-`Main.lean` imports `TailZ118`).
+Tate's theorem is. Neither proposition is a field of the H bundles. `TateThm2` enters
+`frozenTarget` as a root argument, outside the `ZInQKernel/OneProof/H/TailZ<N>.lean` generations
+(at b9d94c034 `Main.lean` imports `TailZ118`); `Serre1972Sec41Rem2` enters only as the term proved
+from it.
 
 The other three files prove elementary facts behind readings of the printed sources: a lemma that
 Serre and Tate (*Good reduction of abelian varieties*, Ann. of Math. 88 (1968), p. 497) use without

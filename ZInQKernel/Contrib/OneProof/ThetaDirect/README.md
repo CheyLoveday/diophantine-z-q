@@ -102,8 +102,10 @@ with `ξ² = q/3779136`. By `rel1` and `rel2`,
 | `Relations.lean` | `Modular` | `auto6`, `auto12`, the nodes `tau4`, `tau24`, `c1`, `c2`, `c3`, `rel1_G`, `rel1`, `rel2_G`, `rel2` |
 
 `Kron.lean`, `Split.lean` and `Glue.lean` are verbatim copies, apart from their import lines, of
-modules of an earlier contribution that is not on this checkout (their headers name the source);
-`Analytic.lean` copies one section of the same contribution with the namespace changed.
+modules of an earlier contribution (commit 8e3dbdea) whose Lean modules are not in this tree
+(their headers name the source; reference copies are in
+`scratch/theta-direct/tf_LinYang{Kron,Split,Glue,Printed}.lean.txt`); `Analytic.lean` copies one
+section of the same contribution with the namespace changed.
 
 ## What is assumed and what is left open
 
@@ -127,8 +129,8 @@ modules of an earlier contribution that is not on this checkout (their headers n
   (`TailI.lean` l.152), `OpenAddedLeaves5` (`TailN.lean` l.174), `OpenAddedLeavesQ5` to
   `OpenAddedLeavesQ10` (`TailO.lean` l.2583-2717), `OpenAddedLeaves10` (`TailZ17.lean` l.188)
   and `OpenAddedLeaves11` (`TailZ18.lean` l.1209). `docs/research/theta-fold2.md` (§1.2) gives
-  the same list and the bundles, from `OpenAddedLeaves4` on, from which the field was deleted; no
-  TailZ generation's "Fields removed" line names it.
+  the same list and the eleven bundles from which the field was deleted (`OpenAddedLeaves4`, `6`
+  to `9` and `12` to `17`); no TailZ generation's "Fields removed" line names it.
 * The copied modules state Props that the main theorems do not assume: `ThetaGlue.LinYangThetaCurve`
   (marked LEAF in `Glue.lean`: Lin–Yang's Example 29 in Igusa's theta expressions, locators
   UNVERIFIED), `ThetaGlue.IgusaThetaSymmetric`, and `ThetaSplit.QMThetaSymmetric`,
