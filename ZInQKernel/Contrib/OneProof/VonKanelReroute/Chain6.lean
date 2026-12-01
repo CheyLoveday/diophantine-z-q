@@ -123,8 +123,8 @@ structure OpenResearchLeaves67DSCMJ_vk : Prop where
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
   /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
-    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
-    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    (`VonKanelJ1.vonKanelLemma41Print`): the bound for the stable Faltings height of `J₁(N)`
+    (its second bound). Replaces the Javanpeykar row; read at the gen-8 hand-off through
     `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- Silverberg-Zarhin, Semistable reduction and torsion subgroups of abelian varieties, Ann.
@@ -359,8 +359,8 @@ structure OpenResearchLeaves68DSCMJ_vk : Prop where
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
   /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
-    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
-    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    (`VonKanelJ1.vonKanelLemma41Print`): the bound for the stable Faltings height of `J₁(N)`
+    (its second bound). Replaces the Javanpeykar row; read at the gen-8 hand-off through
     `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- Silverberg-Zarhin, Semistable reduction and torsion subgroups of abelian varieties, Ann.
@@ -591,8 +591,8 @@ structure OpenResearchLeaves69DSCMJ_vk : Prop where
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
   /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
-    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
-    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    (`VonKanelJ1.vonKanelLemma41Print`): the bound for the stable Faltings height of `J₁(N)`
+    (its second bound). Replaces the Javanpeykar row; read at the gen-8 hand-off through
     `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- Silverberg-Zarhin, Semistable reduction and torsion subgroups of abelian varieties, Ann.
@@ -811,8 +811,8 @@ structure OpenResearchLeaves70DSCMJ_vk : Prop where
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
   /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
-    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
-    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    (`VonKanelJ1.vonKanelLemma41Print`): the bound for the stable Faltings height of `J₁(N)`
+    (its second bound). Replaces the Javanpeykar row; read at the gen-8 hand-off through
     `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- Silverberg-Zarhin, Semistable reduction and torsion subgroups of abelian varieties, Ann.
@@ -1021,8 +1021,8 @@ structure OpenResearchLeaves71DSCMJ_vk : Prop where
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
   /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
-    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
-    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    (`VonKanelJ1.vonKanelLemma41Print`): the bound for the stable Faltings height of `J₁(N)`
+    (its second bound). Replaces the Javanpeykar row; read at the gen-8 hand-off through
     `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- Silverberg-Zarhin, Semistable reduction and torsion subgroups of abelian varieties, Ann.
@@ -1236,8 +1236,8 @@ structure OpenResearchLeaves72DSCMJ_vk : Prop where
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
   /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
-    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
-    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    (`VonKanelJ1.vonKanelLemma41Print`): the bound for the stable Faltings height of `J₁(N)`
+    (its second bound). Replaces the Javanpeykar row; read at the gen-8 hand-off through
     `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- Silverberg-Zarhin, Semistable reduction and torsion subgroups of abelian varieties, Ann.
@@ -1443,8 +1443,8 @@ structure OpenResearchLeaves73DSCMJ_vk : Prop where
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
   /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
-    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
-    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    (`VonKanelJ1.vonKanelLemma41Print`): the bound for the stable Faltings height of `J₁(N)`
+    (its second bound). Replaces the Javanpeykar row; read at the gen-8 hand-off through
     `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- Silverberg-Zarhin, Semistable reduction and torsion subgroups of abelian varieties, Ann.
@@ -1640,8 +1640,8 @@ structure OpenResearchLeaves74DSCMJ_vk : Prop where
     IsSemistablePrinted; it implies GaudronRemondThm14An (gaudronRemondThm14An_of_ss). -/
   gaudronRemondThm14AnSS : _root_.ZInQ.SemistabAssembly.GaudronRemondThm14AnSS
   /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
-    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
-    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    (`VonKanelJ1.vonKanelLemma41Print`): the bound for the stable Faltings height of `J₁(N)`
+    (its second bound). Replaces the Javanpeykar row; read at the gen-8 hand-off through
     `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- Silverberg-Zarhin, Semistable reduction and torsion subgroups of abelian varieties, Ann.

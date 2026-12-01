@@ -25,11 +25,11 @@ The open statements of the current proof (generated from docs/one-proof/OPEN.md;
 and glue are defined in the Glossary at the end):
 
 <!-- open-count:begin -->
-**Headline count: 15 LEAF / 23 GLUE** of the 38 open hypotheses (12/17 in the H part, 3/6 outside it), under the reading standard of 2026-11-30 (docs/DECISIONS.md): a LEAF is a theorem printed with proof in a refereed published work read in a lawful copy, an author's copy included, whose cited results are read one level down or proved in Lean, standard textbook facts counting as known. Readings pending: `vonKanelLemma41Print`.
+**Headline count: 17 LEAF / 21 GLUE** of the 38 open hypotheses (13/16 in the H part, 4/5 outside it), under the reading standard of 2026-11-30 (docs/DECISIONS.md): a LEAF is a theorem printed with proof in a refereed published work read in a lawful copy, an author's copy included, whose cited results are read one level down or proved in Lean, standard textbook facts counting as known. Readings pending: `vonKanelLemma41Print`.
 
 **29 hypotheses of the H part** (in the bundles `OpenAddedLeaves31`, `OpenResearchLeaves89`), plus nine hypotheses outside the H part (`hRC`, `hCT`, `bcdtThmAPrinted`, `gzThm73NonTorsionAtLevel`, `ddtProp212a`, `serre1972Sec56a`, `ddtThm31ae`, `alThm3`, `tate1974Thm2`, from which Lean proves pole completeness, Theorem 5.2 of the 11/5 manuscript), listed at the end of docs/one-proof/OPEN.md.
 
-* **Strict column** (kept for reference; a precise citation of a refereed source meets the proof condition): 28 LEAF / 10 GLUE (20/9 in the H part, 8/1 outside it).
+* **Strict column** (kept for reference; a precise citation of a refereed source meets the proof condition): 29 LEAF / 9 GLUE (21/8 in the H part, 8/1 outside it).
 * By kind: consequence 3, published 26.
 * Generated from docs/one-proof/OPEN.md by scripts/one_proof/render_open.py.
 <!-- open-count:end -->

@@ -7,7 +7,7 @@ import ZInQKernel.OneProof.H.LPrefix
 
 The interface `HDec.HSyn.G0Split.JavanpeykarJ1` bounds the stable Faltings height of an abelian
 variety `J` over `ℚ` isomorphic to `J₁(N)` by `13·10⁶·N¹²`. Von Känel's Lemma 4.1
-(`VonKanelJ1.vonKanelLemma41Print`, second clause) gives the bound `17·10³·N¹²`, stated through the
+(`VonKanelJ1.vonKanelLemma41Print`) gives the bound `17·10³·N¹²`, stated through the
 characterization `IsStableFaltingsHeight` of the stable Faltings height.
 
 The theorem below passes from one to the other. To identify `IsStableFaltingsHeight J x` with
@@ -30,7 +30,7 @@ theorem javanpeykarJ1_of_vonKanelLemma41F (h : vonKanelLemma41Print)
   intro N hN J hJ g _ _ x hx
   have hx' : ZInQ.HeightSplit.IsStableFaltingsHeight J x :=
     (ZInQ.SSFaltings.isStableFaltingsHeight_iffF hN1 hF hSS1 J x).mpr hx
-  have hle : x ≤ 17 * 10 ^ 3 * (N : ℝ) ^ 12 := (h N (by omega)).2.1 J hJ x hx'
+  have hle : x ≤ 17 * 10 ^ 3 * (N : ℝ) ^ 12 := h N (by omega) J hJ x hx'
   have hpow : (0 : ℝ) ≤ (N : ℝ) ^ 12 := by positivity
   nlinarith
 

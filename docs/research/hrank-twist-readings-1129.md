@@ -567,6 +567,14 @@ step and close the reading step.
 not needed on the inertia route, whose model transfer is proved in Lean (#311, #312). Earlier
 the same day the row was strictest GLUE, its statement then cited to [30], not read.
 
+**Textbook mapping at the one-level standard (2026-12-01).** Since 2026-12-01 the row is LEAF in both columns (docs/one-proof/kinds.tsv). Three lenses map every load-bearing step of §5.6 a) to standard results:
+- Silverman, The Arithmetic of Elliptic Curves (2nd ed., 2009), VII.5.5, with Cor. A.1.4 at residue characteristic 2, and VII.7.1; the numbering is confirmed by independent records;
+- Serre–Tate [30], Thm 2 (i) and (ii) and Cor. 2 (a), pp. 496–497, read on page images;
+- the case ℓ = 2 with ℓ′ = 4, proved in Lean (#309);
+- standard facts on local fields.
+
+The passage to ℚ_p^nr (step S5b: Krull openness, K^nr = K·ℚ_p^nr, a primitive element) is a routine reading step that the print leaves implicit. Oort's Thm 3.1, nos. 9–16 of Néron's table, the Serre–Tate lemmas and Deuring are not used on this path, so the residuals recorded above under the earlier reading no longer bear on the rating. The notes above on Néron's table stay as records of the print.
+
 ## 7. R4 · `ddtThm31ae` ([DDT] Thm 3.1 (a), (e))
 
 **Print, pp. 85–86.**

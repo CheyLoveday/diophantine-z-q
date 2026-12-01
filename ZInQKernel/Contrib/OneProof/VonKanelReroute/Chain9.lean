@@ -42,8 +42,8 @@ structure OpenResearchLeaves88_vk : Prop where
   coefficient extension E in Qbar_l are proved in Lean (ModularHTCoeff.lean). -/
   modularHTCoeff : _root_.HTNewAssembly.ModularHTCoeff
   /-- von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1, p. 8
-    (`VonKanelJ1.vonKanelLemma41Print`): bounds for the stable Faltings heights of `J₀(N)`, `J₁(N)`
-    and `J(N)`. Replaces the Javanpeykar row; read at the gen-8 hand-off through
+    (`VonKanelJ1.vonKanelLemma41Print`): the bound for the stable Faltings height of `J₁(N)`
+    (its second bound). Replaces the Javanpeykar row; read at the gen-8 hand-off through
     `VonKanelJ1.javanpeykarJ1_of_vonKanelLemma41F`. -/
   vonKanelLemma41Print : _root_.VonKanelJ1.vonKanelLemma41Print
   /-- carirr-refold, consequence of Darmon-Diamond-Taylor 1997 Thm 3.1 (proved:
