@@ -723,7 +723,7 @@ the manuscript's own theorem; each entry's kind says what the others are. The fo
 
 ### hRC
 
-* Argument `hRC` of `frozenTarget`; kind **manuscript hypothesis**, strict **GLUE**, strictest **GLUE**; flag: reading at one level, textbook facts known (2026-11-30): GLUE: structural: the manuscript's restricted converse, a composite whose subtree is mostly GLUE under this reading; ELLIOT: Theorem 5.3 (restricted converse) as printed, over the genuine 2-power Selmer group (SelmerTwoPower.RestrictedConverseGenuine); proof in progress on #83.
+* Argument `hRC` of `frozenTarget`; kind **manuscript hypothesis**, strict **GLUE**, strictest **GLUE**; flag: reading at one level, textbook facts known (2026-11-30): GLUE: structural: the manuscript's restricted converse, a composite whose subtree is mostly GLUE under this reading; ELLIOT: Theorem 5.3 (restricted converse) as printed, over the genuine 2-power Selmer group (SelmerTwoPower.RestrictedConverseGenuine); proof in progress on #83; 2026-12-01: in the restricted converse's subtree, the theta-product identity, the Atkin–Lehner–Li newform basis, the oldspace principal-series statement, the theta multiplier law and Shimura's unary theta series are proved in Lean (#378), and Miyake's Thm 4.6.17 is LEAF through Ogg, Math. Ann. 179, Thms 3 and 4; the GLUE inputs either lack a lawful copy (Waldspurger 1981 and 1991, Shimura 1973, Kolyvagin, Gross 1984, Tunnell, the image theorems of Serre's Abelian ℓ-adic representations), are outlines in their own sources (Faltings' Satz 3/4, Krazer–Wirtinger, the cited proof of Cai–Chen–Liu Thm 2.15), or need Lean work.
 * Source: Glazer, 11/5 manuscript (diophantine_zq.tex), Theorem 5.3 (Restricted converse, hyp:RC), lines 1005-1011: curves y^2 = x(x - l)(x + 3l), positive squarefree l = 11 mod 12, corank_{Z_2} Sel_{2^inf}(E_l/Q) = 1 implies ord_{s=1} L(E_l, s) = 1
 * discussion: [Deicyde #83](https://github.com/Deicyde/diophantine-z-q/issues/83).
 * Human readings recorded: none.
@@ -1171,4 +1171,4 @@ ZInQ.Manuscript.PoleS12.HRankTwist.Local.TateThm2
 | cmHeight62 | proof | Claude Code lanes, at Jack's request | yes | https://github.com/Deicyde/diophantine-z-q/pull/252 |
 
 
-<!-- render stamp: claims-free c06463dd133dffff, output c0281713d03899eb -->
+<!-- render stamp: claims-free 90f16d72a06215c9, output 1ce7eaa7f7fcd39f -->
