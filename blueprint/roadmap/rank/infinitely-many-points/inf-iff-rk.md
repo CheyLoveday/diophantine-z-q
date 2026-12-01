@@ -1,6 +1,6 @@
 # The infinitely-many-points forms are equivalent to the positive-rank forms
 
-> **The congruent-number route.** This page belongs to the congruent-number route to pole completeness, through Tian–Yuan–Zhang and Gross–Zagier. [Elliot's route](../../main/main-theorem.md) is the other route to the same theorem. This page's Lean declarations are not on this fork's main (fork issue #77); the route's Lean is kept at the tag `route-k-final` and pinned upstream in elliotglazer/diophantine-z-q.
+> **The congruent-number route.** This page belongs to the congruent-number route to pole completeness, through Tian–Yuan–Zhang and Gross–Zagier. [Elliot's route](../../main/main-theorem.md) is the other route to the same theorem. This page's Lean declarations are not on this fork's main (fork issue #77); the route's Lean is kept at the tag route-k-final and pinned upstream in elliotglazer/diophantine-z-q.
 
 The hypotheses CR₃^Inf and CR₃^Rk are equivalent. Likewise CR₃^TYZ,Inf is equivalent to CR₃^TYZ,Rk,
 CR₃^TYZ_Cl,Inf to CR₃^TYZ_Cl,Rk, and CR₃^DL,Inf to CR₃^DL,Rk.

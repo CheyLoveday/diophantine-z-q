@@ -1,6 +1,6 @@
 # $\det M_1$ as a sum over partitions into class-3 blocks (Proposition 3.3)
 
-> **The congruent-number route.** This page belongs to the congruent-number route to pole completeness, through Tian–Yuan–Zhang and Gross–Zagier. [Elliot's route](../../main/main-theorem.md) is the other route to the same theorem. This page's Lean declarations are not on this fork's main (fork issue #77); the route's Lean is kept at the tag `route-k-final` and pinned upstream in elliotglazer/diophantine-z-q.
+> **The congruent-number route.** This page belongs to the congruent-number route to pole completeness, through Tian–Yuan–Zhang and Gross–Zagier. [Elliot's route](../../main/main-theorem.md) is the other route to the same theorem. This page's Lean declarations are not on this fork's main (fork issue #77); the route's Lean is kept at the tag route-k-final and pinned upstream in elliotglazer/diophantine-z-q.
 
 Let $a,y,z$ be bits on a finite set $V$ that satisfy reciprocity. Then
 $$\det P(z,y)=\sum_{\pi}\prod_{B\in\pi}g(B)=\sum_f z^R\,\mathrm{wt}(f)\prod_{\rho\in R}y(T_\rho),$$
