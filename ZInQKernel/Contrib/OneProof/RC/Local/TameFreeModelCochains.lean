@@ -655,7 +655,7 @@ relation `φ σ φ⁻¹ = σ ^ q`, a closed normal pro-`p` subgroup `P ≤ I` (w
 `I = closure(⟨σ⟩ P)`, and a finite discrete module `M` of `2`-power exponent on which `P` acts
 trivially, `tameCochainMap` is a quasi-isomorphism. Sources: Iwasawa, and
 Neukirch–Schmidt–Wingberg, Cohomology of Number Fields, Thm 7.5.3 (structure of the tame
-Galois group, splitting of the wild inertia); Serre, Galois Cohomology, I.3.3 (or NSW 1.6.2)
+Galois group); Serre, Galois Cohomology, I.3.3 (or NSW 1.6.2)
 (`H^i(P, M) = 0` for `i > 0`, pro-`p` `P`, `2`-primary `M`); Hochschild–Serre for
 `P ⊴ G_K`; and the free resolution of the tame quotient `⟨φ, σ | φ σ φ⁻¹ = σ^q⟩`. Already
 PROVED here: degree `0` (`tame_H0_iff` with `evalZero_injective`, `evalZero_surjective`, given
