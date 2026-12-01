@@ -88,11 +88,11 @@ which `frozenTarget` does not use.
 ## What is assumed and left open
 
 - **The row.** `VonKanelJ1.vonKanelLemma41Print` is a printed statement, not proved anywhere in
-  the tree. For every `N ≥ 1` it bounds every stable Faltings height `x` witnessed by a semistable
-  Néron model (`VonKanelJ1.IsStableFaltingsHeight`) for `J₀(N)` and `J₁(N)`, Jacobians over `ℚ`,
-  and `J(N)`, a Jacobian over a number field, of models characterized by their function fields:
-  `x ≤ 7·10⁷ (N log N)⁶`, `x ≤ 17·10³ N¹²` and `x ≤ 17·10³ N¹⁸`. The chain reads only the `J₁`
-  clause, and `JavanpeykarJ1` asks for the weaker `13·10⁶ N¹²`. At 37abc100c the row is the field
+  the tree. It is the second of the three bounds of von Känel's Lemma 4.1: for every `N ≥ 1`, every
+  stable Faltings height `x` witnessed by a semistable Néron model
+  (`VonKanelJ1.IsStableFaltingsHeight`) of `J₁(N)`, the Jacobian over `ℚ` of a model of `X₁(N)`
+  characterized by its function field, satisfies `x ≤ 17·10³ N¹²`. `JavanpeykarJ1` asks for the
+  weaker `13·10⁶ N¹²`. At 37abc100c the row is the field
   `HDec.HSyn.OpenResearchLeaves89.vonKanelLemma41Print`, a hypothesis of `frozenTarget` through
   its bundle argument `r`, and is listed in `docs/one-proof/OPEN.md`.
 - **The bridge's inputs.** `javanpeykarJ1_of_vonKanelLemma41F` identifies
