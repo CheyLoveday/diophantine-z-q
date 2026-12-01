@@ -13,7 +13,7 @@ Each hypothesis is a Lean `Prop`; proving one in Lean, or reducing it to stateme
 removes it. See
 [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute and check a proof.
 
-**Headline count: 14 LEAF / 24 GLUE** of the 38 open hypotheses (11/18 in the H part, 3/6 outside it), under the reading standard of 2026-11-30 (docs/DECISIONS.md): a LEAF is a theorem printed with proof in a refereed published work read in a lawful copy, an author's copy included, whose cited results are read one level down or proved in Lean, standard textbook facts counting as known. Readings pending: `vonKanelLemma41Print`.
+**Headline count: 15 LEAF / 23 GLUE** of the 38 open hypotheses (12/17 in the H part, 3/6 outside it), under the reading standard of 2026-11-30 (docs/DECISIONS.md): a LEAF is a theorem printed with proof in a refereed published work read in a lawful copy, an author's copy included, whose cited results are read one level down or proved in Lean, standard textbook facts counting as known. Readings pending: `vonKanelLemma41Print`.
 
 **29 hypotheses of the H part** (in the bundles `OpenAddedLeaves31`, `OpenResearchLeaves89`), plus nine hypotheses outside the H part (`hRC`, `hCT`, `bcdtThmAPrinted`, `gzThm73NonTorsionAtLevel`, `ddtProp212a`, `serre1972Sec56a`, `ddtThm31ae`, `alThm3`, `tate1974Thm2`, from which Lean proves pole completeness, Theorem 5.2 of the 11/5 manuscript), listed at the end.
 
@@ -125,7 +125,6 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 | [`colmez1992DeRhamAbVarModel`](#colmez1992derhamabvarmodel) | added | published | GLUE | note, strictest | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
 | [`afConradThm514`](#afconradthm514) | research | published | GLUE | note |  |  | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | open |
 | [`bergerSurveyF`](#bergersurveyf) | research | published | GLUE | note | long-pole | T4 | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/231)) |
-| [`buzzardLemma22Full5`](#buzzardlemma22full5) | research | published | GLUE | note, strictest |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`buzzardXDV15Lit`](#buzzardxdv15lit) | research | published | GLUE | note, strictest |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`carayolThmAFrob`](#carayolthmafrob) | research | published | GLUE | note, strictest | long-pole | T4 | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-6998146928)) |
 | [`dsThm966Printed`](#dsthm966printed) | research | published | GLUE | note | good-first |  | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/48)) |
@@ -143,6 +142,7 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 | [`fontaine1982HTAbVar`](#fontaine1982htabvar) | added | published | LEAF | note | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
 | [`milneThm71Projective`](#milnethm71projective) | added | published | LEAF | note | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
 | [`boutotCarayolPolarizationPrint`](#boutotcarayolpolarizationprint) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
+| [`buzzardLemma22Full5`](#buzzardlemma22full5) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`egaIV1757SmoothNormal`](#egaiv1757smoothnormal) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`egaIV_9_7_7_OL`](#egaiv_9_7_7_ol) | research | published | LEAF | note | long-pole | T4 | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
 | [`milneProp207At3`](#milneprop207at3) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
@@ -211,28 +211,6 @@ HDec.PkgI4.PanDict.BergerSurveyF
 > Théorème 0.1, prints the basis form, which implies this field
 > (PanBergerRefereed.bergerSurveyF_of_colmez); the converse needs the G_K-regularity of B_st, which
 > is not proved, so ColmezThm01 is not a replacement at the same count.
-
-### buzzardLemma22Full5
-
-* Bundle field `HDec.HSyn.OpenResearchLeaves89.buzzardLemma22Full5`; kind **published**, strict **LEAF**, strictest **GLUE**; flag: reading at one level, textbook facts known (2026-11-30): GLUE: rests on Boutot [B] §11 in characteristic p (research, no lawful copy known); adversarial AI reading 11-26 (docs/research/y3-adversarial-readings.md, section 8, unit U9; three independent lenses on three model families from the page images of the author's copy (PDF SHA-256 4854cb4adc99fec7eac47596dea86832e2e468f3c80d78726afeb98d2404b915), every quote checked mechanically): fidelity FAITHFUL WITH CAVEATS (MINOR), skeptic and red team FAITHFUL WITH CAVEATS (MAJOR: docstring bridges, now added); no mismatch: direct instance at N = 5, after the stated identifications, of Buzzard (1997) Lemma 2.2, 'Let N >= 4 be an integer prime to d, and let k be an algebraically closed field of either characteristic 0 or of characteristic p prime to Nd. ... Then the only automorphism of (A/k, i) which fixes alpha is the identity', p. 6 of that copy; the Duke typeset text was not compared; LEAF at the maintainer's request (2026-11-27) on this reading.
-* Source: K. Buzzard, Integral models of certain Shimura curves, Duke Math. J. 87 (1997), Def. 1.1 and Lemma 2.2, read in the author's preprint (https://www.ma.imperial.ac.uk/~buzzard/maths/research/papers/shimura.pdf), pp. 3 and 6 of its pagination; Duke pages UNVERIFIED; identifications: Milne 1986 Prop. 20.7 (p. 44 of the author's retyped edition); Voight, Quaternion Algebras, GTM 288, Thm 15.5.5
-* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
-* Human readings recorded: none.
-* Status: open.
-
-```lean
-Y3Buzzard.BuzzardLemma22Full5
-```
-
-> y3-printed, Buzzard, Duke Math. J. 87 (1997) Lemma 2.2 at N = 5 (author's preprint p. 6):
-> over an algebraically closed field k with (30 : k) != 0, an automorphism of an FEC over Spec k
-> with iota injective, commuting with iota(O), that fixes a point P with a |-> iota(a)P a
-> bijection O/5O -> A[5](k), is the identity. P gives a full level-5 structure (Def. 1.1; A[5]
-> finite etale by Milne 1986 Prop. 20.7, hence constant) whose H-orbit is a V1(5)-structure for
-> every kappa. With milneThm125Pts and the 3-adic argument it proves the fibre rigidity at level
-> 3 (Y3Buzzard.serreRigidityFibreZ30_of_leaves), so serreRigidityLevel3 and Buzzard's
-> polarization (README B-2, B-3) are no longer inputs. One of the eight rows that replace
-> y3FullThreeRepZ30 (Y3Buzzard.y3FullThreeRepZ30_of_printed_xdv15).
 
 ### buzzardXDV15Lit
 
@@ -500,7 +478,7 @@ VonKanelJ1.vonKanelLemma41Print
 
 ### fontaine1982HTAbVar
 
-* Bundle field `HDec.HSyn.OpenAddedLeaves31.fontaine1982HTAbVar`; kind **published**, strict **LEAF**, strictest **LEAF**; flag: reading at one level, textbook facts known (2026-11-30): LEAF: both Driebergen citations are proved in Fontaine, Astérisque 295 (2004); adversarial AI reading 11-26 (docs/research/tate-prints-adversarial-readings.md; three independent lenses on three model families from the page images: fidelity PASS, skeptic PASS, red team PASS, no blocking item): Fontaine, Invent. Math. 65 (1982), Théorème 2 (Tate, Raynaud), with the dimension count printed in its proof, p. 388, at K a finite extension of Q_p; whose K is complete, discretely valued, of characteristic 0, with perfect residue field of characteristic p (§1.1 p. 381, §3 p. 387; no reduction hypothesis), in dimension form: dim_K Hom_{Z_p[G]}(T_p(X), C(i)) = d for i = 1, 0, with T_p(X) = Hom_Z(Q_p/Z_p, X(K̄)) (3.1 p. 388, the K̄-points as in the row) and M(i) = M ⊗ T^{⊗i} (0.1 p. 379); read as htF (A.galRep p) i over F' = fieldF p F (a Z_p[G]-map from T_p to the Q_p-space C(i) is a G_F-map from V_p; C(1) is C with σ acting by χ(σ)σ, the sign checked against §1.7 p. 383); recorded non-blocking points: (1) '= g' is printed in the proof on p. 388 ('chacune de ces dimensions est égale à d', the deduction of Thm 2 from Thm 2'), not in the boxed statement, from which it also follows with dim H^0(X, Ω) = dim H^1(X, O_X) = d; (2) the maps ρ^1_X, ρ^0_X, their canonicity and functoriality are dropped; (3) the Fontaine locator is p. 388 (Thm 2 and its proof); general rule (the maintainer 11-26): with no human reader available an adversarial AI reading may stand in for the human reading (evidence AI-READ); LEAF on the lead's row ruling 2026-11-26 (cmjDegreePrint precedent: a sentence printed in a refereed paper counts), quote check passed 2026-11-26 against the hashed copy (page render); with colmez1992DeRhamAbVar it gives VpDualDeRhamAbVar (vpDual_of_colmezFontaine, #213); replaces scholzeH1AbVar and t10TateDuality; reading at the one-level standard (2026-11-30): Fontaine (1982), Thm 2 and 2′, read on GDZ; its two citations without lawful copies are read in the same author's published Astérisque 295 (2004): Serre's Driebergen prop. 4 (used on p. 388, only for Thm 2′ ⇒ Thm 2: dim Hom_G(T, C) + dim Hom_G(T, C(1)) ≤ rank T) is the Hodge–Tate dimension bound proved there (p. 44 and Thm 4.1(1), pp. 76–77, via Props 2.1 and 2.8), and Tate's Driebergen prop. 8 (used on p. 394 for C(1)^{G_L} = 0, load-bearing for Lemma 2 (3.8)) is proved there in Ch. 1 (pp. 12–25, attributed to Tate on p. 12) and Lemma 6.4(i) (p. 108); the vanishing uses the true cyclotomic character (p. 44), not only a shrinking of G_{K,r}; Fontaine's other citations are textbook or context; one reader and one cross-family lens agree; rated LEAF under the one-level standard.
+* Bundle field `HDec.HSyn.OpenAddedLeaves31.fontaine1982HTAbVar`; kind **published**, strict **LEAF**, strictest **LEAF**; flag: reading at one level, textbook facts known (2026-11-30): LEAF: both Driebergen citations are proved in Fontaine, Astérisque 295 (2004); adversarial AI reading 11-26 (docs/research/tate-prints-adversarial-readings.md; three independent lenses on three model families from the page images: fidelity PASS, skeptic PASS, red team PASS, no blocking item): Fontaine, Invent. Math. 65 (1982), Théorème 2 (Tate, Raynaud), with the dimension count printed in its proof, p. 388, at K a finite extension of Q_p; whose K is complete, discretely valued, of characteristic 0, with perfect residue field of characteristic p (§1.1 p. 381, §3 p. 387; no reduction hypothesis), in dimension form: dim_K Hom_{Z_p[G]}(T_p(X), C(i)) = d for i = 1, 0, with T_p(X) = Hom_Z(Q_p/Z_p, X(K̄)) (3.1 p. 388, the K̄-points as in the row) and M(i) = M ⊗ T^{⊗i} (0.1 p. 379); read as htF (A.galRep p) i over F' = fieldF p F (a Z_p[G]-map from T_p to the Q_p-space C(i) is a G_F-map from V_p; C(1) is C with σ acting by χ(σ)σ, the sign checked against §1.7 p. 383); recorded non-blocking points: (1) '= g' is printed in the proof on p. 388 ('chacune de ces dimensions est égale à d', the deduction of Thm 2 from Thm 2'), not in the boxed statement, from which it also follows with dim H^0(X, Ω) = dim H^1(X, O_X) = d; (2) the maps ρ^1_X, ρ^0_X, their canonicity and functoriality are dropped; (3) the Fontaine locator is p. 388 (Thm 2 and its proof); general rule (the maintainer 11-26): with no human reader available an adversarial AI reading may stand in for the human reading (evidence AI-READ); LEAF on the lead's row ruling 2026-11-26 (cmjDegreePrint precedent: a sentence printed in a refereed paper counts), quote check passed 2026-11-26 against the hashed copy (page render); with colmez1992DeRhamAbVar it gives VpDualDeRhamAbVar (vpDual_of_colmezFontaine, #213); replaces scholzeH1AbVar and t10TateDuality; reading at the one-level standard (2026-11-30): Fontaine (1982), Thm 2 and 2′, read on GDZ; its two citations without lawful copies are read in the same author's published Astérisque 295 (2004): Serre's Driebergen prop. 4 (used on p. 388, only for Thm 2′ ⇒ Thm 2: dim Hom_G(T, C) + dim Hom_G(T, C(1)) ≤ rank T) is the Hodge–Tate dimension bound proved there (p. 44 and Thm 4.1(1), pp. 76–77, via Props 2.1 and 2.8), and Tate's Driebergen prop. 8 (used on p. 394 for C(1)^{G_L} = 0, load-bearing for Lemma 2 (3.8)) is proved there in Ch. 1 (pp. 12–25, attributed to Tate on p. 12) and Lemma 6.4(i) (p. 108); the vanishing uses the true cyclotomic character (p. 44), not only a shrinking of G_{K,r}; Fontaine's other citations are textbook or context; one reader and one cross-family lens agree; rated LEAF under the one-level standard; Astérisque 295 Ch. 1 read line by line (2026-11-30): the normalized traces and C^{G_K} = K are proved on pp. 20–23 and C^{H_K} = completion on pp. 17–18; C(i)^{G_L} = 0 follows on pp. 33–38, 44–45 and Lemma 6.4(i), p. 108; the additive H¹ cited on p. 12 is proved as Prop. 2.15, p. 43; no external research result is load-bearing.
 * Source: Fontaine, Formes différentielles et modules de Tate des variétés abéliennes sur les corps locaux, Invent. Math. 65 (1982), 379-409, Théorème 2 (Tate, Raynaud) and its proof, p. 388 (standing hypotheses 0.1 p. 379, §1.1 p. 381, §3 p. 387; T_p(X), 3.1 p. 388); Fontaine1982HTAbVar in Contrib/OneProof/TatePrints/Rows.lean
 * packet [R7](#packet-r7); label long-pole (statement checks first; Lean only at Mathlib scale); tier T4 (model triage, unreviewed); discussion: [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84).
 * Human readings recorded: none.
@@ -543,6 +521,28 @@ DelignePS.BoutotCarayolPolarizationPrint
 ```
 
 > y3-printed, Boutot-Carayol, Asterisque 196-197 (1991), III, Proposition (1.5), p. 129, over C at U = U(3): every complex QM abelian surface with full level-3 structure has a principal *-polarization (t = mu = 2j + ij), read as a principal Riemann form of type mu (DelignePS.HasPrincipalRiemannMu). One of the five inputs of DelignePSMilne.deligneCanonicalModelY3EveryPrint_of_milne.
+
+### buzzardLemma22Full5
+
+* Bundle field `HDec.HSyn.OpenResearchLeaves89.buzzardLemma22Full5`; kind **published**, strict **LEAF**, strictest **LEAF**; flag: reading at one level, textbook facts known (2026-11-30, revised the same day): LEAF: Buzzard's Lemma 2.2 (pp. 6–7) does not cite Boutot [B]; [B] §11 appears only on p. 3, for the general-base deduction. The gap is Buzzard's own p. 3 claim that the polarization 'extends to characteristic p' and p. 6's 'One can check that this implies that it preserves the principal polarisation … By [M] proposition 17.5 … finite order'. The deferred finite-order step is supplied by textbook facts: finiteness of Aut(A, ι) via the centralizer classification (Mumford, Abelian Varieties, §§19, 21), then Serre's lemma at n = 5 (Milne 1986, Lemma 12.6, Prop. 12.9, Lemma 17.6 and Thm 12.5, or an averaged invariant polarization with Prop. 17.5(b)). Only char k ≠ 5 is used; the row's (30 : k) ≠ 0 is stronger; copies: Buzzard's author copy (sha256 4854cb4a…; its host's robots.txt now answers 403, which RFC 9309 treats as 'unavailable') and Milne 1986, the printed-article scan at jmilne.org (sha256 86259344…, printed = PDF + 102); three lenses on three model families (docs/research/buzzard-lemma22-substitution-readings-1130.md); adversarial AI reading 11-26 (docs/research/y3-adversarial-readings.md, section 8, unit U9; three independent lenses on three model families from the page images of the author's copy (PDF SHA-256 4854cb4adc99fec7eac47596dea86832e2e468f3c80d78726afeb98d2404b915), every quote checked mechanically): fidelity FAITHFUL WITH CAVEATS (MINOR), skeptic and red team FAITHFUL WITH CAVEATS (MAJOR: docstring bridges, now added); no mismatch: direct instance at N = 5, after the stated identifications, of Buzzard (1997) Lemma 2.2, 'Let N >= 4 be an integer prime to d, and let k be an algebraically closed field of either characteristic 0 or of characteristic p prime to Nd. ... Then the only automorphism of (A/k, i) which fixes alpha is the identity', p. 6 of that copy; the Duke typeset text was not compared; LEAF at the maintainer's request (2026-11-27) on this reading.
+* Source: K. Buzzard, Integral models of certain Shimura curves, Duke Math. J. 87 (1997), Def. 1.1 and Lemma 2.2, read in the author's preprint (https://www.ma.imperial.ac.uk/~buzzard/maths/research/papers/shimura.pdf), pp. 3 and 6 of its pagination; Duke pages UNVERIFIED; identifications: Milne 1986 Prop. 20.7 (p. 44 of the author's retyped edition); Voight, Quaternion Algebras, GTM 288, Thm 15.5.5
+* discussion: [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86).
+* Human readings recorded: none.
+* Status: open.
+
+```lean
+Y3Buzzard.BuzzardLemma22Full5
+```
+
+> y3-printed, Buzzard, Duke Math. J. 87 (1997) Lemma 2.2 at N = 5 (author's preprint p. 6):
+> over an algebraically closed field k with (30 : k) != 0, an automorphism of an FEC over Spec k
+> with iota injective, commuting with iota(O), that fixes a point P with a |-> iota(a)P a
+> bijection O/5O -> A[5](k), is the identity. P gives a full level-5 structure (Def. 1.1; A[5]
+> finite etale by Milne 1986 Prop. 20.7, hence constant) whose H-orbit is a V1(5)-structure for
+> every kappa. With milneThm125Pts and the 3-adic argument it proves the fibre rigidity at level
+> 3 (Y3Buzzard.serreRigidityFibreZ30_of_leaves), so serreRigidityLevel3 and Buzzard's
+> polarization (README B-2, B-3) are no longer inputs. One of the eight rows that replace
+> y3FullThreeRepZ30 (Y3Buzzard.y3FullThreeRepZ30_of_printed_xdv15).
 
 ### egaIV1757SmoothNormal
 
@@ -1171,4 +1171,4 @@ ZInQ.Manuscript.PoleS12.HRankTwist.Local.TateThm2
 | cmHeight62 | proof | Claude Code lanes, at Jack's request | yes | https://github.com/Deicyde/diophantine-z-q/pull/252 |
 
 
-<!-- render stamp: claims-free e3a0e8ebe8698f3b, output 23f54e600c57a67c -->
+<!-- render stamp: claims-free 9bee5ff365fa6857, output 92f3156027bbcc49 -->

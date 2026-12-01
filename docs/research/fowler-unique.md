@@ -62,3 +62,9 @@ No new manuscript or source error was found. The prior report records that Cox's
 | L586–587 | gap filled | The separate `cmjDegree` input supplies the singular modulus degree comparison; its order class number now agrees in Lean with the canonical `h(Δ)`. |
 | L588–590 | gap filled | Apply the canonical statement at `n = D`. Lean transports the proper class count for every order of discriminant `Δ` to the function in the print. |
 | L592–593 | OK | The recorded reading confirms the absence of an exceptional-field exclusion; neither the leaf nor its bridge excludes a field. |
+
+## Reading at the one-level standard (2026-11-30)
+
+Since 2026-11-30 the row `fowlerProp27PrintCanonical` is LEAF in the strict column and GLUE in the strictest (docs/one-proof/kinds.tsv).
+
+**Published-proof search for Oesterlé's constant (2026-11-30).** The input is F(d)·log d ≤ 7000·h(−d), with the product omitting the largest prime divisor. Oesterlé's Bourbaki exp. 631 proves an effective, unnamed constant (p. 310) and announces C = 7000 on p. 321 ("on montre (cf. [Oe])"), with [Oe] "à paraître" (p. 322). No separate publication of [Oe] is recorded (zbMATH, OpenAlex, Crossref). Oesterlé, L'Enseignement Math. 34 (1988), is stated "sans démonstrations" (p. 44) and refers back to the Bourbaki exposé (p. 65, n. 1; p. 66). Later works cite exp. 631 for the constant: Watkins, Math. Comp. 73 (2004), pp. 15–16 of the author copy; Gross–Zagier, p. 232 ("see Oesterlé"); Griffin–Ono (1.1). Watkins's 2019 draft proves a stronger estimate only for very large d, and its publication is not verified. No published proof of C ≤ 7000 is known, so the row stays GLUE.
