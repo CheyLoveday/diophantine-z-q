@@ -50,3 +50,7 @@ Strict count of the H part: 5/14 (the strictest reading), 6/13 without the one s
 ## Also used by
 
 The open pull request #232 (`gaudronRemondSec9LowerGR1Weak`, Duke p. 2101) reads the same file (same SHA-256).
+
+## Copy check (2026-11-30)
+
+No arXiv version exists. The authors' copy (art13.pdf, sha256 6d62ddb8…) is unchanged from the version of record, and the argument on p. 2101 stands as rated.

@@ -169,3 +169,7 @@ every λ rests on footnote 1, p. 684, citing the main theorem of Saito, Invent. 
 route uses this row at ℓ = 5 for every level and every weight k ≥ 3, where ℓ ∤ Nk! covers only k ∈ {3, 4} with 5 ∤ N,
 so this print does not supply the row (2026-11-29). Faltings–Jordan appeared in Israel J. Math. 90 (1995) and was not
 read.
+
+## 10. Addendum (2026-11-30): substitute search at the one-level standard
+
+Faltings, Math. Ann. 278, Thm 7 (p. 149), gives the Hodge–Tate property only; its last step rests on two "it is known" claims (p. 149), and Lemma 1** is left to the reader (p. 136). Scholl, Invent. Math. 100, Thm 1.2.4 (p. 421), gives the trace clause but crystallinity only for p ∤ n and p ≥ w. No single print covers the row, and it stays GLUE.

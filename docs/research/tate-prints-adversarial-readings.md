@@ -191,6 +191,8 @@ The printed `V_p(X) = Hom_Z(Z[p⁻¹], X(K̄))` of 3.4 is a larger group than `�
 uses (3.8, p. 393, separates them). Théorème 2 is stated with `T_p(X)`. A typo on p. 379 ("d'ordre divisible par
 pⁿ" for the `pⁿ`-th roots of unity) is unambiguous from the notation `μ_{pⁿ}` and from p. 383.
 
+Astérisque 295, Ch. 1, read line by line (2026-11-30). Since 2026-11-30 the row is LEAF in both columns: both Driebergen citations are proved in Fontaine, Astérisque 295 (docs/one-proof/kinds.tsv). The normalized traces and C^{G_K} = K are proved on pp. 20–23 and C^{H_K} = completion on pp. 17–18; C(i)^{G_L} = 0 follows on pp. 33–38, 44–45 and Lemma 6.4(i), p. 108; the additive H¹ cited on p. 12 is proved as Prop. 2.15, p. 43; no external research result is load-bearing. Lemma 1.12 (p. 20) is compressed but follows from (3) and 1.7; Prop. 1.13 is stated more broadly than its proof, and every use stays within the proved range.
+
 ## 4. What the readings do not establish
 
 * **The evidence stays AI-READ.** No person has read these pages, and OPEN.md's count of human readings does not

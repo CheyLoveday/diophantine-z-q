@@ -87,6 +87,10 @@ Silverberg–Zarhin restate the theorem as their Theorem 3.4 (pp. 405–406), ci
 - Conrad's treatment (Thm 4.2, Prop. 6.5) has the full scope but is in unpublished seminar notes.
 - No lawful print with proof reaches the row at one level. A weakening to perfect residue fields would not help, since Oort's proof would still rest on Raynaud.
 
+Silverberg–Zarhin's proof is a citation of SGA 7, and SGA 7 hasn't been read in a lawful copy; the semistable reduction theorem is a research theorem, so the textbook exemption doesn't cover it.
+
+**Custody search (2026-11-30).** No lawful copy of SGA 7 I exists: it is published only by Springer, and the Société Mathématique de France's re-editions (Documents Mathématiques) cover SGA 1, SGA 2 and SGA 3 I and III only. Other prints cite rather than prove the theorem: Deligne–Mumford, Publ. Math. IHÉS 36, p. 75, and Raynaud, ICM 1970, p. 473, cite SGA 7 IX; Mumford, Compositio Math. 24, gives a construction only; Bosch–Lütkebohmert, Invent. Math. 78, Thm 8.2, is rigid-analytic only. Oort, Manuscripta Math. 11 (1974), Thm 4.1 and Cor. 4.2 (pp. 192–196), prove stable reduction over K(A[ℓ]) for ℓ > 2g + 1 over perfect residue fields, but the orthogonality theorem Thm 3.1 (pp. 181–191) cites Raynaud, LNM 119, a research citation with no lawful copy, so narrowing the row to perfect residue fields would not make it LEAF. Bosch–Lütkebohmert (Topology 30) and Artin–Winters (Topology 10) were not fetched (Elsevier only). The row is not pursued further unless a lawful copy of SGA 7 or of Raynaud, LNM 119, appears.
+
 ## 3. `afConradThm514` (Conrad, Theorem 5.14)
 
 The three lenses read the statement as first written (`AfConradShimura.lean`, SHA-256 `add144816fef0416d2a3f6fee19078a81bbae7f1e0b893ee67117e8df3a7c420`). The final text, at `e13af8719` (SHA-256 `e4e8fcba9ec79329589f9c9a41b0b8e7d1c6c847b73164412f5b0635a6522a0a`), changes how the polynomial and Mathlib's instance arguments are written. A fourth reading compared the two texts and found them **equivalent and exact**. The final text compiles in the hosted discharge check: `afCharpolyDS965_of_conrad` assumes only `AfConradThm514`, with the standard axioms.
@@ -170,6 +174,8 @@ The print:
 **Height reading steps.** These are as for `gaudronRemondThm14GR1`:
 - commutativity and the global-sections lattice are proved (#234, #237, #240);
 - the definitional reading is closed in Lean too: the sheaf of relative differentials, its pullback and top exterior power (#260, #264), and the comparison with Ω_{X/S} (HeightModelM5.isIso_omegaCompare, #270).
+
+**Re-sourcing search at the one-level standard (2026-11-30).** Since 2026-11-30 the row is LEAF in the strict column and GLUE in the strictest, the residual being Bost, Duke Math. J. 82, §4.3, Thm 4.10 (research, no lawful copy) (docs/one-proof/kinds.tsv); this supersedes the residual given in §5. The row needs −(3/2)g ≤ h_F (Faltings' (i/2)^g normalization). Bost's Bourbaki exposé 795 states only an unnamed constant and sends the general case to Duke 82 (§4.3). Gaudron–Rémond, Comment. Math. Helv. 89, appendix §8 (Thm 8.1, Cor. 8.4) prints a proof giving h_F ≥ −(g/2)·log(2π²), but it rests on Duke 82 §4.3 (Moret-Bailly models), Thm 4.10(ii) and Thm 4.10(v) (the slope formula, needed for semi-stable Néron models), and on Raynaud's Manin–Mumford theorem. Moret-Bailly's published work covers the slope formula only for good reduction (Compositio 75, Thm 3.3); Pinceaux de variétés abéliennes (Astérisque 129) gives the algebraic key formula over semi-stable models (VIII 1.3, App. 1 Thm 2.1) but announces the archimedean norm without proof (p. 191), extends only powers L^{⊗N} on the Néron model (III 4.4), and leaves the height properties to the reader (III 4.4.1). Autissier and Pazuki cite Bost. No lawful print covers the row at one level.
 
 ## 5. Ratings
 
