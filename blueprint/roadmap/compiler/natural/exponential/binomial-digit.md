@@ -9,9 +9,7 @@ For natural numbers $C,N,K$ the following are equivalent:
 
 In particular, with $\beta=2^{N+1}$, the $K$-th base-$\beta$ digit of $(1+\beta)^N$ is
 $\binom NK$, including the cases $N=0$, $K=0$ and $K>N$. In the compiler the three powers are
-power macros and the witnesses are introduced in the order $\beta,\tau,\pi,q,r$
-(`binomial_base`, `binomial_total`, `binomial_place`, `binomial_quotient`,
-`binomial_remainder`).
+power macros and the witnesses are introduced in the order $\beta,\tau,\pi,q,r$.
 
 **Proof sketch.** Each $\binom Nj\le2^N<\beta$, so the binomial theorem
 $(1+\beta)^N=\sum_{j\le N}\binom Nj\beta^j$ is the base-$\beta$ expansion of $\tau$, with digit

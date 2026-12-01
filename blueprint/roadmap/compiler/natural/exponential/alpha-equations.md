@@ -13,8 +13,7 @@ means $p=q$), and $p\mid q$ is divisibility in $\mathbb N$.
 The compiler emits this system as the alpha macro: each strict inequality, divisibility
 and congruence is replaced by an equation with fresh natural witnesses (see the
 equational gadgets), and the macro introduces its eight witnesses in the order
-$r,s,t,u,v,w,x,y$. The conditions are exactly those of `Exp_Matrices.alpha_equations` in
-the AFP development, with $a=X$ and $c=N$; equation order and the orientation of each
+$r,s,t,u,v,w,x,y$. The conditions are exactly the alpha equations of the AFP development, with $a=X$ and $c=N$; equation order and the orientation of each
 equality are immaterial.
 
 This is a definition.

@@ -8,7 +8,7 @@ For natural numbers $z,x,y$ the following are equivalent:
 
 In the compiler, each of the three disjointness conditions is the orthogonality macro
 ($\binom{p+q}p$ odd, through the binomial-digit gadget and an odd-witness equation), and
-the witnesses are introduced in the order $a,b$ (`and_left_only`, `and_right_only`).
+the witnesses are introduced in the order $a,b$.
 
 **Proof sketch.** (1)$\Rightarrow$(2): disjointness makes the additions carry-free, so
 $x=z\mathbin{\mathrm{OR}}a$ and $y=z\mathbin{\mathrm{OR}}b$, and with $z,a,b$ pairwise disjoint,
