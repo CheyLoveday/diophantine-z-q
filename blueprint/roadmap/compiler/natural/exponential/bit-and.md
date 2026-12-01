@@ -16,6 +16,10 @@ $(z\mathbin{\mathrm{OR}}a)\mathbin{\mathrm{AND}}(z\mathbin{\mathrm{OR}}b)=z$. (2
 $a=x-z$ and $b=y-z$, the bit differences $x\mathbin{\mathrm{AND\,NOT}}y$ and
 $y\mathbin{\mathrm{AND\,NOT}}x$; they are disjoint from $z$ and from each other.
 
+## Lean
+
+The compiler's witness names, in order: `and_left_only`, `and_right_only`.
+
 ## Depends on
 
 None.

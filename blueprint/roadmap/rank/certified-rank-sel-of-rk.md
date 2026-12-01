@@ -14,6 +14,11 @@ order. RK9 then makes the x-form of every covering $D_{a',b'}$, $(a',b')\in\math
 hold over $\mathbb Q$, which is the conclusion of CR₃^Sel. Mordell–Weil for the congruent number
 curves supplies the assumption, which gives the implication without it.
 
+## Lean
+
+Removed from this fork's main with the congruent-number route and kept at the tag `route-k-final`:
+`ZInQ.RouteK.Rank.certifiedRankSel_of_certifiedRankRk'`.
+
 ## Depends on
 
 - [The certified rank hypothesis in positive-rank form](certified-rank-rk.md)

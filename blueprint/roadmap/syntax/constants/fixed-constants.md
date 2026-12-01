@@ -38,6 +38,29 @@ size chapter bounds them symbolically.
 
 This is a definition.
 
+## Names in the saved specification
+
+| Constant | Saved specification |
+| --- | --- |
+| $P_s$ | `P0` |
+| $W$ | `W` |
+| $H_{\rm cat}$ | `Hproduct` |
+| $H_{\max}$ | `Hmax` |
+| $N_s$ | `Ns` |
+| $M_0$ | `M` |
+| $c_*$ | `cstar` |
+| $\ell$ | `ell` |
+| $F$ | `F` |
+| $D$ | `D` |
+| $G_0$ | `G0` |
+| $E_0$ | `E0` |
+| $R$ | `R` |
+| $Q$ | `Q` |
+| $B_{\rm cm}$ | `Bcm` |
+| $C_{\rm cm}$ | `Ccm` |
+| $A_{\rm ht}$ | `Aheight` |
+| $T$ | `T` |
+
 ## Depends on
 
 - [Fixed integer expressions](fixed-integer-expressions.md)

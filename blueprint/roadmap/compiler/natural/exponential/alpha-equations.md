@@ -18,6 +18,10 @@ equality are immaterial.
 
 This is a definition.
 
+## Lean
+
+The AFP development states these conditions as `Exp_Matrices.alpha_equations`.
+
 ## Depends on
 
 None.

@@ -18,6 +18,11 @@ $q,r$ with $C<\beta$, $r<\pi$ and $\tau=\pi(\beta q+C)+r$ is equivalent to
 $C=\lfloor\tau/\pi\rfloor\bmod\beta$ (uniqueness of division with remainder, twice). Hence
 $C$ is the digit at place $K$.
 
+## Lean
+
+The compiler's witness names, in order: `binomial_base`, `binomial_total`, `binomial_place`,
+`binomial_quotient`, `binomial_remainder`.
+
 ## Depends on
 
 None.

@@ -17,6 +17,10 @@ The third branch is the AFP development's representation of exponentiation.
 
 This is a definition.
 
+## Lean
+
+The third branch is `Exponential_Relation.exp_repr` of the AFP development.
+
 ## Depends on
 
 - [The alpha formula](alpha-equations.md)

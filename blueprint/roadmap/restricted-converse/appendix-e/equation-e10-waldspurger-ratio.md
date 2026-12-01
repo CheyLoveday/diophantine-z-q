@@ -31,6 +31,11 @@ modularity.
 
 In the Lean proof of Theorem 5.3 this theorem is not used.
 
+## Lean
+
+The assumed corollary is the hypothesis `WaldspurgerCor2` and Theorem A is `PoleS12.BCDTThmA`; the
+convergence hypothesis `HasseConvergence` is proved as `Hasse.hasseConvergence_proved`.
+
 ## Depends on
 
 - [The cited results](../printed-results.md)

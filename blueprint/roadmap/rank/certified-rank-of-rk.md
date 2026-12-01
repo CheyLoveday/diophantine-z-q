@@ -11,6 +11,11 @@ for every natural number $d\ne0$.
 through Proposition 0. Mordell–Weil for the congruent number curves supplies the assumption, which
 gives the implication without it.
 
+## Lean
+
+Removed from this fork's main with the congruent-number route and kept at the tag `route-k-final`:
+`ZInQ.RouteK.Rank.certifiedRank_of_certifiedRankRk'`.
+
 ## Depends on
 
 - [The certified rank hypothesis in positive-rank form](certified-rank-rk.md)

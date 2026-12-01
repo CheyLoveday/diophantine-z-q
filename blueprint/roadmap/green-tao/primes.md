@@ -22,6 +22,13 @@ progressions weighted by $f$; the diagonal progressions are negligible, so some 
 nonzero difference has positive weight at every term, and a short-interval lift turns it into a
 progression of primes. Lengths $k\le2$ come from the progression $2,3$.
 
+## Lean
+
+The proof is directory `green-tao/` of Vilin97/Autoformalization at commit
+`0dc67d87416c19690dd641a178ada32cca95c651`, submitted to the lean-eval target `green_tao`, and vendored
+under `ThirdParty/GreenTao/` with its license and `NOTICE.md`. `ZInQ.ContainsArbitraryAPs` and
+`LeanEval.NumberTheory.ContainsArbitraryAPs` have the same definition.
+
 ## Depends on
 
 - [Szemerédi's theorem in the primes](dense-form.md)
