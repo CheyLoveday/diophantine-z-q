@@ -3,6 +3,16 @@
 One line per decision: date, what was decided, and where (issue, pull request or comment). Newest first. A decision
 that replaces an older one says so, and the older line stays.
 
+- 2026-12-01 (delegated): Substitute prints. A step that a row's own source announces or asserts without proof is closed
+  when a lawful refereed print states and proves exactly that step under the source's hypotheses, or when it is a
+  standard textbook fact identified by standard numbering. The substitute is then read as a cited source, one level
+  down. The row's source need not cite it. A substitute that does not prove exactly the case used does not close the
+  step: for `dsThm966Printed`, Scholl 1990, Thm 1.2.4(i), is proved only by "a standard method", so the row stays GLUE.
+  Applied to `buzzardLemma22Full5` (textbook facts supply Buzzard's assertions on pp. 3 and 6) and, in the restricted
+  converse's records, to `NekovarProp788ii` (Nekovář's announced comparison 9.2.1 is closed by Milne, ADT II.2.9). This
+  refines the Reading standard of 2026-11-30, under which a step announced without proof makes the row GLUE: once closed
+  in this way, it no longer does. Where: rulings of the integrating AI agent under the maintainer's delegation,
+  2026-12-01.
 - 2026-11-30 (delegated): Re-root of `raynaudLNM119Normal` (design B) dropped. Replacing the universal-abelian-scheme
   descent by the curve quotient X₃₅/G₅ plus a valuative-criterion good-reduction argument (with Serre–Tate 1968, Cor.
   2(b)) serves the integral readers of `Y3FullThreeRepZ30` but not its generic-fibre fine-moduli readers
