@@ -374,3 +374,12 @@ in rating detail.
   a local compatibility between the Kummer maps and local duality that the book does not print (Paper III, Lemma 3.1).
   So residual 1 narrows, from Paper III to Lemma 6.15, Theorem 4.10(b) and that compatibility, but does not clear.
 - **Rating unchanged:** strict LEAF, strictest GLUE.
+
+## 15. Addendum (2026-11-30): substitute search at the one-level standard
+
+The row stays GLUE, with no lawful substitute. It needs an alternating biadditive pairing l on Ш(E) with values in ℚ/ℤ and the one-directional m-criterion in its second slot (existential, no finiteness).
+- **Flach**, J. reine angew. Math. 412 (1990). Thm 1 (p. 117) is perfect on ℓ-primary parts under his hypothesis (*). Thm 2 (p. 120) gives antisymmetry only ("square for l ≠ 2"), so the 2-primary part is not alternating. P. 119 also has an "as can be checked" step (via ADT I §4), and the self-orthogonality of W_v cites Bloch–Kato, then a preprint.
+- **Poonen–Stoll**, Ann. of Math. 150 (1999), author copy. They prove alternation (Thm 5, p. 10; Cor. 7, p. 11; p. 14 for g = 1) for the homogeneous-space pairing defined through ADT Rem. 6.11, but cite nondegeneracy (Cassels IV; Tate, ICM) and give no m-criterion.
+- **Tate**, ICM 1962 (pp. 288–295). An announcement that attributes Thms 3.2 and 3.3 to Cassels IV, without proofs.
+
+Combining these would be an outline: Flach's Thm 1, an unprinted identification of Flach's pairing with Poonen–Stoll's, Poonen–Stoll's "One checks" propositions 32–34, and Thm 5.
