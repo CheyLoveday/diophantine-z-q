@@ -24,9 +24,10 @@ in the reduction of Theorem 5.3 the proposition is used in the form `F3Target` o
 through `f3Target_of`, whose further hypotheses are the Kummer sequence in rank zero (`KummerCorankZero`),
 the existence of root numbers (`RootNumberExists`), the normalization of $L_*$ (`LstarTarget`), the
 support and prepared-filter specifications (`SupportSpec`, `PreparedSpec`), the auxiliary factor
-(`AuxFactor`) and (3.3b) (`EvenUpper33b`). The manuscript prepares a seed for every total type, which
-is false at negative types of root number $-1$. The condition $k'\equiv1\pmod8$ excludes the fields
-with extra units.
+(`AuxFactor`) and (3.3b) (`EvenUpper33b`). The manuscript prepares a seed for every total type; the Lean
+development asks for unit seeds only at the prepared total types, since its docstrings note that the
+manuscript's claim is false at negative types of root number $-1$. The condition $k'\equiv1\pmod8$
+excludes the fields with extra units.
 
 **Proof sketch.** The dummies are fixed before $h$. For given $h$ and $X$, realize them by the product
 $a$, absorb $h$ and $a$ into the curve, and apply the even case of [Proposition
