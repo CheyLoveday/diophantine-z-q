@@ -193,12 +193,13 @@ Stoll, who report Cassels's theorem without proof, to Cassels's paper; the two s
 count did not change.
 
 All of the nine but `hRC`, the manuscript's own theorem, are rated published theorems; docs/one-proof/OPEN.md gives each
-one's strict and strictest rating. The strictest reading of `hCT` notes that Cassels's Paper III and Lang–Tate, which
-the proof cites, were not read, and that class field theory is cited as well known; the step that the print leaves
-implicit ("It now readily follows", p. 105) is a Lean theorem (`ZInQ.CasselsIV.Readily.cassels_thm11_criterion`, fork
-PR #324). The ratings of `hCT` and of the seven were made by AI agents under the maintainer's delegation
-(docs/DECISIONS.md), as the rated_by column of docs/one-proof/kinds.tsv records; the readings are AI readings, and no
-human reading is recorded for any of the nine. Fork PR #110 reduces Theorem 5.3 in Lean to step-level hypotheses along
+one's strict and strictest rating. `hCT` is LEAF at the one-level standard: Cassels's paper was read in full, and the
+steps it leaves to his Paper III are supplied by Milne's Arithmetic Duality Theorems
+(docs/research/hct-one-level-reading.md); the step that the print leaves implicit ("It now readily follows", p. 105) is
+a Lean theorem (`ZInQ.CasselsIV.Readily.cassels_thm11_criterion`, fork PR #324). The ratings of `hCT` and of the seven
+were made by AI agents under the maintainer's delegation (docs/DECISIONS.md), as the rated_by column of
+docs/one-proof/kinds.tsv records; the readings are AI readings, and no human reading is recorded for any of the nine.
+Fork PR #110 reduces Theorem 5.3 in Lean to step-level hypotheses along
 the manuscript's Sections 7–9 and Appendices E–G (`ZInQ.Manuscript.RC.Wiring.restrictedConverseGenuine_of_leaves`);
 `frozenTarget` still takes it as one hypothesis, because some of those steps still state their conclusions directly.
 Appendix E, which supplies the even scalar (3.2) that those steps use, is in Lean on main

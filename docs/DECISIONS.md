@@ -3,6 +3,10 @@
 One line per decision: date, what was decided, and where (issue, pull request or comment). Newest first. A decision
 that replaces an older one says so, and the older line stays.
 
+- 2026-12-02 (delegated): One-step repairs inside a read proof, scope. The rule of 2026-12-01 also covers a single step
+  that a read proof gives only by analogy ("similar"), when the replacement spells out that analogy from read results
+  and textbook facts; applied to `milneThm71Projective` (Milne, Abelian varieties, Thm 7.1, p. 114, tangent separation).
+  Where: rulings of the integrating AI agent under the maintainer's delegation, 2026-12-02.
 - 2026-12-01 (delegated): One-step repairs inside a read proof. When a proof is read in a lawful copy and a single
   load-bearing step of it rests on a justification that is not read, that step may be replaced by a short argument from
   read or LEAF results and standard textbook facts, provided all three lenses verify the replacement against the
