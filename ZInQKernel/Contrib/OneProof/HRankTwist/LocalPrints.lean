@@ -91,7 +91,9 @@ unramified quadratic character of `G_p` if `E` has non-split multiplicative redu
 be the trivial character if `E` has split multiplicative reduction. Then (a)
 `ρ_{E,ℓ}|_{G_p} ∼ (ε_ℓ ∗; 0 1) ⊗ δ`, and if `ℓ ≠ p` then `m_p(ρ_{E,ℓ}) = 1`.* [(b) on p. 57 and
 (c), (d) on p. 58 omitted]"
-Conventions: p. 50 (`ε_ℓ`, `Frob_p` arithmetic, `I_p`, the upper filtration `I_p^u`); p. 54:
+Conventions: p. 50 (`ε_ℓ`, `Frob_p` arithmetic, `I_p`); the upper filtration `I_p^u` (introduced
+on pp. 50–51; p. 51 gives its range and properties and refers to Serre, *Corps locaux*,
+Ch. IV, §3, for its definition); p. 54:
 "If `p ≠ ℓ` then we define the conductor, `m_p(ρ)`, of `ρ` at `p` by
 `m_p(ρ) = ∫_{−1}^∞ codim ρ^{I_p^u} du = codim ρ^{I_p} + ∫_0^∞ codim ρ^{I_p^u} du`"; p. 56:
 "`T_ℓ E = lim← E[ℓⁿ](ℚ̄)` […] so we get a representation (defined up to conjugation)
@@ -99,7 +101,12 @@ Conventions: p. 50 (`ε_ℓ`, `Frob_p` arithmetic, `I_p`, the upper filtration `
 
 Formalized: clause (a), both parts; clauses (b), (c), (d) (the mod `ℓ` statement with the Tate
 period on p. 57, and the unramifiedness criterion for `ρ̄_{E,ℓ}` and the finite flat group scheme
-on p. 58) are dropped as a stated reading step (as for R1); `q` enters only (b). Reading
+on p. 58) are dropped as a stated reading step (as for R1). `q` does not appear in the
+formalized conclusion (of the printed clauses, only (b) uses it), but it is essential to the
+proof of (a): the sketch on p. 58 starts from Tate's `E(ℚ̄_p) ≅ (ℚ̄_p^×/q^ℤ)(δ)` as
+`G_p`-modules, and, for the conductor clause, `v_p(q) > 0` (`q ∈ pℤ_p`, p. 20) is what makes
+`I_p` act non-trivially on `T_ℓ E` when `ℓ ≠ p` (through the Kummer character of `q`), so that
+`codim ρ^{I_p} = 1`. Reading
 steps: (i) `E/ℚ`
 is a Weierstrass equation that is minimal at `p` (Mathlib's `HasMultiplicativeReduction` over
 `ℤ_p` includes `IsMinimal`); the print speaks of the curve, and `ρ_{E,ℓ}` does not depend on the
@@ -352,9 +359,13 @@ Reading steps: (i) **`Γ₀` ↔ `Γ₁`**: a newform on `Γ₀(m)` in A–L's s
 eigenbasis of `C⁺(m)` ⊂ `S_{2k}(Γ₀(m))`, p. 145, normalised `a(1) = 1` by (4.1), p. 146) is read
 as a Tau Ceti `Newform m (2 * k)` with trivial character `χ = 1`: a cusp form on `Γ₁(m)` that is
 invariant under every diamond operator (hence a form on `Γ₀(m)`), lies in the Petersson
-complement of the `Γ₁(m)` old space, is a Hecke eigenvector away from `m` and has `a(1) = 1`;
-the reader must accept that `C⁺(m)` is the trivial-character part of the `Γ₁(m)` new space
-(Atkin–Lehner–Li), as for the A–L rows of `HRankTwist.Prints`; (ii) **operators**: under that
+complement of the `Γ₁(m)` old space, is a Hecke eigenvector away from `m` and has `a(1) = 1`.
+This reading needs no Atkin–Lehner–Li: with `χ = 1`, the Tau Ceti newform `F` is a `Γ₀(m)`
+form; A–L's old space `C⁻(m)` (p. 145) lies in the span of the level raises from proper levels;
+the library's new space is the Petersson complement of that span, so `F` lies in `C⁺(m)`, since
+the two Petersson products differ only by a positive index factor; A–L's Lemma 21 (p. 146) and
+the normalisation `a(1) = 1` of (4.1) then make `F` a newform in A–L's sense;
+(ii) **operators**: under that
 match `T_p` and `U_q` are `heckeTCuspNat` and `heckeUCuspNat`, whose actions on `q`-expansions are
 A–L's (3.1), p. 141 (`f | T_p = ∑ {a(np) + p^{2k−1} a(n/p)} xⁿ`, `f | U_q = ∑ a(nq) xⁿ`), through
 `heckeTCuspNat_eq_smul_iff_forall_qExpansion_coeff_prime_mul` (trivial character) and
@@ -408,9 +419,11 @@ where `f_{E/k}(X) = det(1 − πX) = 1 − (Tr π)X + qX² = (1 − πX)(1 − �
 Formalized: both clauses of Theorem 2 and the identity `det(1 − πX) = 1 − (Tr π)X + qX²` of
 (28) (a display in the text after the theorem, not part of it). Reading steps: (i) **`π` on
 `T_l`**: the endomorphism `π_l` of `T_l(E)` is the action of the arithmetic Frobenius
-`σ_q ∈ Gal(k̄/k)`, `σ_q(x) = x^q` (Tate, Invent. Math. 2 (1966), p. 138: "The effect of `π` on
-`A(k̄)`, and therefore on `V_l(A)`, is the same as that of the Frobenius automorphism of `k̄/k`"),
-through Tau Ceti's `tateModuleGaloisRepresentation`; (ii) `T_l(E) = lim E_{lⁿ}(k_s)` is taken
+`σ_q ∈ Gal(k̄/k)`, `σ_q(x) = x^q`, through Tau Ceti's `tateModuleGaloisRepresentation`. This is
+definitional: p. 187 (quoted above) defines `π_{E/k}` by the coordinate map `x ↦ x^q`, so `π` and
+`σ_q` agree on `E(k̄)`, hence on `T_l(E)`, and the hypothesis `σ x = x ^ Fintype.card k` fixes the
+direction (`σ_q`, not its inverse); cf. Tate, Invent. Math. 2 (1966), p. 138;
+(ii) `T_l(E) = lim E_{lⁿ}(k_s)` is taken
 over `k̄ = AlgebraicClosure k` (`k` finite, so `k_s = k̄`), for `l ≠ char k` (`(l : k) ≠ 0`);
 (iii) trace and `det(1 − πX)` are those of the matrix of `π_l` in any `ℤ_l`-basis (as printed,
 independent of the basis), `det(1 − πX)` being Mathlib's `Matrix.charpolyRev`; (iv) (26) is read
