@@ -97,4 +97,9 @@ theorem nosInertiaTwoPower_proved {ℓ : ℕ} [(Ecurve ℓ).IsElliptic]
   nosInertiaTwoPower_of_divTowers hls hadm (fun K _ _ =>
     divTowersUnramifiedGoodOdd_proved ((Ecurve ℓ).baseChange K))
 
+#print axioms divTowersUnramifiedGoodOdd_proved
+#print axioms divTowersUnramifiedGoodOdd_at_admissible
+#print axioms kummerUnramifiedGoodOdd_proved
+#print axioms nosInertiaTwoPower_proved
+
 end ZInQ.Contrib.OneProof.Ms7Mx.G3
