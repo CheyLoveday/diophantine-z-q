@@ -1,4 +1,4 @@
-import ZInQKernel.OneProof.H.TailZ118
+import ZInQKernel.OneProof.H.TailZ119
 import ZInQKernel.MainGreenTao
 import ZInQKernel.Contrib.OneProof.DeRhamRange
 import ZInQKernel.Contrib.OneProof.PoleCompletenessFromRCGenuineFinal
@@ -399,6 +399,14 @@ name and its type changes; `HRankV1.poleCompleteness_of_rows_casselsIV` proves p
 the form printed by Poonen and Stoll (`Contrib/OneProof/CasselsIV/Glue.lean`). The two statements are
 incomparable, so the count is unchanged (38 assumptions).
 
+The abproj fold (`TailZ119`, `OneProof/H/AbProjChain.lean`) removes the research fields
+`egaIV1757SmoothNormal` (EGA IV (17.5.7)) and `raynaudLNM119Normal` (Raynaud, LNM 119, Ch. XI) with no
+new leaf. The chain read them only as two arguments of
+`Y3Buzzard.SmoothNormal.y3FullThreeRepZ30_of_printed_raynaud`; `y3FullThreeRepZ30` now comes from the
+seven printed rows by `Y3Buzzard.AbProj.y3FullThreeRepZ30_of_printed_abproj_final`, the
+abelian-projective route of `Contrib/OneProof/AbelianProjective/`. `OpenResearchLeaves90` is the new
+generation and `HDec.HSyn.sixContactMin_of_open112` the new top (38 → 36 assumptions).
+
 The hypotheses of `frozenTarget` are therefore exactly the open statements. Discharging one means replacing a field or
 hypothesis by its proof; the theorem's statement then loses that hypothesis.
 -/
@@ -414,7 +422,7 @@ Atkin–Lehner's Theorem 3, Tate's Theorem 2 of 1974; Serre's 1972 trace formula
 Pole completeness (Theorem 5.2) uses Theorem 5.3, Cassels's theorem, the seven printed inputs and the research
 bundle's `carayolThmAFrob`. -/
 theorem _root_.ZInQ.OneProof.frozenTarget
-    (r : HDec.HSyn.OpenResearchLeaves89) (t : HDec.HSyn.OpenTextbookLeaves18) (l : HDec.HSyn.OpenAddedLeaves31)
+    (r : HDec.HSyn.OpenResearchLeaves90) (t : HDec.HSyn.OpenTextbookLeaves18) (l : HDec.HSyn.OpenAddedLeaves31)
     (hRC : ZInQ.Manuscript.SelmerTwoPower.RestrictedConverseGenuine)
     (hCT : ZInQ.Manuscript.SelmerTwoPower.CasselsIVThm11Elliptic)
     (bcdtThmAPrinted : ZInQ.Manuscript.PoleS12.HRankTwist.BCDT.BCDTThmAPrinted)
@@ -426,7 +434,7 @@ theorem _root_.ZInQ.OneProof.frozenTarget
     (tate1974Thm2 : ZInQ.Manuscript.PoleS12.HRankTwist.Local.TateThm2) :
     ZInQ.FrozenTarget :=
   ZInQ.exists_bounded_integer_polynomial_defining_integers_of_sixContactMin_poleCompleteness
-    (HDec.HSyn.sixContactMin_of_open111 r t l)
+    (HDec.HSyn.sixContactMin_of_open112 r t l)
     (ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV bcdtThmAPrinted gzThm73NonTorsionAtLevel
       ddtProp212a serre1972Sec56a ddtThm31ae alThm3
       (ZInQ.SerreTate.TraceB.traceB_serre1972Sec41Rem2_of_tateThm2 tate1974Thm2) tate1974Thm2 r.carayolThmAFrob
