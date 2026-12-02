@@ -1,19 +1,19 @@
-# The minimal height hypothesis from twenty-nine statements
+# The minimal height hypothesis from twenty-seven statements
 
 The [minimal height hypothesis](../multiplication/certificate/six-contact-min.md) follows from the
-twenty-nine statements of this chapter taken together: theorems from the literature, grouped by the
+twenty-seven statements of this chapter taken together: theorems from the literature, grouped by the
 theory they come from ([Shimura curves of discriminant 6](shimura-curves/README.md),
 [complex multiplication](cm-fibres/README.md), [abelian varieties](abelian-varieties/README.md),
 [Néron models, semistable reduction and monodromy](neron-models/README.md),
 [Faltings 1983 and Faltings heights](heights/README.md),
 [p-adic Hodge theory](p-adic-hodge/README.md),
-[Galois representations of modular forms](modular-galois/README.md)). Of the twenty-nine statements
-from the literature, twenty-six are published statements, some of them specialized or weakened; and
+[Galois representations of modular forms](modular-galois/README.md)). Of the twenty-seven statements
+from the literature, twenty-four are published statements, some of them specialized or weakened; and
 three are consequences of published theorems, which take further theorems to reach from the print.
 The project's strict convention, which counts a published statement only once its reading against
-the print and its review are complete and find it in its printed form, counts twenty-one of the
-twenty-nine as published (twenty-five without the strictest reading of four flagged statements).
-None of the twenty-nine is proved here.
+the print and its review are complete and find it in its printed form, counts twelve of the
+twenty-seven as published (twenty without the strictest reading of eight flagged statements). None
+of the twenty-seven is proved here.
 
 The proof follows the manuscript's proof of its Theorem 4.1 at the one instance the main theorem
 uses, which the project has split into named steps, each proved from these statements and the steps
@@ -46,8 +46,6 @@ height hypothesis.
 - [An automorphism fixing a full level-5 structure is the identity](shimura-curves/buzzard-lemma-2-2-level-5.md)
 - [Endomorphisms agreeing on l-power torsion are equal](abelian-varieties/milne-tate-module-injectivity.md)
 - [Morphisms of abelian schemes fixing zero are homomorphisms](abelian-varieties/milne-zero-preserving-homomorphism.md)
-- [A scheme smooth over a normal base is normal](shimura-curves/smooth-over-normal-is-normal.md)
-- [Abelian schemes over a normal base are projective](abelian-varieties/abelian-schemes-over-normal-bases-are-projective.md)
 - [Multiplication by 5 on an abelian scheme is finite étale](abelian-varieties/milne-multiplication-by-5.md)
 - [Complex abelian surfaces with quaternionic multiplication, in lattice form](shimura-curves/complex-qm-abelian-surfaces-voight.md)
 - [Complex QM abelian surfaces carry a compatible principal polarization](shimura-curves/principal-polarization-qm-surfaces.md)

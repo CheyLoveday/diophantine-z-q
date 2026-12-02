@@ -10,7 +10,7 @@ web access (`docs/research/locators.md`) read some of them, as marked; the other
 
 ## The decomposition
 
-The minimal height hypothesis is proved from the twenty-nine statements of the chapter in the
+The minimal height hypothesis is proved from the twenty-seven statements of the chapter in the
 project's assembly of the proof of the manuscript's Theorem 4.1; the trust assessment of that proof
 is the project-authored note `docs/research/h-trust.md`.
 
@@ -136,21 +136,6 @@ Springer (1986), Corollary 20.2(a) and Proposition 20.1, read in the author's re
 there); K.-W. Lan, *Arithmetic compactifications of PEL-type Shimura varieties*, Harvard thesis
 (2008), Corollary 1.3.1.6. The pages of the 1986 printing are unverified, and Mumford's corollary
 was not read.
-
-## EGA IV 17.5.7
-
-A. Grothendieck, *Éléments de géométrie algébrique IV, Étude locale des schémas et des morphismes de
-schémas (quatrième partie)*, Publ. Math. IHÉS 32 (1967), Proposition (17.5.7), p. 70, with (17.1.1),
-(17.1.2), (17.1.6), (17.3.1) and (17.3.7), pp. 56–62; EGA I, Publ. Math. IHÉS 4 (1960), (4.1.4), p.
-37; EGA IV₂, Publ. Math. IHÉS 24 (1965), (5.8.6) and (5.13.5), pp. 108 and 133.
-
-## Raynaud LNM 119 XI 1.4
-
-M. Raynaud, *Faisceaux amples sur les schémas en groupes et les espaces homogènes*, Lecture Notes in
-Mathematics 119, Springer (1970), Chapter XI, §1, p. 159, and Chapter XII, p. 185, not read in a
-lawful copy (the publisher's preview read on 2026-11-27 is withdrawn); A. Grothendieck, EGA II,
-Publ. Math. IHÉS 8 (1961), (4.1.1), (5.1.1)–(5.1.2) and (5.5.1)–(5.5.6), pp. 71, 94 and 103–105; EGA
-IV₂, Publ. Math. IHÉS 24 (1965), (5.13.5), p. 133.
 
 ## Milne Prop 20.7 at n = 5
 
