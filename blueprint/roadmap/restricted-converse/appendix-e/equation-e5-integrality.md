@@ -25,9 +25,7 @@ Proposition 7.2 does not use.
 $(\mathbb Z/2^e)((t))$, so $2^e$ divides every coefficient of $g$ and $u\in\Lambda$.
 
 The Lean proof of [Proposition 7.2](../section-7/proposition-7-2-even-scalar.md) uses `E5_coefficientwise`
-for the clearing clause of (3.2). In the Lean proof of Theorem 5.3 none of these theorems is used:
-(3.2) enters as a clause of the field `PreLeaves.even_upper` of
-[the remaining hypotheses](../remaining-hypotheses.md).
+for the clearing clause of (3.2). In the Lean proof of Theorem 5.3 none of these theorems is used.
 
 ## Depends on
 

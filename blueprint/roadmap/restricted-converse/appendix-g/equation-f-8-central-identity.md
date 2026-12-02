@@ -2,8 +2,7 @@
 
 Let $b\ge1$, let $\widetilde u_x(0)\in\mathbb Q_2$ be the values at $t=0$ of the coefficient data at the
 addresses $x\in\mathbb F_2^b$, and let $u_{{\rm prim},x}(0)$, $e_x\in\mathbb Q_2$ and integers $\nu(x)$ be
-given. Assume, at every $x\ne0$ (the reduction derives (4.6) from the field `PostLeaves.calibration`,
-ELLIOT with PRINT and GLUE, and (4.7) from `PostLeaves.common_coordinate`, ELLIOT):
+given. Assume, at every $x\ne0$:
 
 - (4.6) of Section 8 for the primitive coordinate: $u_{{\rm prim},x}(0)\ne0$ and
   $v_2u_{{\rm prim},x}(0)=\nu(x)$;

@@ -39,11 +39,10 @@ axioms for the Weil index and the Hilbert symbol: (O.5a) is `Visibility.O5a_tern
 $a\mapsto\alpha(a)(a,\det Q)$ (`Visibility.eigenCharacter`), not as an eigenvalue of the theta
 multiplier. None of these is an input of the theorem.
 
-This theorem is not on the path of the reduction of Theorem 5.3. There the theta side is a field of
-`PreLeaves.odd_staged` in [the remaining hypotheses](../remaining-hypotheses.md), over a separate finite
-model of (O.4) (`Visibility.ThetaStage`, with the sum `Visibility.thetaCoeff`), and the odd stage
-source is read through the trace models of `PostLeaves.address`. The two models are identified only
-through `ThetaCoeff.Lift`, which pairs an `AppF.ThetaStage` with a `Visibility.ThetaStage` and reduces
+This theorem is not on the path of the reduction of Theorem 5.3. There the theta side is over a
+separate finite model of (O.4) (`Visibility.ThetaStage`, with the sum `Visibility.thetaCoeff`), and the
+odd stage source is read through trace models. The two models are identified only through
+`ThetaCoeff.Lift`, which pairs an `AppF.ThetaStage` with a `Visibility.ThetaStage` and reduces
 `thetaCoeff` to `ThetaStage.H` (`Lift.H_reduce`); the reduction does not use it, and its theta side
 carries no `Lift`. In the reduction (O.6) and (O.7) therefore concern unrelated models.
 

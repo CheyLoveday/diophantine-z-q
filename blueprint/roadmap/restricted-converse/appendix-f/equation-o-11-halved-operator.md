@@ -26,8 +26,8 @@ $H_U=B_U$ is not needed. The unary series enters only through its coefficients; 
 weight $3/2$ is not formalized. At a valid odd stage (`O11_odd_stage`) the first clause holds with
 exponent $n_U+1$ for every $|U|\le W_U$ once $R\ge1$.
 
-This theorem is not on the path of the reduction of Theorem 5.3, which reads the sources through the
-trace models of `PostLeaves.address` ([Proposition F.5](proposition-f-5-coefficient-rules.md)).
+This theorem is not on the path of the reduction of Theorem 5.3, which reads the sources through
+trace models ([Proposition F.5](proposition-f-5-coefficient-rules.md)).
 
 **Proof sketch.** At an index $Jm^2$ the recurrence (O.6) at the primes of $m$ gives
 $G_U[Jm^2]\equiv\eta(m)G_U[J]$ modulo $2^{\min(T,\,n_U+1)}$, and $\theta(m)-1$ is even while

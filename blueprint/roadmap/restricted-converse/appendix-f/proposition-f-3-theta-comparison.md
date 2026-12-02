@@ -37,14 +37,10 @@ characters at the primes of $N$; the Lean phase is the reference tuple's, with n
 theta side of the reduction asks only that it be a unit. The condition $(D/\ell_0)=1$ is not a
 hypothesis; it enters through the orbit parametrization.
 
-In the reduction of Theorem 5.3 the comparison argument at every admissible $(\theta,D)$ is a field of
-the odd models in `PreLeaves.odd_staged` of [the remaining hypotheses](../remaining-hypotheses.md),
-with $\lambda$ the integer lift `lamOf` of $\lambda_{M_\theta}(\overline{LP_D})$, and (O.7) is this
-theorem; with the phase removed by the theta side's integer representative it is
-[(3.8)](../section-7/equation-3-8-theta-coefficients.md) (`thetaComparison_of_core`). Since the theta
-side and the comparison argument exist for every $\lambda$ with
-$a_\theta(D)\equiv c_0\lambda\pmod{2^{M_\theta}}$ (the docstring of `PreLeaves.odd_staged`), together
-they amount to (O.7) itself. The theta side's models are `Visibility.ThetaStage`s; they are identified
+In the reduction of Theorem 5.3, at every admissible $(\theta,D)$, $\lambda$ is the integer lift
+`lamOf` of $\lambda_{M_\theta}(\overline{LP_D})$ and (O.7) is this theorem; with the phase removed by
+the theta side's integer representative it is [(3.8)](../section-7/equation-3-8-theta-coefficients.md)
+(`thetaComparison_of_core`). The theta side's models are `Visibility.ThetaStage`s; they are identified
 with the `AppF.ThetaStage` of Proposition F.2 only through `ThetaCoeff.Lift` (`Lift.H_reduce`), which
 the reduction does not use. In the reduction (O.6) and (O.7) therefore concern unrelated models.
 

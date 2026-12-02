@@ -21,9 +21,9 @@ from (3.7), (O.2) and (O.7); the Lean statement needs it only on a set in $\math
 $M_\theta\to\infty$.
 
 In the reduction of Theorem 5.3 the odd minimum $\delta_o$ is the least element given by
-`exists_oddMinimum`, which applies `oddMinimumF6_proof`, with the witness derived from the field
-`PreLeaves.odd_staged`. (F.6) at $\delta_o$ is taken from `f6_of_isLeast` in `finalFamilyField_proof`,
-the proof of (3.9), which also applies `finalFamily39_proof` and `coarseF5_proof`.
+`exists_oddMinimum`, which applies `oddMinimumF6_proof`. (F.6) at $\delta_o$ is taken from
+`f6_of_isLeast` in `finalFamilyField_proof`, the proof of (3.9), which also applies
+`finalFamily39_proof` and `coarseF5_proof`.
 
 **Proof sketch.** On a visible coefficient (F.5) gives $v_2a_{M_\theta}(D)-\omega(D)\ge-C_{\rm coarse}$,
 so the depth set is bounded below, and the witness puts $c-\omega(D_w)$ in it; so it has a least element

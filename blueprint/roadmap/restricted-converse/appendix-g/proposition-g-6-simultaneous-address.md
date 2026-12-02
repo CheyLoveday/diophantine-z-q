@@ -48,9 +48,7 @@ chosen is not part of the statement, which concerns typed graphs only. Both symb
 the rules.
 
 The reduction of Theorem 5.3 uses the two-symbol case, through `final_family_graphs` and Lemma 7.12, to
-derive the address input of (3.9) from the field `PostLeaves.address` of [the remaining
-hypotheses](../remaining-hypotheses.md). The one-symbol case does not enter the reduction: the cubes of
-units behind (3.3b) are part of the field `PreLeaves.even_upper`, as on the page of Proposition 7.13.
+derive the address input of (3.9). The one-symbol case does not enter the reduction.
 
 **Proof sketch.** A network of primary auxiliaries acts on each symbol by an operator in the finite
 differences of the pair bits; its constant term is $\det Q$ for the grounded Laplacian $Q$, and its

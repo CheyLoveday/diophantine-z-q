@@ -46,10 +46,9 @@ needed there; saturation is the separate hypothesis `Saturated`, used only by th
 added-prime packets.
 
 In the reduction of Theorem 5.3 the theorems of this page are unused:
-`GaloisTraceModel.rulesUpTo_of_model` and `coefficientRules_of_galois` are not on its path. The leaf path is `PostLeaves.address`, then
-`AddressDensityLeaf`, then `OddDensityModels`, whose models are `GaloisDensityModel`s, fields of
-[the remaining hypotheses](../remaining-hypotheses.md), in which Chebotarev's theorem and the finite
-index are proved from the openness of $N_U$ and its unramifiedness at the good primes outside $U$ and a
+`GaloisTraceModel.rulesUpTo_of_model` and `coefficientRules_of_galois` are not on its path. The models
+the reduction reads are `GaloisDensityModel`s, in which Chebotarev's theorem and the finite index are
+proved from the openness of $N_U$ and its unramifiedness at the good primes outside $U$ and a
 finite set (GLUE) by the density theorem. For the odd source `oddReadings_of_galois` turns the models
 into the readings (in `addressGenuineLeaf_of_densityLeaf` and `addressPackageStagedLeaf_of_galois`),
 and `rulesUpTo_stageSymbol`, the form of Lemma 7.6 that takes readings, gives the rules for the odd
