@@ -18,10 +18,9 @@ middle steps are the arithmetic `display_5_1`, from (5.1a) and $m=v+1+j$. The ma
 bounds of the global and local models from Lemma 9.1 at each coefficient stage; Lean takes them as the
 hypotheses `hG` and `hL`.
 
-The reduction of Theorem 5.3 does not use this theorem: the field `PreLeaves.eq35` of [the remaining
-hypotheses](../remaining-hypotheses.md) asks that the models of (3.5) have size at most
-$56\,\omega(2N)+8A+56j+70$ (`eq51Cap`), a bound on matrix size that this total-rank bound implies.
-The reduction never reads that size cap: its proof of (3.5) discards it.
+The reduction of Theorem 5.3 does not use this theorem. The size cap $56\,\omega(2N)+8A+56j+70$ on the
+models of (3.5) (`eq51Cap`), a bound on matrix size that this total-rank bound implies, is never read by
+the reduction: its proof of (3.5) discards it.
 
 **Proof sketch.** The global terms contribute at most $8s+2$ and the local terms at most $48m$, as in
 the proof of Lemma 9.2; the complex place adds at most four. Then (5.1a) and $m=v+1+j$ give the last

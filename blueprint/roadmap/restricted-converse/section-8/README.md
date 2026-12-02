@@ -21,8 +21,7 @@ comes from a moving character. In order:
    base the corrected coordinate vanishes when $L'(E/K,1)=0$ (Lemma 8.11).
 
 The reduction of Theorem 5.3 takes (4.6), Lemma 8.10 (with (4.7) at each step) and Lemma 8.11 from
-their theorems, in `rcSteps_of_leaves`. It also takes (4.6) at the companion pairs, for (3.5), directly
-from the field `PreLeaves.eq35`, and it reaches the height-one clause of Proposition 8.6 through the
+their theorems, in `rcSteps_of_leaves`. It reaches the height-one clause of Proposition 8.6 through the
 height-one regularity inputs (see [its page](proposition-8-6-paired-functional.md)). The other proved
 items of the section are not inputs of the reduction.
 
@@ -57,9 +56,6 @@ constituent $u=0$. In Lean, `ZInQ.Manuscript.RC.Uniform.classFunctionalCoordWith
 coordinate over a field (the generic fibre) from a complement, as
 $\det[z\mid w]\,\lambda(y)/\det[Dw\mid y]$, independently of the complement, and
 `ZInQ.Manuscript.RC.Central.isClassFunctionalCoord_zero_of_isUnit_det` gives $u=0$ in the acyclic case.
-The reduction of Theorem 5.3 uses Definition 8.7 only through the fields `PreLeaves.eq35` (the
-coordinates of its outer models), `PostLeaves.calibration` (the coordinate of its Kummer model),
-`PostLeaves.clearing_model` and `PostLeaves.base_zero`.
 
 ## The items
 
@@ -95,32 +91,12 @@ Proposition 8.9 and shares its page.
   `ZInQ.Manuscript.RC.PrintsArith.HeegnerPointData.NormRelations`, which the zero system satisfies; the
   print is `ZInQ.Manuscript.RC.PrintsArith.CCLThm2_15AppliedWithUnits` (PRINT, applied through six GLUE
   identifications), which asks for points satisfying the relations weighted by the unit index
-  (`NormRelationsWithUnits`) and an anchor. The print is not an input of the reduction. Its split clause
-  at the base is asked inside `PostLeaves.base_zero`, as the field `SplitNormStage.hnorm` of each stage
-  of the inner-limit data of [(4.5)](equation-4-5-retained-boundary.md) (PRINT), where it constrains
-  nothing: the trivial stage meets it.
-  The reduction of Theorem 5.3 takes what it needs of Proposition 8.3 from leaf fields: the
-  conductor-one Heegner data and the stage boundaries of (4.5) at the base from `PostLeaves.base_zero`,
-  and the valuations of the classes inside the Kummer model of `PostLeaves.calibration`.
+  (`NormRelationsWithUnits`) and an anchor. The print is not an input of the reduction.
 
 ## Remaining hypotheses that cover Section 8
 
-These fields of [the remaining hypotheses](../remaining-hypotheses.md) cite lines of Section 8 in their
-docstrings, with the kind each docstring gives:
-
-- `PreLeaves.eq35` (ELLIOT and GLUE): the inputs of (3.5), including the calibration (4.6) at the
-  companion pairs.
-- `PostLeaves.companion` (derived from printed results, and a definition): the final $k$, which fixes
-  $K=\mathbb Q(\sqrt k)$ at the start of the section.
-- `PostLeaves.calibration` (ELLIOT, PRINT and GLUE): the inputs of (4.6); Proposition 8.9.
-- `PostLeaves.common_coordinate` (definitions, GLUE and ELLIOT): the inputs of (4.7); Lemma 8.10.
-- `PostLeaves.prim_regular` (ELLIOT and GLUE): height-one regularity, citing the coefficient modules
-  $M_i$ and the base clause at Selmer corank one of Lemma 8.11.
-- `PostLeaves.clearing_model` (ELLIOT and GLUE): the support comparisons (4.4) and Definition 8.7, for
-  the full-condition identification of Section 9.
-- `PostLeaves.base_zero` (ELLIOT, with PRINT and GLUE): Lemma 8.11 on the text's named steps, with the
-  Heegner points and (4.1), the paired functional of Proposition 8.6, Definition 8.7, and the inner limit
-  of (4.5) with the central comparison.
+The hypotheses that Section 8 still rests on in the Lean proof are listed in [the remaining
+hypotheses](../remaining-hypotheses.md).
 
 ## Sources
 

@@ -33,8 +33,7 @@ inverting $t$; the Lean statement works over any local coefficient ring and boun
 cohomology dimension, which is the rank of a minimal model. The Lean Selmer data `SelData S` are
 arbitrary and $E$ never appears; only `hG`, `hL` and `hcond` tie the complex to the cohomology of $K$.
 
-The reduction of Theorem 5.3 does not use this theorem: the field `PreLeaves.eq35` of [the remaining
-hypotheses](../remaining-hypotheses.md) asks directly for models of size at most the cap of (5.1).
+The reduction of Theorem 5.3 does not use this theorem.
 
 **Proof sketch.** The global complex over the smaller support has total residual dimension at most
 $8s+2$, by the Kummer sequence, (5.1b), inflation and the global Euler characteristic. Local duality

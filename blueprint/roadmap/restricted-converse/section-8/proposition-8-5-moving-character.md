@@ -30,9 +30,8 @@ contains the primes ramified there. The exponent $n$ is a parameter of the input
 rather than for every $n$. The bound on $v_2\det(1\pm\operatorname{Fr}_r)$ appears as the bound on
 $v_2(1\pm a_r+r)$, its value. "Infinitely many $r$" is the existence of $r$ outside every finite set.
 
-The reduction of Theorem 5.3 does not use this theorem: the field `PostLeaves.calibration` of [the
-remaining hypotheses](../remaining-hypotheses.md) asks for a moving prime of this output form as part
-of its data, used in [Proposition 8.9](proposition-8-9-central-calibration.md).
+The reduction of Theorem 5.3 does not use this theorem: a moving prime of this output form is part of
+the data assumed in [Proposition 8.9](proposition-8-9-central-calibration.md).
 
 **Proof sketch.** The relations among the chosen primes in the class group give radicands
 $\alpha_a=\beta_a/\bar\beta_a$, and prescribing the roots of unity (4.4a) on their $2^n$-th roots
