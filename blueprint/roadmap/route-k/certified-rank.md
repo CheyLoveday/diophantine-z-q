@@ -1,6 +1,6 @@
 # The certified rank hypothesis
 
-> **The congruent-number route.** The certified rank hypothesis is the hypothesis of the congruent-number route to pole completeness, through Tian–Yuan–Zhang and Gross–Zagier. [Elliot's route](../main/main-theorem.md), the other route to the same theorem, does not use it. The route's Lean is kept at the tag `route-k-final` and pinned upstream in elliotglazer/diophantine-z-q; this definition is still in the tree.
+> **The congruent-number route.** The certified rank hypothesis is the hypothesis of the congruent-number route to pole completeness, through Tian–Yuan–Zhang and Gross–Zagier. [Elliot's route](../main/main-theorem.md), the other route to the same theorem, does not use it. The route's Lean is kept at the tag route-k-final and pinned upstream in elliotglazer/diophantine-z-q; this definition is still in the tree.
 
 For an integer $d$ let $C_d$ be the congruent number curve $y^2=x^3-d^2x$. The certified rank
 hypothesis CR₃ is the following assertion. Let $d$ be a squarefree positive integer with
@@ -60,7 +60,7 @@ CR₃^Rk and CR₃^TYZ,Rk, and [the main theorem also holds](../main/main-theore
 ([the positive-rank chapter](../rank/README.md)). CR₃ is not proved here; it is a
 hypothesis of [the main theorem from three hypotheses](../main/main-theorem-three-hypotheses.md) and of
 [the main theorem from two hypotheses](../main/main-theorem-two-hypotheses.md), while
-the main theorem at the tag `route-k-final` derived it from four statements about L-series. It implies pole
+the main theorem at the tag route-k-final derived it from four statements about L-series. It implies pole
 completeness for the pole polynomial with the
 curves $x+\ell$.
 

@@ -1,6 +1,6 @@
 # CR₃^Sel from CR₃^Rk
 
-> **Partly removed from the Lean development.** Some Lean declarations of this page were removed from this fork's main with the congruent-number route (fork issue #77; they are at the tag `route-k-final`): `ZInQ.RouteK.Rank.certifiedRankSel_of_certifiedRankRk'`. The page belongs to the congruent-number route; [Elliot's route](../main/main-theorem.md) is the other route to the same theorem.
+> **Partly removed from the Lean development.** Some Lean declarations of this page were removed from this fork's main with the congruent-number route (fork issue #77; they are at the tag route-k-final). The page belongs to the congruent-number route; [Elliot's route](../main/main-theorem.md) is the other route to the same theorem.
 
 The hypothesis CR₃^Rk implies the Selmer form CR₃^Sel of the certified rank hypothesis.
 
@@ -13,6 +13,11 @@ Then $d\ne0$, so $C_d(\mathbb Q)$ is finitely generated, and CR₃^Rk gives a po
 order. RK9 then makes the x-form of every covering $D_{a',b'}$, $(a',b')\in\mathrm{Sel}_2(C_d)$,
 hold over $\mathbb Q$, which is the conclusion of CR₃^Sel. Mordell–Weil for the congruent number
 curves supplies the assumption, which gives the implication without it.
+
+## Lean
+
+Removed from this fork's main with the congruent-number route and kept at the tag `route-k-final`:
+`ZInQ.RouteK.Rank.certifiedRankSel_of_certifiedRankRk'`.
 
 ## Depends on
 

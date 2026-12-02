@@ -24,11 +24,10 @@ The derivation is formalized in `ZInQKernel/Contrib/PoleRC/`, `ZInQKernel/Contri
 the Kummer identification in `ZInQKernel/Contrib/OneProof/KummerSelmerMProof.lean`, and the last step, from
 the pairing in Poonen and Stoll's form, in `ZInQKernel/Contrib/OneProof/CasselsTatePS/Basic.lean`. The
 theorem that `ZInQ.OneProof.frozenTarget` uses is
-`ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV` (`ZInQKernel/Contrib/OneProof/CasselsIV/`,
-`ZInQKernel/Contrib/OneProof/HRankV1/`, `ZInQKernel/Contrib/OneProof/HRankTwist/`). It leaves Theorem 5.3,
-Cassels' Theorem 1.1 of 1962 and seven printed theorems, the hypotheses `hRC`, `hCT` and `bcdtThmAPrinted`
-to `tate1974Thm2`, and uses Carayol's theorem on the conductor, one of the open statements of the height
-decomposition. Four steps differ from the manuscript's text:
+`ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV_cplus` (`ZInQKernel/Contrib/OneProof/CasselsIV/`,
+`ZInQKernel/Contrib/OneProof/HRankV1/RouteC/`). It leaves Theorem 5.3, Cassels' Theorem 1.1 of 1962 and three
+printed theorems, the hypotheses `hRC`, `hCT`, `es24`, `gzThm73NonTorsionAtLevel` and `atkinLiTwistNewform`.
+Four steps differ from the manuscript's text:
 - the manuscript cites the Cassels–Tate pairing through Poonen and Stoll; the Lean proof assumes Cassels'
   Theorem 1.1 as printed and proves from it the form Poonen and Stoll print, which is all Lemma 5.4 uses;
 - the manuscript leaves the construction of $n$ to its supplementary files S11 and S12; the Lean proof
@@ -36,13 +35,12 @@ decomposition. Four steps differ from the manuscript's text:
 - the manuscript uses the finiteness of the Tate–Shafarevich group to conclude that its 2-part vanishes;
   the Lean proof uses only a point of infinite order and counts the image of the Kummer map instead;
 - for the rank the manuscript's Lemma 5.5 cites modularity with Kolyvagin's theorem; the Lean proof needs
-  only a point of infinite order, which it proves from modularity (Breuil–Conrad–Diamond–Taylor), Carayol's
-  theorem, local statements of Darmon–Diamond–Taylor, Serre, Atkin–Lehner and Tate, and Gross–Zagier.
+  only a point of infinite order, which it proves from Ligozat's newform of level $24$, Atkin–Li's theorem
+  on twists of newforms and Gross–Zagier.
 
 - [The cited input: Cassels' Theorem 1.1](cited-inputs.md)
 - [The Cassels–Tate pairing in Poonen and Stoll's form, from Cassels' Theorem 1.1](pairing-ps-form.md)
-- [The seven printed inputs for a point of infinite order](printed-rank-inputs.md)
-- [Serre's Frobenius polynomial at primes of good reduction, from Tate's theorem](serre-trace-from-tate.md)
+- [The three printed inputs for a point of infinite order](printed-rank-inputs.md)
 - [A point of infinite order from analytic rank one](point-of-infinite-order.md)
 - [Lemma 5.4 from the Cassels–Tate pairing](lemma-5-4.md)
 - [The simultaneous construction](simultaneous-construction.md)

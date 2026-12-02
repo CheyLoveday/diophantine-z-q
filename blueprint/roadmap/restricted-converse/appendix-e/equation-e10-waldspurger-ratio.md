@@ -1,6 +1,6 @@
 # (E.10): Waldspurger's ratio of squared coefficients
 
-Assume Waldspurger's Corollaire 2 in weight $3/2$ (`WaldspurgerCor2`, GLUE: a restatement of Purkait's
+Assume Waldspurger's Corollaire 2 in weight $3/2$ (GLUE: a restatement of Purkait's
 Corollary 5.2, Waldspurger's print unread; not an input of the reduction of Theorem 5.3) and Theorem A
 of Breuil, Conrad, Diamond and Taylor (one of [the cited results](../printed-results.md)). The absolute
 convergence of $L(E,s)$ on $\operatorname{Re}s>3/2$, also a hypothesis of the Lean theorem, is proved.
@@ -30,6 +30,11 @@ nonzero reference value gives (E.10). The entire continuations of the twisted $L
 modularity.
 
 In the Lean proof of Theorem 5.3 this theorem is not used.
+
+## Lean
+
+The assumed corollary is the hypothesis `WaldspurgerCor2` and Theorem A is `PoleS12.BCDTThmA`; the
+convergence hypothesis `HasseConvergence` is proved as `Hasse.hasseConvergence_proved`.
 
 ## Depends on
 

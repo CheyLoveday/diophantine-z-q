@@ -1,6 +1,6 @@
 # CR₃^TYZ_Cl from CR₃^TYZ_Cl,Rk
 
-> **Partly removed from the Lean development.** Some Lean declarations of this page were removed from this fork's main with the congruent-number route (fork issue #77; they are at the tag `route-k-final`): `ZInQ.RouteK.Rank.certifiedRankTYZCl_of_certifiedRankTYZClRk'`. The page belongs to the congruent-number route; [Elliot's route](../main/main-theorem.md) is the other route to the same theorem.
+> **Partly removed from the Lean development.** Some Lean declarations of this page were removed from this fork's main with the congruent-number route (fork issue #77; they are at the tag route-k-final). The page belongs to the congruent-number route; [Elliot's route](../main/main-theorem.md) is the other route to the same theorem.
 
 The hypothesis CR₃^TYZ_Cl,Rk implies the class-number form CR₃^TYZ_Cl of the certified rank
 hypothesis.
@@ -14,6 +14,11 @@ finitely generated, and CR₃^TYZ_Cl,Rk gives a point of infinite order on $C_d$
 $|\mathrm{Sel}_2(C_d)|=8$, makes the x-form of the covering of every Selmer class hold over
 $\mathbb Q$, which is the conclusion of CR₃^TYZ_Cl. Mordell–Weil for the congruent number curves
 supplies the assumption, which gives the implication without it.
+
+## Lean
+
+Removed from this fork's main with the congruent-number route and kept at the tag `route-k-final`:
+`ZInQ.RouteK.Rank.certifiedRankTYZCl_of_certifiedRankTYZClRk'`.
 
 ## Depends on
 

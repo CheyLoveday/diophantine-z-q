@@ -23,15 +23,14 @@ input $B$ as above, the descent works in four steps:
 - Lemma 5.4 turns dimension $3$ into Selmer corank $1$, so the restricted converse gives analytic rank $1$.
   Lemma 5.5 (modularity with Kolyvagin's theorem, which rests on Gross–Zagier) then gives rank $1$ and a
   finite Tate–Shafarevich group for both curves; the Lean proof uses only a point of infinite order on
-  each curve, from seven printed theorems and Carayol's theorem on the conductor.
+  each curve, from three printed theorems.
 - So the 2-part of the Tate–Shafarevich group vanishes, and the class $(\beta,1)$ comes from a rational
   point on each curve. Rescaled to abscissas $A$ and $Az^2$, those points give the witnesses.
 
 That derivation is formalized here (fork issue #83), with Lemma 5.4 proved from the Cassels–Tate
 pairing on the curves $E_\ell$ in the form Poonen and Stoll print ([pole completeness from the restricted converse](../pole-completeness-from-5-3/README.md)). It leaves Theorem 5.3; Cassels' Theorem 1.1 of
-1962 as printed, from which Lean proves that form; and seven printed theorems (Breuil–Conrad–Diamond–Taylor's Theorem A, Gross–Zagier's
-Theorem 7.3, and local statements of Darmon–Diamond–Taylor, Serre, Atkin–Lehner and Tate), with
-Carayol's theorem from the height decomposition. Theorem 5.3 is the manuscript's own theorem, proved in its Sections 7–9 and
+1962 as printed, from which Lean proves that form; and three printed theorems (Ligozat's newform of level $24$, Atkin–Li's theorem on twists of newforms
+and Gross–Zagier's Theorem 7.3). Theorem 5.3 is the manuscript's own theorem, proved in its Sections 7–9 and
 Appendices E–G ([the restricted converse](../restricted-converse/README.md)). The [pole obstruction](../multiplication/pole-obstruction.md),
 the manuscript's Lemma 5.1, is proved for this polynomial.
 
@@ -39,7 +38,7 @@ These steps make up Elliot's route to the pole input. The congruent-number route
 same theorem, uses another polynomial, with the factors $A+e$ and $Az^2+eH$ and the congruent number curves
 $y^2=x(x-\ell)(x+\ell)$. Its pole completeness is proved from the certified rank hypothesis CR₃
 ([pole completeness from certified rank](../route-k/README.md)). The project used that polynomial here until
-fork issues #76 and #77; the route's Lean is kept at the tag `route-k-final` and pinned upstream in
+fork issues #76 and #77; the route's Lean is kept at the tag route-k-final and pinned upstream in
 elliotglazer/diophantine-z-q.
 
 ## Depends on

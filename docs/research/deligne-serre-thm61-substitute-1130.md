@@ -8,3 +8,5 @@
 - **Scholl**, Invent. Math. 100 (1990), Thm 1.2.4(i), states the case, but its proof is an outline ("by a standard method", 4.2.2). It rests on exp. 355's 3.18, on Katz, LNM 350, §1.11, and on Deligne–Rapoport, none of which were read.
 
 A later print that Deligne–Serre do not cite can serve as a substitute if it proves exactly the case used; Scholl 1990 fails on its own terms.
+
+Pan's theorem cannot stand in for the weight-one case: its print states no weight (docs/research/pb-adversarial-readings.md, §7; 2026-12-02).

@@ -1,6 +1,6 @@
 # The coefficients of $L(C_d,s)$ at primes as point counts
 
-> **Partly removed from the Lean development.** Some Lean declarations of this page were removed from this fork's main with the congruent-number route (fork issue #77; they are at the tag `route-k-final`): `ZInQ.Contrib.PSide.cuspEquiv`, `ZInQ.Contrib.PSide.natCard_cusp`, `ZInQ.Contrib.PSide.natCard_cd_of_dvd`, `ZInQ.Contrib.PSide.natCard_cd_two`, `ZInQ.Contrib.PSide.LFunction_cd_apply_prime_eq_sub_card_of_dvd`, `ZInQ.Contrib.PSide.LFunction_cd_apply_prime_eq_sub_card_all`. The page belongs to the congruent-number route; [Elliot's route](../../../main/main-theorem.md) is the other route to the same theorem.
+> **Partly removed from the Lean development.** Some Lean declarations of this page were removed from this fork's main with the congruent-number route (fork issue #77; they are at the tag route-k-final). The page belongs to the congruent-number route; [Elliot's route](../../../main/main-theorem.md) is the other route to the same theorem.
 
 With $a_n(C_d)$ the coefficients of $L(C_d,s)$ as in
 [the coefficients at prime powers](prime-power-coefficients.md), and $p$ a prime:
@@ -41,6 +41,11 @@ solution with $x=0$ has $y=0$. (6) In $\mathbb F_p$, $d=0$, so the equation is $
 with $\#\mathbb F_p=p$. (7) In $\mathbb F_2$, $d=1$; the solutions of $y^2=x^3-x$ are $(0,0)$ and
 $(1,0)$. (8) By (2), $a_p(C_d)=0$. A prime dividing $2d$ divides $2$ or $d$: if $p=2$, (7) gives
 the count $2=p$; if $p\mid d$, (6) gives $p$. (9) Split on whether $p\mid2d$: (8) and (4).
+
+## Lean
+
+Removed from this fork's main with the congruent-number route and kept at the tag `route-k-final`:
+`ZInQ.Contrib.PSide.cuspEquiv`, `ZInQ.Contrib.PSide.natCard_cusp`, `ZInQ.Contrib.PSide.natCard_cd_of_dvd`, `ZInQ.Contrib.PSide.natCard_cd_two`, `ZInQ.Contrib.PSide.LFunction_cd_apply_prime_eq_sub_card_of_dvd`, `ZInQ.Contrib.PSide.LFunction_cd_apply_prime_eq_sub_card_all`.
 
 ## Depends on
 
