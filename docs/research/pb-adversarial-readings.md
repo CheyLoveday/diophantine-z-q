@@ -148,3 +148,14 @@ only density. Schneider–Teitelbaum, Israel J. Math. 127 (2002), Thm 3.5 with P
 the 2011 draft itself acknowledges this for A = O (Rem. 3.1.5, p. 15). This removes the dependence on the unpublished
 draft. Theorem 1.0.4's other dependencies are not re-read here, and the theorem is still assembled in one sentence (p.
 5).
+
+## 7. A weight clause would exceed the print (2026-12-02)
+
+The main proof uses `panThm104F` at one prime only, p = 5, for a representation with Hodge–Tate weights {0, −1}, and
+the row's Lean statement relates those weights to no weight of the eigenform. That is why the proof also needs
+`dsThm966Printed` (the weight-one case) and `modularHTCoeff` (weights k ≥ 3). Adding a weight clause to the row would
+remove that need, but the row would then be stronger than its source. Theorem 1.0.4 (p. 5 of arXiv:1901.07166v2, the
+version read) ends "Then ρ comes from a cuspidal eigenform up to twist", with no weight. The only statement about
+weights on the route is Lemma 3.5.7(1) (p. 31: Hodge–Tate weights (w, w + k − 1) at classical quaternionic points),
+which is proved by citation ([Ski09] and [BLGHT11] in Pan's bibliography). Cor. 3.5.12 gives the eigenform only "for
+some weight". So the row keeps its statement, and the two other rows stay as they are.
