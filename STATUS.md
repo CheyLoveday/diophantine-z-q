@@ -209,11 +209,13 @@ docs/one-proof/kinds.tsv records; the readings are AI readings, and no human rea
 Fork PR #110 reduces Theorem 5.3 in Lean to step-level hypotheses along
 the manuscript's Sections 7–9 and Appendices E–G (`ZInQ.Manuscript.RC.Wiring.restrictedConverseGenuine_of_leaves`);
 `frozenTarget` still takes it as one hypothesis, because some of those steps still state their conclusions directly.
-Appendix E, which supplies the even scalar (3.2) that those steps use, is in Lean on main
-(`ZInQ.Manuscript.RC.Even.AssembledV2.evenScalar32_Ecurve_v218`, fork PRs #370 and #380): of its 24 own printed inputs,
-19 are LEAF and 5 GLUE at the one-level standard (`bcdtThmAPrinted` among them until a later edition re-points it to
-`es24`), six more are shared with the main table and rated there, and seven more are proved in Lean; it also assumes its
-main hypothesis, which collects Kato's inputs (GLUE), and one input awaiting the maintainer
+Appendix E, which proves the even scalar (3.2) that those steps take as a leaf hypothesis, is in Lean on main
+(`ZInQ.Manuscript.RC.Even.AssembledV2.evenScalar32_Ecurve_v218`, fork PR #370, rated in its edition v2.20,
+`evenScalar32_Ecurve_v220` (fork PRs #437, #439 and #440), which takes `ES24` in place of `bcdtThmAPrinted`, proves the
+Ribet input `hRib` in Lean and has the same conclusion; a variant headline of the restricted converse discharges that
+leaf from v2.18, fork PR #414): of its 22 own printed inputs, 19 are LEAF and 3 GLUE at the one-level standard, seven
+more are shared with the main table and rated there, and eight more are proved in Lean; it also assumes its main
+hypothesis, which collects Kato's inputs (GLUE), and one input awaiting the maintainer
 (docs/research/appe-one-level-ratings.md).
 
 ## What is proved in Lean with no hypotheses
