@@ -13,8 +13,9 @@ replaces the bundle field `javanpeykarThm111An` by the field `vonKanelLemma41Pri
 `HDec.HSyn.OpenResearchLeaves89`, whose type is this row. Separately, `Arith.lean` proves the
 arithmetic of the lemma's `J₀(N)` bound, which the paper's proof (p. 9) leaves implicit, from
 (4.1), (4.2) and the small cases taken as hypotheses on real variables, and `ArithJ1.lean` does the
-same for the `J₁(N)` and `J(N)` bounds of Lemma 5.2 of von Känel's *Modularity and integral points
-on moduli schemes* (arXiv:1310.7263v2, p. 30).
+same for the lemma's `J₁(N)` and `J(N)` bounds, citing von Känel's earlier text, *Modularity and
+integral points on moduli schemes* (arXiv:1310.7263v2), whose Lemma 5.2 (p. 30) is Lemma 4.1, with
+(5.10) = (4.1) and (5.11) = (4.2).
 
 ## Main results
 
@@ -94,12 +95,12 @@ no chain module. The complete list of modules under `ZInQKernel/` that import th
 (`LiveBridge`), and `ZInQKernel/Contrib/AllContrib.lean`, which imports `Print`, `LiveBridge`,
 `Arith` and `Check`; nothing imports `ArithJ1.lean`.
 
-At ead4e13f6, `ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`) takes
-`r : HDec.HSyn.OpenResearchLeaves89` and goes through `HDec.HSyn.sixContactMin_of_open111`
-(`TailZ118.lean`) and `HDec.HSyn.sixContactMin_of_open110_vk_h`
-(`Contrib/OneProof/ModuliHolReroute/Chain1.lean`, which imports `VonKanelReroute/Chain9`). The
-row is the field `vonKanelLemma41Print` of the hypothesis `r` of `frozenTarget` there, and
-`docs/one-proof/OPEN.md` lists it.
+At 791a02181, `ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`) takes
+`r : HDec.HSyn.OpenResearchLeaves90` and goes through `HDec.HSyn.sixContactMin_of_open112`
+(`TailZ119.lean`) and the copy chain `ZInQKernel/OneProof/H/AbProjChain.lean` (which imports
+`ModuliHolReroute/Chain1`, which imports `VonKanelReroute/Chain9`) down to
+`VonKanelReroute/Chain7.lean`. The row is the field `vonKanelLemma41Print` of the hypothesis `r` of
+`frozenTarget` there, and `docs/one-proof/OPEN.md` lists it.
 
 ## What is assumed or left open
 
@@ -114,7 +115,7 @@ row is the field `vonKanelLemma41Print` of the hypothesis `r` of `frozenTarget` 
   `FaltingsSemistableHeightBC` and the semistable reduction theorem as hypotheses.
   `VonKanelReroute/Chain3.lean` supplies them from the fields `t.neronSchemeExtensionExists`,
   `r.faltingsSemistableHeightBC` and `r.semistableReductionThmIF` of the bundles it copies. At
-  ead4e13f6 none of these three is a field of the bundles of `frozenTarget`; the chain fills them
+  791a02181 none of these three is a field of the bundles of `frozenTarget`; the chain fills them
   as follows.
   * `semistableReductionThmIF`: `Chain3.lean` fills it by
     `HDec.HSyn.GR9.ss1_ss3_of14NF_hf_gm_pz_eb_sf_u_c8_y3c_nos_ds_vk`, from Raynaud's criterion
@@ -133,8 +134,8 @@ row is the field `vonKanelLemma41Print` of the hypothesis `r` of `frozenTarget` 
     `silverbergZarhinThm35` by `SZRaynaud.silverbergZarhinThm35_of_sz34` from the leaf
     `silverbergZarhinThm34`, and `TailZ117.lean` fills that by
     `ZInQ.OneProof.SZ34Printed.silverbergZarhinThm34_of_printed` from the leaf
-    `silverbergZarhinThm34Printed`. At ead4e13f6 `silverbergZarhinThm34Printed` is a field of
-    `HDec.HSyn.OpenResearchLeaves89`, so this input of the bridge rests on an open leaf.
+    `silverbergZarhinThm34Printed`. At 791a02181 `silverbergZarhinThm34Printed` is a field of
+    `HDec.HSyn.OpenResearchLeaves90`, so this input of the bridge rests on an open leaf.
 * **The arithmetic.** `vonKanelJ0Arith` takes (4.1), (4.2), the cusp count and the small genus as
   hypotheses on real variables, and the theorems of `ArithJ1.lean` take (5.10), (5.11), the index
   formulas and the small cases the same way; neither file uses the tree's modular curves or
