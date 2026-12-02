@@ -12,8 +12,7 @@ coefficients, the odd minimum $\delta_o$ and the final $k$. Assume:
   companions and at the final $k$, and [(3.5)](equation-3-5-arithmetic-lower-bound.md);
 - admissible theta parameters lie in the prepared filter (GLUE);
 - $\delta_o$ is the attained odd minimum;
-- the address input at $\delta_o$ for these constants (`AddressLeaf`), which the reduction of
-  Theorem 5.3 derives from the field `PostLeaves.address`.
+- the address input at $\delta_o$ for these constants (`AddressLeaf`).
 
 Suppose that the odd symbol is not a unit at the empty configuration. Then there are $C_o$, $C_e$ and
 $b_0$ such that for every $b\ge b_0$ there are a finite set $Q$ of distinct odd primes outside $S$, split

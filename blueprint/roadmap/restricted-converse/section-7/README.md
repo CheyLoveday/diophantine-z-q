@@ -111,33 +111,8 @@ stated only through Appendix F's (O.2); see that page.
 
 ## Remaining hypotheses that cover Section 7
 
-These fields of [the remaining hypotheses](../remaining-hypotheses.md) cite lines of Section 7 in their
-docstrings, with the kind each docstring gives:
-
-- `PreLeaves.stage_support` (definitions): the fixed support and the prepared filter.
-- `PreLeaves.aux_factor` (definition and ELLIOT): the type data, an even source for every total type
-  with the coefficient rules, a unit seed at each prepared total type, and the meaning of
-  partitionability; Definitions 7.4–7.8 and Propositions 7.13–7.14. The seeds are asked only at the
-  prepared types, not at every total type as in the manuscript.
-- `PreLeaves.even_upper` (ELLIOT): (3.3a) at the units of the even symbol, (3.2), and the cubes of units
-  at partitionable parameters; Proposition 7.13.
-- `PreLeaves.odd_staged` (GLUE, ELLIOT, PRINT and definitions): the normalization of $L_*$, the genus
-  partner, the conditions on the final $k$, the fixed witness and its stages, and the theta side of
-  (3.8); the passage on the fixed witness and the odd forms.
-- `PreLeaves.eq35` (ELLIOT and GLUE): the inputs of (3.5), whose proof is in Sections 8–9.
-- `PostLeaves.companion` (derived from printed results, and a definition): the final companion $k$.
-- `PostLeaves.address` (ELLIOT and GLUE): the inputs of the address construction in the remaining
-  branch, including the $K$-split seed of Lemma 7.16.
-- `PostLeaves.prim_regular` (ELLIOT and GLUE): the regularity of the primitive coordinates, proved in
-  Section 9; its base clause is asserted at every final family, and holds for the chosen $k$ by the
-  corank one of $E$ over $K$.
-- `PostLeaves.base_zero` (ELLIOT, PRINT, GLUE and definitions): the base-zero lemma of Section 8, with
-  $K=\mathbb Q(\sqrt k)$ split at $2$ as in the choice of $k$.
-- `RCLeaves.hlPrint` (PRINT): Hoffstein–Luo, used in Proposition 7.3.
-- `RCLeaves.shimuraEmbeddings` (the embedding clause of Shimura's 1973 Theorem 1, a printed theorem),
-  `RCLeaves.carayolEulerFactors` and `RCLeaves.faltingsRigidity` (GLUE): with Theorem A of
-  Breuil–Conrad–Diamond–Taylor and the proved finiteness of the coefficient field and strong
-  multiplicity one, they give the newform of $E$, the modular realization at the start of the section.
+The hypotheses Section 7 still rests on in the Lean proof are listed in [the remaining
+hypotheses](../remaining-hypotheses.md).
 
 ## Sources
 

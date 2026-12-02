@@ -35,8 +35,8 @@ corank-zero constituent, with the count of active primes replaced by $\omega(h)$
 $2\omega(N)$. The construction itself (Kato's integral classes, the positive complex and the wedge
 with a connecting class) is inside `AppEFromKato`.
 
-In the Lean proof of Theorem 5.3, (3.2) is not obtained from this theorem: it enters as a clause of the
-field `PreLeaves.even_upper` of [the remaining hypotheses](../remaining-hypotheses.md).
+The hypotheses this step still rests on in the Lean proof are listed in [the remaining
+hypotheses](../remaining-hypotheses.md).
 
 ## Depends on
 

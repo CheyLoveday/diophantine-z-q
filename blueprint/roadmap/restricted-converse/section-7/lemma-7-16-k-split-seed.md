@@ -11,9 +11,7 @@ In Lean the symbol $A$ is arbitrary: everything that ties it to the positive eve
 normalized at index one and read on $K$-split primes, is carried by the hypothesis, and "consisting of
 $K$-split primes" is not part of the conclusion. The unconditional content is that the congruence fails
 (`not_appGCongruence`). Given that, the hypothesis is equivalent to the conclusion. In the Lean proof of
-Theorem 5.3 the reduction applies this theorem in the remaining branch, and its hypothesis is the
-$K$-split seed clause of the field `PostLeaves.address` of [the remaining
-hypotheses](../remaining-hypotheses.md).
+Theorem 5.3 the reduction applies this theorem in the remaining branch.
 
 **Proof sketch.** The fresh prime $q_0$ of $K$ allows a prime $p\notin S$, $p\nmid6k\ell$, with
 $p\equiv1\pmod4$, $(\ell/p)=-1$ and $(k/p)=1$. Since $k$ is a square modulo $p$, the reductions of

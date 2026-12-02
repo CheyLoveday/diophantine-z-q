@@ -35,9 +35,7 @@ those of two fresh primes carrying the summed type and bits; in the full two-tor
 even, so the contraction coefficient is one. Primary isolation is the corresponding reading. The limit
 symbol inherits each rule, since each instance involves finitely many configurations.
 
-In the Lean proof of Theorem 5.3 the rules for the even sources are a clause of the field
-`PreLeaves.aux_factor` of [the remaining hypotheses](../remaining-hypotheses.md). In the remaining branch
-the reduction applies all three theorems, with their readings taken from `PostLeaves.address`:
+In the remaining branch of the Lean proof of Theorem 5.3 the reduction applies all three theorems:
 `coefficientRules_symb` to the transported even source, `rulesUpTo_symb` to each odd stage (through
 `rulesUpTo_stageSymbol`), and `limSymbol_rules` to the stabilized odd symbol (through
 `odd_stabilization`).

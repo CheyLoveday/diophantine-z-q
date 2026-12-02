@@ -14,8 +14,8 @@ normalized symbol is read through the attained minimum, as in Appendix G.
 unit, $v_2a(p)=\delta_e+\omega(p)$, so the coefficient-square formula gives
 $v_2L_*(p)=2\omega(p)+2\delta_e+\kappa$, and $C_0=2\delta_e+\kappa$.
 
-In the Lean proof of Theorem 5.3, (3.3a) is not obtained from this theorem: it is a clause of the field
-`PreLeaves.even_upper` of the remaining hypotheses.
+The hypotheses this step still rests on in the Lean proof are listed in [the remaining
+hypotheses](../remaining-hypotheses.md).
 
 ## Depends on
 
