@@ -26,18 +26,20 @@ $B_{\rm st}=B_{\rm cris}[\log[\tilde p]]$ is Fontaine's ring inside $B_{\rm dR}$
 $B_{\rm cris}=A_{\rm cris}[1/t]$ and $\log_p(p)=0$.
 
 It is a published statement: the printed theorem, or a direct instance of it that needs no argument.
-It is Theorem 1.0.4 of Pan, whose hypotheses are those of his Conjecture 1.0.1, taken for $p\ge5$;
-the print covers every odd $p$, with a further residual condition at $p=3$. A three-lens AI reading
-checked every clause against the arXiv version that the manuscript cites, with Pan's conventions:
-geometric Frobenius, Hodge–Tate weight $-1$ for the cyclotomic character, and a fixed $\iota_p$;
-that version is the author's last, posted after the journal registered the paper's DOI, and the
-journal's pages have not been compared. Potential semistability is Fontaine's notion: the
-representation becomes $B_{\rm st}$-admissible over a finite extension, admissibility meaning the
-equality of dimensions, with $B_{\rm st}$ taken as its image in $B_{\rm dR}$, as Fontaine describes
-it; that it does not depend on the model of $\rho$ is proved here, and so is the same for the
-Hodge–Tate condition. The conclusion asks only for the traces at almost every prime, which is weaker
-than the printed modularity. Pan obtains Theorem 1.0.4 by combining his results with work of
-Skinner–Wiles, Kisin and Hu–Tan. It is a hypothesis, not proved here.
+Its reading against the print or its review is not complete, and until both are the project's strict
+count does not count it as published. It is Theorem 1.0.4 of Pan, whose hypotheses are those of his
+Conjecture 1.0.1, taken for $p\ge5$; the print covers every odd $p$, with a further residual
+condition at $p=3$. A three-lens AI reading checked every clause against the arXiv version that the
+manuscript cites, with Pan's conventions: geometric Frobenius, Hodge–Tate weight $-1$ for the
+cyclotomic character, and a fixed $\iota_p$; that version is the author's last, posted after the
+journal registered the paper's DOI, and the journal's pages have not been compared. Potential
+semistability is Fontaine's notion: the representation becomes $B_{\rm st}$-admissible over a finite
+extension, admissibility meaning the equality of dimensions, with $B_{\rm st}$ taken as its image in
+$B_{\rm dR}$, as Fontaine describes it; that it does not depend on the model of $\rho$ is proved
+here, and so is the same for the Hodge–Tate condition. The conclusion asks only for the traces at
+almost every prime, which is weaker than the printed modularity. Pan obtains Theorem 1.0.4 by
+combining his results with work of Skinner–Wiles, Kisin and Hu–Tan. It is a hypothesis, not proved
+here.
 
 ## Depends on
 

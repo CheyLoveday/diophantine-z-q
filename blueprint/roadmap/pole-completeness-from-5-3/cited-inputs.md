@@ -18,7 +18,7 @@ theorem.
 `docs/one-proof/OPEN.md` gives its reading steps and rating. The other cited input of the manuscript's
 Section 5.1, the rank half of Lemma 5.5, enters only as
 [a point of infinite order](point-of-infinite-order.md) on the curves $E_\ell$, proved from
-[seven printed inputs](printed-rank-inputs.md).
+[three printed inputs](printed-rank-inputs.md).
 
 ## Depends on
 
