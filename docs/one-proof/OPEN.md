@@ -13,9 +13,9 @@ Each hypothesis is a Lean `Prop`; proving one in Lean, or reducing it to stateme
 removes it. See
 [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute and check a proof.
 
-**Headline count: 17 LEAF / 19 GLUE** of the 36 open hypotheses (12/15 in the H part, 5/4 outside it), under the reading standard of 2026-11-30 (docs/DECISIONS.md): a LEAF is a theorem printed with proof in a refereed published work read in a lawful copy, an author's copy included, whose cited results are read one level down or proved in Lean, standard textbook facts counting as known. Readings pending: `vonKanelLemma41Print`.
+**Headline count: 18 LEAF / 18 GLUE** of the 36 open hypotheses (12/15 in the H part, 6/3 outside it), under the reading standard of 2026-11-30 (docs/DECISIONS.md): a LEAF is a theorem printed with proof in a refereed published work read in a lawful copy, an author's copy included, whose cited results are read one level down or proved in Lean, standard textbook facts counting as known. Readings pending: `vonKanelLemma41Print`.
 
-**27 hypotheses of the H part** (in the bundles `OpenAddedLeaves31`, `OpenResearchLeaves90`), plus nine hypotheses outside the H part (`hRC`, `hCT`, `bcdtThmAPrinted`, `gzThm73NonTorsionAtLevel`, `ddtProp212a`, `serre1972Sec56a`, `ddtThm31ae`, `alThm3`, `tate1974Thm2`, from which Lean proves pole completeness, Theorem 5.2 of the 11/5 manuscript), listed at the end.
+**27 hypotheses of the H part** (in the bundles `OpenAddedLeaves31`, `OpenResearchLeaves90`), plus nine hypotheses outside the H part (`hRC`, `hCT`, `es24`, `gzThm73NonTorsionAtLevel`, `ddtProp212a`, `serre1972Sec56a`, `ddtThm31ae`, `alThm3`, `tate1974Thm2`, from which Lean proves pole completeness, Theorem 5.2 of the 11/5 manuscript), listed at the end.
 
 * **Strict column** (kept for reference; a precise citation of a refereed source meets the proof condition): 28 LEAF / 8 GLUE (20/7 in the H part, 8/1 outside it).
 * LEAF means a published, refereed theorem stated over genuine definitions in its printed form, or a direct
@@ -153,7 +153,7 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 | [`voightQMComplexModuliPrint`](#voightqmcomplexmoduliprint) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`hRC`](#hrc) | frozenTarget | manuscript hypothesis | GLUE | note |  |  | [Deicyde #83](https://github.com/Deicyde/diophantine-z-q/issues/83) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/83)) |
 | [`hCT`](#hct) | frozenTarget | published | LEAF | note |  |  | [Deicyde #83](https://github.com/Deicyde/diophantine-z-q/issues/83) | 0 | open (last released by [@mccorvie](https://github.com/mccorvie): released by the project on 2026-11-30 (the fork owner's decision); the row now rests on Cassels IV, Theorem 1.1 (see OPEN.md).) |
-| [`bcdtThmAPrinted`](#bcdtthmaprinted) | frozenTarget | published | GLUE | note, strictest |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | open |
+| [`es24`](#es24) | frozenTarget | published | LEAF | note |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | open |
 | [`gzThm73NonTorsionAtLevel`](#gzthm73nontorsionatlevel) | frozenTarget | published | GLUE | note, strictest |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | open |
 | [`ddtProp212a`](#ddtprop212a) | frozenTarget | published | LEAF | note |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | open |
 | [`serre1972Sec56a`](#serre1972sec56a) | frozenTarget | published | LEAF | note |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | open |
@@ -709,56 +709,22 @@ ZInQ.Manuscript.SelmerTwoPower.CasselsIVThm11Elliptic
 > as printed, for every abelian variety of dimension 1 over the number field `ℚ`
 > (`CasselsIVThm11` at each `E` with `E.IsElliptic`).
 
-### bcdtThmAPrinted
+### es24
 
-* Argument `bcdtThmAPrinted` of `frozenTarget`; kind **published**, strict **LEAF**, strictest **GLUE**; flag: reading at one level, textbook facts known (2026-11-30): GLUE: its first-level citations Langlands–Tunnell (no lawful copy known for Tunnell), Manoharmayum and Ekedahl (no lawful copies known) are not read; journal numbering (decision of 2026-11-29 on citing records, docs/DECISIONS.md; records 2026-11-29, docs/research/bcdt-theorem-a-citations-1129.md): the label 'Theorem A' (copy p. 1 = printed p. 843) is confirmed by two independent refereed records that cite it by number, each read in its authors' final version posted after acceptance: Michaud-Rodgers, Int. J. Number Theory 18 (2022), no. 2, 245-267, arXiv:2011.00590v2 of 13 May 2021 ('To appear in International Journal of Number Theory'), p. 2: 'We then know that E is modular by [6, Theorem A].' (its [6], p. 17, is the JAMS paper); Kim-Kurihara, Int. Math. Res. Not. IMRN 2021, no. 14, 10559-10599, arXiv:1804.00418v3 of 22 May 2019 ('To appear in IMRN'), p. 3: 'Let f ∈ S_2(Γ_0(N)) be the newform attached to E by [BCDT01, Theorem A].' (its [BCDT01], p. 25, is the JAMS paper); Crossref confirms both versions of record (DOIs 10.1142/S1793042122500178 and 10.1093/imrn/rnz129), each with the JAMS paper's DOI among its deposited references; neither paper shares an author with BCDT or with the other; corroboration: zbMATH's adjacent 'Theorem B' and Edixhoven, Séminaire Bourbaki Exp. 871, Astérisque 276 (2002), p. 162 ('Theorem B of [4]', with [4] the JAMS paper, p. 185); notes: the text of the version of record (VoR), including Theorem A, the Introduction's conditions and condition (2), was not compared, nor the journal pages of the two citing papers; the VoR's reference list (Crossref's deposit, zbMATH) has no counterpart of the copy's [Fa2], which the copy cites on p. 3 for (3) ⇒ (2); so the published Introduction differs from the copy at least there; the row does not use that implication; and the copy is the authors' January 2001 revision and may lack proof corrections (rating 2026-11-29; strictest LEAF the same day under the decision on citing records); adversarial AI reading 11-29 (docs/research/hrank-twist-readings-1129.md, row BCDT; three independent lenses on three model families from page images of the authors' final manuscript of the revision of January 2001, sha256 13043cf6e9043a69…, with kernel printouts of the definitions and of the library constants they use): fidelity, skeptic and red team MATCHES AFTER STATED READING STEPS, nothing stronger than the print; Theorem A read with condition (2) through the defining sentence ('When these equivalent conditions are satisfied we call E modular', copy p. 3), with no implication among the conditions used, in particular not (3) ⇒ (2); reading steps: the level existential and not identified with the conductor N(E) (a weakening only); the eigenform exactly the printed notion (no normalisation, no nebentypus, no condition at p | N); T_p the double-coset operator of Γ₁(N) diag(1, p) Γ₁(N), which reproduces the printed formula; L(E, s) the standard Hasse–Weil L-function on minimal models (good-prime coefficient p + 1 − #Ẽ(F_p), the point at infinity counted), closed by printed definitions; equality on a right half-plane equivalent to the printed equality; the cusp-form step (the print's cusp forms bound |f(z)|²(Im z)^k on ℌ, copy p. 1, the library's vanish at every cusp) closed: Lean bridge (#301), ZInQ.BCDTCuspBound.isZeroAt_of_bounded and ZInQ.BCDTCuspBound.cuspForm_of_printed; the copy is the authors' final post-acceptance text, the accepted text before copy-editing and proof corrections (two further authors' copies give the same text); the publisher's abstract states the content: 'We complete the proof that every elliptic curve over the rational numbers is modular.'.
-* Source: C. Breuil, B. Conrad, F. Diamond, R. Taylor, On the modularity of elliptic curves over Q: wild 3-adic exercises, J. Amer. Math. Soc. 14 (2001), no. 4, 843-939, DOI 10.1090/S0894-0347-01-00370-8, Theorem A, p. 843, read with condition (2) of the Introduction and the definition of modular (copy p. 3; cusp forms, L-series, T_p and eigenforms, copy pp. 1-2), in the authors' final manuscript of the revision of January 2001; every elliptic curve over Q, at some positive level N
+* Argument `es24` of `frozenTarget`; kind **published**, strict **LEAF**, strictest **LEAF**; flag: reading at one level, textbook facts known (2026-12-02): LEAF: G. Ligozat, Courbes modulaires de genre 1, Thm 2.2.3 (p. 18), with tables 3.1.3 (p. 31) and 6.3.4 (p. 71), read in the Numdam copy: some normalized newform of weight 2, level 24 and trivial character (by Ligozat, the η-product η(2τ)η(4τ)η(6τ)η(12τ)) has, for every n > 0, n-th q-coefficient equal to the n-th Dirichlet coefficient of L(E₁, s), E₁ = `curve 1` = [0, 2, 0, −3, 0] (24A1); the textbook facts it rests on are Fricke, Die elliptischen Funktionen und ihre Anwendungen II (1922), p. 455, the Eichler–Shimura relation with Igusa's good reduction of X_0(N), Hecke theory as in Ogg, and the η-quotient criterion (Ono, The Web of Modularity, Thms 1.64–1.65), whose hypotheses are verified; the check at the bad primes ((4.3.4): a₂ = 0, a cusp; a₃ = −1, a non-split node) is a routine computation on printed data, re-derived by all three lenses; three independent lenses on three model families, with a mechanical quote check; it replaces `bcdtThmAPrinted`, whose use for the curves E_ℓ the Lean proof now derives from this row by quadratic twisting (docs/research/leaf-fold-routec-1202.md).
+* Source: G. Ligozat, Courbes modulaires de genre 1, Mém. Soc. Math. France 43 (1975), Thm 2.2.3, p. 18, with tables 3.1.3, p. 31, and 6.3.4, p. 71, read in the Numdam copy; textbook facts: R. Fricke, Die elliptischen Funktionen und ihre Anwendungen II (1922), p. 455; K. Ono, The Web of Modularity, CBMS Reg. Conf. Ser. Math. 102 (2004), Thms 1.64–1.65
 * discussion: [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127).
 * Human readings recorded: none.
 * Status: open.
 
 ```lean
-ZInQ.Manuscript.PoleS12.HRankTwist.BCDT.BCDTThmAPrinted
+ZInQ.Manuscript.PoleS12.HRankV1.ES24
 ```
 
-> **PRINT**, Breuil–Conrad–Diamond–Taylor, Theorem A, read with condition (2) of the
-> Introduction; J. Amer. Math. Soc. 14 (2001) 843–939; the author manuscript is the cited copy
-> (bibitem `bcdt`), pp. 1–3, page images read. This is a proposition, not an axiom.
-> 
-> Verbatim printed text. Theorem A (p. 1): "Theorem A. If `E_{/𝐐}` is an elliptic curve, then `E`
-> is modular." Definitions (p. 1): "If `N` is a positive integer then we let `Γ₁(N)` denote the
-> subgroup of `SL₂(ℤ)` consisting of matrices that modulo `N` are of the form `(1 ∗; 0 1)`. [...]
-> Recall that a cusp form of weight `k ≥ 1` and level `N ≥ 1` is a holomorphic function `f` on the
-> upper half complex plane `ℌ` such that • for all matrices `(a b; c d) ∈ Γ₁(N)` and all `z ∈ ℌ`,
-> we have `f((az + b)/(cz + d)) = (cz + d)^k f(z)`; • and `|f(z)|² (Im z)^k` is bounded on `ℌ`.
-> The space `S_k(N)` of cusp forms of weight `k` and level `N` is a finite dimensional complex
-> vector space. If `f ∈ S_k(N)` then it has an expansion `f(z) = ∑_{n=1}^∞ c_n(f) e^{2πinz}` and
-> we define the L-series of `f` to be `L(f, s) = ∑_{n=1}^∞ c_n(f)/n^s`." Hecke operators and
-> eigenforms (p. 2): "For each prime `p ∤ N` there is a linear operator `T_p` on `S_k(N)` defined
-> by `(f|T_p)(z) = p^{−1} ∑_{i=0}^{p−1} f((z + i)/p) + p^{k−1} (cpz + d)^{−k}
-> f((apz + b)/(cpz + d))` for any `(a b; c d) ∈ SL₂(ℤ)` with `c ≡ 0 mod N` and `d ≡ p mod N`.
-> The operators `T_p` for `p ∤ N` can be simultaneously diagonalised on the space `S_k(N)` and a
-> simultaneous eigenvector is called an eigenform. If `f` is an eigenform then the corresponding
-> eigenvalues, `a_p(f)`, are algebraic integers and we have `c_p(f) = a_p(f) c_1(f)`." Modularity
-> (pp. 2–3): "Now consider an elliptic curve `E_{/𝐐}`. [...] Let `N(E)` denote the conductor of
-> `E`.
-> It is known that the following conditions are equivalent. (1) The L-function `L(E, s)` of `E`
-> equals the L-function `L(f, s)` for some eigenform `f`. (2) The L-function `L(E, s)` of `E`
-> equals the L-function `L(f, s)` for some eigenform `f` of weight 2 and level `N(E)`. [...]
-> When these equivalent conditions are satisfied we call `E` modular."
-> 
-> Formalized: every elliptic curve `E/ℚ` satisfies condition (2) (`Condition2At`) at some positive
-> level. Faithfulness notes: (i) the level is not identified with the conductor `N(E)`, which the
-> library lacks, so the statement is implied by the print and is weaker only in that respect (the
-> original statement's module also gives the printed form at a prescribed level); (ii) `S_k(N)` is
-> Mathlib's `CuspForm` on `Γ₁(N)`, identified with the printed definition for the original
-> statement; (iii) `T_p` is the vendored double-coset operator,
-> given by the printed formula (proved there); (iv) an eigenform is exactly `IsBCDTEigenform`;
-> (v) the equality of L-functions is required on some right half-plane only, which for an
-> eigenform is equivalent to `c_n(f) = a_n(E)` for all `n ≥ 1` (proved there). The original
-> statement's modules also write the same statement with the printed definitions
-> themselves (cusp forms as functions, the printed `T_p`, the printed expansion) and proves it
-> equivalent.
+> **PRINT (Ligozat, *Courbes modulaires de genre 1*, Thm 2.2.3, p. 18, with the bad-prime
+> factors of p. 17 and the Euler product 2.1.3.1).** There is a newform `f` of weight `2`, level
+> `24` and trivial character whose coefficients are those of `L(E₁, s)` at every `n > 0`, for
+> `E₁ = curve 1 = [0, 2, 0, -3, 0]` (Cremona 24A1). Kind: definition (a proposition).
 
 ### gzThm73NonTorsionAtLevel
 
@@ -1123,6 +1089,7 @@ ZInQ.Manuscript.PoleS12.HRankTwist.Local.TateThm2
 | gaudronRemondThm14GR1 | statement-check | project | yes |  |
 | cmHeight62 | proof | Claude Code lanes, at Jack's request | yes | https://github.com/Deicyde/diophantine-z-q/pull/252 |
 | egaIV1757SmoothNormal, raynaudLNM119Normal: removed by the abelian-projective route (Y3Buzzard.AbProj.y3FullThreeRepZ30_of_printed_abproj_final) | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/422 |
+| bcdtThmAPrinted: replaced by es24 (Ligozat, Mém. Soc. Math. France 43, Thm 2.2.3) through quadratic twists of Cremona's 24A1 (ZInQ.Manuscript.PoleS12.HRankV1.newformOfCurves_of_es24) | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/430 |
 
 
-<!-- render stamp: claims-free c4838da4b83edcd3, output 808e5c2baf06ecbf -->
+<!-- render stamp: claims-free 31a52a201fe0e494, output 31f5fba6cc24d267 -->

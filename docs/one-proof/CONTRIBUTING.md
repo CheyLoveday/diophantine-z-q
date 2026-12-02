@@ -2194,7 +2194,7 @@ DISCHARGES [OpenResearchLeaves90.pazukiCor13Upper] by ZInQ.SemiAbDescend.pazukiC
  AvSplit.MumfordTorsionAlgClosed,
  ZInQ.SemiAbDescend.ChevalleyPerfect]
   axioms: [propext, Classical.choice, Quot.sound]
-#discharges: 36 open hypotheses, 26804 theorems checked, 675 discharge one
+#discharges: 36 open hypotheses, 43499 theorems checked, 675 discharge one
 ```
 <!-- worked-example:end -->
 

@@ -1,0 +1,4 @@
+before 25739  after 25739  only before 0  only after 0  changed 1
+  ZInQ.OneProof.frozenTarget ZInQKernel.OneProof.Main [] 3561538334 3465825718
+ | ZInQKernel.OneProof.Main [] 3158732115 2479065859
+

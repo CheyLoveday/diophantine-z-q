@@ -41,10 +41,10 @@ six-contact height estimate (the manuscript's Theorem 4.1). They differ in how t
   - Cassels' Theorem 1.1 of 1962 as printed, a pairing on Ш and its m-criterion. Lean proves from it the
     Cassels–Tate pairing on the curves of Theorem 5.3 in the form Poonen and Stoll print, the print the manuscript
     cites for its Lemma 5.4, and proves Lemma 5.4 from that;
-  - seven printed theorems: Breuil–Conrad–Diamond–Taylor's Theorem A (modularity), Gross–Zagier's Theorem 7.3,
-    and local statements of Darmon–Diamond–Taylor, Serre, Atkin–Lehner and Tate. With Carayol's theorem on the
-    conductor, one of the height estimate's open statements, they give a point of infinite order on each curve
-    of analytic rank one, which is all the proof uses of Lemma 5.5.
+  - seven printed theorems: Ligozat's identification of the newform of Cremona's curve 24A1 (modularity; the curves
+    are its quadratic twists), Gross–Zagier's Theorem 7.3, and local statements of Darmon–Diamond–Taylor, Serre,
+    Atkin–Lehner and Tate. With Carayol's theorem on the conductor, one of the height estimate's open statements, they
+    give a point of infinite order on each curve of analytic rank one, which is all the proof uses of Lemma 5.5.
 
   Theorem 5.3 stays one hypothesis of the main theorem. Separately,
   [#110](https://github.com/Deicyde/diophantine-z-q/pull/110) reduces it, along the manuscript's Sections 7–9 and

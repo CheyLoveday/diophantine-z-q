@@ -25,9 +25,9 @@ The open statements of the current proof (generated from docs/one-proof/OPEN.md;
 and glue are defined in the Glossary at the end):
 
 <!-- open-count:begin -->
-**Headline count: 17 LEAF / 19 GLUE** of the 36 open hypotheses (12/15 in the H part, 5/4 outside it), under the reading standard of 2026-11-30 (docs/DECISIONS.md): a LEAF is a theorem printed with proof in a refereed published work read in a lawful copy, an author's copy included, whose cited results are read one level down or proved in Lean, standard textbook facts counting as known. Readings pending: `vonKanelLemma41Print`.
+**Headline count: 18 LEAF / 18 GLUE** of the 36 open hypotheses (12/15 in the H part, 6/3 outside it), under the reading standard of 2026-11-30 (docs/DECISIONS.md): a LEAF is a theorem printed with proof in a refereed published work read in a lawful copy, an author's copy included, whose cited results are read one level down or proved in Lean, standard textbook facts counting as known. Readings pending: `vonKanelLemma41Print`.
 
-**27 hypotheses of the H part** (in the bundles `OpenAddedLeaves31`, `OpenResearchLeaves90`), plus nine hypotheses outside the H part (`hRC`, `hCT`, `bcdtThmAPrinted`, `gzThm73NonTorsionAtLevel`, `ddtProp212a`, `serre1972Sec56a`, `ddtThm31ae`, `alThm3`, `tate1974Thm2`, from which Lean proves pole completeness, Theorem 5.2 of the 11/5 manuscript), listed at the end of docs/one-proof/OPEN.md.
+**27 hypotheses of the H part** (in the bundles `OpenAddedLeaves31`, `OpenResearchLeaves90`), plus nine hypotheses outside the H part (`hRC`, `hCT`, `es24`, `gzThm73NonTorsionAtLevel`, `ddtProp212a`, `serre1972Sec56a`, `ddtThm31ae`, `alThm3`, `tate1974Thm2`, from which Lean proves pole completeness, Theorem 5.2 of the 11/5 manuscript), listed at the end of docs/one-proof/OPEN.md.
 
 * **Strict column** (kept for reference; a precise citation of a refereed source meets the proof condition): 28 LEAF / 8 GLUE (20/7 in the H part, 8/1 outside it).
 * By kind: consequence 3, published 24.
@@ -41,7 +41,7 @@ and glue are defined in the Glossary at the end):
   (Theorem 5.2) for the manuscript's own pole polynomial. Lean proves pole completeness from the restricted converse
   theorem (Theorem 5.3), Cassels's Theorem 1.1 of 1962 (a pairing on the Tate–Shafarevich group and its
   m-criterion, for every elliptic curve over Q; from it Lean proves the Cassels–Tate pairing on the manuscript's
-  curves and Lemma 5.4), and seven printed theorems (Breuil–Conrad–Diamond–Taylor's Theorem A, Gross–Zagier's
+  curves and Lemma 5.4), and seven printed theorems (Ligozat's newform for Cremona's curve 24A1, Gross–Zagier's
   Theorem (7.3), Darmon–Diamond–Taylor's Proposition 2.12(a) and Theorem 3.1(a), (e), Serre's 1972 §5.6 a),
   Atkin–Lehner's Theorem 3 and Tate's 1974 Theorem 2), which, with Carayol's theorem in the form of
   Darmon–Diamond–Taylor (`carayolThmAFrob`, one of the open statements of H), give a point of infinite order on each
@@ -99,7 +99,7 @@ open statements of H as the fields of `HDec.HSyn.OpenResearchLeaves90` and `HDec
 bundle, `HDec.HSyn.OpenTextbookLeaves18`, has no open field left), and the other inputs of pole completeness as the
 hypotheses `hRC` (Theorem 5.3), `hCT` (Cassels's Theorem 1.1 of 1962 for every elliptic curve over Q, from which
 Lean proves the Cassels–Tate pairing on the curves of Theorem 5.3 and Lemma 5.4), and the seven printed theorems
-`bcdtThmAPrinted`, `gzThm73NonTorsionAtLevel`, `ddtProp212a`, `serre1972Sec56a`, `ddtThm31ae`, `alThm3` and
+`es24`, `gzThm73NonTorsionAtLevel`, `ddtProp212a`, `serre1972Sec56a`, `ddtThm31ae`, `alThm3` and
 `tate1974Thm2`, and nothing else. Pole completeness also uses one field of the research bundle, `carayolThmAFrob`.
 
 ## The open statements
@@ -175,10 +175,11 @@ one open statement of H: `hRC`, the manuscript's Theorem 5.3 (the restricted con
 Math. 211 (1962), p. 95): an alternating biadditive form on the Tate–Shafarevich group with values in Q/Z and the
 one-direction m-criterion, for every elliptic curve over Q, from which Lean derives the Cassels–Tate pairing on the
 curves E_ℓ in the form Poonen and Stoll print (Ann. of Math. 150 (1999), Introduction) and from that Lemma 5.4; and
-seven printed theorems: `bcdtThmAPrinted` (Breuil, Conrad, Diamond and Taylor, J. Amer. Math. Soc. 14 (2001), Theorem A,
-with condition (2) of the Introduction), `gzThm73NonTorsionAtLevel` (Gross and Zagier, Invent. Math. 84 (1986), a
-consequence of clause 1) of Theorem (7.3), in the form proved in Chapter V), `ddtProp212a` and `ddtThm31ae` (Darmon,
-Diamond and Taylor, Current Developments in Mathematics 1995, Proposition 2.12(a) and Theorem 3.1(a), (e)),
+seven printed theorems: `es24` (Ligozat, Courbes modulaires de genre 1, Mém. Soc. Math. France 43 (1975), Theorem 2.2.3
+with tables 3.1.3 and 6.3.4: some newform of weight 2 and level 24 has the L-series coefficients of Cremona's curve
+24A1, of which the curves E_ℓ are quadratic twists), `gzThm73NonTorsionAtLevel` (Gross and Zagier, Invent. Math. 84
+(1986), a consequence of clause 1) of Theorem (7.3), in the form proved in Chapter V), `ddtProp212a` and `ddtThm31ae`
+(Darmon, Diamond and Taylor, Current Developments in Mathematics 1995, Proposition 2.12(a) and Theorem 3.1(a), (e)),
 `serre1972Sec56a` (Serre, Invent. Math. 15 (1972), §5.6 a)), `alThm3` (Atkin and Lehner, Math. Ann. 185 (1970), Theorem
 3) and `tate1974Thm2` (Tate, Invent. Math. 23 (1974), Theorem 2). With the open statement of H `carayolThmAFrob`, the
 seven and Serre's §4.1, Remarques 2) (the trace clause), which Lean proves from Tate's theorem
@@ -192,6 +193,11 @@ Evidence 16.5.5, p. 453), by eight printed theorems; the trace fold the same day
 are retired (docs/one-proof/reviews-retired.tsv). The Cassels IV re-root (2026-11-29) re-cited `hCT` from Poonen and
 Stoll, who report Cassels's theorem without proof, to Cassels's paper; the two statements are incomparable, so the
 count did not change.
+The twist fold (2026-12-02) replaced `bcdtThmAPrinted`, Breuil, Conrad, Diamond and Taylor's Theorem A, by `es24`,
+Ligozat's identification of the newform of Cremona's curve 24A1, of which the curves E_ℓ are quadratic twists
+(docs/research/leaf-fold-routec-1202.md); the readings of `bcdtThmAPrinted` are retired
+(docs/one-proof/reviews-retired.tsv), and the headline went from 17 LEAF / 19 GLUE to 18 LEAF / 18 GLUE, with 36 open
+hypotheses as before.
 
 All of the nine but `hRC`, the manuscript's own theorem, are rated published theorems; docs/one-proof/OPEN.md gives each
 one's strict and strictest rating. `hCT` is LEAF at the one-level standard: Cassels's paper was read in full, and the
@@ -204,10 +210,11 @@ Fork PR #110 reduces Theorem 5.3 in Lean to step-level hypotheses along
 the manuscript's Sections 7–9 and Appendices E–G (`ZInQ.Manuscript.RC.Wiring.restrictedConverseGenuine_of_leaves`);
 `frozenTarget` still takes it as one hypothesis, because some of those steps still state their conclusions directly.
 Appendix E, which supplies the even scalar (3.2) that those steps use, is in Lean on main
-(`ZInQ.Manuscript.RC.Even.AssembledV2.evenScalar32_Ecurve_v218`, fork PRs #370 and #380): of its 23 own printed inputs,
-19 are LEAF and 4 GLUE at the one-level standard, seven more are shared with the main table and rated there, and seven
-more are proved in Lean; it also assumes its main hypothesis, which collects Kato's inputs (GLUE), and one input
-awaiting the maintainer (docs/research/appe-one-level-ratings.md).
+(`ZInQ.Manuscript.RC.Even.AssembledV2.evenScalar32_Ecurve_v218`, fork PRs #370 and #380): of its 24 own printed inputs,
+19 are LEAF and 5 GLUE at the one-level standard (`bcdtThmAPrinted` among them until a later edition re-points it to
+`es24`), six more are shared with the main table and rated there, and seven more are proved in Lean; it also assumes its
+main hypothesis, which collects Kato's inputs (GLUE), and one input awaiting the maintainer
+(docs/research/appe-one-level-ratings.md).
 
 ## What is proved in Lean with no hypotheses
 
@@ -331,10 +338,10 @@ of a statement against its source counts for more: see docs/one-proof/STATEMENT-
   `ZInQ.SixContactMin`.
 - **Pole completeness:** the manuscript's Theorem 5.2 for its own pole polynomial, `ZInQ.PoleCompleteness`; Lean
   proves it from the manuscript's Theorem 5.3, Cassels's Theorem 1.1 of 1962 (from which it proves the Cassels–Tate
-  pairing on the curves E_ℓ and the manuscript's Lemma 5.4) and seven printed theorems (BCDT Theorem A, Gross–Zagier
-  Theorem (7.3), Darmon–Diamond–Taylor Proposition 2.12(a) and Theorem 3.1(a), (e), Serre 1972 §5.6 a),
-  Atkin–Lehner Theorem 3, Tate 1974 Theorem 2), with the open statement of H `carayolThmAFrob`, through a point of
-  infinite order on each curve E_ℓ of analytic rank one. Until the rank fold (2026-11-29) it used the rank-one line
+  pairing on the curves E_ℓ and the manuscript's Lemma 5.4) and seven printed theorems (Ligozat's newform for Cremona's
+  curve 24A1, Gross–Zagier Theorem (7.3), Darmon–Diamond–Taylor Proposition 2.12(a) and Theorem 3.1(a), (e), Serre 1972
+  §5.6 a), Atkin–Lehner Theorem 3, Tate 1974 Theorem 2), with the open statement of H `carayolThmAFrob`, through a point
+  of infinite order on each curve E_ℓ of analytic rank one. Until the rank fold (2026-11-29) it used the rank-one line
   of Silverman's *The Arithmetic of Elliptic Curves*, 2nd ed., Appendix C, Evidence 16.5.5, p. 453.
 - **Published / consequence:** a statement printed in the literature, possibly specialized, or one that follows from a
   printed theorem, or from the manuscript's own text, by an argument not yet in Lean.

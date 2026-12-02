@@ -8,6 +8,7 @@ import ZInQKernel.Contrib.OneProof.SilvermanRankOne
 import ZInQKernel.Contrib.OneProof.HRankV1.Assembly
 import ZInQKernel.Contrib.OneProof.SerreTate.TraceOfTate
 import ZInQKernel.Contrib.OneProof.CasselsIV.RowsFold
+import ZInQKernel.Contrib.OneProof.HRankV1.RouteC.Fold
 
 /-!
 # The whole proof in one theorem
@@ -20,13 +21,13 @@ converse, `ZInQ.Manuscript.SelmerTwoPower.RestrictedConverseGenuine`, `diophanti
 the Cassels–Tate pairing for its Lemma 5.4 at `diophantine_zq.tex` L1079–1081, and Lemma 5.4 is proved from Cassels's
 theorem through the form printed by Poonen and Stoll), and seven printed inputs that, with the research bundle's
 `carayolThmAFrob`, give a point of infinite order on each curve `E_ℓ` of analytic rank one
-(Breuil–Conrad–Diamond–Taylor's Theorem A, Gross–Zagier's Theorem (7.3), Darmon–Diamond–Taylor's Proposition 2.12(a)
+(Ligozat's newform of level 24, Gross–Zagier's Theorem (7.3), Darmon–Diamond–Taylor's Proposition 2.12(a)
 and Theorem 3.1, Serre's 1972 result on inertia, Atkin–Lehner's Theorem 3, Tate's Theorem 2 of 1974; Serre's 1972
-trace formula is proved from Tate's theorem; the rank, trace and Cassels IV paragraphs below name them).
+trace formula is proved from Tate's theorem; the rank, trace, Cassels IV and route C paragraphs below name them).
 Pole completeness PC (`ZInQ.PoleCompleteness`, Theorem 5.2, lines 1001–1004, for the manuscript's pole polynomial) is
-proved from these by `ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV`
-(`Contrib/OneProof/CasselsIV/RowsFold.lean`): `HRankV1.hRankV1Target_of_rows` gives the point of infinite order,
-`PoleRC.poleRCPointHyp_of_hRankV1Target` turns it into `PoleRC.PoleRCPointHyp`, and
+proved from these by `ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV_es24`
+(`Contrib/OneProof/HRankV1/RouteC/Fold.lean`): `HRankV1.hRankV1Target_of_rows_es24` gives the point of infinite
+order, `PoleRC.poleRCPointHyp_of_hRankV1Target` turns it into `PoleRC.PoleRCPointHyp`, and
 `SilvermanRank.poleCompleteness_of_pointHyp_casselsIV` runs the manuscript's descent (lines 1019–1121), the proof of
 `SilvermanRank.poleCompleteness_of_rankOne` (`Contrib/OneProof/SilvermanRankOne.lean`, fork issue #83) with that point
 in place of its rank-one input and Lemma 5.4 from Cassels's theorem (`CasselsIV/Glue.lean`,
@@ -407,6 +408,14 @@ seven printed rows by `Y3Buzzard.AbProj.y3FullThreeRepZ30_of_printed_abproj_fina
 abelian-projective route of `Contrib/OneProof/AbelianProjective/`. `OpenResearchLeaves90` is the new
 generation and `HDec.HSyn.sixContactMin_of_open112` the new top (38 → 36 assumptions).
 
+The route C re-root (routec-fold; `Contrib/OneProof/HRankV1/RouteC/`) replaces the root argument
+`bcdtThmAPrinted` (Breuil–Conrad–Diamond–Taylor's Theorem A) by `es24`, the newform of level 24 of Ligozat,
+*Courbes modulaires de genre 1*, Theorem 2.2.3 (`ZInQ.Manuscript.PoleS12.HRankV1.ES24`: a newform of weight 2,
+level 24 and trivial character with the coefficients of `E₁ = curve 1` at every `n > 0`). The rank rows read
+Theorem A only at the curves `E_ℓ`; there `HRankV1.newformOfCurves_of_es24` gives the newform from the quadratic
+twists of the newform of level 24 (`HRankV1.RouteC.exists_cuspForm_twist`), and the copied skeleton
+`HRankV1.hRankV1Target_of_interfaces_curves` reads it. The count is unchanged.
+
 The hypotheses of `frozenTarget` are therefore exactly the open statements. Discharging one means replacing a field or
 hypothesis by its proof; the theorem's statement then loses that hypothesis.
 -/
@@ -416,7 +425,7 @@ namespace ZInQ.OneProof
 /-- **Theorem 1.1, from every statement still open:** the open H bundles, the manuscript's Theorem 5.3 over
 its genuine Selmer condition, Cassels's Theorem 1.1 of 1962 (a pairing on Ш and its `m`-criterion) for every
 elliptic curve over ℚ, and seven printed inputs that, with the research bundle's `carayolThmAFrob`, give a point of
-infinite order on each curve `E_ℓ` of analytic rank one (Breuil–Conrad–Diamond–Taylor's Theorem A, Gross–Zagier's
+infinite order on each curve `E_ℓ` of analytic rank one (Ligozat's newform of level 24, Gross–Zagier's
 Theorem (7.3), Darmon–Diamond–Taylor's Proposition 2.12(a) and Theorem 3.1, Serre's 1972 result on inertia,
 Atkin–Lehner's Theorem 3, Tate's Theorem 2 of 1974; Serre's 1972 trace formula is proved from Tate's theorem).
 Pole completeness (Theorem 5.2) uses Theorem 5.3, Cassels's theorem, the seven printed inputs and the research
@@ -425,7 +434,7 @@ theorem _root_.ZInQ.OneProof.frozenTarget
     (r : HDec.HSyn.OpenResearchLeaves90) (t : HDec.HSyn.OpenTextbookLeaves18) (l : HDec.HSyn.OpenAddedLeaves31)
     (hRC : ZInQ.Manuscript.SelmerTwoPower.RestrictedConverseGenuine)
     (hCT : ZInQ.Manuscript.SelmerTwoPower.CasselsIVThm11Elliptic)
-    (bcdtThmAPrinted : ZInQ.Manuscript.PoleS12.HRankTwist.BCDT.BCDTThmAPrinted)
+    (es24 : ZInQ.Manuscript.PoleS12.HRankV1.ES24)
     (gzThm73NonTorsionAtLevel : ZInQ.Manuscript.PoleS12.HRankTwist.GZThm73NonTorsionAtLevel)
     (ddtProp212a : ZInQ.Manuscript.PoleS12.HRankTwist.Local.DDTProp212a)
     (serre1972Sec56a : ZInQ.Manuscript.PoleS12.HRankTwist.Local.Serre1972Sec56a)
@@ -435,7 +444,7 @@ theorem _root_.ZInQ.OneProof.frozenTarget
     ZInQ.FrozenTarget :=
   ZInQ.exists_bounded_integer_polynomial_defining_integers_of_sixContactMin_poleCompleteness
     (HDec.HSyn.sixContactMin_of_open112 r t l)
-    (ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV bcdtThmAPrinted gzThm73NonTorsionAtLevel
+    (ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV_es24 es24 gzThm73NonTorsionAtLevel
       ddtProp212a serre1972Sec56a ddtThm31ae alThm3
       (ZInQ.SerreTate.TraceB.traceB_serre1972Sec41Rem2_of_tateThm2 tate1974Thm2) tate1974Thm2 r.carayolThmAFrob
       hRC hCT)

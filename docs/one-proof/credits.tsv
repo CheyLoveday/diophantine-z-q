@@ -39,3 +39,4 @@ gaudronRemondSec9LowerGR1Weak	statement-check	project	yes			item-m-adversarial-r
 gaudronRemondThm14GR1	statement-check	project	yes			item-m-adversarial-readings	
 cmHeight62	proof	Claude Code lanes, at Jack's request	yes		https://github.com/Deicyde/diophantine-z-q/pull/252	cmheight62-fold	1e8472e0185a8af2ad803b79032efad7d9702fe5
 egaIV1757SmoothNormal, raynaudLNM119Normal: removed by the abelian-projective route (Y3Buzzard.AbProj.y3FullThreeRepZ30_of_printed_abproj_final)	proof	project	yes		https://github.com/Deicyde/diophantine-z-q/pull/422	abproj-fold	4d27d0b7dabdfe54af9f1c471ff22572d24ef3bb
+bcdtThmAPrinted: replaced by es24 (Ligozat, Mém. Soc. Math. France 43, Thm 2.2.3) through quadratic twists of Cremona's 24A1 (ZInQ.Manuscript.PoleS12.HRankV1.newformOfCurves_of_es24)	proof	project	yes		https://github.com/Deicyde/diophantine-z-q/pull/430	routec-fold	
