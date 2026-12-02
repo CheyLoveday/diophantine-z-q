@@ -23,8 +23,7 @@ also assumes Desjardins' root-number theorem for signed unit filters, a composit
 GLUE reading (`DesjardinsRootNumberFilter`), outside the reduction of Theorem 5.3. As in the manuscript,
 $u$ need not be a fundamental discriminant and nothing is claimed about the size of its primes.
 
-In the reduction of Theorem 5.3 the proposition is used as `fivePrime_four`, with Theorem A of
-Breuil–Conrad–Diamond–Taylor obtained from `Prints.bcdt`, in two places. The proof of
+In the reduction of Theorem 5.3 the proposition is used as `fivePrime_four`, in two places. The proof of
 [Proposition 7.14](../section-7/proposition-7-14-rough-companion.md) applies it to the curve $E^{(ha)}$.
 Through the even case of [Proposition 7.3](../section-7/proposition-7-3-nonvanishing.md)
 (`nonvanishing_even`), it is applied to $E_\ell$ for the genus partner (`exists_genusPartner`, in
