@@ -18,10 +18,10 @@
 
 What each person did is in [CONTRIBUTORS.md](CONTRIBUTORS.md).
 
-This fork formalizes in Lean 4 the main theorem of Elliot Glazer's manuscript
-[*ℤ is Diophantine in ℚ*](diophantine_zq.pdf) (November 5, 2026, Theorem 1.1): there is a polynomial `P` with
-integer coefficients such that a rational number `q` is an integer exactly when `P(q, w) = 0` for some
-`w ∈ ℚ^292,890,231,904`. Lean states it as `ZInQ.FrozenTarget` ([`ZInQKernel/Target.lean`](ZInQKernel/Target.lean)).
+This fork formalizes in Lean 4 the main theorem of the manuscript [*ℤ is Diophantine in ℚ*](diophantine_zq.pdf)
+by Elliot Glazer (November 5, 2026, Theorem 1.1): there is a polynomial `P` with integer coefficients such that a
+rational number `q` is an integer exactly when `P(q, w) = 0` for some `w ∈ ℚ^292,890,231,904`. Lean states it as
+`ZInQ.FrozenTarget` ([`ZInQKernel/Target.lean`](ZInQKernel/Target.lean)).
 
 **The result is conditional.** One theorem, [`ZInQ.OneProof.frozenTarget`](ZInQKernel/OneProof/Main.lean), proves
 `ZInQ.FrozenTarget` from 32 open hypotheses, statements not yet proved in Lean. They are premises, not axioms: Lean
@@ -108,8 +108,8 @@ paths ([#171](https://github.com/Deicyde/diophantine-z-q/pull/171)).
 
 ## Upstream
 
-Elliot Glazer's repository, [elliotglazer/diophantine-z-q](https://github.com/elliotglazer/diophantine-z-q), plans to
-take this work in as staged pull requests once its Lean CI is fixed. Its issues
+The upstream repository by Elliot Glazer, [elliotglazer/diophantine-z-q](https://github.com/elliotglazer/diophantine-z-q),
+plans to take this work in as staged pull requests once its Lean CI is fixed. Its issues
 [#81](https://github.com/elliotglazer/diophantine-z-q/issues/81) to
 [#86](https://github.com/elliotglazer/diophantine-z-q/issues/86), indexed in
 [#37](https://github.com/elliotglazer/diophantine-z-q/issues/37), list the open statements of the height estimate by
