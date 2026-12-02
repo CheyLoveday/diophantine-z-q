@@ -205,7 +205,7 @@ the manuscript's Sections 7–9 and Appendices E–G (`ZInQ.Manuscript.RC.Wiring
 `frozenTarget` still takes it as one hypothesis, because some of those steps still state their conclusions directly.
 Appendix E, which supplies the even scalar (3.2) that those steps use, is in Lean on main
 (`ZInQ.Manuscript.RC.Even.AssembledV2.evenScalar32_Ecurve_v218`, fork PRs #370 and #380): of its 23 own printed inputs,
-18 are LEAF and 5 GLUE at the one-level standard, seven more are shared with the main table and rated there, and seven
+19 are LEAF and 4 GLUE at the one-level standard, seven more are shared with the main table and rated there, and seven
 more are proved in Lean; it also assumes its main hypothesis, which collects Kato's inputs (GLUE), and one input
 awaiting the maintainer (docs/research/appe-one-level-ratings.md).
 

@@ -3,6 +3,16 @@
 One line per decision: date, what was decided, and where (issue, pull request or comment). Newest first. A decision
 that replaces an older one says so, and the older line stays.
 
+- 2026-12-02 (delegated): One-step repairs inside a read proof, per step. The rule of 2026-12-01 applies to each printed
+  step separately, whether the step rests on a justification that is not read, is given only by analogy or is wrong as
+  printed: a row's basis may rest on several independent one-step repairs, each in a different printed step, each stated
+  (the printed step, its error, the replacement and the reason) and each verified against the source's text by three
+  lenses on three model families. A printed step that needs more than one change cannot be repaired this way, nor can a
+  step whose replacement relies on another repair. Together the repairs must leave the printed proof in place: repairs
+  that amount to a new proof of the result do not count, as a derivation of the whole result that is not printed does
+  not count (2026-12-01). Applied to `hTS`: Fontaine, Astérisque 295, p. 17, Prop. 1.7, and p. 43, the step "L'assertion
+  (i) en résulte" in the proof of Prop. 2.15 i) (docs/research/appe-one-level-ratings.md). Where: rulings of the
+  integrating AI agent under the maintainer's delegation, 2026-12-02.
 - 2026-12-02 (delegated): One-step repairs inside a read proof, scope. The rule of 2026-12-01 also covers a single step
   that a read proof gives only by analogy ("similar"), when the replacement spells out that analogy from read results
   and textbook facts; applied to `milneThm71Projective` (Milne, Abelian varieties, Thm 7.1, p. 114, tangent separation).
