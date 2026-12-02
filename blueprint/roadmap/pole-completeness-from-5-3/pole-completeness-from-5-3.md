@@ -1,21 +1,17 @@
 # Theorem 5.2 from Theorem 5.3
 
-Assume Theorem 5.3, [Cassels' Theorem 1.1](cited-inputs.md),
-[the seven printed inputs](printed-rank-inputs.md),
-[Serre's Frobenius polynomial at primes of good reduction](serre-trace-from-tate.md), which is proved from
-one of them, and
-[Carayol's theorem on the conductor](../height-decomposition/modular-galois/carayol-conductor.md). Then pole completeness holds: the manuscript's Theorem 5.2, for the
-manuscript's pole polynomial.
+Assume Theorem 5.3, [Cassels' Theorem 1.1](cited-inputs.md) and
+[the three printed inputs](printed-rank-inputs.md). Then pole completeness holds: the manuscript's
+Theorem 5.2, for the manuscript's pole polynomial.
 
 This is the manuscript's derivation in Section 5.1. `ZInQ.OneProof.frozenTarget` derives pole
-completeness through it from its hypotheses `hRC`, `hCT` and the seven printed inputs, with Serre's
-Frobenius polynomial proved from Tate's theorem and Carayol's theorem from its height-decomposition
-hypotheses, and passes the result to
+completeness through it from its hypotheses `hRC`, `hCT` and the three printed inputs, and passes the
+result to
 [the main theorem by Elliot's route](../main/main-theorem.md).
 
 **Proof sketch.** Lemma 5.4 at the curves $E_\ell$ follows from Cassels' theorem, through
 [the pairing in Poonen and Stoll's form](pairing-ps-form.md). With Theorem 5.3 it gives
-analytic rank $1$, and the printed inputs with Carayol's theorem give
+analytic rank $1$, and the printed inputs give
 [a point of infinite order](point-of-infinite-order.md); together these give $\mathrm{CR}_M$, and
 $\mathrm{CR}_M$ with the simultaneous construction gives Theorem 5.2.
 
@@ -24,9 +20,7 @@ $\mathrm{CR}_M$ with the simultaneous construction gives Theorem 5.2.
 - [Pole completeness](../statements/pole-completeness.md)
 - [Theorem 5.3: the restricted converse](../restricted-converse/restricted-converse.md)
 - [The cited input: Cassels' Theorem 1.1](cited-inputs.md)
-- [The seven printed inputs for a point of infinite order](printed-rank-inputs.md)
-- [Serre's Frobenius polynomial at primes of good reduction, from Tate's theorem](serre-trace-from-tate.md)
-- [Carayol's theorem on the conductor](../height-decomposition/modular-galois/carayol-conductor.md)
+- [The three printed inputs for a point of infinite order](printed-rank-inputs.md)
 
 ## Proof depends on
 

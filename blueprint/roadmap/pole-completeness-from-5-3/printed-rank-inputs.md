@@ -1,33 +1,24 @@
-# The seven printed inputs for a point of infinite order
+# The three printed inputs for a point of infinite order
 
 The point of infinite order on the curves $E_\ell:y^2=x(x-\ell)(x+3\ell)$ of analytic rank one is proved
-from seven printed theorems, each stated as it is printed and taken as a hypothesis:
+from three printed theorems, each stated as it is printed and taken as a hypothesis:
 
-- **Modularity.** Breuil, Conrad, Diamond and Taylor, J. Amer. Math. Soc. 14 (2001), Theorem A, read with
-  condition (2) of the Introduction: every elliptic curve over $\mathbb Q$ has the L-function of an
-  eigenform of weight $2$. The Lean statement asks for some positive level, not the conductor.
+- **The newform of level 24.** Ligozat, *Courbes modulaires de genre 1*, Theorem 2.2.3 (p. 18), with the
+  local factors at the primes of bad reduction of p. 17 and the Euler product (2.1.3.1): there is a newform
+  $f$ of weight $2$, level $24$ and trivial character with $a_n(f)=a_n(E_1)$ for every $n\ge1$, where
+  $E_1:y^2=x(x-1)(x+3)$ is Cremona's curve 24A1.
 - **Gross–Zagier.** Invent. Math. 84 (1986), Theorem 7.3 of Chapter I, clause 1), in the form proved in
   Chapter V for a newform of weight $2$ and any level: if $L(E,s)=L(f,s)$ and $L(E,s)$ vanishes to order
   $1$ at $s=1$, then $E(\mathbb Q)$ has a point of infinite order.
-- **Multiplicative reduction.** Darmon, Diamond and Taylor, *Fermat's Last Theorem* (2007 revision),
-  Proposition 2.12(a): the shape of the $\ell$-adic representation at a prime of multiplicative
-  reduction, and its conductor exponent $1$ there.
-- **Potentially good reduction.** Serre, Invent. Math. 15 (1972), §5.6 a): at a prime of additive
-  reduction with integral $j$, inertia acts on the torsion through a nontrivial finite quotient, faithfully
-  on $E_n$ for $n\ge3$.
-- **Representations of newforms.** Darmon, Diamond and Taylor, Theorem 3.1(a) and (e): the $\ell$-adic
-  representation of a newform of weight $2$ is unramified at $p\nmid N\ell$ with the characteristic
-  polynomial of Frobenius given by $a_p$, and has the stated local form at $p\parallel N$.
-- **Atkin–Lehner.** Math. Ann. 185 (1970), Theorem 3: the eigenvalues of a newform on $\Gamma_0(m)$ under
-  $T_p$, $U_q$ and $W_q$, and the coefficient $a(q)$ at the primes dividing the level.
-- **Point counts.** Tate, Invent. Math. 23 (1974), Theorem 2 with display (28): over a finite field with
-  $q$ elements, $|E(k)|=1-\mathrm{Tr}\,\pi+q$, and $\det(1-\pi X)=1-(\mathrm{Tr}\,\pi)X+qX^2$.
+- **Twists of newforms.** Atkin and Li, Invent. Math. 48 (1978), Theorems 3.1 and 3.2 and Corollary 3.1:
+  for a newform $f$ of weight $2$, level $24$ and trivial character, and every odd squarefree $D$ prime
+  to $3$, there is a newform $h$ of weight $2$ and trivial character, at some level, with
+  $a_n(h)=\chi_D(n)\,a_n(f)$ for every $n\ge1$, where $\chi_D$ is the quadratic character of
+  $\mathbb Q(\sqrt D)$.
 
-None is proved here. `ZInQ.OneProof.frozenTarget` takes the seven as hypotheses, outside the open
+None is proved here. `ZInQ.OneProof.frozenTarget` takes the three as hypotheses, outside the open
 statements of the height decomposition. `docs/one-proof/OPEN.md` gives each one's reading steps and
-rating. The proof also uses Serre's formula for the Frobenius polynomial at primes of good reduction
-(Invent. Math. 15 (1972), §4.1, Remarques 2)), which is
-[proved from Tate's theorem](serre-trace-from-tate.md).
+rating.
 
 ## Depends on
 
