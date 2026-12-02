@@ -74,7 +74,7 @@
 ## Not rated here
 
 - **`hmain`** (`EllMainV214`), the main hypothesis: an existential hypothesis that collects Kato's inputs. Its posits, Kato, Astérisque 295, Thm 9.7, Prop. 8.12, Thm 6.6, (12.2.1)–(12.2.2) and 12.4(1), are GLUE under every reading standard considered, on steps the source states without proof ("easy and hence omitted", "it can be shown"). For (12.2.2) Kato cites Perrin-Riou's §1.3, which assumes p odd, while Appendix E has p = 2. Stated for a general representation T, the (12.2.2) posit would be false when rank T⁺ ≠ rank T⁻; Appendix E uses it only at a balanced instance (rank T⁺ = rank T⁻ = 1).
-- **`hP352r`** (`BlochKatoP352Rational`): Bloch–Kato (1990), (3.11.1)–(3.11.2). No lawful copy has been found; it awaits the maintainer.
+- **`hP352r`** (`BlochKatoP352Rational`): Bloch–Kato (1990), (3.11.1)–(3.11.2), p. 361 per the Lean docstring (page not yet confirmed from a print), with (3.7.3), p. 354. A route scout on 2026-12-02 found no lawful printed proof elsewhere; it awaits a copy from the maintainer.
 
 ## Checks
 
