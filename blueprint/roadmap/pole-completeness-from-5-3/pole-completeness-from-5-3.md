@@ -7,8 +7,8 @@ one of them, and
 [Carayol's theorem on the conductor](../height-decomposition/modular-galois/carayol-conductor.md). Then pole completeness holds: the manuscript's Theorem 5.2, for the
 manuscript's pole polynomial.
 
-This is the manuscript's derivation in Section 5.1. `ZInQ.OneProof.frozenTarget` derives pole
-completeness through it from its hypotheses `hRC`, `hCT` and the seven printed inputs, with Serre's
+This is the manuscript's derivation in Section 5.1. The single proof derives pole
+completeness through it from its hypotheses Theorem 5.3, Cassels' Theorem 1.1 and the seven printed inputs, with Serre's
 Frobenius polynomial proved from Tate's theorem and Carayol's theorem from its height-decomposition
 hypotheses, and passes the result to
 [the main theorem by Elliot's route](../main/main-theorem.md).
@@ -18,6 +18,12 @@ hypotheses, and passes the result to
 analytic rank $1$, and the printed inputs with Carayol's theorem give
 [a point of infinite order](point-of-infinite-order.md); together these give $\mathrm{CR}_M$, and
 $\mathrm{CR}_M$ with the simultaneous construction gives Theorem 5.2.
+
+## Lean
+
+The single proof is `ZInQ.OneProof.frozenTarget`, with Theorem 5.3 as `hRC` and Cassels' Theorem 1.1 as
+`hCT`. Serre's Frobenius polynomial is `ZInQ.SerreTate.TraceB.traceB_serre1972Sec41Rem2_of_tateThm2`,
+and Carayol's theorem is the height-decomposition field `carayolThmAFrob`.
 
 ## Depends on
 

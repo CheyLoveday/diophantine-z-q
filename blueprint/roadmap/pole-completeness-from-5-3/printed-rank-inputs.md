@@ -23,11 +23,17 @@ from seven printed theorems, each stated as it is printed and taken as a hypothe
 - **Point counts.** Tate, Invent. Math. 23 (1974), Theorem 2 with display (28): over a finite field with
   $q$ elements, $|E(k)|=1-\mathrm{Tr}\,\pi+q$, and $\det(1-\pi X)=1-(\mathrm{Tr}\,\pi)X+qX^2$.
 
-None is proved here. `ZInQ.OneProof.frozenTarget` takes the seven as hypotheses, outside the open
-statements of the height decomposition. `docs/one-proof/OPEN.md` gives each one's reading steps and
-rating. The proof also uses Serre's formula for the Frobenius polynomial at primes of good reduction
+None is proved here. The single proof takes the seven as hypotheses, outside the open
+statements of the height decomposition. The project's list of open statements gives each one's reading
+steps and rating. The proof also uses Serre's formula for the Frobenius polynomial at primes of good reduction
 (Invent. Math. 15 (1972), §4.1, Remarques 2)), which is
 [proved from Tate's theorem](serre-trace-from-tate.md).
+
+## Lean
+
+The single proof `ZInQ.OneProof.frozenTarget` takes the seven as `bcdtThmAPrinted`,
+`gzThm73NonTorsionAtLevel`, `ddtProp212a`, `serre1972Sec56a`, `ddtThm31ae`, `alThm3` and `tate1974Thm2`;
+the reading steps and ratings are in `docs/one-proof/OPEN.md`.
 
 ## Depends on
 
