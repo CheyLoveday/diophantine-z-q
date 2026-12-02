@@ -41,10 +41,10 @@ six-contact height estimate (the manuscript's Theorem 4.1). They differ in how t
   - Cassels' Theorem 1.1 of 1962 as printed, a pairing on Ш and its m-criterion. Lean proves from it the
     Cassels–Tate pairing on the curves of Theorem 5.3 in the form Poonen and Stoll print, the print the manuscript
     cites for its Lemma 5.4, and proves Lemma 5.4 from that;
-  - seven printed theorems: Ligozat's identification of the newform of Cremona's curve 24A1 (modularity; the curves
-    are its quadratic twists), Gross–Zagier's Theorem 7.3, and local statements of Darmon–Diamond–Taylor, Serre,
-    Atkin–Lehner and Tate. With Carayol's theorem on the conductor, one of the height estimate's open statements, they
-    give a point of infinite order on each curve of analytic rank one, which is all the proof uses of Lemma 5.5.
+  - three printed theorems: Ligozat's identification of the newform of Cremona's curve 24A1 (modularity; the curves
+    are its quadratic twists), Atkin–Li's theorem on twists of newforms, and Gross–Zagier's Theorem 7.3. Lean derives
+    from the first two a newform with the coefficients of each curve's L-series, and Gross–Zagier's theorem then gives
+    a point of infinite order on each curve of analytic rank one, which is all the proof uses of Lemma 5.5.
 
   Theorem 5.3 stays one hypothesis of the main theorem. Separately,
   [#110](https://github.com/Deicyde/diophantine-z-q/pull/110) reduces it, along the manuscript's Sections 7–9 and
@@ -93,7 +93,7 @@ hypotheses it names exists.
 
 ## Status (fork `main` at `b3d625f62`, 2026-11-29)
 
-- **One theorem, [`ZInQ.OneProof.frozenTarget`](ZInQKernel/OneProof/Main.lean), proves `ZInQ.FrozenTarget` from 36
+- **One theorem, [`ZInQ.OneProof.frozenTarget`](ZInQKernel/OneProof/Main.lean), proves `ZInQ.FrozenTarget` from 32
   open hypotheses, statements not yet proved in Lean.** Lean's kernel checks it with no `sorry` and only the standard
   axioms `propext`, `Classical.choice` and `Quot.sound`. Everything else, including every finite computation, is
   proved in Lean. Since 2026-11-18 GitHub's hosted runners run this check too: the
@@ -111,12 +111,13 @@ hypotheses it names exists.
   [build-cost table](docs/one-proof/CONTRIBUTING.md#what-it-costs-to-build) has no build by anyone outside the
   project yet.
 - **The hypotheses are premises, not axioms:** Lean proves "if they all hold, then ℤ is Diophantine in ℚ". 27 belong to
-  the six-contact height estimate (the manuscript's Theorem 4.1). The other nine supply pole completeness (Theorem 5.2):
+  the six-contact height estimate (the manuscript's Theorem 4.1). The other five supply pole completeness (Theorem 5.2):
   the manuscript's Theorem 5.3, Cassels's Theorem 1.1 of 1962 (from which Lean proves the Cassels–Tate pairing on the
-  curves `E_ℓ` and Lemma 5.4), and seven printed theorems that, with Carayol's theorem in the form of
-  Darmon–Diamond–Taylor (`carayolThmAFrob`, one of the 27), give a point of infinite order on each `E_ℓ` of analytic
+  curves `E_ℓ` and Lemma 5.4), and three printed theorems that give a point of infinite order on each `E_ℓ` of analytic
   rank one. On 2026-11-29 eight printed theorems replaced Silverman's forward rank-one implication, and Lean then proved
-  one of them from another. AI raters classed most of the 27 as published theorems and the rest as consequences of
+  one of them from another; on 2026-12-02 the twist fold replaced Breuil–Conrad–Diamond–Taylor's Theorem A by Ligozat's
+  newform, and the C+ fold replaced five more by Atkin–Li's theorem on twists of newforms. AI raters classed most of the
+  27 as published theorems and the rest as consequences of
   published theorems. The headline count follows the reading standard of 2026-11-30, from the maintainer's ruling
   "Author copies are fine, but unread citations are not": a statement is a literature leaf when a refereed published
   work, read in a lawful copy (an author's copy included), prints it with proof and each citation that proof rests on is
@@ -129,7 +130,7 @@ hypotheses it names exists.
   headline count and, for reference, the strict column, where a precise citation of a refereed source suffices; the live
   list, with each statement's source, rating and holder, is [`docs/one-proof/OPEN.md`](docs/one-proof/OPEN.md).
 - **Progress:** 30 open hypotheses on 2026-11-17, 33 on 2026-11-18, 31 on 2026-11-19, 25 at the end of 2026-11-20,
-  24 from 2026-11-21 to 2026-11-25, 33 at the end of 2026-11-27, 32 at the end of 2026-11-28, 38 from 2026-11-29 to 2026-12-01, and 36 now. The count
+  24 from 2026-11-21 to 2026-11-25, 33 at the end of 2026-11-27, 32 at the end of 2026-11-28, 38 from 2026-11-29 to 2026-12-01, 36 earlier on 2026-12-02, and 32 now. The count
   falls when a hypothesis is proved, and can rise when one is restated as the printed statements it rests on or when
   the proof follows the manuscript more closely. The switch away from Route K (2026-11-17) replaced its
   Tian–Yuan–Zhang and Gross–Zagier hypotheses by pole completeness; following the manuscript's complex-multiplication

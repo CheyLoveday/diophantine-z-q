@@ -13,11 +13,11 @@ Each hypothesis is a Lean `Prop`; proving one in Lean, or reducing it to stateme
 removes it. See
 [CONTRIBUTING.md](CONTRIBUTING.md) for how to contribute and check a proof.
 
-**Headline count: 18 LEAF / 18 GLUE** of the 36 open hypotheses (12/15 in the H part, 6/3 outside it), under the reading standard of 2026-11-30 (docs/DECISIONS.md): a LEAF is a theorem printed with proof in a refereed published work read in a lawful copy, an author's copy included, whose cited results are read one level down or proved in Lean, standard textbook facts counting as known. Readings pending: `vonKanelLemma41Print`.
+**Headline count: 15 LEAF / 17 GLUE** of the 32 open hypotheses (12/15 in the H part, 3/2 outside it), under the reading standard of 2026-11-30 (docs/DECISIONS.md): a LEAF is a theorem printed with proof in a refereed published work read in a lawful copy, an author's copy included, whose cited results are read one level down or proved in Lean, standard textbook facts counting as known. Readings pending: `vonKanelLemma41Print`.
 
-**27 hypotheses of the H part** (in the bundles `OpenAddedLeaves31`, `OpenResearchLeaves90`), plus nine hypotheses outside the H part (`hRC`, `hCT`, `es24`, `gzThm73NonTorsionAtLevel`, `ddtProp212a`, `serre1972Sec56a`, `ddtThm31ae`, `alThm3`, `tate1974Thm2`, from which Lean proves pole completeness, Theorem 5.2 of the 11/5 manuscript), listed at the end.
+**27 hypotheses of the H part** (in the bundles `OpenAddedLeaves31`, `OpenResearchLeaves90`), plus five hypotheses outside the H part (`hRC`, `hCT`, `es24`, `gzThm73NonTorsionAtLevel`, `atkinLiTwistNewform`, from which Lean proves pole completeness, Theorem 5.2 of the 11/5 manuscript), listed at the end.
 
-* **Strict column** (kept for reference; a precise citation of a refereed source meets the proof condition): 28 LEAF / 8 GLUE (20/7 in the H part, 8/1 outside it).
+* **Strict column** (kept for reference; a precise citation of a refereed source meets the proof condition): 24 LEAF / 8 GLUE (20/7 in the H part, 4/1 outside it).
 * LEAF means a published, refereed theorem stated over genuine definitions in its printed form, or a direct
   instance of it (a special case that needs no argument). GLUE is everything else: a consequence of one theorem,
   a composite of several, project glue, or a leaf whose published form is still pending a reading (`kinds.tsv`,
@@ -85,7 +85,6 @@ ping, and is released if there is no reply within 7 days of the ping.
 | [`bergerSurveyF`](#bergersurveyf) | the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/231)) | 2026-11-27 |
 | [`afConradThm514`](#afconradthm514) | @zachbaugher ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-7325598243)) | 2026-12-01 |
 | [`hRC`](#hrc) | the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/83)) | 2026-11-17 |
-| [`alThm3`](#althm3) | @patunz ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-7328412666)) | 2026-12-01 |
 
 ## Packets
 
@@ -155,11 +154,7 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 | [`hCT`](#hct) | frozenTarget | published | LEAF | note |  |  | [Deicyde #83](https://github.com/Deicyde/diophantine-z-q/issues/83) | 0 | open (last released by [@mccorvie](https://github.com/mccorvie): released by the project on 2026-11-30 (the fork owner's decision); the row now rests on Cassels IV, Theorem 1.1 (see OPEN.md).) |
 | [`es24`](#es24) | frozenTarget | published | LEAF | note |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | open |
 | [`gzThm73NonTorsionAtLevel`](#gzthm73nontorsionatlevel) | frozenTarget | published | GLUE | note, strictest |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | open |
-| [`ddtProp212a`](#ddtprop212a) | frozenTarget | published | LEAF | note |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | open |
-| [`serre1972Sec56a`](#serre1972sec56a) | frozenTarget | published | LEAF | note |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | open |
-| [`ddtThm31ae`](#ddtthm31ae) | frozenTarget | published | GLUE | note, strictest |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | open |
-| [`alThm3`](#althm3) | frozenTarget | published | LEAF | note |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | held by [@patunz](https://github.com/patunz) ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-7328412666)) |
-| [`tate1974Thm2`](#tate1974thm2) | frozenTarget | published | LEAF | note |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | open |
+| [`atkinLiTwistNewform`](#atkinlitwistnewform) | frozenTarget | published | LEAF | note |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | open |
 
 ## The hypotheses
 
@@ -676,7 +671,7 @@ the manuscript's own theorem; each entry's kind says what the others are. The fo
 
 ### hRC
 
-* Argument `hRC` of `frozenTarget`; kind **manuscript hypothesis**, strict **GLUE**, strictest **GLUE**; flag: reading at one level, textbook facts known (2026-11-30): GLUE: structural: the manuscript's restricted converse, a composite whose subtree is still partly GLUE under this reading; ELLIOT: Theorem 5.3 (restricted converse) as printed, over the genuine 2-power Selmer group (SelmerTwoPower.RestrictedConverseGenuine); proof in progress on #83; 2026-12-01: in the restricted converse's subtree, the theta-product identity, the Atkin–Lehner–Li newform basis, the oldspace principal-series statement, the theta multiplier law and Shimura's unary theta series are proved in Lean (#378), as is the finiteness of an eigenform's coefficient field (#344), Miyake's Thm 4.6.17 is LEAF through Ogg, Math. Ann. 179, Thms 3 and 4, the genus-1 case of Weil, Acta Math. 52, is LEAF with Silverman's textbook supplying the steps Weil's proof gets wrong or leaves open (see DECISIONS, Substitute prints, extended), and the isogeny invariance of ADT I.7.3 at the curves used (`MilneIsogenyInvariance`) and local Tate duality for those curves (`milneLocalDuality`) are LEAF, their perfectness steps repaired (see DECISIONS, One-step repairs inside a read proof) and the sign of the local duality pairing fixed by a Lean theorem, and `nekovarGlobalDuality` (from two NSW prints, #423) and `stageForm` (#416) are proved in Lean; the GLUE inputs either lack a lawful copy (for example Waldspurger 1981 and 1991, Shimura 1973, Kolyvagin, Gross 1984, Tunnell, the image theorems of Serre's Abelian ℓ-adic representations, and Nekovář and Tian as cited in the proof of Cai–Chen–Liu Thm 2.15), are outlines in their own sources (for example Faltings' Satz 3/4), rest on steps not printed or not yet read, or need Lean work; 2026-12-01: 43 printed inputs at the MS7.8 headline: 23 LEAF, 20 GLUE; two more (`tate1974Thm2`, `ddtThm31ae`) are shared with this table (docs/research/hrc-one-level-ratings.md).
+* Argument `hRC` of `frozenTarget`; kind **manuscript hypothesis**, strict **GLUE**, strictest **GLUE**; flag: reading at one level, textbook facts known (2026-11-30): GLUE: structural: the manuscript's restricted converse, a composite whose subtree is still partly GLUE under this reading; ELLIOT: Theorem 5.3 (restricted converse) as printed, over the genuine 2-power Selmer group (SelmerTwoPower.RestrictedConverseGenuine); proof in progress on #83; 2026-12-01: in the restricted converse's subtree, the theta-product identity, the Atkin–Lehner–Li newform basis, the oldspace principal-series statement, the theta multiplier law and Shimura's unary theta series are proved in Lean (#378), as is the finiteness of an eigenform's coefficient field (#344), Miyake's Thm 4.6.17 is LEAF through Ogg, Math. Ann. 179, Thms 3 and 4, the genus-1 case of Weil, Acta Math. 52, is LEAF with Silverman's textbook supplying the steps Weil's proof gets wrong or leaves open (see DECISIONS, Substitute prints, extended), and the isogeny invariance of ADT I.7.3 at the curves used (`MilneIsogenyInvariance`) and local Tate duality for those curves (`milneLocalDuality`) are LEAF, their perfectness steps repaired (see DECISIONS, One-step repairs inside a read proof) and the sign of the local duality pairing fixed by a Lean theorem, and `nekovarGlobalDuality` (from two NSW prints, #423) and `stageForm` (#416) are proved in Lean; the GLUE inputs either lack a lawful copy (for example Waldspurger 1981 and 1991, Shimura 1973, Kolyvagin, Gross 1984, Tunnell, the image theorems of Serre's Abelian ℓ-adic representations, and Nekovář and Tian as cited in the proof of Cai–Chen–Liu Thm 2.15), are outlines in their own sources (for example Faltings' Satz 3/4), rest on steps not printed or not yet read, or need Lean work; 2026-12-02: 45 printed inputs at the MS7.8 headline: 24 LEAF, 21 GLUE; `tate1974Thm2` and `ddtThm31ae` are now hRC-own inputs (also App E inputs, counted once in the hRC record) (docs/research/hrc-one-level-ratings.md).
 * Source: Glazer, 11/5 manuscript (diophantine_zq.tex), Theorem 5.3 (Restricted converse, hyp:RC), lines 1005-1011: curves y^2 = x(x - l)(x + 3l), positive squarefree l = 11 mod 12, corank_{Z_2} Sel_{2^inf}(E_l/Q) = 1 implies ord_{s=1} L(E_l, s) = 1
 * discussion: [Deicyde #83](https://github.com/Deicyde/diophantine-z-q/issues/83).
 * Human readings recorded: none.
@@ -728,7 +723,7 @@ ZInQ.Manuscript.PoleS12.HRankV1.ES24
 
 ### gzThm73NonTorsionAtLevel
 
-* Argument `gzThm73NonTorsionAtLevel` of `frozenTarget`; kind **published**, strict **LEAF**, strictest **GLUE**; flag: reading at one level, textbook facts known (2026-11-30): GLUE: rests on Waldspurger 1991 and Gross 1984 (no lawful copies known); strictest reading: (i′) the choice of the auxiliary field K: Bump, Friedberg and Hoffstein, Invent. Math. 102 (1990), Theorem (ii), matches GZ's conditions (pp. 227, 306, 309) and is proved in that paper (§9, p. 617); GZ's case (the sign ε = −1 in their notation) rests on the reduction on p. 544, which needs a repair not printed there (a preliminary twist split, not only unramified, at every prime of S; the prime set enlarged by the primes dividing its conductor; the transfer back to D = D₁D₂ with matching L-series) and cites Atkin–Li [1] without a locator; Waldspurger [37] (published as Forum Math. 3 (1991)) has no lawful copy, and Waldspurger, Compositio 54 (1985), Thm 5 recalls it without proof (corroboration only); (ii′) the step from P_K to P = P_K + P̄_K ∈ E(ℚ): the relation P̄_K = P_K + (torsion), giving P = 2P_K + (torsion) and ĥ(P) = 4ĥ(P_K) ≠ 0, follows from the printed actions of complex conjugation and w_N on Heegner pairs (Ch. II §1, pp. 235–236) and f|w_N = f (p. 312) only through π∘w_N = π + T on E with T torsion (Manin–Drinfeld, pp. 232, 306; p. 306 cites it as [4], Cor. 3.6, but [4] is Birch–Stephens, Progress in Math. 38 (1983), possibly a slip for [41], Manin, Izv. Akad. Nauk SSSR 6 (1972); neither was read; noted 2026-11-30), which is not printed; clause 1) does not use the period identity of p. 312 ((2.1) with the nonzero twist value gives ĥ(P_K) ≠ 0), so that identity leaves the residuals; D𝕋: the identification of GZ's Hecke correspondences (2.3), acting on 2πi f(z) dz, with the classical Hecke operators on S₂(Γ₀(N)), with a_m(f) = a₁(T_m f), asserted on pp. 230 and 306 without proof; and p. 308's decomposition of c_χ into components transforming like a basis of S₂(Γ₀(N)) (newforms with an arbitrary real-coefficient oldform basis, for all m) fails on the oldspace; (6.3) for the newform f follows by projecting with the good-operator idempotent ε_f (perfect pairing, p. 306; multiplicity one, Atkin–Lehner Lemmas 20, 21, 23), which uses the self-adjointness of the good T_m for the height pairing (self-dual correspondences, p. 227), not proved on the page (rating 2026-11-29); (i′) and (ii′) read 2026-11-29 by three independent lenses on three model families from page images of the GZ scan, of the GDZ scan of Bump–Friedberg–Hoffstein (sha256 3a70bd2da3d68a6d…) and of the numdam copy of Waldspurger 1985 (sha256 8617e704eceacf3e…), in place of (i), the choice of K by Waldspurger's theorem, and (ii), the period identity; (iii) the newform match, closed 2026-11-29 as a reading step on the standard of row alThm3: the new forms of weight 2 on Γ₀(N) of p. 229 cite [1] Atkin–Lehner and [34] Swinnerton-Dyer–Birch, Lect. Notes Math. 476 (pp. 318–319), not Li, and are Atkin–Lehner's C⁺(N) at their weight k = 1 (Atkin–Lehner pp. 135, 141, 145; GZ p. 267); the library's newform of trivial character lies in C⁺(N), its new space being the Petersson complement of the span of level raises from proper levels, which contains C⁻(N) (p. 145), and is an Atkin–Lehner newform by Lemma 21 (p. 146) and (4.1); its joint eigenspace for the T_p, p ∤ N, in S₂(Γ₀(N)) is ℂf (the T_p preserve C⁻ and C⁺, p. 145; Lemmas 20, 21, 23, pp. 146–147), so with D𝕋 and the commutativity of 𝕋 (p. 227) f is the normalized 𝕋-eigenform of p. 229 (three independent lenses on three model families from page images of the GZ scan and of the scan of Atkin–Lehner, Math. Ann. 185 (1970), sha256 18ca10d80324eeba…; two of them also on p. 308; docs/research/hrank-twist-readings-1129.md, row R1); adversarial AI reading 11-29 (docs/research/hrank-twist-readings-1129.md, row R1; three independent lenses on three model families from page images of the scan of the printed journal, sha256 d0c9d7761c6fc539…): fidelity, skeptic and red team MATCHES AFTER STATED READING STEPS, nothing stronger than the print, proof in the source (Chap. V §2, pp. 309–312, with citations); reading steps: trivial nebentypus places f in S₂(Γ₀(N)) (pp. 229, 310; the χ = 1 of p. 310 is the class-group character of §1); L(E, s) = L(f, s) read as a_n(f) = a_n(E) for every n ≥ 1; Mathlib's Euler factors from minimal models are the standard ones (pp. 230–231); F is the entire continuation, unique by the identity theorem (convergence for Re s > 3/2, p. 231); the conclusion is clause 1)'s consequence that E(ℚ) has a point of infinite order (p. 231; rk E(ℚ) > 0, p. 310), the formula L′(E, 1) = αΩĥ(P) and clause 2) not stated; the conditions on K (pp. 227, 306) are choices inside the proof, not hypotheses of (7.3); level N = 1 is empty (no weight-2 cusp forms of level 1, p. 269).
+* Argument `gzThm73NonTorsionAtLevel` of `frozenTarget`; kind **published**, strict **LEAF**, strictest **GLUE**; flag: reading at one level, textbook facts known (2026-11-30): GLUE: rests on Waldspurger 1991 and Gross 1984 (no lawful copies known); strictest reading: (i′) the choice of the auxiliary field K: Bump, Friedberg and Hoffstein, Invent. Math. 102 (1990), Theorem (ii), matches GZ's conditions (pp. 227, 306, 309) and is proved in that paper (§9, p. 617); GZ's case (the sign ε = −1 in their notation) rests on the reduction on p. 544, which needs a repair not printed there (a preliminary twist split, not only unramified, at every prime of S; the prime set enlarged by the primes dividing its conductor; the transfer back to D = D₁D₂ with matching L-series) and cites Atkin–Li [1] without a locator; Waldspurger [37] (published as Forum Math. 3 (1991)) has no lawful copy, and Waldspurger, Compositio 54 (1985), Thm 5 recalls it without proof (corroboration only); (ii′) the step from P_K to P = P_K + P̄_K ∈ E(ℚ): the relation P̄_K = P_K + (torsion), giving P = 2P_K + (torsion) and ĥ(P) = 4ĥ(P_K) ≠ 0, follows from the printed actions of complex conjugation and w_N on Heegner pairs (Ch. II §1, pp. 235–236) and f|w_N = f (p. 312) only through π∘w_N = π + T on E with T torsion (Manin–Drinfeld, pp. 232, 306; p. 306 cites it as [4], Cor. 3.6, but [4] is Birch–Stephens, Progress in Math. 38 (1983), possibly a slip for [41], Manin, Izv. Akad. Nauk SSSR 6 (1972); neither was read; noted 2026-11-30), which is not printed; clause 1) does not use the period identity of p. 312 ((2.1) with the nonzero twist value gives ĥ(P_K) ≠ 0), so that identity leaves the residuals; D𝕋: the identification of GZ's Hecke correspondences (2.3), acting on 2πi f(z) dz, with the classical Hecke operators on S₂(Γ₀(N)), with a_m(f) = a₁(T_m f), asserted on pp. 230 and 306 without proof; and p. 308's decomposition of c_χ into components transforming like a basis of S₂(Γ₀(N)) (newforms with an arbitrary real-coefficient oldform basis, for all m) fails on the oldspace; (6.3) for the newform f follows by projecting with the good-operator idempotent ε_f (perfect pairing, p. 306; multiplicity one, Atkin–Lehner Lemmas 20, 21, 23), which uses the self-adjointness of the good T_m for the height pairing (self-dual correspondences, p. 227), not proved on the page (rating 2026-11-29); (i′) and (ii′) read 2026-11-29 by three independent lenses on three model families from page images of the GZ scan, of the GDZ scan of Bump–Friedberg–Hoffstein (sha256 3a70bd2da3d68a6d…) and of the numdam copy of Waldspurger 1985 (sha256 8617e704eceacf3e…), in place of (i), the choice of K by Waldspurger's theorem, and (ii), the period identity; (iii) the newform match, closed 2026-11-29 as a reading step on the standard of row alThm3 (an input of Appendix E since it left this table on 2026-12-02, docs/research/appe-one-level-ratings.md): the new forms of weight 2 on Γ₀(N) of p. 229 cite [1] Atkin–Lehner and [34] Swinnerton-Dyer–Birch, Lect. Notes Math. 476 (pp. 318–319), not Li, and are Atkin–Lehner's C⁺(N) at their weight k = 1 (Atkin–Lehner pp. 135, 141, 145; GZ p. 267); the library's newform of trivial character lies in C⁺(N), its new space being the Petersson complement of the span of level raises from proper levels, which contains C⁻(N) (p. 145), and is an Atkin–Lehner newform by Lemma 21 (p. 146) and (4.1); its joint eigenspace for the T_p, p ∤ N, in S₂(Γ₀(N)) is ℂf (the T_p preserve C⁻ and C⁺, p. 145; Lemmas 20, 21, 23, pp. 146–147), so with D𝕋 and the commutativity of 𝕋 (p. 227) f is the normalized 𝕋-eigenform of p. 229 (three independent lenses on three model families from page images of the GZ scan and of the scan of Atkin–Lehner, Math. Ann. 185 (1970), sha256 18ca10d80324eeba…; two of them also on p. 308; docs/research/hrank-twist-readings-1129.md, row R1); adversarial AI reading 11-29 (docs/research/hrank-twist-readings-1129.md, row R1; three independent lenses on three model families from page images of the scan of the printed journal, sha256 d0c9d7761c6fc539…): fidelity, skeptic and red team MATCHES AFTER STATED READING STEPS, nothing stronger than the print, proof in the source (Chap. V §2, pp. 309–312, with citations); reading steps: trivial nebentypus places f in S₂(Γ₀(N)) (pp. 229, 310; the χ = 1 of p. 310 is the class-group character of §1); L(E, s) = L(f, s) read as a_n(f) = a_n(E) for every n ≥ 1; Mathlib's Euler factors from minimal models are the standard ones (pp. 230–231); F is the entire continuation, unique by the identity theorem (convergence for Re s > 3/2, p. 231); the conclusion is clause 1)'s consequence that E(ℚ) has a point of infinite order (p. 231; rk E(ℚ) > 0, p. 310), the formula L′(E, 1) = αΩĥ(P) and clause 2) not stated; the conditions on K (pp. 227, 306) are choices inside the proof, not hypotheses of (7.3); level N = 1 is empty (no weight-2 cusp forms of level 1, p. 269).
 * Source: B. H. Gross, D. B. Zagier, Heegner points and derivatives of L-series, Invent. Math. 84 (1986), 225-320, Chap. I, Theorem (7.3), clause 1), p. 231, in the form proved in Chap. V, §2, pp. 309-312 (setting p. 310: a newform f of weight 2 and level N and an elliptic curve E over Q with L(E, s) = L(f, s)); any level N, the level of f; clause 1)'s consequence only (a point of infinite order); with A. O. L. Atkin, J. Lehner, Hecke operators on Γ₀(m), Math. Ann. 185 (1970), 134-160, Lemmas 14 and 20-23 and (4.1), pp. 141, 145-147, for the newform match; and D. Bump, S. Friedberg, J. Hoffstein, Nonvanishing theorems for L-functions of modular forms and their derivatives, Invent. Math. 102 (1990), 543-618, Theorem (ii), p. 544, proof §9, for the choice of K
 * discussion: [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127).
 * Human readings recorded: none.
@@ -777,273 +772,23 @@ ZInQ.Manuscript.PoleS12.HRankTwist.GZThm73NonTorsionAtLevel
 > It implies `GZThm73NonTorsionAtConductor cond` for every `cond`
 > (`gzThm73NonTorsionAtConductor_of_atLevel`).
 
-### ddtProp212a
+### atkinLiTwistNewform
 
-* Argument `ddtProp212a` of `frozenTarget`; kind **published**, strict **LEAF**, strictest **LEAF**; flag: reading at one level, textbook facts known (2026-11-30): LEAF: the facts its proof takes from Serre, Abelian l-adic representations, App. A.1 to Ch. IV, are standard facts about the Tate curve's ℓ-adic representations, counted as textbook facts (ruling of 2026-11-30); so are, at p = 2 as at every residue characteristic, T1 (multiplicative reduction gives |j| > 1) and T2 (the reduction is split if and only if −c₄/c₆ is a square), standard facts about the Tate curve (Silverman, Advanced Topics in the Arithmetic of Elliptic Curves, Ch. V, §§3-5, a textbook); so the residuals recorded below under the earlier reading, residual (4) at p = 2 included, do not count under this one; strictest reading (2026-11-29, after the split-case reading; residual (4) added 2026-11-30): four residuals: (1) non-split case: Tate's Proposition 1.5 rests only on the citation '[Si2], ch. V' (p. 20), and the row's only consumer, LocalMult, does not use this case; (2) split case: Proposition 1.5 is printed in Roquette, Analytic theory of elliptic functions over local fields, Hamburger Math. Einzelschriften N.F. 1 (1970), given the Lean theorem B1 (for p odd, split multiplicative reduction gives both |j| > 1 and −c₄/c₆ a square in Q_p; DDT p. 20 states |j| > 1 for multiplicative reduction without proof; corrected 2026-11-30), up to F2, the G-equivariant group isomorphism between E(Q̄_p) and Roquette's C⁰ for the chord-and-tangent law, which Roquette does not print; (3) both cases: T8–T12, the steps from Proposition 1.5 to the matrix form and to m_p = 1 (the ℓⁿ-torsion sequence, the Tate module, the inertia codimension and the wild-inertia integral), appear only in the p. 58 sketch ('follows directly from this') and are printed with proof only in Serre, Abelian l-adic representations and elliptic curves (1968), App. A.1 to Ch. IV, pp. IV-29–37, of which no lawful copy was found; Katz–Mazur (1985), §8.8, Serre, Invent. Math. 15 (1972), pp. 276–277 and 296, Serre, Sém. Delange–Pisot–Poitou 1969/70, exp. 19, p. 19-09, and Tate, Invent. Math. 23 (1974), p. 191, state them without proof (docs/research/ddt-prop212-citations-1129.md §8); (4) p = 2: B1 and the split-case closure cover odd p only, and at p = 2 the split case rests on two statements printed without proof, |j| > 1 (DDT p. 20) and −c₄/c₆ a square (Serre, Invent. Math. 15 (1972), p. 276 with fn. 3, which cites Ogg); split case closed 2026-11-29: for split multiplicative reduction the citation of Proposition 1.5 to [Si2], ch. V is replaced by Roquette's printed proof (V, p. 19, with Remarks 2–3, pp. 22–23; VII, p. 31; VIII, p. 32; VIIIa, p. 33; (13), p. 71), read in the author's copy (sha256 432ccb4af025b52f…), given B1, ZInQ.HRankTwist.SplitTate.isSquare_neg_c₄_div_c₆_and_one_lt_norm_j_of_hasSplitMultiplicativeReduction (#340, landed in e9d79577); three-lens AI reading 2026-11-29 of the split case against the authors' revision and Roquette, on three model families: fidelity and skeptic MATCHES AFTER STATED READING STEPS (the skeptic: T11 MAJOR at the strictest reading), red team CONSEQUENCE, 0 blocking (F1 the p. 58 proof is a sketch; F2 as above; F3 the global-to-local identifications are reading step (iv)); a narrowing of the row to the split case is prepared, not folded, and would not change the strictest rating while T8–T12 and F2 stand; before the split-case reading: strictest reading: clause (a) rests on Tate's Proposition 1.5 (section 1.1, p. 20), whose proof the paper gives only as 'explained in [Si2], ch. V, for example', a whole chapter of Silverman's Advanced Topics with no numbered result, and the p. 58 sketch's further details also cite 'ch. V of [Si2]'; the sketch's numbered citation '[Edi], prop. 8.2' is for the last part, clause (d), which the row does not state (precise-citation decision of 2026-11-29; rating 2026-11-29); numbering closed 2026-11-29: Prop. 2.12's number in the printed text is confirmed by two independent refereed citations read in lawful versions of record (the journals' own free PDFs), both of the 1997 International Press printing (Elliptic curves, modular forms & Fermat's last theorem (Hong Kong, 1993), pp. 2-140): Jha, Majumdar and Shekhar, Ann. Inst. Fourier 71 (2021) 53–87, p. 83, '[4, Proposition 2.12(c)]' (sha256 4e9772af9f58bb9d…), and Dieulefait and Soto, Rev. Mat. Iberoam. 34 (2018) 413–421, p. 419, '(see [2] proposition 2.12)' (sha256 061d4205c1b08962…), both for the content of the revision's 2.12 (c), p. 58; supporting only: Ahmed, Aribam and Shekhar, J. Number Theory 177 (2017), and Jha, Mandal and Shekhar, J. Number Theory 238 (2022), cite it with the 1995 printing as entry, read in arXiv versions (docs/research/ddt-prop212-citations-1129.md); note: the 1995 pages were not compared; adversarial AI reading 11-29 (docs/research/hrank-twist-readings-1129.md, row R2; three independent lenses on three model families from page images of the authors' revision, sha256 254f6e29957f9521…): fidelity, skeptic and red team MATCHES AFTER STATED READING STEPS (MINOR only), nothing stronger than the print; Prop. 2.12 (a), both parts, for E with multiplicative reduction at p and every prime ℓ, ℓ = p included, as printed; reading steps: E minimal at p (ρ_{E,ℓ} does not depend on the model); δ the unique continuous unramified character, non-trivial exactly in the non-split case (G_{F_p} ≅ Ẑ, p. 50); ∼ as GL₂(Q_ℓ)-conjugacy of a matrix form of ρ_{E,ℓ}|G_p (equivalent here to GL₂(Z_ℓ)-conjugacy); m_p in the second printed form of p. 54; clauses (b), (c), (d) not stated; the proof is a sketch with references (p. 58).
-* Source: H. Darmon, F. Diamond, R. Taylor, Fermat's Last Theorem, Current Developments in Mathematics 1995, International Press, 1-154 (reprinted in Elliptic curves, modular forms & Fermat's last theorem (Hong Kong, 1993), International Press, 1997, 2-140), Proposition 2.12 (a), p. 57, read in the authors' revision of 9 September 2007 (definitions pp. 50, 51, 54, 56; proof sketch p. 58); E over Q with multiplicative reduction at p, both parts of (a), every prime ℓ
+* Argument `atkinLiTwistNewform` of `frozenTarget`; kind **published**, strict **LEAF**, strictest **LEAF**; flag: reading at one level, textbook facts known (2026-12-02): LEAF: A. O. L. Atkin and W.-C. W. Li, Twists of newforms and pseudo-eigenvalues of W-operators, Theorem 3.1(ii)(b) (p. 228; proof, Case II, pp. 229–230), Theorem 3.2 (p. 230; proof p. 231) and Corollary 3.1 (p. 231), with F_χ = Σ a(n)χ(n)xⁿ (p. 227), read in the GDZ copy, at the prime 2 (q = 2, α = 0, β = 2), with W.-C. W. Li, Newforms and functional equations, Theorem 3 (p. 295), read in the GDZ copy: the twist of a newform of weight 2, level 24 and trivial character by the quadratic character of ℚ(√D), for D odd, squarefree and prime to 3, is a newform of weight 2 and trivial character, coefficient by coefficient at every n > 0 (of level 24D² if D ≡ 1 mod 4 and 48D² if D ≡ 3 mod 4; the row's level is existential); at the odd primes, the twist by the primitive character of conductor |D|, prime to 24 because 3 ∤ D, is the textbook fact that a newform of level N twisted by a primitive character of conductor m prime to N is a newform of level Nm² (Ono, The Web of Modularity, Ch. 2; Iwaniec, Topics in Classical Automorphic Forms); the identification of the 2-part of Atkin–Li's G (G|U₂ = 0, by Li's Theorem 3(iii)) and the composition of the two twists are routine steps with their reasons stated; the Lean reading steps are closed: the Hecke generator is the class of Γ₀(N)diag(1, p)Γ₀(N) and acts at trivial character as the classical T_p (with the textbook q-expansion of T_p), and Lean's new and old spaces at trivial character match Li's (Lean theorems); three independent lenses on three model families, with a mechanical quote check; the case 3 | D, which would need Atkin–Li's Theorem 4.1 at q = 3, is excluded by the row; it replaces `ddtProp212a`, `serre1972Sec56a`, `ddtThm31ae`, `alThm3` and `tate1974Thm2`, through `ZInQ.Manuscript.PoleS12.HRankV1.allNNewformOfCurves_of_atkinLi` (docs/research/leaf-fold-cplus-1202.md).
+* Source: A. O. L. Atkin, W.-C. W. Li, Twists of newforms and pseudo-eigenvalues of W-operators, Invent. Math. 48 (1978), Theorem 3.1(ii)(b), p. 228 (proof pp. 229–230), Theorem 3.2, p. 230 (proof p. 231), Corollary 3.1, p. 231, with F_χ, p. 227, read in the GDZ copy; W.-C. W. Li, Newforms and functional equations, Math. Ann. 212 (1975), Theorem 3, p. 295, read in the GDZ copy; textbook fact: K. Ono, The Web of Modularity, CBMS Reg. Conf. Ser. Math. 102 (2004), Ch. 2; H. Iwaniec, Topics in Classical Automorphic Forms, Grad. Stud. Math. 17 (1997); at D odd, squarefree and prime to 3
 * discussion: [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127).
 * Human readings recorded: none.
 * Status: open.
 
 ```lean
-ZInQ.Manuscript.PoleS12.HRankTwist.Local.DDTProp212a
+ZInQ.Manuscript.PoleS12.HRankV1.RouteC.AtkinLiTwistNewform
 ```
 
-> **PRINT (R2)**, Darmon–Diamond–Taylor, *Fermat's Last Theorem*, in *Elliptic curves, modular
-> forms and Fermat's Last Theorem* (2nd ed.), 2007 revision of the 1995 text, Prop. 2.12 (a),
-> p. 57 (printed page = PDF page). This is a proposition; nothing here asserts it.
-> 
-> Verbatim printed text, p. 57 (lines 22–31 of the text extract of that page):
-> "**Proposition 2.12** *Suppose that `E` has
-> multiplicative reduction at `p`. Let `q = q_{E,p} ∈ pℤ_p` be the multiplicative Tate period
-> attached to `E`, defined as in section 1.1. Let `δ : G_p/I_p → {±1}` be the unique non-trivial
-> unramified quadratic character of `G_p` if `E` has non-split multiplicative reduction, and let `δ`
-> be the trivial character if `E` has split multiplicative reduction. Then (a)
-> `ρ_{E,ℓ}|_{G_p} ∼ (ε_ℓ ∗; 0 1) ⊗ δ`, and if `ℓ ≠ p` then `m_p(ρ_{E,ℓ}) = 1`.* [(b) on p. 57 and
-> (c), (d) on p. 58 omitted]"
-> Conventions: p. 50 (`ε_ℓ`, `Frob_p` arithmetic, `I_p`, the upper filtration `I_p^u`); p. 54:
-> "If `p ≠ ℓ` then we define the conductor, `m_p(ρ)`, of `ρ` at `p` by
-> `m_p(ρ) = ∫_{−1}^∞ codim ρ^{I_p^u} du = codim ρ^{I_p} + ∫_0^∞ codim ρ^{I_p^u} du`"; p. 56:
-> "`T_ℓ E = lim← E[ℓⁿ](ℚ̄)` […] so we get a representation (defined up to conjugation)
-> `ρ_{E,ℓ} : G_ℚ → GL₂(ℤ_ℓ)`".
-> 
-> Formalized: clause (a), both parts; clauses (b), (c), (d) (the mod `ℓ` statement with the Tate
-> period on p. 57, and the unramifiedness criterion for `ρ̄_{E,ℓ}` and the finite flat group scheme
-> on p. 58) are dropped as a stated reading step (as for R1); `q` enters only (b). Reading
-> steps: (i) `E/ℚ`
-> is a Weierstrass equation that is minimal at `p` (Mathlib's `HasMultiplicativeReduction` over
-> `ℤ_p` includes `IsMinimal`); the print speaks of the curve, and `ρ_{E,ℓ}` does not depend on the
-> model; (ii) "split" is Mathlib's `HasSplitMultiplicativeReduction`; (iii) "the unique non-trivial
-> unramified quadratic character" is read as every continuous `δ : G_{ℚ_p} → {±1}` trivial on
-> `I_p` and non-trivial (unique, since `G_{ℚ_p}/I_p ≅ Ẑ`); in the split case `δ = 1`; (iv)
-> `ρ_{E,ℓ}|_{G_p}` is read through any matrix form `ρ'` (`IsTateMatrixRep`; such forms exist once
-> `T_ℓ E` is free of rank 2, `WeierstrassCurve.finrank_tateModule`); "`∼`" is conjugation in
-> `GL₂(ℚ_ℓ)` (equivalence of the representations on `V_ℓ E`), "`∗`" is some entry depending on `σ`,
-> and `⊗ δ` multiplies by `δ(σ)`; (v) `ε_ℓ` is `epsLocal`; (vi) `m_p` is `LadicCond`'s
-> `codimInv ρ' I_p + ∫_0^∞ codimInv ρ' I_p^u du`, the second printed form; it is invariant under
-> conjugation, so the choice of `ρ'` does not matter; (vii) `ℓ` ranges over all primes,
-> `ℓ = p` included, as printed.
-
-### serre1972Sec56a
-
-* Argument `serre1972Sec56a` of `frozenTarget`; kind **published**, strict **LEAF**, strictest **LEAF**; flag: reading at one level, textbook facts known (2026-11-30, revised 2026-12-01): LEAF: every load-bearing step of §5.6 a) maps to standard textbook results, Silverman, AEC, VII.5.5 (with Cor. A.1.4 at residue characteristic 2) and VII.7.1 (2009 numbering, confirmed by independent records), or to Serre–Tate [30], Thm 2 (i) and (ii) and Cor. 2 (a), pp. 496–497, read on page images; the case ℓ = 2 with ℓ′ = 4 is a Lean theorem (#309); the remaining steps are standard local-field facts; the passage to ℚ_p^nr (step S5b: Krull openness, K^nr = K·ℚ_p^nr, a primitive element) is a routine reading step that the print leaves implicit; not used on this path: Oort's Thm 3.1, nos. 9–16 of Néron's table, the Serre–Tate lemmas and Deuring, so the earlier GLUE reasons (Oort's Thm 3.1 and nos. 9-16 of Néron's table not read; Lemma 2's facts not proved) no longer bear on the rating; Serre–Tate [30] read and the steps it uses without proof closed (records 2026-11-29, docs/research/hrank-twist-readings-1129.md, row R3): [30], Good reduction of abelian varieties, Ann. of Math. 88 (1968) 492–517 (a scan of the printed journal on Serre's page at the Collège de France, sha256 93a2f4e0cd8d9e49…; three independent lenses on three model families from page images), proves every fact that §5.6 a) attributes to it, at the cited place: the finite image of inertia and the common kernel N, Thm 2 (i), (ii), p. 496, proved pp. 496–497 (noted 2026-11-30: that proof rests on Thm 1 in both directions, p. 496, and so on the sentence of p. 494, A has good reduction at v if and only if A_v is proper over O_v, which [30] cites to Mumford [13] without proof; [13] was not read); the inertia group of K(A_m)/K equal to I(v̄)/N for m ≥ 3 prime to p, Cor. 2 (a), p. 497; Cor. 3, p. 498; N ≠ I_p from Thm 1, (c)⇒(a), p. 493, proved pp. 494–496 (noted 2026-11-30: through (b′)⇒(a), whose printed proof ends with the same sentence of p. 494, cited to [13], which was not read); (a) j integral at p ⇒ potential good reduction, which [30] p. 496 cites to Deuring [6, p. 225], of which no lawful copy was found, is closed as a reading argument from printed statements (noted 2026-11-30: the printed proof of Thm 1 (b)⇒(a) of [30] runs through (b′)⇒(a), p. 495, whose last step, from the properness of the Néron model A_v to good reduction, is the sentence of p. 494, A has good reduction at v if and only if A_v is proper over O_v, i.e., is an abelian scheme over O_v, which [30] cites to [13], D. Mumford, Geometric Invariant Theory, Ergebnisse der Math. 34, Springer 1965, Ch. 6, without proof; [13] was not read): F. Oort, Good and stable reduction of abelian varieties, Manuscripta Math. 11 (1974) 171–197, Thm (4.1), p. 192, proved pp. 192–195 (stable reduction over ℚ_p(E[ℓ]) for a prime ℓ ≥ 5, ℓ ≠ p; Remark (4.3)); A. Néron, Modèles minimaux des variétés abéliennes sur les corps locaux et globaux, Publ. Math. IHÉS 21 (1964) 5–128, Prop. 4 (ii), p. 95, Prop. 5, p. 96 (residue characteristic 2, p. 97), and the table, pp. 124–125 (𝒢_p0 is G_a in every case (c), which stability excludes, and case b) gives v(j) < 0; noted 2026-11-30, from page images of the numdam copy: the table is n° 17, pp. 123–125, and summarises nos 9–15, the cases of the proof of Thm 1 ('les résultats de la discussion intervenant dans la démonstration du théorème 1', p. 123); n° 16, pp. 122–123, proves the global Thm 2 and is not summarised; column 5, the structure of 𝒢_p0(A), is derived in the text for (b_m), p. 105, (c1) and (c2), p. 106, (c4), p. 108, and (c8), p. 122, and only asserted for (c3), p. 107, and (c5_m), p. 112, by analogy with (c2) and (c4), and for (c6), p. 115, and (c7), p. 118, with 'encore'; the derivations for (b_m), (c1), (c2) and (c4) rest on Prop. 3 (n° 5, p. 93), and those for (b_m), (c2) and (c4) also on the asserted step that the k-isomorphism of A onto the model maps 𝒮(A⁰) p-isomorphically onto the identity component of 𝒮(A_*⁰); the derivation for (c8) rests on the remark that ₁C₀⁰ is the only simple component of A_*⁰ (p. 122); the p-minimality computation for (c8) in residue characteristic 2 is not printed ('on doit examiner à part le cas où k⁰ est de caractéristique 2', p. 122); misprints: p. 101, 'd'après la proposition 4' for Prop. 5, p. 96; p. 102, 'la proposition 2 du n° 5' for n° 3; p. 123, equation (1), 'αXZ' for αX²Z; p. 125, case (c8), 'v(Δ) = 5' for v(γ) = 5, as in the heading of n° 15); Serre–Tate, Lemmas 1–3 and Thm 1 (b)⇒(a), pp. 493–496; with the reading step that Néron's 𝒢_p0 is Serre–Tate's Ã° and Oort's A°₀, closed by printed cross-references ([30] p. 494, cf. [14, Ch. II]; Oort p. 176, denoted by Ã in [17]; Oort p. 180, Néron's table on pages 124/125 for g = 1); (b) the lemma that the kernel of Aut(T_l) → Aut(T_l/l′T_l) has no element of finite order except 1, stated without proof in the proof of Cor. 2 (a), p. 497, is proved in Lean: #309 landed in 82fc3e00, ZInQ.SerreTate.ker_reduceAut_eq_one_of_isOfFinOrder; (c) the passage from N ≠ I_p to the row's Weierstrass model is closed by the inertia route: if inertia acted trivially on every E_n with p ∤ n, then for a prime ℓ ≠ p prime to the order of the component group (Lemma 1, pp. 494–495), Lemma 2, p. 495, would put E[ℓ] in the identity component of the special fibre with rank 2, which by Néron's table is neither G_m nor G_a (column 5; noted 2026-11-30: see the note on the table under (a)), so Néron's p-standard model would be in case a); the transfer to the given minimal equation uses the Lean theorem ZInQ.SerreTate.weierstrass_isUnit_Δ_iff_reduction_nonsingular (#311 landed in b95e5907; unit Δ iff nonsingular reduction, in every characteristic) and ZInQ.SerreTate.weierstrass_hasGoodReduction_minimal_iff (#312 landed in 6e160052; the minimal model has good reduction iff some change of variables gives an integral equation with unit Δ), so the identification of [30]'s abelian-scheme good reduction with a Weierstrass model, read earlier the same day as not printed in either direction, is not needed (three lenses on the GDZ scan of Oort, sha256 721521dd61244722…, the numdam copy of Néron, sha256 b9ca2006941fca89…, and the copy of [30], and two further lenses on the replaced step and the inertia route); notes, not residuals: the prime-to-p torsion of G_m and G_a, the extension of valuations v′ = e·v, the freeness line in Lemma 1, the citations of EGA in Lemma 3, and the uniqueness glue for the reading step on 𝒢_p0 (rating 2026-11-29; strictest LEAF the same day, once #309, #311 and #312 landed); adversarial AI reading 11-29 (docs/research/hrank-twist-readings-1129.md, row R3; three independent lenses on three model families from page images of the scan of the printed journal, sha256 cfa08081727dfdeb…): fidelity and red team MATCHES AFTER STATED READING STEPS (MINOR), skeptic MATCHES AFTER STATED READING STEPS (MAJOR: the model-transport step, stated in the docstring), nothing stronger than the print; the statement exactly as printed: one normal subgroup N of finite index in I_p, N ≠ I_p (Φ_p ≠ {1}), acting trivially on every E_n with p ∤ n, with ker(I_p → Aut E_n) ⊆ N for n ≥ 3, p ∤ n; reading steps: Néron's standard model (p. 303) read as integral coefficients and minimality at every prime, by transport along a Q-isomorphism (j, the reduction types and the Galois modules E_n are carried along); not semi-stable at p = neither good nor multiplicative reduction (§5.4); j integral at p = v_p(j) ≥ 0; I_p at every place above p; not stated: Φ_p ≅ Gal(L/Q_{p,nr}), the embedding in Aut(Ẽ), the sub-cases a₁)–a₃), the congruence mod 12 and case b).
-* Source: J.-P. Serre, Propriétés galoisiennes des points d'ordre fini des courbes elliptiques, Invent. Math. 15 (1972), 259-331, §5.6 a), pp. 311-312 (setting §5.1, pp. 302-303; semi-stability §5.4, pp. 305-306); E over Q not semi-stable at p, with j integral at p; with Serre–Tate [30], Good reduction of abelian varieties, Ann. of Math. 88 (1968), 492-517, §1, Theorem 1 and Lemmas 1-3, pp. 493-496, and §2, Theorem 2 and Corollaries 2 and 3, pp. 496-498, read for the statement's citations; F. Oort, Good and stable reduction of abelian varieties, Manuscripta Math. 11 (1974), 171-197, Theorem (4.1), p. 192, and A. Néron, Modèles minimaux des variétés abéliennes sur les corps locaux et globaux, Publ. Math. IHÉS 21 (1964), 5-128, Propositions 3-5, pp. 93-97, p. 101 and the table, pp. 124-125, for potential good reduction from integral j and for the inertia route
-* discussion: [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127).
-* Human readings recorded: none.
-* Status: open.
-
-```lean
-ZInQ.Manuscript.PoleS12.HRankTwist.Local.Serre1972Sec56a
-```
-
-> **PRINT (R3)**, Serre, *Propriétés galoisiennes des points d'ordre fini des courbes
-> elliptiques*, Invent. Math. 15 (1972), 259–331, §5.6 a), pp. 311–312, with the setting of §5.1
-> (which begins on p. 302), p. 303, and the definition of semi-stability, §5.4, pp. 305–306 (printed
-> page = PDF page + 257).
-> This is a proposition; nothing here asserts it.
-> 
-> Verbatim printed text. §5.1 (begins p. 302), p. 303: "Dans tout le § (n° 5.10 excepté), *le
-> corps de base est le corps* **Q** *des nombres rationnels*, et l'équation (∗) est choisie de
-> manière à donner un *modèle standard* de `E`, au sens de Néron [16]. En particulier, les
-> coefficients `a₁, …, c₆` sont *entiers*." §5.4, pp. 305–306: "le modèle de Néron de `E` est
-> *semi-stable*. Cela signifie (cf. n° 4.2) que, si `E` a mauvaise réduction en un nombre premier
-> `p` (i.e. si `p ∈ S_E`), cette mauvaise réduction est *de type multiplicatif*". §5.6, p. 311:
-> "Lorsque `E` n'est pas semi-stable en un nombre premier `p`, il y a lieu d'introduire un certain
-> groupe fini `Φ_p ≠ {1}` qui mesure le défaut de semi-stabilité en `p`; […] On le définit de façon
-> différente suivant que `j` est, ou non, entier en `p`. *a) Définition de `Φ_p` lorsque `j` est
-> entier en `p`* Il y a «potentiellement bonne réduction» en `p`, et l'on peut appliquer les
-> résultats de Serre-Tate [30], § 2. Notons `I_p` le sous-groupe d'inertie de `G` en `p` (défini à
-> conjugaison près). D'après [30], *loc. cit.*, l'action de `I_p` sur les `E_n` (avec `n` non
-> divisible par `p`) se fait par l'intermédiaire d'un certain quotient fini `Φ_p` de `I_p`:
-> `I_p → Φ_p → Aut(E_n)`," p. 312: "et `Φ_p → Aut(E_n)` est injectif si `n ≥ 3`."
-> 
-> Formalized, exactly as printed: for `E/ℚ` with integral
-> coefficients, minimal at every prime, not semi-stable at `p` (neither good nor multiplicative
-> reduction at `p`) and with `j` integral at `p`, and for the inertia group `I_p` at any place `v`
-> of `ℚ̄` above `p`: there is a normal subgroup `N` of `I_p` of finite index with `I_p/N ≠ {1}`
-> (`Φ_p = I_p/N ≠ {1}`, p. 311, first paragraph of §5.6), acting trivially on every `E_n` with
-> `p ∤ n` (the action factors through `Φ_p`), such that `I_p/N` acts faithfully on `E_n` for
-> `n ≥ 3`, `p ∤ n`. Reading steps: (i) **transport to Serre's model** (not a synonym): the row
-> quantifies over Weierstrass equations over `ℚ` with integral coefficients that are minimal at
-> every prime (Mathlib's `IsMinimal` over every `ℤ_q`); any such equation is `ℚ`-isomorphic to
-> Serre's "*modèle standard* de `E`, au sens de Néron" (p. 303) (both are global minimal integral
-> equations, related by a change of variables), and `j`, the reduction types at every `p` and the
-> Galois modules `E_n` with their action carry over along that isomorphism, so the row states
-> Serre's assertion transported to the given equation; (ii) `I_p` "défini à conjugaison près" is read
-> at every place `v` above `p` (`PkgI4.LiesOver`), the inertia subgroup of Mathlib's decomposition
-> subgroup; (iii) `E_n` is `E(ℚ̄)[n]` with `torsionGaloisAction`; (iv) "`j` est entier en `p`" (p.
-> 311, heading of §5.6 a)) is `v_p(j) ≥ 0`; (v) not stated here, all on p. 312: the sub-cases a₁)–a₃)
-> (a₃) is `Serre1972Sec56a3`), the interpretation `Φ_p ≅ Gal(L/ℚ_{p,nr})` ([30], p. 498, cor. 3), the
-> embedding of `Φ_p` into the automorphism group of the reduction `Ẽ` over `𝔽̄_p` ([30], p. 497, dém.
-> du th. 2), and the congruence `Card(Φ_p) · v_p(Δ) ≡ 0 (mod. 12)`.
-
-### ddtThm31ae
-
-* Argument `ddtThm31ae` of `frozenTarget`; kind **published**, strict **LEAF**, strictest **GLUE**; flag: reading at one level, textbook facts known (2026-11-30, narrowed the same day): GLUE: local–global compatibility at p rests on Carayol's Théorème (A), cited for (e), which at F = ℚ rests on Deligne's unpublished letter [D.2]; the second sentence of (e) also inherits, through Carayol's 10.6 and 11.1(a), a lemma of Brylinski's appendix whose proof was omitted at the referee's request (p. 463); and DDT's proof of (e) leaves research-level steps implicit for the other local type at p ∥ N: the local Langlands correspondence, named on p. 87 without a reference, with Casselman's a(π_p) = v_p(N) fixing the type of π_{f,p} as a principal series with one ramified character when p divides the conductor of ψ, and the identification of ρ_f with σ^λ(π_p) there; the special π_p of the first sentence (p not dividing the conductor of ψ) is covered by Carayol 6.6 (pp. 431–432) with the accepted reading step that σ^λ(χ⁻¹.Sp(2)) is the non-split λ-adic extension (p. 432, Remarque), as for carayolThmAFrob; the comparison of the Galois and Weil–Deligne conductors concerns (d), which the row does not state; DDT's next sentence, on the descriptions at p ∥ N, cites Deligne–Rapoport [DR] and Langlands [Ll1] without a locator, so it discharges none of these steps; in the strict column (a precise citation suffices; 2026-11-30, trimmed the same day): Carayol's outline and [D.2] do not count there; the special π_p of the first sentence of (e), where p. 87 invokes the local Langlands correspondence without a reference ('this result and the local Langlands correspondence characterize ρ|G_p in terms of ψ|G_p and the L- and ε-factors at p of twists of f'), is covered by Carayol 6.6 with the accepted reading step, and the scout note for carayolThmAFrob closes the principal-series case of the second sentence, so no implicit step remains in that column; Carayol's Théorème (A) itself is precisely cited; a step leaves the residual, and the row is re-rated, if a reading shows it to be a standard textbook fact (either column) or covered by the precise citation of Théorème (A) (strict column); before: adversarial AI reading 11-29 (docs/research/hrank-twist-readings-1129.md, row R4; three independent lenses on three model families from page images of the authors' revision, sha256 254f6e29957f9521…, re-read on the revised statement): fidelity MATCHES AFTER STATED READING STEPS (MINOR), skeptic and red team MATCHES AFTER STATED READING STEPS (MAJOR: step (v′); the library dictionary), nothing stronger than the print; Thm 3.1 (a) and both sentences of (e) in the printed existence form: a continuous ρ with entries in K′ = Q_ℓ(K ∪ {a_n}) for every finite K/Q_ℓ (the compositum of K with the completion of K_f); reading steps: conjugation over K′ equivalent to conjugation over Q̄_ℓ; ε in both sentences of (e); ψ the eigenvalue of ⟨d⟩, the weight-two slash by a matrix of Γ₀(N) with lower-right entry d (pp. 26-27, 84); ψ′ the composite of ψ with the mod-N cyclotomic character; arithmetic Frobenius; clauses (b), (c), (d), (f), (g) not stated; the first statement gave (e) only universally, which one lens rated a blocking mismatch and which was ruled a usefulness concern, not a fidelity failure; Thm 3.1's number in the printed volume is confirmed by an independent refereed citation (journal-text decision of 2026-11-28), as for row carayolThmAFrob: Wake and Wang-Erickson, Adv. Math. 380 (2021) 107543, '[DDT94, Thm. 3.1]' for clauses (a), (c), (e) and (f) (read in arXiv:1804.06400v3, p. 16; entry [DDT94] p. 48); (v′), the existence of the unramified character χ with χ(Frob_p) = a_p, read from the print's definite description by two lenses and not accepted as printed by the third, is proved in Lean: P-χ landed (#298), ZInQ.Manuscript.PoleS12.HRankTwist.LocalChiGeneral.DDTThm31ae_existsChi_forall; so the row is LEAF in both readings (rating 2026-11-29).
-* Source: H. Darmon, F. Diamond, R. Taylor, Fermat's Last Theorem, Current Developments in Mathematics 1995, International Press, 1-154, Theorem 3.1 (a) and (e), pp. 85-86, read in the authors' revision of 9 September 2007 (setting pp. 84-85; diamond operators pp. 26-27; Theorem 1.27, p. 34; proof references pp. 86-87); a newform f, a prime ℓ and every finite extension K of Q_ℓ, in the printed existence form
-* discussion: [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127).
-* Human readings recorded: none.
-* Status: open.
-
-```lean
-ZInQ.Manuscript.PoleS12.HRankTwist.Local.DDTThm31ae
-```
-
-> **PRINT (R4)**, Darmon–Diamond–Taylor, *Fermat's Last Theorem* (2007 revision), Theorem 3.1,
-> clauses (a) and (e), pp. 85–86 (page image of p. 86 read). This is a proposition; nothing here
-> asserts it.
-> 
-> Verbatim printed text. Setting, p. 85: "We regard `K` as a subfield of `ℚ̄_ℓ` and fix embeddings
-> `ℚ̄ ↪ ℚ̄_ℓ` and `ℚ̄ ↪ ℂ̄`. […] Let `K'_f` denote the `K`-algebra in `ℚ̄_ℓ` generated by the Fourier
-> coefficients of `f`. […] We define `ρ_f : G_ℚ → GL₂(K'_f)` as the pushforward of (3.1.1) […] We
-> also let `ψ'_f` denote the finite order `ℓ`-adic character `G_ℚ ↠ Gal(ℚ(ζ_{N_f})/ℚ) → (K'_f)^×`
-> obtained from `ψ_f`. […] In the statement we fix `f` as above and write simply `N`, `a_n`, `ρ`,
-> `ψ`, `ψ'` and `K'` for `N_f`, `a_n(f)`, `ρ_f`, `ψ_f`, `ψ'_f` and `K'_f` respectively.
-> **Theorem 3.1** *The `ℓ`-adic representation `ρ : G_ℚ → GL₂(K')` has the following
-> properties.*" p. 86: "*(a) If `p ∤ Nℓ` then `ρ` is unramified at `p` and `ρ(Frob_p)` has
-> characteristic polynomial `X² − a_pX + pψ(p)`.* […] *(e) Suppose that `p ≠ ℓ` and `p ∥ N`. Let
-> `χ` denote the unramified character `G_p → (K')^×` satisfying `χ(Frob_p) = a_p`. If `p` does not
-> divide the conductor of `ψ`, then `ρ|_{G_p}` is of the form `(χε ∗; 0 χ)`. If `p` divides the
-> conductor of `ψ`, then `ρ|_{G_p}` is of the form `χ^{−1}εψ'|_{G_p} ⊕ χ`.*"
-> 
-> Formalized, in the printed existence form (no "for every `ρ` satisfying (a)"): for a newform `f`
-> of weight 2, level `N` and nebentypus `ψ` (Tau Ceti `Newform N 2`, `ψ = f.χ`), a prime `ℓ`,
-> embeddings `ιC : ℚ̄ → ℂ`, `ιL : ℚ̄ → ℚ̄_ℓ`, the algebraic numbers `α_n` (`ιC(α_n) = a_n`) and
-> `β_n` (`ιC(β_n) = ψ(n)`), and a finite extension `K` of `ℚ_ℓ` in `ℚ̄_ℓ`, there is a continuous
-> `ρ : G_ℚ → GL₂(ℚ̄_ℓ)` with entries in `K' = ℚ_ℓ(K ∪ {ιL(α_n)})` satisfying (a) and (e); in (e),
-> for `p ≠ ℓ`, `p ∥ N`, an unramified continuous `χ` with `χ(Frob_p) = a_p` exists, and both form
-> sentences hold for every such `χ`. Clauses (b), (c), (d), (f), (g) are dropped as a stated
-> reading step (as for R1).
-> Reading steps: (i) **coefficients**: the print's `K` is any finite extension of `ℚ_ℓ` inside
-> `ℚ̄_ℓ` (p. 85, unconditioned) and `K' = K'_f` is the `K`-algebra generated by the coefficients,
-> i.e. the compositum of `K` with the closure of `ιL` of the coefficient field (a finite extension
-> of `ℚ_ℓ`, so the `K`-algebra is the field `ℚ_ℓ(K ∪ {ιL(α_n)})`); `ρ` is stated with values in
-> `GL₂(ℚ̄_ℓ)` and entries in `K'` (the printed setting, `ℚ̄_ℓ = PadicAlgCl ℓ` with the fixed
-> embeddings), rather than over a number-field completion `K_λ`: Mathlib has no `ℚ_ℓ`-algebra
-> structure on `adicCompletion`, which the cyclotomic character `ε` needs; (ii) the coefficients
-> `a_n` and the values `ψ(n)` enter through algebraic `α_n`, `β_n` (the print's `K_f` is a number
-> field; `ψ(n)` is a root of unity or `0`); `a_p` and `ψ(p)` in `ℚ̄_ℓ` are `ιL(α_p)`, `ιL(β_p)`;
-> (iii) "unramified at `p`" is `PkgI4.GaloisRep.UnramifiedAt`; `ρ(Frob_p)` is `ρ(σ)` for every
-> arithmetic Frobenius `σ` at every place above `p` (`PkgI4.IsArithFrob`); (iv) `ρ|_{G_p}` is
-> `ρ ∘ decomp p`; "of the form `M`" is conjugation by some `g ∈ GL₂` with entries in `K'`; "`∗`" is
-> an entry depending on `σ`; (v) "the unramified character `χ` satisfying `χ(Frob_p) = a_p`" is
-> read as: a continuous character of `G_{ℚ_p}` trivial on `I_p` with `χ(σ) = ιL(α_p)` at every
-> arithmetic Frobenius `σ` of `G_{ℚ_p}` (`IsLocalArithFrob`); such `χ` exist, and the form sentences
-> are stated for every one of them; `χ` is unique (`G_{ℚ_p}/I_p` is topologically generated by
-> Frobenius), and its values lie in `K'` because `K'` is complete; (v′) **existence of `χ`** is read
-> from the definite description on p. 86, "Let `χ` denote the unramified character
-> `G_p → (K')^×` satisfying `χ(Frob_p) = a_p`", which presupposes that such a `χ` exists.
-> Supporting prints: `a_p` is an algebraic integer (p. 32: "the sublattice `Λ` of `V` is stable
-> under the action of all the Hecke operators `T_n`"; p. 29, after Definition 1.16:
-> "`a_n(f) = a_1(f)λ(T_n)`"); Theorem 1.27, p. 34 (citing [Hi2], Lemma 3.2): "(b) If `p||N_f`
-> and `p` does not divide `N_χ` then `a_p² = χ₀(p)` where `χ₀` is the primitive character
-> associated to `χ`. (c) If `p` divides `N_f` and `p` does not divide `N_f/N_χ` then
-> `|a_p| = √p`."; and p. 50: "The group
-> `G_{𝔽_p}` is isomorphic to `Ẑ` […] A natural topological generator is provided by the Frobenius
-> element `Frob_p`". From these, for `p ∥ N`, `p ≠ ℓ`, `a_p` is an `ℓ`-adic unit (a root of unity
-> if `p ∤ cond ψ`; of absolute value `√p` at every complex place, an algebraic integer dividing a
-> power of `p`, otherwise), and `G_{ℚ_p}/I_p ≅ G_{𝔽_p} ≅ Ẑ`, so an unramified continuous character
-> with that value exists and is unique. The step from "`a_p` is an `ℓ`-adic unit" to "such a
-> character exists" is not printed in DDT and is not proved in Lean here; a reader who does not
-> accept existence read from the presupposition must supply it; (vi) `ε` is the `ℓ`-adic
-> cyclotomic character of `G_{ℚ_p}` (`epsLocal`), read in `ℚ̄_ℓ`; (vii) `ψ'` is `ψ` composed with
-> Mathlib's `modularCyclotomicCharacter` (`G_ℚ → (ℤ/N)^×`, `σ(ζ) = ζ^{a(σ)}`), read through `β`; its
-> `Nat.card (rootsOfUnity N ℚ̄) = N` argument is a binder (true for `ℚ̄`); (viii) "the conductor of
-> `ψ`" is Mathlib's `DirichletCharacter.conductor` of `f.dirichletLift`; `p ∥ N` is `p ∣ N`, `p² ∤ N`;
-> (ix) **character convention**: DDT, p. 84: "Let `ψ_f` denote the character of `f`, i.e., the
-> homomorphism `(ℤ/N_fℤ)^× → K_f^×` defined by mapping `d` to the eigenvalue of `⟨d⟩` on `f`". DDT pp.
-> 26–27 define `⟨d⟩` on `S₂(Γ₁(N))` by "`⟨d⟩f(τ) = (cτ + d)^{−2} f((aτ + b)/(cτ + d))`" for `(a b; c
-> d) ∈ Γ₀(N)`, and the `χ`-eigenspace `S₂(N, χ)` by "`f((aτ + b)/(cτ + d)) = χ(d)(cτ + d)² f(τ)`, for
-> all `(a b; c d) ∈ Γ₀(N)`" (`χ`, not `χ⁻¹`). Tau Ceti's `f.χ` is the same eigenvalue: `f ∈
-> cuspFormCharSpace 2 f.χ`, and `mem_cuspFormCharSpace_iff` reads `⟨d⟩ f = χ(d) • f` for the diamond
-> operator `diamondOpCuspHom`, which by `mem_cuspFormCharSpace_iff_nebentypus` and
-> `Gamma0Map_toHomUnits_gamma0Twist` is the weight-2 slash by any `γ ∈ Γ₀(N)` whose lower-right entry
-> is `d` mod `N`, i.e. DDT's `⟨d⟩`; `f.dirichletLift` is `f.χ` extended by zero. So no `ψ ↦ ψ⁻¹` is
-> applied.
-
-### alThm3
-
-* Argument `alThm3` of `frozenTarget`; kind **published**, strict **LEAF**, strictest **LEAF**; flag: reading at one level, textbook facts known (2026-11-30): LEAF: its citations (Gantmacher, p. 291; Gunning and Lehner as background) are textbooks; adversarial AI reading 11-29 (docs/research/hrank-twist-readings-1129.md, row R5; three independent lenses on three model families from page images of the scan of the printed journal, sha256 18ca10d80324eeba…): fidelity and red team MATCHES AFTER STATED READING STEPS (MINOR), skeptic MATCHES AFTER STATED READING STEPS (MAJOR: the newform and operator dictionary, made explicit in the docstring), nothing stronger than the print; every clause of Theorem 3 ((i), (ii), (iii) with λ(q) = ±1, a(q) = 0 for α ≥ 2, a(q) = −q^{k−1}λ(q) for α = 1, (i)′, (ii)′), for every weight 2k, k ≥ 1, trivial character; reading steps: Atkin–Lehner's weight k is classical weight 2k (p. 135); a newform on Γ₀(m) (a member of an eigenbasis of C⁺(m), p. 145, normalized a(1) = 1 by (4.1), p. 146) is a normalized newform of level m, weight 2k and trivial character, a reading step closed by printed definitions and Lemma 21, p. 146: the library's old space (TauCeti.cuspFormsOld, the span of the level raises from proper levels) contains C⁻(m) (p. 145) and the library's new space (TauCeti.cuspFormsNew) is its Petersson complement, so a library newform with trivial character lies in C⁺(m) and, as an eigenform away from m with a(1) = 1, is a newform in Atkin–Lehner's sense by Lemma 21 and (4.1), with no use of Atkin–Lehner–Li (the docstring's 'the reader must accept' overstates this step); T_p, U_q as (3.1), p. 141; W_q any matrix (q^α x, y; mz, q^α w) of determinant q^α ((2.3), p. 139; independent of the choice by Lemma 10); with the slash det^{2k−1}(cτ + d)^{−2k} the W_q-eigenvalue is (q^α)^{k−1}λ(q); the proof is printed in full on p. 147; LEAF in both readings (rating 2026-11-29).
-* Source: A. O. L. Atkin, J. Lehner, Hecke operators on Γ₀(m), Math. Ann. 185 (1970), 134-160, Theorem 3, p. 147 (weight and slash p. 135; W_q pp. 138-139; T_p and U_q p. 141; C⁺(m) and newforms p. 145; normalization p. 146); every clause, every weight 2k with k ≥ 1, trivial character
-* discussion: [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127).
-* Human readings recorded: none.
-* Status: held by [@patunz](https://github.com/patunz) ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-7328412666)).
-
-```lean
-ZInQ.Manuscript.PoleS12.HRankTwist.Local.ALThm3
-```
-
-> **PRINT (R5)**, Atkin–Lehner, *Hecke operators on `Γ₀(m)`*, Math. Ann. 185 (1970), 134–160,
-> Theorem 3, p. 147 (page image read; printed page = PDF page + 132). This is a proposition;
-> nothing here asserts it.
-> 
-> Verbatim printed text, p. 147: "**Theorem 3.** *Suppose that `F(τ)` is a newform on `Γ₀(m)`,
-> and that `p` is any prime with `(p, m) = 1`, and `q` is any prime dividing `m` such that
-> `q^α ∥ m`. Then if `F(τ) = x + ∑_{n=2}^∞ a(n)xⁿ` we have (i) `F | T_p = a(p)·F(τ)`, (ii)
-> `F | U_q = a(q)·F(τ)`, (iii) `F | W_q = λ(q)·F(τ)`, where `λ(q) = ±1`. Further⁵, if `α ≥ 2`, then
-> `a(q) = 0`, while if `α = 1` we have `a(q) = −q^{k−1}λ(q)`. In terms of the Fourier
-> coefficients, (i) and (ii) become (i)' `a(np) − a(n)a(p) + p^{2k−1}a(n/p) = 0` (`n ≥ 1`), (ii)'
-> `a(nq) − a(n)a(q) = 0` (`n ≥ 1`).*"
-> 
-> Formalized: every clause, for every Atkin–Lehner weight `k ≥ 1` (classical weight `2k`, p. 135;
-> weight 2 is `k = 1`) and trivial character, with the two quantifiers kept apart: (i) and (i)' for
-> every prime `p ∤ m`; (ii), (iii), the two "Further" clauses and (ii)' for every prime `q ∣ m`.
-> Reading steps: (i) **`Γ₀` ↔ `Γ₁`**: a newform on `Γ₀(m)` in A–L's sense (an element of an
-> eigenbasis of `C⁺(m)` ⊂ `S_{2k}(Γ₀(m))`, p. 145, normalised `a(1) = 1` by (4.1), p. 146) is read
-> as a Tau Ceti `Newform m (2 * k)` with trivial character `χ = 1`: a cusp form on `Γ₁(m)` that is
-> invariant under every diamond operator (hence a form on `Γ₀(m)`), lies in the Petersson
-> complement of the `Γ₁(m)` old space, is a Hecke eigenvector away from `m` and has `a(1) = 1`;
-> the reader must accept that `C⁺(m)` is the trivial-character part of the `Γ₁(m)` new space
-> (Atkin–Lehner–Li), as for the A–L rows of `HRankTwist.Prints`; (ii) **operators**: under that
-> match `T_p` and `U_q` are `heckeTCuspNat` and `heckeUCuspNat`, whose actions on `q`-expansions are
-> A–L's (3.1), p. 141 (`f | T_p = ∑ {a(np) + p^{2k−1} a(n/p)} xⁿ`, `f | U_q = ∑ a(nq) xⁿ`), through
-> `heckeTCuspNat_eq_smul_iff_forall_qExpansion_coeff_prime_mul` (trivial character) and
-> `heckeUCuspNat_eq_smul_iff_forall_qExpansion_coeff_prime_mul`; (iii) `W_q` is the slash by any
-> printed matrix `W_{q^α}` (`IsALWMatrix m (q^α)`); A–L's slash is `det^k (cτ+d)^{−2k}` and Mathlib's
-> weight-`2k` slash is `det^{2k−1} (cτ+d)^{−2k}`, so the printed eigenvalue `λ(q)` is the Mathlib
-> eigenvalue divided by `(q^α)^{k−1}`; the same `λ` appears in the `α = 1` clause; (iv) `a(n/p) = 0`
-> when `p ∤ n` (A–L's convention, p. 141: "With `a(α) = 0` when `α` is non-integral"); (v) `α =
-> v_q(m)`.
-
-### tate1974Thm2
-
-* Argument `tate1974Thm2` of `frozenTarget`; kind **published**, strict **LEAF**, strictest **LEAF**; flag: reading at one level, textbook facts known (2026-11-30): LEAF: the facts Tate's proof takes as known are standard textbook results (Silverman, AEC, III.4.10, III.5.2/5.5, III.6.1–6.4, III.7.1, III.8.1–8.3/8.6, II.2.11, II.4.2(c), V.1.1, by standard numbering); the proof on pp. 185-187 was read in full, and apart from those facts every step is argued on the page (the factorization of the quadratic being routine); the action of π on T_l as the arithmetic Frobenius x ↦ x^q holds by definition (Tate 1974, p. 187, defines π by the coordinate q-power map, and the Lean hypothesis fixes the direction), Tate 1966, p. 138, being a cross-reference only; adversarial AI reading 11-29 (docs/research/hrank-twist-readings-1129.md, row R6a; three independent lenses on three model families from page images of the scans of the printed journals, sha256 982250c8b3e2b5d6… (1974) and 8c8b61872f6a4bad… (1966)): fidelity and skeptic MATCHES AFTER STATED READING STEPS (MINOR), red team MATCHES AFTER STATED READING STEPS (MAJOR: display (28) lies outside Theorem 2 and is kept under the declared locator Thm 2 and display (28); the library's Tate-module action), nothing stronger than the print; a definitional check by three further lenses found Serre's Tr(F_v) (row serre1972Sec41Rem2Trace) and Tate's Tr π the same notion after the named steps, so the two rows compose; both clauses of Theorem 2 ((26) read in Z_l, the bound in R) and the identity det(1 − πX) = 1 − (Tr π)X + qX² of (28), justified on pp. 186-187 (det φ_l = deg φ, f_l(X) = X² − (Tr φ)X + deg φ, deg π = q; p. 186 derives det φ_l = deg φ from the adjointness of φ′ and φ for Weil's e_m-pairing (23) and its limit (24), which it states without proof, and from φ′∘φ = deg φ, one of the rules (22) of p. 185; noted 2026-11-30); reading steps: T_l over the algebraic closure, l ≠ char k; trace and det(1 − πX) in any Z_l-basis (p. 186); D3, accepted: π_l acts on T_l as the arithmetic Frobenius x ↦ x^q (π defined by the coordinate q-power map, p. 187; Tate 1966, p. 138: 'The effect of π on A(k̄), and therefore on V_l(A), is the same as that of the Frobenius automorphism of k̄/k'); not stated: the factorization (1 − πX)(1 − π̄X); the proof is a survey sketch (p. 187), with the rules of p. 185 granted; LEAF in both readings (rating 2026-11-29).
-* Source: J. T. Tate, The arithmetic of elliptic curves, Invent. Math. 23 (1974), 179-206, Theorem 2 and display (28), p. 187 (T_l, the trace and det φ_l = deg φ, p. 186); with J. Tate, Endomorphisms of abelian varieties over finite fields, Invent. Math. 2 (1966), 134-144, p. 138 (π acts on V_l as the Frobenius automorphism)
-* discussion: [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127).
-* Human readings recorded: none.
-* Status: open.
-
-```lean
-ZInQ.Manuscript.PoleS12.HRankTwist.Local.TateThm2
-```
-
-> **PRINT (R6a)**, Tate, *The arithmetic of elliptic curves*, Invent. Math. 23 (1974),
-> 179–206, §5, Theorem 2 and display (28), p. 187, with the definition of `Tr` on p. 186 (printed
-> page = PDF page + 177). This is a proposition; nothing here asserts it.
-> 
-> Verbatim printed text, p. 186: "An endomorphism `φ : E → E` induces an endomorphism `φ_l` of
-> `T_l(E)` which can be represented by a `2 × 2` `l`-adic matrix, once a base for `T_l` is chosen,
-> and which has a determinant, trace, and characteristic polynomial independent of that choice.
-> […] where `f_l(X) = det(X − φ_l)` is the characteristic polynomial of `φ_l`. *Hence
-> `f_l(X) = X² − (Tr φ)X + (deg φ)` has coefficients in* **Z**, *independent of `l`.*" p. 187: "Let
-> `k` be a finite field of characteristic `p` with `q = p^a` elements. […] the map
-> `(x₁, …, x_n) ↦ (x₁^q, …, x_n^q)` induces a rational map `π_{V/k}` of `V` into itself, called the
-> *Frobenius endomorphism of `V` relative to `k`* […] Let `E` be an elliptic curve over `k`. Then
-> `π = π_{E/k}` is a purely inseparable isogeny of degree `q` of `E`. **Theorem 2.** *The order of
-> the group `E(k)` is `|E(k)| = 1 − Tr π + q`. (26) It differs from `1 + q` by at most `2√q`.* […]
-> where `f_{E/k}(X) = det(1 − πX) = 1 − (Tr π)X + qX² = (1 − πX)(1 − π̄X)`, (28)".
-> 
-> Formalized: both clauses of Theorem 2 and the identity `det(1 − πX) = 1 − (Tr π)X + qX²` of
-> (28) (a display in the text after the theorem, not part of it). Reading steps: (i) **`π` on
-> `T_l`**: the endomorphism `π_l` of `T_l(E)` is the action of the arithmetic Frobenius
-> `σ_q ∈ Gal(k̄/k)`, `σ_q(x) = x^q` (Tate, Invent. Math. 2 (1966), p. 138: "The effect of `π` on
-> `A(k̄)`, and therefore on `V_l(A)`, is the same as that of the Frobenius automorphism of `k̄/k`"),
-> through Tau Ceti's `tateModuleGaloisRepresentation`; (ii) `T_l(E) = lim E_{lⁿ}(k_s)` is taken
-> over `k̄ = AlgebraicClosure k` (`k` finite, so `k_s = k̄`), for `l ≠ char k` (`(l : k) ≠ 0`);
-> (iii) trace and `det(1 − πX)` are those of the matrix of `π_l` in any `ℤ_l`-basis (as printed,
-> independent of the basis), `det(1 − πX)` being Mathlib's `Matrix.charpolyRev`; (iv) (26) is read
-> in `ℤ_l`; the bound as `||E(k)| − (1 + q)| ≤ 2√q` in `ℝ`; (v) `E(k)` is Mathlib's
-> `E.toAffine.Point` (with the point at infinity).
+> **PRINT (proposed; Atkin–Li, Invent. Math. 48 (1978), Thm 3.1, Thm 3.2, Cor 3.1, p. 227 for
+> `F_χ`).** For a newform `f` of weight `2`, level `24` and trivial character, and every odd
+> squarefree `D` prime to `3`, there is a newform `h` of weight `2` and trivial character, at some
+> level, with `aₙ(h) = χ_D(n) aₙ(f)` for every `n > 0`, `χ_D` the quadratic character of `ℚ(√D)`.
+> (`3 ∤ D`: the twist does not touch the multiplicative prime `3` of the level `24`.)
 
 ## Credits
 
@@ -1090,6 +835,7 @@ ZInQ.Manuscript.PoleS12.HRankTwist.Local.TateThm2
 | cmHeight62 | proof | Claude Code lanes, at Jack's request | yes | https://github.com/Deicyde/diophantine-z-q/pull/252 |
 | egaIV1757SmoothNormal, raynaudLNM119Normal: removed by the abelian-projective route (Y3Buzzard.AbProj.y3FullThreeRepZ30_of_printed_abproj_final) | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/422 |
 | bcdtThmAPrinted: replaced by es24 (Ligozat, Mém. Soc. Math. France 43, Thm 2.2.3) through quadratic twists of Cremona's 24A1 (ZInQ.Manuscript.PoleS12.HRankV1.newformOfCurves_of_es24) | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/430 |
+| ddtProp212a, serre1972Sec56a, ddtThm31ae, alThm3, tate1974Thm2: replaced by atkinLiTwistNewform (Atkin–Li, Invent. Math. 48, Thms 3.1, 3.2, Cor. 3.1) with es24 (ZInQ.Manuscript.PoleS12.HRankV1.allNNewformOfCurves_of_atkinLi) | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/435 |
 
 
-<!-- render stamp: claims-free 31a52a201fe0e494, output 31f5fba6cc24d267 -->
+<!-- render stamp: claims-free 7e1707dc3a7db391, output 2c84570a1a86b8ae -->
