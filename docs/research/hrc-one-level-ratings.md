@@ -74,6 +74,6 @@
   - `base.nos` (proved from `rep.hleaf`'s print);
   - `base.sqrt` (`sqrtInertiaFixed_proved`);
   - the local Kummer count (`riLocalKummerCount_mattuck`, which replaces the Silverman VII.6.3 input);
-  - `nekovarGlobalDuality` (proved from the two NSW inputs `NSWPoitouTateMod2` and `NSWLocalInvariantMod2`, by `nekovarIntegralGlobalDuality_of_prints`);
+  - `nekovarGlobalDuality` (proved from the two NSW inputs `NSWPoitouTateMod2` and `NSWLocalInvariantMod2`, by `nekovarIntegralGlobalDuality_of_prints`). The Lean supplies the steps NSW does not print: the identification of the Ext arrows with cup product (including the cup-one correction in degree two), the trace step, the Nakayama lift, the vanishing outside the printed degree ranges, and the reduction of continuous 2-adic cochains modulo 2;
   - the theta-product, newform-basis, oldspace, theta-multiplier, unary-theta, coefficient-finiteness and Hasse-bound inputs.
 - **Reduced to the main table:** Carayol's input now rests on `ddtThm31ae`.
