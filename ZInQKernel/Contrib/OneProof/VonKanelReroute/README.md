@@ -76,31 +76,33 @@ with the further suffix `_h`, replacing `milneShimuraFamilyPrint` and
 `boutotCarayolRepresentabilityPrint` by `moduliMapHolomorphic` in both bundles. Its
 `sixContactMin_of_open109_vk_h` calls this directory's `sixContactMin_of_open104_cmj_vk`. The
 generation `TailZ118.lean` defines `OpenResearchLeaves89`, with the field `vonKanelLemma41Print`,
-and its top `HDec.HSyn.sixContactMin_of_open111` calls `sixContactMin_of_open110_vk_h`. At
-37abc100c, `TailZ118` is the newest generation, `ZInQKernel/OneProof/Main.lean` imports it, and
-`ZInQ.OneProof.frozenTarget` reaches `ZInQ.SixContactMin` through `sixContactMin_of_open111`; so
-declarations of `Chain1` to `Chain7` lie on its route, from `sixContactMin_of_open104_cmj_vk` down
-to `nonCMBranch_of_u_y3c_nos_vk`. No declaration of `Chain8` or `Chain9` lies on that route: the
-route uses their `_h` copies, and `ModuliHolReroute/Chain1.lean` refers to
-`OpenResearchLeaves88_vk` only in the bridge `openResearchLeaves88_vk_h_of_OpenResearchLeaves88_vk`,
-which `frozenTarget` does not use.
+and its top `HDec.HSyn.sixContactMin_of_open111` calls `sixContactMin_of_open110_vk_h`. The next
+generation, `TailZ119.lean`, defines `OpenResearchLeaves90`, which keeps `vonKanelLemma41Print`, and
+its top `HDec.HSyn.sixContactMin_of_open112` calls `sixContactMin_of_open110_vk_h_ab` in the copy
+chain `ZInQKernel/OneProof/H/AbProjChain.lean`, whose `sixContactMin_of_open104_cmj_vk_ab` calls
+this directory's `sixContactMin_of_open101_cmj_vk` (`Chain7`). At 791a02181,
+`ZInQKernel/OneProof/Main.lean` imports `TailZ119` and `ZInQ.OneProof.frozenTarget` reaches
+`ZInQ.SixContactMin` through `sixContactMin_of_open112`; so declarations of `Chain1` to `Chain7`
+lie on its route, from `sixContactMin_of_open101_cmj_vk` down to `nonCMBranch_of_u_y3c_nos_vk`. No
+declaration of `Chain8` or `Chain9` lies on that route: the route uses the `_ab` copies of their
+`_h` copies.
 
 ## What is assumed and left open
 
 - **The row.** `VonKanelJ1.vonKanelLemma41Print` is a printed statement, not proved anywhere in
-  the tree. For every `N ≥ 1` it bounds every stable Faltings height `x` witnessed by a semistable
-  Néron model (`VonKanelJ1.IsStableFaltingsHeight`) for `J₀(N)` and `J₁(N)`, Jacobians over `ℚ`,
-  and `J(N)`, a Jacobian over a number field, of models characterized by their function fields:
-  `x ≤ 7·10⁷ (N log N)⁶`, `x ≤ 17·10³ N¹²` and `x ≤ 17·10³ N¹⁸`. The chain reads only the `J₁`
-  clause, and `JavanpeykarJ1` asks for the weaker `13·10⁶ N¹²`. At 37abc100c the row is the field
-  `HDec.HSyn.OpenResearchLeaves89.vonKanelLemma41Print`, a hypothesis of `frozenTarget` through
+  the tree. It is the second of the three bounds of von Känel's Lemma 4.1: for every `N ≥ 1`, every
+  stable Faltings height `x` witnessed by a semistable Néron model
+  (`VonKanelJ1.IsStableFaltingsHeight`) of `J₁(N)`, the Jacobian over `ℚ` of a model of `X₁(N)`
+  characterized by its function field, satisfies `x ≤ 17·10³ N¹²`. `JavanpeykarJ1` asks for the
+  weaker `13·10⁶ N¹²`. At 791a02181 the row is the field
+  `HDec.HSyn.OpenResearchLeaves90.vonKanelLemma41Print`, a hypothesis of `frozenTarget` through
   its bundle argument `r`, and is listed in `docs/one-proof/OPEN.md`.
 - **The bridge's inputs.** `javanpeykarJ1_of_vonKanelLemma41F` identifies
   `IsStableFaltingsHeight J x` with `stableFaltingsHeight J = x` by
   `ZInQ.SSFaltings.isStableFaltingsHeight_iffF`, which takes Néron-model existence
   (`ZInQ.H5Neron.NeronModelExists`), `ZInQ.SSFaltings.FaltingsSemistableHeightBC` and
   `ZInQ.HeightSplit.SemistableReductionThm`. At the hand-off these come from the fields and the
-  textbook leaf named above. At 37abc100c none of them is a hypothesis of `frozenTarget`: higher
+  textbook leaf named above. At 791a02181 none of them is a hypothesis of `frozenTarget`: higher
   theorems of the copied chain fill them.
   - `semistableReductionThmIF` is given by `GR9.ss1_ss3_of14NF_hf_gm_pz_eb_sf_u_c8_y3c_nos_ds_vk`
     (`Chain3`, through `ZInQ.SSFaltings.semistableReductionThmIF_of_raynaud`), which
@@ -122,9 +124,11 @@ which `frozenTarget` does not use.
     `silverbergZarhinThm34Printed`: the copy gets `silverbergZarhinThm35` from
     `SZRaynaud.silverbergZarhinThm35_of_sz34` (in
     `openResearchLeaves75_of_OpenResearchLeaves76_ds_cmj_vk`, `Chain7`), and on the route of
-    `frozenTarget` `silverbergZarhinThm34` comes from the field `silverbergZarhinThm34Printed` of
-    `OpenResearchLeaves89` through `ZInQ.OneProof.SZ34Printed.silverbergZarhinThm34_of_printed`
-    (in `openResearchLeaves87_of_OpenResearchLeaves88_vk_h`, `ModuliHolReroute/Chain1.lean`).
+    `frozenTarget` at 791a02181 `silverbergZarhinThm34` comes from the field
+    `silverbergZarhinThm34Printed` of `OpenResearchLeaves90` through
+    `ZInQ.OneProof.SZ34Printed.silverbergZarhinThm34_of_printed` (in
+    `openResearchLeaves87_of_OpenResearchLeaves88_vk_h_ab`,
+    `ZInQKernel/OneProof/H/AbProjChain.lean`).
 - **The relation to the replaced row.** Von Känel derives Lemma 4.1 from Javanpeykar's Theorem
   1.1.1 together with the index and genus formulas of Diamond-Shurman §3.9; no Lean theorem
   derives either row from the other. Lemma 4.1 covers only the three modular families and does
@@ -132,5 +136,6 @@ which `frozenTarget` does not use.
 - **Everything else.** All other fields and hypotheses of the copied bundles and theorems are as
   in their sources, and the copied docstrings describe the source declarations.
 
-The adversarial reading of the row, its clauses and its relation to the replaced row (§3 and §5)
-is `docs/research/vonkanel-lemma41-readings-1128.md`.
+The adversarial reading of the row, made when it still stated all three bounds of Lemma 4.1, and
+of its relation to the replaced row (§3 and §5) is
+`docs/research/vonkanel-lemma41-readings-1128.md`.
