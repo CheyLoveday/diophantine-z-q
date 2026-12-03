@@ -5,8 +5,8 @@ Assume Theorem 5.3, [Cassels' Theorem 1.1](cited-inputs.md) and
 Theorem 5.2, for the manuscript's pole polynomial.
 
 This is the manuscript's derivation in Section 5.1. The single proof derives pole
-completeness through it from its hypotheses Theorem 5.3, Cassels' Theorem 1.1 and the three printed inputs, and passes the
-result to
+completeness through it from its hypotheses Theorem 5.3, Cassels' Theorem 1.1 and the three printed
+inputs, and passes the result to
 [the main theorem by Elliot's route](../main/main-theorem.md).
 
 **Proof sketch.** Lemma 5.4 at the curves $E_\ell$ follows from Cassels' theorem, through

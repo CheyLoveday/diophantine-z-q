@@ -61,7 +61,8 @@ pole input:
 
 Its headline is [the main theorem by the congruent-number route](main-theorem-reading-a-gross-zagier.md).
 The project used that route here until fork issue #77. Its Lean is kept at the tag route-k-final and
-pinned upstream in elliotglazer/diophantine-z-q, and nasqret/z-in-q-lean builds on it; a project research note records why it was adopted.
+pinned upstream in elliotglazer/diophantine-z-q, and nasqret/z-in-q-lean builds on it; a project research
+note records why it was adopted.
 
 **Proof sketch.** Route AP needs the progression hypothesis 22P_AP, which follows from Szemerédi's
 theorem in the primes and Proposition D, both proved. Route AP then gives the slope representation
