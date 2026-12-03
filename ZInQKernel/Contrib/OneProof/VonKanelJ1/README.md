@@ -2,8 +2,8 @@
 
 R. von Känel, *The effective Shafarevich conjecture for abelian varieties of `GL₂`-type*, Forum
 Math. Sigma 9 (2021), e39, Lemma 4.1 (p. 8), bounds the stable Faltings heights of the Jacobians
-`J₀(N)`, `J₁(N)` and `J(N)`. This directory states the lemma as printed, as the row
-`VonKanelJ1.vonKanelLemma41Print`, and proves that its `J₁(N)` clause, together with Néron-model
+`J₀(N)`, `J₁(N)` and `J(N)`. This directory states the second of these bounds, the one for
+`J₁(N)`, as the row `VonKanelJ1.vonKanelLemma41Print`, and proves that it, together with Néron-model
 existence, `FaltingsSemistableHeightBC` and the semistable reduction theorem, gives the interface
 `HDec.HSyn.G0Split.JavanpeykarJ1` (`ZInQKernel/OneProof/H/LPrefix.lean`): for `N ≥ 1`, every
 `J₁(N)` over `ℚ` of positive dimension has stable Faltings height at most `13·10⁶ N¹²`. That
@@ -12,27 +12,25 @@ interface is the bound the non-CM branch reads (the field `j1` of the bundles co
 replaces the bundle field `javanpeykarThm111An` by the field `vonKanelLemma41Print` of
 `HDec.HSyn.OpenResearchLeaves89`, whose type is this row. Separately, `Arith.lean` proves the
 arithmetic of the lemma's `J₀(N)` bound, which the paper's proof (p. 9) leaves implicit, from
-(4.1), (4.2) and the small cases taken as hypotheses on real variables.
+(4.1), (4.2) and the small cases taken as hypotheses on real variables, and `ArithJ1.lean` does the
+same for the lemma's `J₁(N)` and `J(N)` bounds, citing von Känel's earlier text, *Modularity and
+integral points on moduli schemes* (arXiv:1310.7263v2), whose Lemma 5.2 (p. 30) is Lemma 4.1, with
+(5.10) = (4.1) and (5.11) = (4.2).
 
 ## Main results
 
 All declarations are in the namespace `VonKanelJ1`.
 
-* `vonKanelLemma41Print` (`Print.lean`, a `Prop`): for every `N ≥ 1`,
-  `h_F(J₀(N)) ≤ 7·10⁷ (N log N)⁶` and `h_F(J₁(N)) ≤ 17·10³ N¹²` for every `J` over `ℚ`
-  with `IsJ0 N J`, resp. `LeafModCurves.IsJ1 N J`, and `h_F(J(N)) ≤ 17·10³ N¹⁸` for every
-  `J` over a number field `K` with `IsJ N K J`. Each bound is asserted for every real `x` with
-  `IsStableFaltingsHeight J x`; `log` is `Real.log`.
+* `vonKanelLemma41Print` (`Print.lean`, a `Prop`): for every `N ≥ 1` and every `J` over `ℚ`
+  with `LeafModCurves.IsJ1 N J`, `x ≤ 17·10³ N¹²` for every real `x` with
+  `IsStableFaltingsHeight J x`. The lemma's other two bounds, for `J₀(N)` and `J(N)`, are not
+  part of the row.
 * `IsStableFaltingsHeight A x`: `x` is the model height of a Néron model of `A` over some number
   field `L` over which `A` has semistable reduction at every maximal ideal (`IsSemistable`: the
   identity component of each geometric special fibre is semi-abelian,
   `HasSemiAbelianIdentityComponent`). Its docstring calls it a word-for-word copy of the
   height-split rows' predicate; `SemistableReductionThm` (SS1) and `SemistableNeronBaseChange`
   (SS2) restate those rows' leaves the same way.
-* `IsX0Model`, `IsJ0`, `IsXModel`, `IsJ`: models of `X₀(N)` over `ℚ` and of `X(N)` over a number
-  field, characterized by their function fields (`fieldX0 P`, generated over `ℚ(j)` by the
-  coefficients of the kernel polynomial of a point `P` of exact order `N`; `fieldX N`, generated
-  by the `x`-coordinates of `E_j[N]`), and Jacobians of such models with a rational base point.
 * `stableFaltingsHeight_eq_of_semistable`: given `ZInQ.H5Neron.NeronModelExists` and
   `SemistableNeronBaseChange`, the kernel's `stableFaltingsHeight A` is the height of any
   semistable Néron model of `A`. `isStableFaltingsHeight_of_eq` (which also takes
@@ -58,19 +56,26 @@ All declarations are in the namespace `VonKanelJ1`.
   `N ≤ 2 → g ≤ 0` and `h ≤ 13·10⁶ d⁵ g` (the shape of (4.2)), `h ≤ 7·10⁷ (N log N)⁶`.
   `vonKanelJ0Arith_of_index` takes `N ≥ 1` and the index formula `d = N ∏_{p ∣ N} (1 + 1/p)`
   in place of the two hypotheses on `d`.
+* `vonKanelJArith` (`ArithJ1.lean`): for natural numbers `a`, `N` and reals `I`, `d`, `ε`, `g`,
+  `h` with `0 ≤ I ≤ N^a`, `d = I/2` for `N ≥ 3` and `d = I` for `N ≤ 2`, `3 ≤ N → 2 ≤ ε`,
+  `g ≤ 1 + d/12 − ε/2` (the shape of (5.10)), `N ≤ 2 → g ≤ 0` and `h ≤ 13·10⁶ d⁵ g` (the shape
+  of (5.11)), `h ≤ 17·10³ N^{6a}`. `vonKanelJ1Arith_of_index` (`a = 2`, with
+  `I = N² ∏_{p ∣ N} (1 − p⁻²)`) and `vonKanelJFullArith_of_index` (`a = 3`, with
+  `I = N³ ∏_{p ∣ N} (1 − p⁻²)`) give the printed bounds `17·10³ N¹²` and `17·10³ N¹⁸`.
 
 ## Files
 
 | File | Imports inside the tree | Content |
 |---|---|---|
-| `Print.lean` | `HDecomp.Faltings.H5Neron`, `Contrib.HeightBC.Main`, `HDecomp.ModCurves.Leaves` | §1 `IsStableFaltingsHeight`, `IsSemistable`, SS1, SS2; §2 the curves and Jacobians; §3 the row `vonKanelLemma41Print`; §4 `JavanpeykarJ1Restated`, the height identification, `constant_le`, `deligne_shift_absorbed`, `javanpeykarJ1_of_vonKanelLemma41` |
+| `Print.lean` | `HDecomp.Faltings.H5Neron`, `Contrib.HeightBC.Main`, `HDecomp.ModCurves.Leaves` | §1 `IsStableFaltingsHeight`, `IsSemistable`, SS1, SS2; §2 `X₁(N)` and its Jacobian (`LeafModCurves.IsJ1`); §3 the row `vonKanelLemma41Print`; §4 `JavanpeykarJ1Restated`, the height identification, `constant_le`, `deligne_shift_absorbed`, `javanpeykarJ1_of_vonKanelLemma41` |
 | `LiveBridge.lean` | `Print`, `Contrib.OneProof.SSFaltings`, `OneProof.H.LPrefix` | `javanpeykarJ1_of_vonKanelLemma41F`, the form the chain uses |
 | `Arith.lean` | none (Mathlib only) | `prod_primeFactors_one_add_inv_le`, `vonKanelJ0Arith`, `vonKanelJ0Arith_of_index` |
-| `Check.lean` | `Print` | `#print axioms` for the row, `IsStableFaltingsHeight`, SS1, SS2, `IsJ0`, `IsJ`, `JavanpeykarJ1Restated` and the six theorems of `Print.lean` |
+| `ArithJ1.lean` | none (Mathlib only) | `prod_primeFactors_one_sub_inv_sq_mem`, `vonKanelJArith`, `vonKanelJ1Arith_of_index`, `vonKanelJFullArith_of_index` |
+| `Check.lean` | `Print` | `#print axioms` for the row, `IsStableFaltingsHeight`, SS1, SS2, `JavanpeykarJ1Restated` and the six theorems of `Print.lean` |
 
 The sources contain no `sorry` and declare no `axiom`. `Check.lean` does not cover
-`LiveBridge.lean`, `Arith.lean`, or the helper definitions of `Print.lean` (`IsSemistable`,
-`IsX0Model`, `IsXModel`, `fieldX0`, `fieldX` and the like).
+`LiveBridge.lean`, `Arith.lean`, `ArithJ1.lean`, or the helper definitions of `Print.lean`
+(`IsSemistable` and the like).
 
 ## How the chain uses it
 
@@ -83,25 +88,26 @@ The sources contain no `sorry` and declare no `axiom`. `Check.lean` does not cov
 `ZInQ.Contrib.NeronC.neronModelExists_of_extension t.neronSchemeExtensionExists`,
 `r.faltingsSemistableHeightBC` and
 `ZInQ.SSFaltings.semistableReductionThm_of_IF r.semistableReductionThmIF`. This is the only
-place a chain module uses the row's content, so the chain reads only its `J₁(N)` clause.
-`javanpeykarJ1_of_vonKanelLemma41` (the SS2 form) and `Arith.lean` are imported by no chain
-module. The complete list of modules under `ZInQKernel/` that import the directory is
+place a chain module uses the row's content.
+`javanpeykarJ1_of_vonKanelLemma41` (the SS2 form), `Arith.lean` and `ArithJ1.lean` are imported by
+no chain module. The complete list of modules under `ZInQKernel/` that import the directory is
 `TailZ118.lean` (`Print`), `VonKanelReroute/Chain1.lean` and `VonKanelReroute/Chain3.lean`
-(`LiveBridge`), and `ZInQKernel/Contrib/AllContrib.lean`, which imports all four files.
+(`LiveBridge`), and `ZInQKernel/Contrib/AllContrib.lean`, which imports `Print`, `LiveBridge`,
+`Arith` and `Check`; nothing imports `ArithJ1.lean`.
 
-At 37abc100c, `ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`) takes
-`r : HDec.HSyn.OpenResearchLeaves89` and goes through `HDec.HSyn.sixContactMin_of_open111`
-(`TailZ118.lean`) and `HDec.HSyn.sixContactMin_of_open110_vk_h`
-(`Contrib/OneProof/ModuliHolReroute/Chain1.lean`, which imports `VonKanelReroute/Chain9`). The
-row is the field `vonKanelLemma41Print` of the hypothesis `r` of `frozenTarget` there, and
-`docs/one-proof/OPEN.md` lists it.
+At 791a02181, `ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`) takes
+`r : HDec.HSyn.OpenResearchLeaves90` and goes through `HDec.HSyn.sixContactMin_of_open112`
+(`TailZ119.lean`) and the copy chain `ZInQKernel/OneProof/H/AbProjChain.lean` (which imports
+`ModuliHolReroute/Chain1`, which imports `VonKanelReroute/Chain9`) down to
+`VonKanelReroute/Chain7.lean`. The row is the field `vonKanelLemma41Print` of the hypothesis `r` of
+`frozenTarget` there, and `docs/one-proof/OPEN.md` lists it.
 
 ## What is assumed or left open
 
-* **The row.** Nothing here proves `vonKanelLemma41Print`; it is a printed leaf. Its clauses read
-  `J₀(N)`, `J₁(N)` as Jacobians over `ℚ`, and `J(N)` as a Jacobian over a number field, of models
-  characterized by their function fields, in place of `Pic⁰` of the curves over `ℚ̄`, and assert
-  each bound for every height witnessed by a semistable Néron model. These readings, and the
+* **The row.** Nothing here proves `vonKanelLemma41Print`; it is a printed leaf. It reads
+  `J₁(N)` as the Jacobian over `ℚ` of a model of `X₁(N)` characterized by its function field, in
+  place of `Pic⁰` of the curve over `ℚ̄`, and asserts the bound for every height witnessed by a
+  semistable Néron model. These readings, and the
   comparison of the paper's `h_F` with the normalization of the bound it cites (Javanpeykar,
   Algebra Number Theory 8 (2014), Thm 1.1.1), are recorded in
   `docs/research/vonkanel-lemma41-readings-1128.md`.
@@ -109,7 +115,7 @@ row is the field `vonKanelLemma41Print` of the hypothesis `r` of `frozenTarget` 
   `FaltingsSemistableHeightBC` and the semistable reduction theorem as hypotheses.
   `VonKanelReroute/Chain3.lean` supplies them from the fields `t.neronSchemeExtensionExists`,
   `r.faltingsSemistableHeightBC` and `r.semistableReductionThmIF` of the bundles it copies. At
-  37abc100c none of these three is a field of the bundles of `frozenTarget`; the chain fills them
+  791a02181 none of these three is a field of the bundles of `frozenTarget`; the chain fills them
   as follows.
   * `semistableReductionThmIF`: `Chain3.lean` fills it by
     `HDec.HSyn.GR9.ss1_ss3_of14NF_hf_gm_pz_eb_sf_u_c8_y3c_nos_ds_vk`, from Raynaud's criterion
@@ -128,8 +134,9 @@ row is the field `vonKanelLemma41Print` of the hypothesis `r` of `frozenTarget` 
     `silverbergZarhinThm35` by `SZRaynaud.silverbergZarhinThm35_of_sz34` from the leaf
     `silverbergZarhinThm34`, and `TailZ117.lean` fills that by
     `ZInQ.OneProof.SZ34Printed.silverbergZarhinThm34_of_printed` from the leaf
-    `silverbergZarhinThm34Printed`. At 37abc100c `silverbergZarhinThm34Printed` is a field of
-    `HDec.HSyn.OpenResearchLeaves89`, so this input of the bridge rests on an open leaf.
-* **The `J₀(N)` arithmetic.** `vonKanelJ0Arith` takes (4.1), (4.2), the cusp count and the small
-  genus as hypotheses on real variables; it does not use the tree's modular curves or Jacobians,
-  and the row's `J₀(N)` clause is not derived from it in Lean.
+    `silverbergZarhinThm34Printed`. At 791a02181 `silverbergZarhinThm34Printed` is a field of
+    `HDec.HSyn.OpenResearchLeaves90`, so this input of the bridge rests on an open leaf.
+* **The arithmetic.** `vonKanelJ0Arith` takes (4.1), (4.2), the cusp count and the small genus as
+  hypotheses on real variables, and the theorems of `ArithJ1.lean` take (5.10), (5.11), the index
+  formulas and the small cases the same way; neither file uses the tree's modular curves or
+  Jacobians. The row is not derived from them in Lean, and the `J₀(N)` bound is not part of it.
