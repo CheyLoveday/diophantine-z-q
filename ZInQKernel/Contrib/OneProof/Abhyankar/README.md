@@ -21,8 +21,8 @@ directory's modules. No later generation adds the field back. At 682898088,
 `openGlue8_proof` is the only proof of `OpenGlue8` in the tree. The copy chains of later re-roots
 pass it on: `HDec.HSyn.GR9.sixContactMin_of_open36_hf_gm_pz_eb_sf_u_c8_cm_y3c_nos_ds_cmj`
 (`CMjReroute/Chain1.lean`) and its copy with the suffix `_vk` (`VonKanelReroute/Chain5.lean`),
-which the route of `frozenTarget` reaches from `TailZ118.lean` through
-`ModuliHolReroute/Chain1.lean`.
+which, at 583a46e94, the route of `frozenTarget` reaches from `TailZ119.lean` through
+`ZInQKernel/OneProof/H/AbProjChain.lean` and `VonKanelReroute/Chain7.lean`.
 
 Notation below: `A = R_m`, `S` the integral closure of `R` (or of `A`) in `L`, `N = [L : K]`,
 `Ω = L(t, u)` with `t^N = f`, `u^N = g`, `A'' = A[t, u] ⊆ Ω`, and `S'` the integral closure of
