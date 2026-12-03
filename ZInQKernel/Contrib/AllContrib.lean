@@ -3898,3 +3898,4 @@ import ZInQKernel.Contrib.OneProof.HeckeCM.ThetaNumerics
 import ZInQKernel.Contrib.OneProof.HeckeCM.ThetaSeries
 import ZInQKernel.Contrib.OneProof.HeckeCM.TwistCoeff
 import ZInQKernel.Contrib.OneProof.HeckeCM.Witness
+import ZInQKernel.Contrib.OneProof.ALThm3
