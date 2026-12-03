@@ -39,19 +39,17 @@ formalized (fork issue #83), from Theorem 5.3, Cassels' Theorem 1.1 (from which 
 Cassels–Tate pairing on the curves $E_\ell$ in the form Poonen and Stoll print), and three printed
 theorems, which give a point of infinite order on each curve of analytic rank one
 ([pole completeness from the restricted converse](../pole-completeness-from-5-3/README.md)). This theorem
-keeps pole completeness as its hypothesis, and `ZInQ.OneProof.frozenTarget` combines the two. The proof
+keeps pole completeness as its hypothesis, and the single proof combines the two. The proof
 of Theorem 5.3 itself (Sections 7–9 and Appendices E–G) uses Kato's Euler system, Waldspurger's formula,
 Bump–Friedberg–Hoffstein, Nekovář's Selmer complexes and Gross–Zagier–Kolyvagin. In Lean it is reduced
 to the results it cites (some in consequence form) and one structure of remaining hypotheses, which are
 not proved ([the restricted converse](../restricted-converse/README.md)), so the single proof still takes
 Theorem 5.3 as a hypothesis.
 
-**The open statements.** `ZInQ.OneProof.frozenTarget` is this theorem with the minimal height hypothesis
+**The open statements.** The single proof is this theorem with the minimal height hypothesis
 replaced by the statements from the literature that imply it
-([the height-decomposition chapter](../height-decomposition/README.md); the current list is
-`docs/one-proof/OPEN.md`), and pole completeness replaced by its inputs: Theorem 5.3, Cassels'
-Theorem 1.1 and three printed theorems (the hypotheses `hRC`, `hCT`, `es24`, `gzThm73NonTorsionAtLevel`
-and `atkinLiTwistNewform`).
+([the height-decomposition chapter](../height-decomposition/README.md)), and pole completeness replaced
+by its inputs: Theorem 5.3, Cassels' Theorem 1.1 and three printed theorems.
 
 **The other headline.** The congruent-number route proves the same target statement with a different
 pole input:
@@ -62,14 +60,22 @@ pole input:
   are proved.
 
 Its headline is [the main theorem by the congruent-number route](main-theorem-reading-a-gross-zagier.md).
-The project used that route here until fork issue #77. Its Lean is kept at the tag `route-k-final` and
-pinned upstream in elliotglazer/diophantine-z-q, and nasqret/z-in-q-lean builds on it; the project note
-`docs/research/rs-pole.md` records why it was adopted.
+The project used that route here until fork issue #77. Its Lean is kept at the tag route-k-final and
+pinned upstream in elliotglazer/diophantine-z-q, and nasqret/z-in-q-lean builds on it; a project research
+note records why it was adopted.
 
 **Proof sketch.** Route AP needs the progression hypothesis 22P_AP, which follows from Szemerédi's
 theorem in the primes and Proposition D, both proved. Route AP then gives the slope representation
 under field 2′. With it, the minimal height hypothesis and pole completeness, the assembly lemma under
 field 2′ gives the target.
+
+## Lean
+
+The single proof is `ZInQ.OneProof.frozenTarget`. Beside the three height-decomposition bundles, its
+hypotheses are `hRC` (Theorem 5.3), `hCT` (Cassels' Theorem 1.1) and the three printed theorems `es24`,
+`gzThm73NonTorsionAtLevel` and `atkinLiTwistNewform`. The current list of open statements is
+`docs/one-proof/OPEN.md`, and `docs/research/rs-pole.md` records why the congruent-number route was
+adopted.
 
 ## Depends on
 
