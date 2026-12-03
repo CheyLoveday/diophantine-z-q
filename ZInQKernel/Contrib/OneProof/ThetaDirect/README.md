@@ -7,29 +7,40 @@ as the binder `hθ : PkgI1.QMHauptmodul → ThetaRatiosAtQM`. `ThetaRatiosAtQM` 
 upper half-plane with `j_θ(Ω(τ)) = jNum(Ω(τ))/jDen(Ω(τ)) = q ∈ ℚ ∖ {0}`, where `Ω(τ)`
 (`PkgI1.Omega`) is the period matrix of the QM lattice `ι(𝒪)(τ, 1)ᵀ` for the maximal order of the
 quaternion algebra of discriminant 6, some theta constant `θ_{m₀}(Ω(τ))` is nonzero and every
-ratio `θ_m(Ω(τ))/θ_{m₀}(Ω(τ))` is algebraic over `ℚ`. This directory proves `ThetaRatiosAtQM`
-with no hypotheses. It is the use form of the universal field `thetaRatiosAlgebraic`
-(`G0Split.ThetaPt.ThetaRatiosAlgebraic`, `ZInQKernel/OneProof/H/TailA.lean` l.4372: the same
-conclusion at every Siegel period matrix of a uniformization of every `PkgI3.AbVar K` over a
-number field `K`), whose one reader was `gluePieces_of_open4` (umbrella docstring). At b9d94c034
-no bundle that `frozenTarget` takes, and no bundle on its route, has that field; the older bundles
-that keep it are listed below.
+ratio `θ_m(Ω(τ))/θ_{m₀}(Ω(τ))` is algebraic over `ℚ`. The umbrella module `../ThetaDirect.lean`,
+built on this directory, proves `ThetaRatiosAtQM` with no hypotheses. It is the use form of the
+universal field `thetaRatiosAlgebraic` (`HDec.HSyn.G0Split.ThetaPt.ThetaRatiosAlgebraic`,
+`ZInQKernel/OneProof/H/TailA.lean` l.4372: the same conclusion at every Siegel period matrix of a
+uniformization of every `PkgI3.AbVar K` over a number field `K`), whose one reader was
+`gluePieces_of_open4` (umbrella docstring). At 583a46e94 no bundle that `frozenTarget` takes, and
+no bundle on its route, has that field; the older bundles that keep it are listed below.
 
 `ZInQKernel/OneProof/H/TailZ25.lean` imports the umbrella module
 `ZInQKernel/Contrib/OneProof/ThetaDirect.lean`; its `HDec.HSyn.sixContactMin_of_open19` passes
 `HDec.ThetaDirect.thetaRatiosAtQM_of_qmHauptmodul` as `hθ` to `sixContactMin_of_open18`. TailZ25
 is the lowest generation that can import the umbrella, whose imports reach TailZ24 (TailZ25
-docstring), and the copy chains built above it pass the same term. At b9d94c034,
-`ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`) calls
-`HDec.HSyn.sixContactMin_of_open111` (TailZ118); following the `sixContactMin_of_*` calls down
-through `ModuliHolReroute/Chain1.lean` and `VonKanelReroute/Chain7.lean`, the route reaches
+docstring), and the copy chains built above it pass the same term. At 583a46e94,
+`ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean` l.441) takes the bundles
+`HDec.HSyn.OpenResearchLeaves90`, `HDec.HSyn.OpenTextbookLeaves18` and
+`HDec.HSyn.OpenAddedLeaves31` and the hypotheses `hRC`, `hCT`, `es24`,
+`gzThm73NonTorsionAtLevel` and `atkinLiTwistNewform`. It gets `ZInQ.SixContactMin` from
+`HDec.HSyn.sixContactMin_of_open112 r t l` (TailZ119, l.216) and pole completeness from
+`ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV_cplus` applied to the five
+hypotheses. Following the `sixContactMin_of_*` calls (in `HDec.HSyn` and `HDec.HSyn.GR9`) down
+from TailZ119, the route passes through the copy chain `ZInQKernel/OneProof/H/AbProjChain.lean`
+(`sixContactMin_of_open110_vk_h_ab`, l.812, down to `sixContactMin_of_open104_cmj_vk_ab`, l.289),
+then through `VonKanelReroute/Chain7.lean` (`sixContactMin_of_open101_cmj_vk`, l.1517, down to
+`sixContactMin_of_open82_nos_ds_vp_cmj_vk`, l.786), and reaches
 `HDec.HSyn.GR9.sixContactMin_of_open19_hf_gm_pz_eb_sf_u_c8_cm_y3c_nos_ds_cmj_vk` in
 `ZInQKernel/Contrib/OneProof/VonKanelReroute/Chain5.lean` (l.403), which supplies `hθ` as
 `HDec.ThetaDirect.thetaRatiosAtQM_of_qmHauptmodul` (l.413). The base of that copy chain,
 `HDec.HSyn.sixContactMin_of_open4_cm_u_c8_y3c_nos_ds_cmj_vk` (`Chain5.lean` l.29), builds
-`ThetaPointOfFibre` itself by applying `ThetaSplit.thetaPointOfFibre_of_qm_atQM` to
-`hθ l.qmHauptmodul` (l.90-97), so on this route `hθ` is read there rather than in TailK's
-`gluePieces_of_open4`. `VonKanelReroute/README.md` describes that copy chain. At b9d94c034,
+`ThetaPointOfFibre` itself by applying `ThetaSplit.thetaPointOfFibre_of_qm_atQM` to a proof of
+`FibreQMPeriod` and to `hθ l.qmHauptmodul` (l.90-97), so on this route `hθ` is read there rather
+than in TailK's `gluePieces_of_open4`. `VonKanelReroute/README.md` describes that copy chain.
+Besides the umbrella, one module outside this directory imports one of its files: at 583a46e94,
+`ZInQKernel/Contrib/OneProof/QMHauptmodul/Proved.lean` imports `Valence.lean` and uses
+`HDec.ThetaDirect.valenceGS`, and no module imports `QMHauptmodul/Proved.lean`. At 583a46e94,
 `docs/one-proof/OPEN.md` names neither `thetaRatiosAlgebraic` nor `QMHauptmodul`.
 
 ## Main results
@@ -77,9 +88,9 @@ source files name them.
   `Ω(√2 + i)` some `θ_{m₀}` is nonzero and every `θ_m/θ_{m₀}` is algebraic.
 * From the copied modules: `IgusaAlgFinal.igusaAlg_all` (the polynomial identities
   `ThetaGlue.IgusaAlg k`, `3 ≤ k ≤ 9`, each from one kernel evaluation at a Kronecker point),
-  `ThetaGlue.igusaThetaSymmetric_of_alg` (from them, `e_k(θ_m⁸) = P_k(ψ₄, ψ₆, χ₁₀, χ₁₂)` on the
-  Siegel space) and `ThetaGlue.thetaEightSquare` (`Σθ_m¹⁶ = (Σθ_m⁸)²/4` at every `Ω` with
-  `IsSiegel Ω`).
+  `ThetaGlue.igusaThetaSymmetric_of_alg` (from them, `e_k(θ_m⁸) = P_k(ψ₄, ψ₆, χ₁₀, χ₁₂)` for
+  `3 ≤ k ≤ 9` at every `Ω` with `IsSiegel Ω`) and `ThetaGlue.thetaEightSquare`
+  (`Σθ_m¹⁶ = (Σθ_m⁸)²/4` at every `Ω` with `IsSiegel Ω`).
 
 Proof of `qmThetaSymmetricAlg_proof`: on a rational fibre, write `Σθ⁸ = ρ²` and `∏θ² = ρ⁵ξ`
 with `ξ² = q/3779136`. By `rel1` and `rel2`,
@@ -119,11 +130,11 @@ section of the same contribution with the namespace changed.
   `G8`, `G20`), the squared theta transformation laws at `M4`, `M6`, the theta values at `Ω₂₄`
   (`CM24.mpoly_theta`) and the factorization of `θ_m(Ω(√2 + i))`.
 * `thetaRatiosAtQM_of_qmHauptmodul` ignores its `QMHauptmodul` argument.
-  `thetaPointOfFibre_of_qmPeriod` takes `FibreQMPeriod`; at b9d94c034 no module outside this
+  `thetaPointOfFibre_of_qmPeriod` takes `FibreQMPeriod`; at 583a46e94 no module outside this
   directory uses it, and the theorems that build `thetaPoint` (TailK's `gluePieces_of_open4`;
   `Chain5.lean` l.29 on `frozenTarget`'s route) use `ThetaSplit.thetaPointOfFibre_of_qm_atQM` and
   `hθ` instead.
-* The universal `ThetaRatiosAlgebraic` is not proved here. At b9d94c034 it remains a field only of
+* The universal `ThetaRatiosAlgebraic` is not proved here. At 583a46e94 it remains a field only of
   older bundles off `frozenTarget`'s route: `GluePieces2` (`TailA.lean` l.4908), `GluePieces3`
   (`TailD.lean` l.462), `OpenAddedLeaves2` (`TailE.lean` l.6520), `OpenAddedLeaves3`
   (`TailI.lean` l.152), `OpenAddedLeaves5` (`TailN.lean` l.174), `OpenAddedLeavesQ5` to
