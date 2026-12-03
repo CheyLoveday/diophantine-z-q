@@ -30,8 +30,7 @@ in $\mathbb Z/2^{M_\theta}$. The other assertions of Proposition F.1 about $\lam
 of the theorem. The existence of the detector outputs, given Serre's open image theorem, is
 [(3.7)](../section-7/equation-3-7-advanced-stages.md); the reduction does not use it.
 
-In the reduction of Theorem 5.3 the staged data are the field `PreLeaves.odd_staged` of [the
-remaining hypotheses](../remaining-hypotheses.md), and (O.2) at the witness is this theorem, through
+In the reduction of Theorem 5.3, (O.2) at the witness is this theorem, through
 `OddStagedInstance.toOddInstance`; with (O.7) it gives the fixed visible witness of Section 7,
 $v_2a_\theta(D_w)=9+\omega(N)+c_w$, where $9=v_2c_0$.
 

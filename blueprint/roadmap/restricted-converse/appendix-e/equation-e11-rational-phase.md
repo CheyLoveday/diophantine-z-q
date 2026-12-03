@@ -8,10 +8,9 @@ Purkait's Corollary 5.2, print unread; see [(E.10)](equation-e10-waldspurger-rat
 algebraic model of the weight $3/2$ spaces (`RamseyAlgebraicModel`, GLUE: Ramsey's printed form as
 the manuscript uses it, locators unverified, with the manuscript's flat-base-change check and an
 integral-weight Galois action the manuscript does not cite); none of the three is an input of the
-reduction of Theorem 5.3. Assume also modularity in newform form
-(`ModularNewform`, which follows from [the cited results](../printed-results.md) and three fields of
-[the remaining hypotheses](../remaining-hypotheses.md), `RCLeaves.modularNewform`) and, for the
-minimum, [(E.9)](equation-e9-lower-bound.md). The absolute convergence of $L(E,s)$ on
+reduction of Theorem 5.3. Assume also modularity in newform form (`ModularNewform`, which follows from
+[the cited results](../printed-results.md) and [the remaining hypotheses](../remaining-hypotheses.md))
+and, for the minimum, [(E.9)](equation-e9-lower-bound.md). The absolute convergence of $L(E,s)$ on
 $\operatorname{Re}s>3/2$ and the twisting step for weight $3/2$ forms, also hypotheses of the Lean
 theorems, are proved.
 
@@ -40,11 +39,10 @@ every automorphism of $\overline{\mathbb Q}$, hence rational. Then (E.10) gives 
 (E.9) at the odd squarefree parameter $\sigma D$ bounds $v_2r_D-\omega(D)$ below, and $D_0$ makes the set
 nonempty.
 
-In the Lean proof of Theorem 5.3 this theorem is not used: the field `PreLeaves.even_upper` asks
-directly for [(3.3a)](../section-7/equation-3-3a-unit-symbol-bound.md), which the manuscript derives
-from this form. The field `PostLeaves.address` (ELLIOT and GLUE) contains, in `AddressDensityLeaf`, the
-clause `EvenReading` (ELLIOT): (F.1)'s conclusion for the final companion's transported even source,
-which the manuscript reads from (E.11).
+In the Lean proof of Theorem 5.3 this theorem is not used. The manuscript derives
+[(3.3a)](../section-7/equation-3-3a-unit-symbol-bound.md) from this form, and reads from (E.11) the
+conclusion of (F.1) for the final companion's transported even source. The hypotheses this step still
+rests on in the Lean proof are listed in [the remaining hypotheses](../remaining-hypotheses.md).
 
 ## Depends on
 

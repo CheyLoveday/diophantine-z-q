@@ -24,8 +24,7 @@ statement.
 
 The reduction of Theorem 5.3 takes the intrinsic odd symbol, its rules and its common stages from
 `odd_stabilization`, applied to the stage symbols of the odd source in
-`addressPackageZeroTotal_of_staged`; the rules of the stage symbols come from the odd models in the field
-`PostLeaves.address` of [the remaining hypotheses](../remaining-hypotheses.md).
+`addressPackageZeroTotal_of_staged`; the rules of the stage symbols come from the odd models.
 
 **Proof sketch.** For a cutoff $W$, the typed graphs with at most $W+1$ vertices have finitely many
 normal forms, so there are finitely many tables, and one of them occurs on a set in $\mathcal U$; on

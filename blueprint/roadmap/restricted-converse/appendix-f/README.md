@@ -16,9 +16,7 @@ for the genus partner $h_*$, the fixed witness $D_w$ and the multiplier $L$ of S
 4. **The coefficient rules.** Integer divisions of operator coefficients (O.9)–(O.11) and an inertia
    identity (O.12) give the coefficient rules of [Lemma 7.6](../section-7/lemma-7-6-coefficient-rules.md)
    for the actual even and odd symbols (Proposition F.5). In the reduction of Theorem 5.3,
-   Proposition F.2, the theorems of Proposition F.5 and (O.9)–(O.12) are proved but unused: the
-   division and trace content enters only as ELLIOT and GLUE fields of `PostLeaves.address`, and the
-   theta side with the comparison argument in `PreLeaves.odd_staged` amounts to (O.7).
+   Proposition F.2, the theorems of Proposition F.5 and (O.9)–(O.12) are proved but unused.
 
 ## Definitions
 
@@ -68,26 +66,15 @@ Appendix G.
 - **Proposition F.1.** No single declaration states it. Its parts are: the genus partner $h_*$, which
   the Lean proof obtains from Hoffstein–Luo, the twist sign and modularity (`exists_genusPartner`)
   rather than from clause (ii) of Bump–Friedberg–Hoffstein; the witness $D_w$ with an exact witness
-  and the detector outputs, fields of `PreLeaves.odd_staged`; the stage construction, which is
+  and the detector outputs; the stage construction, which is
   [(3.7)](../section-7/equation-3-7-advanced-stages.md) given Serre's open image theorem; and (O.2).
 - **(O.3) and (O.5b).** The condition on the local weight characters and the eigenvalue of the theta
   multiplier have no Lean statement; see the page of Proposition F.2.
 
 ## Remaining hypotheses that cover Appendix F
 
-These fields of [the remaining hypotheses](../remaining-hypotheses.md) cite lines of Appendix F in their
-docstrings, with the kind each docstring gives:
-
-- `PreLeaves.stage_support` (definitions): the fixed support, containing the primes of $h_*$, and the
-  prepared filter, with unit tests only at the intrinsic support.
-- `PreLeaves.odd_staged` (ELLIOT, GLUE, PRINT and definitions): the witness $D_w$ with its exact
-  witness, the detector outputs and the stages of Proposition F.1, the stage maps at the selected datum,
-  the multiplier $L$ killing native torsion (ELLIOT with a print of Silverman in the leaf's docstring,
-  GLUE in that of `MultiplierKillsNativeTorsion`), the odd sign of admissible parameters, and the theta side
-  and comparison argument of (O.7), which together amount to (O.7) itself.
-- `PostLeaves.address` (ELLIOT and GLUE): the intrinsic odd filter and the density models of the odd
-  stage source and of the transported even source behind Proposition F.5, with the readings, (O.12) at
-  coefficient one, Kummer theory, and the openness and unramifiedness of $N_U$.
+The hypotheses Appendix F still rests on in the Lean proof are listed in
+[the remaining hypotheses](../remaining-hypotheses.md).
 
 ## Sources
 

@@ -27,8 +27,7 @@ and $d(\phi)=\lambda\mu$. On the old blocks both differences vanish, however $U_
 identity is stated on the characteristic-zero coordinates of $F_U$; its transfer to the integral trace
 module and its use at coefficient one are not part of it.
 
-This theorem is not on the path of the reduction of Theorem 5.3: there (O.12) at coefficient one is a
-field of the trace models of `PostLeaves.address` (ELLIOT); see
+This theorem is not on the path of the reduction of Theorem 5.3; see
 [Proposition F.5](proposition-f-5-coefficient-rules.md).
 
 **Proof sketch.** Conjugating by the chosen basis does not change traces, so on an active ramified

@@ -19,9 +19,7 @@ of Section 9. The Lean statement takes the comparison at $d$ as a hypothesis, so
 not appear. With $\delta=\delta_e$, this is [(3.3b)](../section-7/proposition-7-13-even-upper-bound.md)
 with an explicit constant.
 
-The reduction of Theorem 5.3 does not use this theorem: (3.3b) is derived there from the field
-`PreLeaves.even_upper` of [the remaining hypotheses](../remaining-hypotheses.md), as on the page of
-Proposition 7.13.
+The reduction of Theorem 5.3 does not use this theorem.
 
 **Proof sketch.** Put $B_e=C_{e,\rm unit}+C_{\rm loc}$ and take $M>B_e+c_E$. A unit $x$ has
 $L_*(x)\ne0$ and $v_2L_*(x)=2\omega(x)+C_{e,\rm unit}$ by (E.11), so it has corank zero, and (E.8) gives

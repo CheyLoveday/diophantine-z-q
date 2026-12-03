@@ -1,10 +1,10 @@
 # Proposition G.1: nonvanishing with at most five primes
 
-Assume the theorem of Hoffstein and Luo over newforms (the field `RCLeaves.hlPrint` of [the remaining
-hypotheses](../remaining-hypotheses.md), PRINT) and modularity in newform form (`ModularNewform`, which
-follows from [the cited results](../printed-results.md) and fields of the remaining hypotheses,
-`RCLeaves.modularNewform`). The twisted functional equation and the absolute convergence of $L(A,s)$
-on $\operatorname{Re}s>3/2$, also hypotheses of `fivePrime_four_of_prints`, are proved. The form
+Assume the theorem of Hoffstein and Luo over newforms and modularity in newform form (`ModularNewform`,
+which follows from [the cited results](../printed-results.md) and
+[the remaining hypotheses](../remaining-hypotheses.md)). The twisted functional equation and the
+absolute convergence of $L(A,s)$ on $\operatorname{Re}s>3/2$, also hypotheses of
+`fivePrime_four_of_prints`, are proved. The form
 `fivePrime_four` takes instead three consequences of these as hypotheses: Hoffstein–Luo for elliptic
 curves with at most four primes, the twist sign of Bump–Friedberg–Hoffstein, and Theorem A of
 Breuil–Conrad–Diamond–Taylor.
@@ -23,8 +23,7 @@ also assumes Desjardins' root-number theorem for signed unit filters, a composit
 GLUE reading (`DesjardinsRootNumberFilter`), outside the reduction of Theorem 5.3. As in the manuscript,
 $u$ need not be a fundamental discriminant and nothing is claimed about the size of its primes.
 
-In the reduction of Theorem 5.3 the proposition is used as `fivePrime_four`, with its three inputs
-obtained from `RCLeaves.hl`, `RCLeaves.twistSign` and `Prints.bcdt`, in two places. The proof of
+In the reduction of Theorem 5.3 the proposition is used as `fivePrime_four`, in two places. The proof of
 [Proposition 7.14](../section-7/proposition-7-14-rough-companion.md) applies it to the curve $E^{(ha)}$.
 Through the even case of [Proposition 7.3](../section-7/proposition-7-3-nonvanishing.md)
 (`nonvanishing_even`), it is applied to $E_\ell$ for the genus partner (`exists_genusPartner`, in
