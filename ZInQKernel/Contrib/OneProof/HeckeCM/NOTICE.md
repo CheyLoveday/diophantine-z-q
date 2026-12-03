@@ -24,7 +24,7 @@ repository are not used here.
 | `ThetaCurve.lean` | rewritten: the theta relation for `C_5` now comes from `ThetaKernel.lean`, `deuringCd_of_gaussPointCount` and `cdFourier_of_oddGauss`, instead of the functional equation and a growth bound in vertical strips |
 | `AnalyticRankFive.lean` | `hasDerivAt_curve_five` reproved without an entire completed L-function; the other declarations unchanged |
 | `ThetaDerivative.lean` | one hypothesis of `hasDerivAt_of_thetaSeries_inversion` weakened (`Λ` differentiable on `Re s > 0` instead of entire); import reduced to `ThetaSeries` |
-| `CurveModel.lean` | the `UIntegral` section removed, since Mathlib `v4.35.0` has it (`port-435/heckecm-435.patch` of the source repository) |
+| `CurveModel.lean` | the `UIntegral` section removed, since Mathlib `v4.35.0` has it (`port-435/heckecm-435.patch` of the source repository); `WeierstrassCurve.Affine.variableChange_equation` and `WeierstrassCurve.integralModel_eq_of_baseChange_eq` removed and imported from `ZInQKernel/Contrib/TauCeti/` instead, where main already has them under the same names |
 | `Witness.lean` | new: the statement above |
 | the other 26 files | unchanged, except for the module paths of their imports and the two file names in their licence headers |
 
@@ -38,7 +38,7 @@ license as described in the file LICENSE. Authors: The Tau Ceti contributors".
 
 | File | Origin in Tau Ceti | What |
 |---|---|---|
-| `CurveModel.lean` | `TauCeti/AlgebraicGeometry/EllipticCurve/`: `Affine/Formula/VariableChange.lean`, `PointCount.lean`, `IntegralModel.lean`, `MinimalModel/Basic.lean`, `CurveX3SubX.lean` | the whole file |
+| `CurveModel.lean` | `TauCeti/AlgebraicGeometry/EllipticCurve/`: `PointCount.lean`, `IntegralModel.lean`, `MinimalModel/Basic.lean`, `CurveX3SubX.lean` | the whole file |
 | `JacobiQuartic.lean` | `TauCeti/NumberTheory/JacobiSum/Quartic.lean`, `NumberTheory/NumberField/Cyclotomic/Four/Basic.lean`, `NumberTheory/MulChar/Basic.lean` | the three main theorems and their helper lemmas |
 | `CurveLSeries.lean` | `TauCeti/AlgebraicGeometry/EllipticCurve/LFunction/Basic.lean` | `isMultiplicative_localEulerFactor` and `isMultiplicative_LFunction` |
 
