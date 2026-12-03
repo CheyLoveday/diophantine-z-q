@@ -44,8 +44,9 @@ the upstream revisions, file counts and changes, and each `Vendor/<upstream>/SOU
 gives per-file provenance.
 
 `scratch/imq-classnumber/HeldCheck.lean` checks that the proof uses no held constant, that the
-vendored files import no held module, and that the proof reaches no held module beyond the one
-that `FowlerUnique.lean`, which states the row, already imports.
+vendored files import no held module, and that the imports of `FowlerRow.lean` reach no held
+module beyond the one that `FowlerUnique.lean`, which states the row, already reaches through its
+own imports.
 
 ## What remains
 
