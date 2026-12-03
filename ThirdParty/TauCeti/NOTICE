@@ -132,6 +132,21 @@ Repository: https://github.com/TauCetiProject/TauCeti
   locally changed. The commit-5a01f5fe module LinearAlgebra.Exact of that closure is not
   vendored: the Backport/ copy of the commit-4d91513e version (task t40-tate) is imported
   instead.
+- Commit 5a01f5fe (as above; Apache-2.0, The Tau Ceti contributors): the 42 further modules
+  vendored unmodified by the Z-in-Q task imq-classnumber (the closure of
+  NumberTheory.NumberField.Quadratic.{Basic,Splitting}, NumberTheory.Multiquadratic.Quadratic.
+  Discriminant and NumberTheory.Multiquadratic.FundamentalDiscriminant.Character, the Tau Ceti
+  modules imported by the vendored class-number files in
+  ZInQKernel/Contrib/OneProof/ImagQuadClassNumber/Vendor/ClnImq2k; 57 modules, 15 vendored
+  earlier; list in scratch/imq-classnumber/vendor-new.txt, with per-file hashes in
+  scratch/imq-classnumber/tauceti-SOURCE_MANIFEST.json): NumberTheory/{FundamentalDiscriminant,
+  LegendreSymbol/{NormForm,SquareClass}, Multiquadratic/ (16 modules), DirichletCharacter/
+  {Conductor,Quadratic,Subgroup}, NumberField/{Minpoly, Index/ (4 modules),
+  Discriminant/OfIntegralBasis, Ideal/KummerDedekind, Internal/QuadraticIntegralBasis,
+  Quadratic/{Basic,RingOfIntegers,Splitting}}}, FieldTheory/{Minpoly,Trace},
+  LinearAlgebra/{Dimension/IsQuadraticExtension,Matrix/Charpoly/FinTwo}, RingTheory/
+  {Norm/Quadratic, Polynomial/{Roots,Resultant/Discriminant,FactorDegrees}} and
+  Algebra/Group/Subgroup/TwoTorsionClosure. No file is locally changed.
 
 Location in this repository
 ---------------------------

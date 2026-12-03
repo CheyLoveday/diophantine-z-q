@@ -45,7 +45,22 @@ Before making the historical archive public, complete the per-source rights revi
   namespaces are unchanged. A few files were edited for this repository's Mathlib revision and say so in a comment
   line; provenance and the list of modified files are in `ThirdParty/TauCeti/NOTICE`. Used by the textbook-leaf proofs
   in `ZInQKernel/Contrib/Chebotarev/`, `ZInQKernel/Contrib/Different/`, `ZInQKernel/Contrib/LocalKW/` and
-  `ZInQKernel/Contrib/KroneckerWeber/`.
+  `ZInQKernel/Contrib/KroneckerWeber/`, and by the vendored class-number files in
+  `ZInQKernel/Contrib/OneProof/ImagQuadClassNumber/Vendor/ClnImq2k/`.
+- `ZInQKernel/Contrib/OneProof/ImagQuadClassNumber/Vendor/`: the Lean proof of explicit lower bounds for the class
+  numbers of imaginary quadratic fields in iwaokimura/cln-imq-2k (commit `ebe695355f8e8d519264040819309fb6152030fd`,
+  files `lean/B4*.lean`), with the files it imports, as cln-imq-2k vendors them: openai/math
+  `lean/OAI/NumberTheory/SiegelZeros` (revision `301488868beec11bfd897168433b0a64f5258559`), PrimeNumberTheoremAnd
+  (commit `c39a751132c88b6e8080b74c74023fd95b3d8be0`, with the compatibility patch of openai/math) and AINTLIB
+  `projects/FltRegularBernoulli` (commit `160e446617a2168c34c95bbe7a76c4105b392434`); and LeanCert (alerad/leancert,
+  tag `v4.35.0`, commit `d3e7f686eb6bfdcbb987eeb931c0bab953e8f43e`) and LeanArchitect (hanwenzhu/LeanArchitect, tag
+  `v4.35.0`, commit `9f3bb53916b9d6fa05b7777389e1844f82b1c9a6`). All are under the Apache License 2.0; each
+  `Vendor/<upstream>/` directory holds its upstream `LICENSE` byte for byte. Module paths are moved under
+  `ZInQKernel.Contrib.OneProof.ImagQuadClassNumber.Vendor`; names and namespaces are unchanged. Every file carries a
+  provenance block comment; a few files have small edits for Lean v4.35.0 and Mathlib v4.35.0, each named in a
+  "Modified for the Z-in-Q kernel" line of that comment. Provenance, per-file hashes and the list of modified files
+  are in `ZInQKernel/Contrib/OneProof/ImagQuadClassNumber/NOTICE.md` and the `SOURCE_MANIFEST.json` files there.
+  Used by `ZInQKernel/Contrib/OneProof/ImagQuadClassNumber/FowlerRow.lean`.
 
 ### Other vendored code under `ZInQKernel/Contrib` (index)
 

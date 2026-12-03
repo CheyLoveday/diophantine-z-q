@@ -1,0 +1,37 @@
+before 25739 after 25770 only before 0 only after 31 changed 1
+changed:
+  ZInQ.OneProof.frozenTarget
+only after, by module: {'ZInQKernel.OneProof.H.TailZ120': 31}
+only after:
+  HDec.HSyn.OpenResearchLeaves91
+  HDec.HSyn.OpenResearchLeaves91.afConradThm514
+  HDec.HSyn.OpenResearchLeaves91.bergerSurveyF
+  HDec.HSyn.OpenResearchLeaves91.boutotCarayolPolarizationPrint
+  HDec.HSyn.OpenResearchLeaves91.buzzardLemma22Full5
+  HDec.HSyn.OpenResearchLeaves91.buzzardXDV15Lit
+  HDec.HSyn.OpenResearchLeaves91.carayolThmAFrob
+  HDec.HSyn.OpenResearchLeaves91.casesOn
+  HDec.HSyn.OpenResearchLeaves91.dsThm966Printed
+  HDec.HSyn.OpenResearchLeaves91.egaIV_9_7_7_OL
+  HDec.HSyn.OpenResearchLeaves91.gaudronRemondDuke163Bost
+  HDec.HSyn.OpenResearchLeaves91.gaudronRemondThm14GR1
+  HDec.HSyn.OpenResearchLeaves91.milneCanonicalModelPrint
+  HDec.HSyn.OpenResearchLeaves91.milneProp207At3
+  HDec.HSyn.OpenResearchLeaves91.milneProp207At5
+  HDec.HSyn.OpenResearchLeaves91.milneThm125Pts
+  HDec.HSyn.OpenResearchLeaves91.milneTorsionCount
+  HDec.HSyn.OpenResearchLeaves91.milneZeroPreservingHomLN
+  HDec.HSyn.OpenResearchLeaves91.mk
+  HDec.HSyn.OpenResearchLeaves91.mk._flat_ctor
+  HDec.HSyn.OpenResearchLeaves91.modularHTCoeff
+  HDec.HSyn.OpenResearchLeaves91.moduliMapHolomorphic
+  HDec.HSyn.OpenResearchLeaves91.panThm104F
+  HDec.HSyn.OpenResearchLeaves91.pazukiCor13Upper
+  HDec.HSyn.OpenResearchLeaves91.rec
+  HDec.HSyn.OpenResearchLeaves91.recOn
+  HDec.HSyn.OpenResearchLeaves91.silverbergZarhinThm34Printed
+  HDec.HSyn.OpenResearchLeaves91.voightQMComplexModuliPrint
+  HDec.HSyn.OpenResearchLeaves91.vonKanelLemma41Print
+  HDec.HSyn.openResearchLeaves90_of_OpenResearchLeaves91
+  HDec.HSyn.sixContactMin_of_open113
+only before:

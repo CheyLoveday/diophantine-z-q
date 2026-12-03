@@ -1,19 +1,19 @@
-# The minimal height hypothesis from twenty-seven statements
+# The minimal height hypothesis from twenty-six statements
 
 The [minimal height hypothesis](../multiplication/certificate/six-contact-min.md) follows from the
-twenty-seven statements of this chapter taken together: theorems from the literature, grouped by the
+twenty-six statements of this chapter taken together: theorems from the literature, grouped by the
 theory they come from ([Shimura curves of discriminant 6](shimura-curves/README.md),
-[complex multiplication](cm-fibres/README.md), [abelian varieties](abelian-varieties/README.md),
+[abelian varieties](abelian-varieties/README.md),
 [Néron models, semistable reduction and monodromy](neron-models/README.md),
 [Faltings 1983 and Faltings heights](heights/README.md),
 [p-adic Hodge theory](p-adic-hodge/README.md),
-[Galois representations of modular forms](modular-galois/README.md)). Of the twenty-seven statements
-from the literature, twenty-four are published statements, some of them specialized or weakened; and
-three are consequences of published theorems, which take further theorems to reach from the print.
-The project's strict convention, which counts a published statement only once its reading against
-the print and its review are complete and find it in its printed form, counts twelve of the
-twenty-seven as published (twenty without the strictest reading of eight flagged statements). None
-of the twenty-seven is proved here.
+[Galois representations of modular forms](modular-galois/README.md)). Of the twenty-six statements
+from the literature, twenty-three are published statements, some of them specialized or weakened;
+and three are consequences of published theorems, which take further theorems to reach from the
+print. The project's strict convention, which counts a published statement only once its reading
+against the print and its review are complete and find it in its printed form, counts twelve of the
+twenty-six as published (nineteen without the strictest reading of seven flagged statements). None
+of the twenty-six is proved here.
 
 The proof follows the manuscript's proof of its Theorem 4.1 at the one instance the main theorem
 uses, which the project has split into named steps, each proved from these statements and the steps
@@ -35,7 +35,6 @@ height hypothesis.
 - [The Deligne–Serre theorem](modular-galois/deligne-serre.md)
 - [Hodge–Tate weights of the representation of a newform](modular-galois/kato-hodge-tate-weights.md)
 - [Carayol's theorem on the conductor](modular-galois/carayol-conductor.md)
-- [Fowler's bound for discriminants of bounded class number](cm-fibres/fowler-class-number-bound.md)
 - [Berger's theorem: de Rham representations are potentially semistable](p-adic-hodge/berger-de-rham-potentially-semistable.md)
 - [Pan's Fontaine–Mazur theorem](p-adic-hodge/pan-fontaine-mazur.md)
 - [The isogeny theorem of Gaudron and Rémond](heights/gaudron-remond-isogeny-bound.md)

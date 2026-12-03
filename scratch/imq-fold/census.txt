@@ -1,0 +1,74 @@
+closure of frozenTarget: 346081 constants
+carriers (17):
+  HDec.HSyn.OpenResearchLeaves68DSCMJ_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6]
+  HDec.HSyn.OpenResearchLeaves69DSCMJ_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6]
+  HDec.HSyn.OpenResearchLeaves70DSCMJ_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6]
+  HDec.HSyn.OpenResearchLeaves71DSCMJ_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6]
+  HDec.HSyn.OpenResearchLeaves72DSCMJ_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6]
+  HDec.HSyn.OpenResearchLeaves73DSCMJ_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6]
+  HDec.HSyn.OpenResearchLeaves74DSCMJ_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6]
+  HDec.HSyn.OpenResearchLeaves75DSCMJ_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain7]
+  HDec.HSyn.OpenResearchLeaves76DSCMJ_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain7]
+  HDec.HSyn.OpenResearchLeaves77DSCMJ_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain7]
+  HDec.HSyn.OpenResearchLeaves78CMJ_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain7]
+  HDec.HSyn.OpenResearchLeaves79CMJ_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain7]
+  HDec.HSyn.OpenResearchLeaves80CMJ_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain7]
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab [ZInQKernel.OneProof.H.AbProjChain]
+  HDec.HSyn.OpenResearchLeaves87_vk_h_ab [ZInQKernel.OneProof.H.AbProjChain]
+  HDec.HSyn.OpenResearchLeaves88_vk_h_ab [ZInQKernel.OneProof.H.AbProjChain]
+  HDec.HSyn.OpenResearchLeaves90 [ZInQKernel.OneProof.H.TailZ119]
+declarations reading the field (17):
+  HDec.HSyn.openResearchLeaves67_of_OpenResearchLeaves68_ds_cmj_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6] reads [HDec.HSyn.OpenResearchLeaves68DSCMJ_vk.fowlerProp27PrintCanonical] : reader (concludes HDec.HSyn.OpenResearchLeaves67DSCMJ_vk)
+  HDec.HSyn.openResearchLeaves68_of_OpenResearchLeaves69_ds_cmj_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6] reads [HDec.HSyn.OpenResearchLeaves69DSCMJ_vk.fowlerProp27PrintCanonical] : conversion to carrier HDec.HSyn.OpenResearchLeaves68DSCMJ_vk
+  HDec.HSyn.openResearchLeaves69_of_OpenResearchLeaves70_ds_cmj_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6] reads [HDec.HSyn.OpenResearchLeaves70DSCMJ_vk.fowlerProp27PrintCanonical] : conversion to carrier HDec.HSyn.OpenResearchLeaves69DSCMJ_vk
+  HDec.HSyn.openResearchLeaves70_of_OpenResearchLeaves71_ds_cmj_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6] reads [HDec.HSyn.OpenResearchLeaves71DSCMJ_vk.fowlerProp27PrintCanonical] : conversion to carrier HDec.HSyn.OpenResearchLeaves70DSCMJ_vk
+  HDec.HSyn.openResearchLeaves71_of_OpenResearchLeaves72_ds_cmj_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6] reads [HDec.HSyn.OpenResearchLeaves72DSCMJ_vk.fowlerProp27PrintCanonical] : conversion to carrier HDec.HSyn.OpenResearchLeaves71DSCMJ_vk
+  HDec.HSyn.openResearchLeaves72_of_OpenResearchLeaves73_ds_cmj_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6] reads [HDec.HSyn.OpenResearchLeaves73DSCMJ_vk.fowlerProp27PrintCanonical] : conversion to carrier HDec.HSyn.OpenResearchLeaves72DSCMJ_vk
+  HDec.HSyn.openResearchLeaves73_of_OpenResearchLeaves74_ds_cmj_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6] reads [HDec.HSyn.OpenResearchLeaves74DSCMJ_vk.fowlerProp27PrintCanonical] : conversion to carrier HDec.HSyn.OpenResearchLeaves73DSCMJ_vk
+  HDec.HSyn.openResearchLeaves74_of_OpenResearchLeaves75_ds_cmj_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain7] reads [HDec.HSyn.OpenResearchLeaves75DSCMJ_vk.fowlerProp27PrintCanonical] : conversion to carrier HDec.HSyn.OpenResearchLeaves74DSCMJ_vk
+  HDec.HSyn.openResearchLeaves75_of_OpenResearchLeaves76_ds_cmj_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain7] reads [HDec.HSyn.OpenResearchLeaves76DSCMJ_vk.fowlerProp27PrintCanonical] : conversion to carrier HDec.HSyn.OpenResearchLeaves75DSCMJ_vk
+  HDec.HSyn.openResearchLeaves76_of_OpenResearchLeaves77_ds_cmj_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain7] reads [HDec.HSyn.OpenResearchLeaves77DSCMJ_vk.fowlerProp27PrintCanonical] : conversion to carrier HDec.HSyn.OpenResearchLeaves76DSCMJ_vk
+  HDec.HSyn.openResearchLeaves77DS_of_OpenResearchLeaves78_cmj_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain7] reads [HDec.HSyn.OpenResearchLeaves78CMJ_vk.fowlerProp27PrintCanonical] : conversion to carrier HDec.HSyn.OpenResearchLeaves77DSCMJ_vk
+  HDec.HSyn.openResearchLeaves78_of_OpenResearchLeaves79_cmj_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain7] reads [HDec.HSyn.OpenResearchLeaves79CMJ_vk.fowlerProp27PrintCanonical] : conversion to carrier HDec.HSyn.OpenResearchLeaves78CMJ_vk
+  HDec.HSyn.openResearchLeaves79_of_OpenResearchLeaves80_cmj_vk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain7] reads [HDec.HSyn.OpenResearchLeaves80CMJ_vk.fowlerProp27PrintCanonical] : conversion to carrier HDec.HSyn.OpenResearchLeaves79CMJ_vk
+  HDec.HSyn.openResearchLeaves80_of_OpenResearchLeaves83_cmj_vk_ab [ZInQKernel.OneProof.H.AbProjChain] reads [HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.fowlerProp27PrintCanonical] : conversion to carrier HDec.HSyn.OpenResearchLeaves80CMJ_vk
+  HDec.HSyn.openResearchLeaves83CMJ_of_OpenResearchLeaves87_vk_h_ab [ZInQKernel.OneProof.H.AbProjChain] reads [HDec.HSyn.OpenResearchLeaves87_vk_h_ab.fowlerProp27PrintCanonical] : conversion to carrier HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab
+  HDec.HSyn.openResearchLeaves87_of_OpenResearchLeaves88_vk_h_ab [ZInQKernel.OneProof.H.AbProjChain] reads [HDec.HSyn.OpenResearchLeaves88_vk_h_ab.fowlerProp27PrintCanonical] : conversion to carrier HDec.HSyn.OpenResearchLeaves87_vk_h_ab
+  HDec.HSyn.openResearchLeaves88_vk_h_ab_of_OpenResearchLeaves90 [ZInQKernel.OneProof.H.TailZ119] reads [HDec.HSyn.OpenResearchLeaves90.fowlerProp27PrintCanonical] : conversion to carrier HDec.HSyn.OpenResearchLeaves88_vk_h_ab
+other declarations using HDec.CMBranch.FowlerBridges.FowlerProp27PrintCanonical (36):
+  HDec.CMBranch.FowlerBridges.fowlerProp27Print_of_canonical [ZInQKernel.Contrib.OneProof.FowlerUnique]
+  HDec.CMBranch.FowlerBridges.fowlerProp27_of_canonical [ZInQKernel.Contrib.OneProof.FowlerUnique]
+  HDec.HSyn.OpenResearchLeaves68DSCMJ_vk.fowlerProp27PrintCanonical [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6]
+  HDec.HSyn.OpenResearchLeaves68DSCMJ_vk.mk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6]
+  HDec.HSyn.OpenResearchLeaves69DSCMJ_vk.fowlerProp27PrintCanonical [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6]
+  HDec.HSyn.OpenResearchLeaves69DSCMJ_vk.mk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6]
+  HDec.HSyn.OpenResearchLeaves70DSCMJ_vk.fowlerProp27PrintCanonical [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6]
+  HDec.HSyn.OpenResearchLeaves70DSCMJ_vk.mk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6]
+  HDec.HSyn.OpenResearchLeaves71DSCMJ_vk.fowlerProp27PrintCanonical [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6]
+  HDec.HSyn.OpenResearchLeaves71DSCMJ_vk.mk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6]
+  HDec.HSyn.OpenResearchLeaves72DSCMJ_vk.fowlerProp27PrintCanonical [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6]
+  HDec.HSyn.OpenResearchLeaves72DSCMJ_vk.mk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6]
+  HDec.HSyn.OpenResearchLeaves73DSCMJ_vk.fowlerProp27PrintCanonical [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6]
+  HDec.HSyn.OpenResearchLeaves73DSCMJ_vk.mk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6]
+  HDec.HSyn.OpenResearchLeaves74DSCMJ_vk.fowlerProp27PrintCanonical [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6]
+  HDec.HSyn.OpenResearchLeaves74DSCMJ_vk.mk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain6]
+  HDec.HSyn.OpenResearchLeaves75DSCMJ_vk.fowlerProp27PrintCanonical [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain7]
+  HDec.HSyn.OpenResearchLeaves75DSCMJ_vk.mk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain7]
+  HDec.HSyn.OpenResearchLeaves76DSCMJ_vk.fowlerProp27PrintCanonical [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain7]
+  HDec.HSyn.OpenResearchLeaves76DSCMJ_vk.mk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain7]
+  HDec.HSyn.OpenResearchLeaves77DSCMJ_vk.fowlerProp27PrintCanonical [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain7]
+  HDec.HSyn.OpenResearchLeaves77DSCMJ_vk.mk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain7]
+  HDec.HSyn.OpenResearchLeaves78CMJ_vk.fowlerProp27PrintCanonical [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain7]
+  HDec.HSyn.OpenResearchLeaves78CMJ_vk.mk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain7]
+  HDec.HSyn.OpenResearchLeaves79CMJ_vk.fowlerProp27PrintCanonical [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain7]
+  HDec.HSyn.OpenResearchLeaves79CMJ_vk.mk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain7]
+  HDec.HSyn.OpenResearchLeaves80CMJ_vk.fowlerProp27PrintCanonical [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain7]
+  HDec.HSyn.OpenResearchLeaves80CMJ_vk.mk [ZInQKernel.Contrib.OneProof.VonKanelReroute.Chain7]
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.fowlerProp27PrintCanonical [ZInQKernel.OneProof.H.AbProjChain]
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.mk [ZInQKernel.OneProof.H.AbProjChain]
+  HDec.HSyn.OpenResearchLeaves87_vk_h_ab.fowlerProp27PrintCanonical [ZInQKernel.OneProof.H.AbProjChain]
+  HDec.HSyn.OpenResearchLeaves87_vk_h_ab.mk [ZInQKernel.OneProof.H.AbProjChain]
+  HDec.HSyn.OpenResearchLeaves88_vk_h_ab.fowlerProp27PrintCanonical [ZInQKernel.OneProof.H.AbProjChain]
+  HDec.HSyn.OpenResearchLeaves88_vk_h_ab.mk [ZInQKernel.OneProof.H.AbProjChain]
+  HDec.HSyn.OpenResearchLeaves90.fowlerProp27PrintCanonical [ZInQKernel.OneProof.H.TailZ119]
+  HDec.HSyn.OpenResearchLeaves90.mk [ZInQKernel.OneProof.H.TailZ119]
