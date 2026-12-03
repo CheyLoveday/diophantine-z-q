@@ -3898,3 +3898,9 @@ import ZInQKernel.Contrib.OneProof.HeckeCM.ThetaNumerics
 import ZInQKernel.Contrib.OneProof.HeckeCM.ThetaSeries
 import ZInQKernel.Contrib.OneProof.HeckeCM.TwistCoeff
 import ZInQKernel.Contrib.OneProof.HeckeCM.Witness
+import ZInQKernel.Contrib.OneProof.ALThm3
+import ZInQKernel.Contrib.OneProof.KummerLocalDuality.Actual
+import ZInQKernel.Contrib.OneProof.KummerLocalDuality.CochainDuality
+import ZInQKernel.Contrib.OneProof.KummerLocalDuality.CoefficientDual
+import ZInQKernel.Contrib.OneProof.KummerLocalDuality.TateCup
+import ZInQKernel.Contrib.OneProof.KummerLocalDuality.TraceCharacter
