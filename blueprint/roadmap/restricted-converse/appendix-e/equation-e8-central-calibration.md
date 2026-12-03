@@ -1,6 +1,6 @@
 # (E.8): the central calibration of the even scalar
 
-Assume the data of one corank-zero constituent with nonzero central value (`ConstituentOutput`, the
+Assume the data of one corank-zero constituent with nonzero central value (the
 manuscript's own steps with standard readings, not proved): the exact sequences of
 [(E.7)](equation-e7-central-valuation.md); the formula (K3) for the retained class
 $z=F_E(Z_F)_h$, with the smoothing and old-support factors absorbed,

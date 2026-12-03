@@ -12,7 +12,7 @@ coefficients, the odd minimum $\delta_o$ and the final $k$. Assume:
   companions and at the final $k$, and [(3.5)](equation-3-5-arithmetic-lower-bound.md);
 - admissible theta parameters lie in the prepared filter (GLUE);
 - $\delta_o$ is the attained odd minimum;
-- the address input at $\delta_o$ for these constants (`AddressLeaf`).
+- the address input at $\delta_o$ for these constants.
 
 Suppose that the odd symbol is not a unit at the empty configuration. Then there are $C_o$, $C_e$ and
 $b_0$ such that for every $b\ge b_0$ there are a finite set $Q$ of distinct odd primes outside $S$, split
@@ -26,14 +26,17 @@ j_{\rm gen}(h_x)\le\omega(h_x)+C_o,\quad v_2L_*(h_xk)\le2\omega(h_x)+C_e.\tag{3.
 The Lean family need not have a vertex of every nonzero activation, so it may have $h_x=1$ at some
 $x\ne0$; the manuscript's families do not. The consequence
 $2j_{\rm rc}(h_x,k)\le4\omega(h_x)+C_J$ in the manuscript's last sentence is not part of the statement.
-The reduction of Theorem 5.3 uses this theorem (`finalFamilyTarget_of`).
 
-**Proof sketch.** The Lean proof follows the manuscript's order of choices. From (3.3)–(3.5) it gets the
-genus lower bound [(3.6)](equation-3-6-genus-lower-bound.md), and with (O.8) the coarse lower bound on
+**Proof sketch.** From (3.3)–(3.5) one gets the genus lower bound [(3.6)](equation-3-6-genus-lower-bound.md), and with (O.8) the coarse lower bound on
 the odd coefficients at every stage, hence the odd minimum inequality at $\delta_o$. The address input
 then gives, for each large $b$, one stage in the ultrafilter at which every nonzero address is a unit
 of both sources, with $v_2a_{M_\theta}(h_x)=\delta_o+\omega(h_x)<M_\theta$. Visibility (O.8) gives the
 simple zero and $j_{\rm gen}(h_x)\le\omega(h_x)+\delta_o+C_{\rm det}$, so $C_o=\delta_o+C_{\rm det}$.
+
+## Lean
+
+The address input is the hypothesis `AddressLeaf`. The Lean proof follows the manuscript's order of
+choices. The reduction of Theorem 5.3 uses this theorem.
 
 ## Depends on
 

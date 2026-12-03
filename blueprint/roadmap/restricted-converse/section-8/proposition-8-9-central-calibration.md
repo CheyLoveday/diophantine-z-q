@@ -18,16 +18,17 @@ $u_{\rm prim}$, $j_{\rm rc}$ and $k$ are interface data of the remaining hypothe
 existential with $t_p\le2$; the manuscript also notes $t_p=2$. The error bound is
 $C_{\rm cal}=2v_2L+2G_0+5$, with $L$ the fixed multiplier and $G_0$ a torsion bound.
 
-The reduction of Theorem 5.3 takes (4.6) twice in `rcSteps_of_leaves`: from this theorem for the step
-`RCSteps.calibration` (`calibrationTarget_of_H`), and at the companion pairs, for (3.5), without it
-(`eq35Target_of_inputsAR`).
-
 **Proof sketch.** The class and the functional each contribute $j_{\rm rc}+v_2L+v_2m$ (Lemma 8.8's
 valuation, built into the Kummer model), the Kummer torsion contributes $2g_{\mathcal A}-s_{\mathcal A}$
 and the local quotients $-2v_2N-4\omega(h)$, with $v_2N=v_2m$, so the moving-prime terms cancel. Milne's
 identity for the sum and difference isogenies converts $s_{\mathcal A}$ into $s(h)+s(hk)$ plus the
 regulator ratio ($v_2=\pm1$), the period ratio (at most $4$ in absolute value), twice the torsion of
 $E^{(h)}\times E^{(hk)}$ (bounded) and the component ratio, which Edixhoven's count makes $\sum_{p\mid k}t_p$.
+
+## Lean
+
+The reduction of Theorem 5.3 takes (4.6) twice in `rcSteps_of_leaves`: from this theorem for the step
+`RCSteps.calibration`, and at the companion pairs, for (3.5), without it (`eq35Target_of_inputsAR`).
 
 ## Depends on
 

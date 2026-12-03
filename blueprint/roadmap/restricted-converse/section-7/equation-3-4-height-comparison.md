@@ -1,7 +1,7 @@
 # (3.4): the height comparison
 
 Assume [the cited results](../printed-results.md) and the Artin factorization of ring-class
-$L$-functions (`ArtinFactorization`).
+$L$-functions.
 
 Let $E/\mathbb Q$ be an elliptic curve with $a_1=a_3=0$, $f$ its newform, a period lattice of $E$
 without complex multiplication, and a scale $\kappa$ of the parametrization. Let $h_*$ be a genus
@@ -28,8 +28,11 @@ ring-class $L$-function into two twists; the two Rankin products share the facto
 Each rational free line has index at most two in its native rank-one lattice, which gives
 $|\epsilon|\le2$.
 
-In the Lean proof of Theorem 5.3, (3.4) at the companions and at the final $k$ comes from the cited
-results, the Artin factorization and further genuine objects (`gz34Target_of_genusOdd`).
+## Lean
+
+The Artin factorization is the hypothesis `ArtinFactorization`. In the Lean proof of Theorem 5.3, (3.4)
+at the companions and at the final $k$ comes from the cited results, the Artin factorization and
+further genuine objects (`gz34Target_of_genusOdd`).
 
 ## Depends on
 

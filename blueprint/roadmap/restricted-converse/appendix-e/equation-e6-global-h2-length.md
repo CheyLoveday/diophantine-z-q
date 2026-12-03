@@ -1,9 +1,9 @@
 # (E.6): the length of global $H^2$
 
 Assume an exact sequence of the shape below with the given lengths (a hypothesis of the Lean theorem;
-in the application it is part of the input `CentralLengthInput` of
-[(E.7)](equation-e7-central-valuation.md), whose docstring makes it ELLIOT, with the local lengths
-from local Tate duality and Pontryagin duality as GLUE). The theorem takes no named input.
+in the application it is part of the input of [(E.7)](equation-e7-central-valuation.md), which is
+ELLIOT, with the local lengths from local Tate duality and Pontryagin duality as GLUE). The theorem
+takes no named input.
 
 Let $E^h$ be a corank-zero constituent, $T=T_2(E^h)$ and $D=E^h[2^\infty]$. Suppose the sequence of
 orthogonal Kummer duality with its real terms,
@@ -21,6 +21,11 @@ $\mathrm{Sel}_{2^\infty}=Ш[2^\infty]$ at corank zero) is not proved.
 vanishes, and the known lengths are finite.
 
 In the Lean proof of Theorem 5.3 this theorem is not used.
+
+## Lean
+
+The input of (E.7) is the structure `CentralLengthInput`; its docstring classifies it as ELLIOT, with
+the local lengths from local Tate duality and Pontryagin duality as GLUE.
 
 ## Depends on
 

@@ -8,8 +8,8 @@ $$\frac{b_{s+1}-b_s}{2}\equiv c_p:=\frac{a_p-\kappa-1}{2}\pmod2.\tag{O.10}$$
 
 In the manuscript $\kappa=(\psi/\eta)(p)(-D/p)$ for the squarefree parameter $D$ of the coefficient,
 with $p\nmid D$, so that $c_p=c_p(D)$; the Lean statement has $\kappa$ as a parameter. The hypothesis
-$a_p\equiv p+1\pmod4$ holds for $E_\ell:y^2=x(x-\ell)(x+3\ell)$ at every prime $p\nmid6\ell$
-(`ap_mod_four_curve`), since the full rational two-torsion makes $4$ divide $|E_\ell(\mathbb F_p)|$.
+$a_p\equiv p+1\pmod4$ holds for $E_\ell:y^2=x(x-\ell)(x+3\ell)$ at every prime $p\nmid6\ell$,
+since the full rational two-torsion makes $4$ divide $|E_\ell(\mathbb F_p)|$.
 
 This theorem is not on the path of the reduction of Theorem 5.3; there the congruence
 $a_p\equiv p+1\pmod4$, proved for the actual curves, enters the coefficient rules as the evenness of

@@ -1,14 +1,14 @@
 # (E.11): the actual even form and its rational phase
 
 Assume Waldspurger's nonvanishing theorem together with the manuscript's local construction of a form
-with scalar character (`WaldspurgerNonvanishing`, ELLIOT: Waldspurger's theta theorem, print unverified,
+with scalar character (ELLIOT: Waldspurger's theta theorem, print unverified,
 with the manuscript's own passage to a classical form with scalar character of two-power order and
-level supported on $S_0$), Waldspurger's Corollaire 2 (`WaldspurgerCor2`, GLUE: restated from
+level supported on $S_0$), Waldspurger's Corollaire 2 (GLUE: restated from
 Purkait's Corollary 5.2, print unread; see [(E.10)](equation-e10-waldspurger-ratio.md)) and Ramsey's
-algebraic model of the weight $3/2$ spaces (`RamseyAlgebraicModel`, GLUE: Ramsey's printed form as
+algebraic model of the weight $3/2$ spaces (GLUE: Ramsey's printed form as
 the manuscript uses it, locators unverified, with the manuscript's flat-base-change check and an
 integral-weight Galois action the manuscript does not cite); none of the three is an input of the
-reduction of Theorem 5.3. Assume also modularity in newform form (`ModularNewform`, which follows from
+reduction of Theorem 5.3. Assume also modularity in newform form (which follows from
 [the cited results](../printed-results.md) and [the remaining hypotheses](../remaining-hypotheses.md))
 and, for the minimum, [(E.9)](equation-e9-lower-bound.md). The absolute convergence of $L(E,s)$ on
 $\operatorname{Re}s>3/2$ and the twisting step for weight $3/2$ forms, also hypotheses of the Lean
@@ -43,6 +43,12 @@ In the Lean proof of Theorem 5.3 this theorem is not used. The manuscript derive
 [(3.3a)](../section-7/equation-3-3a-unit-symbol-bound.md) from this form, and reads from (E.11) the
 conclusion of (F.1) for the final companion's transported even source. The hypotheses this step still
 rests on in the Lean proof are listed in [the remaining hypotheses](../remaining-hypotheses.md).
+
+## Lean
+
+The nonvanishing theorem with the local construction is the hypothesis `WaldspurgerNonvanishing`,
+Corollaire 2 is `WaldspurgerCor2`, Ramsey's model is `RamseyAlgebraicModel`, and modularity in
+newform form is `ModularNewform`.
 
 ## Depends on
 

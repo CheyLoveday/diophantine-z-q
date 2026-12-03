@@ -6,8 +6,8 @@ Let $B$ bound $v_2\widetilde u_x(0)$ at the nonzero addresses. Choose
 $$M>\max(c_{\det},B+2c_{\det}),\qquad b>(L_T(M)+2)(2^M-1).\tag{5.10}$$
 The choice uses only $c_{\det}$, $B$ and $d_K$, so it is made before the graph and its theta precision.
 
-`Choice510` is the conjunction of the two inequalities, with $L_T(M)=16(d_K+5)M$; `choice510_exists` says
-that the choice can be made: some $M>\max(c_{\det},B+2c_{\det})$ has (5.10) for every
+In the Lean statement (5.10) is the conjunction of the two inequalities, with $L_T(M)=16(d_K+5)M$, and
+the theorem says that the choice can be made: some $M>\max(c_{\det},B+2c_{\det})$ has (5.10) for every
 $b>(L_T(M)+2)(2^M-1)$.
 
 The reduction of Theorem 5.3 does not use this theorem: its last step (see [the
