@@ -9,7 +9,7 @@ over the concrete `V15` record: a `5`-torsion point killed by `ι(e5)` and nonze
 geometric point. The proof identifies Buzzard's level structures with these records through the
 invariant `α ↦ α(diag(0,1))` of his proof of Lemma 2.2.
 
-The chain uses it in `ZInQKernel/OneProof/H/TailZ110.lean`, which imports the umbrella
+The chain first used it in `ZInQKernel/OneProof/H/TailZ110.lean`, which imports the umbrella
 `../BuzzardXDV15.lean`: `Y3Buzzard.y3FullThreeRepZ30_of_printed_xdv15` fills the field
 `y3FullThreeRepZ30` of `HDec.HSyn.OpenResearchLeaves80` from eight fields of
 `OpenResearchLeaves82`; that generation removes `buzzardThm21Cor23V15` (of type
@@ -17,18 +17,43 @@ The chain uses it in `ZInQKernel/OneProof/H/TailZ110.lean`, which imports the um
 `buzzardLemma22Full5` and `milneThm125Pts`. The next generation, `TailZ111.lean`, builds
 `OpenResearchLeaves83` from `OpenResearchLeaves80` again and fills `y3FullThreeRepZ30` with
 `Y3Buzzard.SmoothNormal.y3FullThreeRepZ30_of_printed_raynaud`, which reaches `b1Prime_of_literal`
-through `Y3Buzzard.y3FullThreeRepZ30_of_printed_xdv15_fsa` (`SmoothNormal/ChainFSA.lean`, the
-other importer of the umbrella); `TailZ110` stays imported as history. From `TailZ116.lean` on,
+through `Y3Buzzard.y3FullThreeRepZ30_of_printed_xdv15_fsa` (`SmoothNormal/ChainFSA.lean`, another
+importer of the umbrella); `TailZ110` stays imported as history. From `TailZ116.lean` on,
 the route runs through a copy of that conversion: `TailZ116.lean` builds `OpenResearchLeaves87`
 from `OpenResearchLeaves83CMJ`, and `HDec.HSyn.openResearchLeaves80_of_OpenResearchLeaves83_cmj`
 (`CMjReroute/Chain3.lean`), reached through `HDec.HSyn.sixContactMin_of_open104_cmj`, fills
 `y3FullThreeRepZ30` with the same `y3FullThreeRepZ30_of_printed_raynaud`. At 682898088 the route
 of `ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`) uses the copy
 `openResearchLeaves80_of_OpenResearchLeaves83_cmj_vk` (`VonKanelReroute/Chain7.lean`, reached from
-`TailZ118.lean` through `ModuliHolReroute/Chain1.lean`), with the same filler. The field
+`TailZ118.lean` through `ModuliHolReroute/Chain1.lean`), with the same filler, and the field
 `buzzardXDV15Lit : Y3Buzzard.XDV15.BuzzardXDV15Lit` is carried up to
 `HDec.HSyn.OpenResearchLeaves89` (`TailZ118.lean`), the type of the hypothesis `r` of
-`frozenTarget` there, and `docs/one-proof/OPEN.md` lists it.
+`frozenTarget` there.
+
+At 583a46e94 `Main.lean` imports the generation `TailZ119.lean`, which removes
+`egaIV1757SmoothNormal` and `raynaudLNM119Normal` and adds no field, and the route of `frozenTarget`
+does not pass through `y3FullThreeRepZ30_of_printed_raynaud`. `frozenTarget` takes
+`r : HDec.HSyn.OpenResearchLeaves90` and gets `ZInQ.SixContactMin` from
+`HDec.HSyn.sixContactMin_of_open112 r t l` (`TailZ119.lean`), which converts `r` by
+`HDec.HSyn.openResearchLeaves88_vk_h_ab_of_OpenResearchLeaves90` and passes it to the copy chain
+`ZInQKernel/OneProof/H/AbProjChain.lean`. There
+`HDec.HSyn.openResearchLeaves80_of_OpenResearchLeaves83_cmj_vk_ab` fills `y3FullThreeRepZ30` with
+`Y3Buzzard.AbProj.y3FullThreeRepZ30_of_printed_abproj_final` (`AbelianProjective/Assembly.lean`)
+of the seven printed rows `buzzardXDV15Lit`, `milneProp207At3`, `milneTorsionCount`,
+`buzzardLemma22Full5`, `milneThm125Pts`, `milneZeroPreservingHomLN` and `milneProp207At5`. That
+theorem applies `Y3Buzzard.AbProj.y3FullThreeRepZ30_of_printed_abproj`
+(`AbelianProjective/Interfaces.lean`), which calls `y3FullThreeRepZ30_of_printed_xdv15_fsa` with
+its finiteness hypothesis `hA1` built by `Y3Buzzard.AbProj.fsa_A1_of_interfaces` from the eight
+interface statements of the abelian-projective route; `y3FullThreeRepZ30_of_printed_xdv15_fsa`
+applies `b1Prime_of_literal`. So at 583a46e94 the chain uses this directory through
+`SmoothNormal/ChainFSA.lean`, which imports the umbrella and which
+`AbelianProjective/Interfaces.lean` reaches through `SmoothNormal/Raynaud.lean` and
+`SmoothNormal/Projective.lean`. The field `buzzardXDV15Lit` of `HDec.HSyn.OpenResearchLeaves90` is
+open there, and `docs/one-proof/OPEN.md` lists it. The umbrella's third importer,
+`RowsEga1757Bz22/BuzzardLemma22.lean` (`Y3Buzzard.buzzardLemma22Full5_of_xdv15`:
+`BuzzardLemma22Full5` from `BuzzardXDV15Lit`, `MilneProp207 5` and `MilneRem84`), is imported at
+583a46e94 only by `ZInQKernel/Contrib/AllContrib.lean` among the modules under `ZInQKernel/`, and is
+not on the route of `frozenTarget`.
 
 Declarations are in the namespace `Y3Buzzard.XDV15`, except the two theorems of the umbrella
 (namespace `Y3Buzzard`).
@@ -103,28 +128,32 @@ file.
   universal in fine-moduli form: every object over `S` has a morphism to it over exactly one
   `g : S ⟶ X`, and that morphism is unique given `g`. Its docstring records the readings:
   "algebraic stack" and "regular" are dropped; "projective" is the closed immersion (EGA II
-  (5.5.4)(ii) over the affine base); the first two bullets of Buzzard's morphisms are a cartesian
-  square with an `O`-linear `h`, which agrees with Buzzard's by Milne, *Abelian Varieties*
-  (1986), Cor. 20.2(a), cited and not formalized here; over the empty base every clause holds
-  trivially.
+  (5.5.4)(ii) over the affine base); over the empty base every clause holds trivially. The
+  docstring of `LevelFibreLit` records that the first two bullets of Buzzard's morphisms are a
+  cartesian square with an `O`-linear `h`, which agrees with Buzzard's by Milne, *Abelian
+  Varieties* (1986), Cor. 20.2(a), cited and not formalized here.
 * **`κ`.** Buzzard fixes an isomorphism `κ` once and for all; the leaf uses `kappa5⁻¹` modulo 5.
   The argument that this is the reduction of an admissible `κ` (Skolem–Noether, then a lift to
   `GL₂(ℤ₅)`) is in the docstring of `kappaGL5`, not in Lean.
 * **Further inputs.** `MilneProp207 5` (Milne 1986, Prop. 20.7: `ι(5)`, multiplication by `5`,
   is finite and étale) and `GeomCard5` (`625` points of `5`-torsion at each geometric point;
   `y3FullThreeRepZ30_of_printed_xdv15` takes it from `MilneRem84` by `geomCard5_of_rem84`).
-  `BuzzardFrameRepTorsor 5` is not an extra input: `Bridge.lean` derives it from these two. In
-  `HDec.HSyn.OpenResearchLeaves89`, `MilneProp207 5` and `MilneRem84` are the fields
-  `milneProp207At5` and `milneTorsionCount`.
+  `BuzzardFrameRepTorsor 5` is not an extra input: `Bridge.lean` derives it from these two. At
+  583a46e94, in `HDec.HSyn.OpenResearchLeaves90` (`TailZ119.lean`), `MilneProp207 5` and
+  `MilneRem84` are the fields `milneProp207At5` and `milneTorsionCount`.
 * **`B5Bridge`** (`Defs.lean`) is the statement
   `BuzzardXDV15 → MilneProp207 5 → GeomCard5 → BuzzardThm21Cor23V15'`. No declaration is stated
   with this type; the form the chain uses is `b1Prime_of_literal`, with `BuzzardXDV15Lit` in place
-  of `BuzzardXDV15`.
+  of `BuzzardXDV15` (at 583a46e94 through `Y3Buzzard.y3FullThreeRepZ30_of_printed_xdv15_fsa`,
+  `SmoothNormal/ChainFSA.lean`).
 * **Projectivity.** `y3FullThreeRepZ30_of_printed_xdv15` takes `ProjectiveFEC`.
   `TailZ111.lean` removes the bundle field `projectiveFalseEllipticCurve`: on the route of
   `y3FullThreeRepZ30_of_printed_raynaud` (directory `SmoothNormal`), the leaves
   `Y3Buzzard.SmoothNormal.EGAIV17_5_7` and `Y3Buzzard.SmoothNormal.RaynaudLNM119Normal` (fields
-  `egaIV1757SmoothNormal` and `raynaudLNM119Normal`) take its place.
+  `egaIV1757SmoothNormal` and `raynaudLNM119Normal`) take its place. `TailZ119.lean` removes those
+  two fields as well; at 583a46e94 the route takes `y3FullThreeRepZ30` from
+  `Y3Buzzard.AbProj.y3FullThreeRepZ30_of_printed_abproj_final`, which takes neither
+  `ProjectiveFEC` nor the two leaves.
 
 `docs/research/y3-adversarial-readings.md`, section 9 (unit U11), records a reading of
 `Leaf.lean`, `LitFrames.lean` and `Kappa5.lean` against page images of Buzzard's preprint and of

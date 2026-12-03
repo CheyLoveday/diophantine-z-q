@@ -9,9 +9,10 @@ pair of `Z → S`. This directory proves it from two statements of Milne's *Abel
 (1986): Prop. 20.7 at `n = 5` (`MilneProp207 5`) and the count of Remark 8.4 (`MilneRem84`,
 which gives `GeomCard5`). `ZInQKernel/OneProof/H/TailZ109.lean` imports the umbrella module and
 fills the field `y3FullThreeRepZ30` by `Y3Buzzard.y3FullThreeRepZ30_of_printed_rem84`. Later
-generations fill that field by other theorems (`TailZ110`, `TailZ111`), which still use
-`buzzardFrameRepTorsor5_of_milne` and the other results below, so Buzzard's unproved sentence is
-not an input of the chain at this checkout. The directory's declarations are in the namespace
+generations fill that field by other theorems (`TailZ110`, `TailZ111`, and `TailZ119` through its
+copy chain `ZInQKernel/OneProof/H/AbProjChain.lean`), which still use
+`buzzardFrameRepTorsor5_of_milne` and the other results below, so at 583a46e94 Buzzard's unproved
+sentence is not an input of the chain. The directory's declarations are in the namespace
 `Y3Buzzard`, and names below are given relative to it.
 
 ## Main results
@@ -53,7 +54,7 @@ not an input of the chain at this checkout. The directory's declarations are in 
 
 | File | Imports inside the tree | Content |
 |---|---|---|
-| `Defs.lean` | `Y3FullThreeRepZ30.FrameRep3Card`, `Y3FullThreeRepZ30.FrameAction` | the leaf `MilneRem84`, `GeomCard5`, `GeomFreeM`, `natCast_ne_zero_of_Z30`, `ringHomOfPoint`, `geomCard3_of_rem84`, `geomCard5_of_rem84` |
+| `Defs.lean` | `Y3FullThreeRepZ30.FrameRep3Card`, `Y3FullThreeRepZ30.FrameAction` | `MilneRem84`, `GeomCard5`, `GeomFreeM`, `natCast_ne_zero_of_Z30`, `ringHomOfPoint`, `geomCard3_of_rem84`, `geomCard5_of_rem84` |
 | `FrameRepM.lean` | `Y3FullThreeRepZ30.FrameRep3`, `Defs` | `LevelM.WM`, `LevelM.KM`, `LevelM.UM`, `LevelM.iM`, `LevelM.charM`, `LevelM.surjM`, `LevelM.frameRepM_of`, `LevelM.frameRepM_three` |
 | `GeomFree5.lean` | `Y3FullThreeRepZ30.OrderMod`, `.BuzzardLeaves`, `.TorsionRep`, `.FrameAction`, `Defs` | the matrix units `GF5.mE`, `GF5.mX`, `GF5.mY`, `GF5.card_OMod5`, `GF5.OAct` and `GF5.OAct.exists_gen`, `GF5.fecAct`, `geomFree5_of_card` |
 | `Torsor.lean` | `Y3FullThreeRepZ30.BuzzardLeaves`, `.BuzzardLeaves2`, `.OrderMod`, `.FrameRep3`, `.FrameModuli`, `.FrameAction`, `.ActionRelation` | `FrameTorsor.frameAct`, freeness `FrameTorsor.eq_of_frameActHom_eq`, transitivity `FrameTorsor.exists_frameActHom`, `FrameTorsor.cmpMap_isIso`, `FrameTorsor.isPullback_act`, `frameRepTorsor_of_rep` |
@@ -65,10 +66,11 @@ The umbrella `ZInQKernel/Contrib/OneProof/BuzzardFrameRepTorsor5.lean` imports `
 `y3FullThreeRepZ30_of_printed_rem84`. It does not import `IotaInjective.lean`. The directory's
 sources contain no `sorry` and declare no `axiom`.
 
-Importers outside the directory, all of them at this checkout:
+Importers outside the directory, all of them at 583a46e94:
 
-- the umbrella: `BuzzardXDV15/Bridge.lean`, `BuzzardXDV15/Defs.lean`, `SerreRigidityZ30/Chain.lean`
-  and `ZInQKernel/OneProof/H/TailZ109.lean`;
+- the umbrella: `BuzzardXDV15/Bridge.lean`, `BuzzardXDV15/Defs.lean`,
+  `RowsEga1757Bz22/BuzzardLemma22.lean`, `SerreRigidityZ30/Chain.lean` and
+  `ZInQKernel/OneProof/H/TailZ109.lean`;
 - `Defs.lean`: `SerreRigidityZ30/Leaves.lean` and `SerreRigidityZ30/Rigidity.lean`;
 - `GeomFree5.lean`: `BuzzardXDV15/Kappa5.lean` and `SerreRigidityZ30/Rigidity.lean`;
 - `IotaInjective.lean`: `SerreRigidityZ30/Rigidity.lean`.
@@ -76,18 +78,32 @@ Importers outside the directory, all of them at this checkout:
 ## How the chain uses it
 
 `TailZ109` removes `y3FullThreeRepZ30` and adds seven leaves, among them `milneTorsionCount`
-(`MilneRem84`) and `milneProp207At5` (`MilneProp207 5`); it is the only generation whose code
-calls `y3FullThreeRepZ30_of_printed_rem84`. Later generations fill the field by other theorems.
-`TailZ110` fills it by `y3FullThreeRepZ30_of_printed_xdv15` and removes `buzzardThm21Cor23V15`
-and `serreRigidityLevel3`. `TailZ111` fills it by
+(`MilneRem84`) and `milneProp207At5` (`MilneProp207 5`); at 583a46e94 it is the only generation
+whose code calls `y3FullThreeRepZ30_of_printed_rem84`. Later generations fill the field by other
+theorems. `TailZ110` fills it by `y3FullThreeRepZ30_of_printed_xdv15` and removes
+`buzzardThm21Cor23V15` and `serreRigidityLevel3`. `TailZ111` fills it by
 `SmoothNormal.y3FullThreeRepZ30_of_printed_raynaud` and removes `projectiveFalseEllipticCurve`.
-From `TailZ114` on, the route reaches the same Raynaud filler through copy chains:
+From `TailZ114` to `TailZ118`, the route reached the same Raynaud filler through copy chains:
 `HDec.HSyn.openResearchLeaves80_of_OpenResearchLeaves83_cmj`
 (`ZInQKernel/Contrib/OneProof/CMjReroute/Chain3.lean`) fills `y3FullThreeRepZ30` by
 `SmoothNormal.y3FullThreeRepZ30_of_printed_raynaud`, and at 682898088 the route of `frozenTarget`
 (`TailZ118.lean`, through `ModuliHolReroute/Chain1.lean`) uses its copy
 `openResearchLeaves80_of_OpenResearchLeaves83_cmj_vk` (`VonKanelReroute/Chain7.lean`), which does
-the same. That filler goes through this directory:
+the same. `TailZ119` removes the research fields `egaIV1757SmoothNormal` and
+`raynaudLNM119Normal`, which the chain read only as two arguments of the Raynaud filler, and adds
+no leaf; its copy chain `ZInQKernel/OneProof/H/AbProjChain.lean` carries the change down to the
+reader. At 583a46e94, `ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`) gets
+`ZInQ.SixContactMin` from `HDec.HSyn.sixContactMin_of_open112` (`TailZ119.lean`), which goes
+through the copies `HDec.HSyn.sixContactMin_of_open110_vk_h_ab`, `sixContactMin_of_open109_vk_h_ab`
+and `sixContactMin_of_open104_cmj_vk_ab` (`AbProjChain.lean`); the last of these calls
+`HDec.HSyn.openResearchLeaves80_of_OpenResearchLeaves83_cmj_vk_ab`, which fills
+`y3FullThreeRepZ30` by `AbProj.y3FullThreeRepZ30_of_printed_abproj_final`
+(`ZInQKernel/Contrib/OneProof/AbelianProjective/Assembly.lean`) of the seven printed rows
+`buzzardXDV15Lit`, `milneProp207At3`, `milneTorsionCount`, `buzzardLemma22Full5`,
+`milneThm125Pts`, `milneZeroPreservingHomLN` and `milneProp207At5`. That theorem passes through
+`AbProj.y3FullThreeRepZ30_of_printed_abproj` (`AbelianProjective/Interfaces.lean`) to
+`y3FullThreeRepZ30_of_printed_xdv15_fsa` (`SmoothNormal/ChainFSA.lean`), so at 583a46e94 the
+directory is still on the route of `frozenTarget`, through these uses:
 
 - `BuzzardXDV15/Bridge.lean`: `XDV15.b1_of_literal` uses `buzzardFrameRepTorsor5_of_milne`.
   `b1Prime_of_literal` (`BuzzardXDV15.lean`) passes it `GeomCard5`, which
@@ -106,15 +122,19 @@ the same. That filler goes through this directory:
 `SerreRigidityZ30/Chain.lean` also imports the umbrella: its
 `y3FullThreeRepZ30_of_printed_milne5_z30` and `y3FullThreeRepZ30_of_printed_rem84_z30` use
 `buzzardFrameRepTorsor5_of_milne`, `geomCard3_of_rem84` and `geomCard5_of_rem84`.
-`SerreRigidityZ30/Leaves.lean` imports `Defs.lean`.
+`SerreRigidityZ30/Leaves.lean` imports `Defs.lean`. `RowsEga1757Bz22/BuzzardLemma22.lean` imports
+the umbrella: its `buzzardLemma22Full5_of_xdv15` uses `buzzardFrameRepTorsor5_of_milne`,
+`geomCard5_of_rem84` and `geomFree5_of_card`. At 583a46e94 the only module under `ZInQKernel/`
+that imports it is `ZInQKernel/Contrib/AllContrib.lean`, and `buzzardLemma22Full5` is still a
+field of `HDec.HSyn.OpenResearchLeaves90`.
 
 ## What is assumed
 
-`buzzardFrameRepTorsor5_of_milne`, `geomCard5_of_rem84` and `iota_injective` take two named
-Props between them, both fields of `HDec.HSyn.OpenResearchLeaves89`
-(`ZInQKernel/OneProof/H/TailZ118.lean`), the hypothesis `r` of `ZInQ.OneProof.frozenTarget`
-(`ZInQKernel/OneProof/Main.lean`) at 682898088; `docs/one-proof/OPEN.md` lists both as open leaves
-there.
+Together, `buzzardFrameRepTorsor5_of_milne` (with `geomCard5_of_rem84` for its hypothesis
+`GeomCard5`) and `iota_injective` rest on two named Props, both fields of
+`HDec.HSyn.OpenResearchLeaves90` (`ZInQKernel/OneProof/H/TailZ119.lean`), the type of the
+hypothesis `r` of `ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`) at 583a46e94;
+`docs/one-proof/OPEN.md` lists both as open leaves there.
 
 1. `MilneRem84` (`Defs.lean`, field `milneTorsionCount`): Milne, Remark 8.4 with Thm 8.2, at
    `g = 2`: at a geometric point whose characteristic does not divide `n`, the `n`-torsion of a
@@ -129,7 +149,7 @@ for `Y3RouteA.Y3FullThreeRepZ30` in the umbrella also take the other inputs list
 reading of `MilneRem84` against Milne's text is recorded in
 `docs/research/y3-adversarial-readings.md`, section 7 (unit U8), which also notes that
 `buzzardFrameRepTorsor5_of_milne` derives `BuzzardFrameRepTorsor 5` from `MilneProp207 5` and
-`GeomCard5`; unit U2 there is the reading of Buzzard's sentence, on which the chain does not
-rely. The statement of `BuzzardFrameRepTorsor` and the reading of Buzzard's frames are in
-`ZInQKernel/Contrib/OneProof/Y3FullThreeRepZ30/README.md` (B-4), and the injectivity of `ι` in
-the same README (B-1).
+`GeomCard5`; unit U2 there is the reading of Buzzard's sentence, on which, at 583a46e94, the
+chain does not rely. The statement of `BuzzardFrameRepTorsor` and the reading of Buzzard's frames
+are in `ZInQKernel/Contrib/OneProof/Y3FullThreeRepZ30/README.md` (B-4), and the injectivity of
+`ι` in the same README (B-1).
