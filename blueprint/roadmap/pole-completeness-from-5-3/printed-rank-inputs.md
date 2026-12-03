@@ -16,9 +16,14 @@ from three printed theorems, each stated as it is printed and taken as a hypothe
   $a_n(h)=\chi_D(n)\,a_n(f)$ for every $n\ge1$, where $\chi_D$ is the quadratic character of
   $\mathbb Q(\sqrt D)$.
 
-None is proved here. `ZInQ.OneProof.frozenTarget` takes the three as hypotheses, outside the open
-statements of the height decomposition. `docs/one-proof/OPEN.md` gives each one's reading steps and
-rating.
+None is proved here. The single proof takes the three as hypotheses, outside the open
+statements of the height decomposition. The project's list of open statements gives each one's reading
+steps and rating.
+
+## Lean
+
+The single proof `ZInQ.OneProof.frozenTarget` takes the three as `es24`, `gzThm73NonTorsionAtLevel` and
+`atkinLiTwistNewform`; the reading steps and ratings are in `docs/one-proof/OPEN.md`.
 
 ## Depends on
 

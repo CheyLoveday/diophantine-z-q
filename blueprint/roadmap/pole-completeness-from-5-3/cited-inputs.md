@@ -14,11 +14,16 @@ says that such a form exists. The manuscript cites the pairing in the proof of L
 and Stoll's restatement, and [the form Poonen and Stoll print](pairing-ps-form.md) is proved from this
 theorem.
 
-`ZInQ.OneProof.frozenTarget` takes this theorem as its hypothesis `hCT`, beside Theorem 5.3 (`hRC`);
-`docs/one-proof/OPEN.md` gives its reading steps and rating. The other cited input of the manuscript's
+The single proof takes this theorem as a hypothesis, beside Theorem 5.3; the project's list of open
+statements gives its reading steps and rating. The other cited input of the manuscript's
 Section 5.1, the rank half of Lemma 5.5, enters only as
 [a point of infinite order](point-of-infinite-order.md) on the curves $E_\ell$, proved from
 [three printed inputs](printed-rank-inputs.md).
+
+## Lean
+
+The single proof `ZInQ.OneProof.frozenTarget` takes this theorem as its hypothesis `hCT` and Theorem 5.3
+as `hRC`; the reading steps and rating are in `docs/one-proof/OPEN.md`.
 
 ## Depends on
 
