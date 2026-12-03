@@ -10,14 +10,15 @@ $p\nmid N$, such that every arithmetic Frobenius at such a prime $p$ has trace $
 determinant $\varepsilon(p)$.
 
 It is a published statement: the printed theorem, or a direct instance of it that needs no argument.
-It is Theorem 4.1 of Deligne and Serre with their hypotheses: a nonzero form of type
-$(1,\varepsilon)$ with $\varepsilon(-1)=-1$ that is an eigenvector of the Hecke operators away from
-the level, with no normalization of its coefficients; the statement takes the cusp forms among their
-modular forms. The condition $\varepsilon(-1)=-1$, which every nonzero form of weight $1$ and
-character $\varepsilon$ satisfies, is kept as in the print. The project's earlier form, for
-normalized eigenforms with trace $a_p(f)$, is proved here from this one. Only AI agents have read it
-against the paper, which is not in the manuscript's bibliography. It is a hypothesis, not proved
-here.
+Its reading against the print or its review is not complete, and until both are the project's strict
+count does not count it as published. It is Theorem 4.1 of Deligne and Serre with their hypotheses:
+a nonzero form of type $(1,\varepsilon)$ with $\varepsilon(-1)=-1$ that is an eigenvector of the
+Hecke operators away from the level, with no normalization of its coefficients; the statement takes
+the cusp forms among their modular forms. The condition $\varepsilon(-1)=-1$, which every nonzero
+form of weight $1$ and character $\varepsilon$ satisfies, is kept as in the print. The project's
+earlier form, for normalized eigenforms with trace $a_p(f)$, is proved here from this one. Only AI
+agents have read it against the paper, which is not in the manuscript's bibliography. It is a
+hypothesis, not proved here.
 
 ## Depends on
 

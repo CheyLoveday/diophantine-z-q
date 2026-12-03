@@ -1,0 +1,61 @@
+--- base (89 renamed to 90)
++++ after
+@@ -1592,3 +1591,0 @@
+-DISCHARGES [OpenResearchLeaves90.egaIV1757SmoothNormal] by HDec.HSyn.OpenResearchLeaves83CMJ.egaIV1757SmoothNormal
+-  still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1628,3 +1624,0 @@
+-DISCHARGES [OpenResearchLeaves90.raynaudLNM119Normal] by HDec.HSyn.OpenResearchLeaves83CMJ.raynaudLNM119Normal
+-  still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1646,3 +1639,0 @@
+-DISCHARGES [OpenResearchLeaves90.egaIV1757SmoothNormal] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.egaIV1757SmoothNormal
+-  still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ_vk]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1682,3 +1672,0 @@
+-DISCHARGES [OpenResearchLeaves90.raynaudLNM119Normal] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.raynaudLNM119Normal
+-  still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ_vk]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1703,3 +1690,0 @@
+-DISCHARGES [OpenResearchLeaves90.egaIV1757SmoothNormal] by HDec.HSyn.OpenResearchLeaves84CMJ.egaIV1757SmoothNormal
+-  still assumes: [HDec.HSyn.OpenResearchLeaves84CMJ]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1739,3 +1723,0 @@
+-DISCHARGES [OpenResearchLeaves90.raynaudLNM119Normal] by HDec.HSyn.OpenResearchLeaves84CMJ.raynaudLNM119Normal
+-  still assumes: [HDec.HSyn.OpenResearchLeaves84CMJ]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1763,3 +1744,0 @@
+-DISCHARGES [OpenResearchLeaves90.egaIV1757SmoothNormal] by HDec.HSyn.OpenResearchLeaves87_vk.egaIV1757SmoothNormal
+-  still assumes: [HDec.HSyn.OpenResearchLeaves87_vk]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1802,3 +1780,0 @@
+-DISCHARGES [OpenResearchLeaves90.raynaudLNM119Normal] by HDec.HSyn.OpenResearchLeaves87_vk.raynaudLNM119Normal
+-  still assumes: [HDec.HSyn.OpenResearchLeaves87_vk]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1829,3 +1804,0 @@
+-DISCHARGES [OpenResearchLeaves90.egaIV1757SmoothNormal] by HDec.HSyn.OpenResearchLeaves87_vk_h.egaIV1757SmoothNormal
+-  still assumes: [HDec.HSyn.OpenResearchLeaves87_vk_h]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1871,3 +1843,0 @@
+-DISCHARGES [OpenResearchLeaves90.raynaudLNM119Normal] by HDec.HSyn.OpenResearchLeaves87_vk_h.raynaudLNM119Normal
+-  still assumes: [HDec.HSyn.OpenResearchLeaves87_vk_h]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1901,3 +1870,0 @@
+-DISCHARGES [OpenResearchLeaves90.egaIV1757SmoothNormal] by HDec.HSyn.OpenResearchLeaves88_vk.egaIV1757SmoothNormal
+-  still assumes: [HDec.HSyn.OpenResearchLeaves88_vk]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1943,3 +1909,0 @@
+-DISCHARGES [OpenResearchLeaves90.raynaudLNM119Normal] by HDec.HSyn.OpenResearchLeaves88_vk.raynaudLNM119Normal
+-  still assumes: [HDec.HSyn.OpenResearchLeaves88_vk]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1976,3 +1939,0 @@
+-DISCHARGES [OpenResearchLeaves90.egaIV1757SmoothNormal] by HDec.HSyn.OpenResearchLeaves88_vk_h.egaIV1757SmoothNormal
+-  still assumes: [HDec.HSyn.OpenResearchLeaves88_vk_h]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -2019,3 +1979,0 @@
+-  still assumes: [HDec.HSyn.OpenResearchLeaves88_vk_h]
+-  axioms: [propext, Classical.choice, Quot.sound]
+-DISCHARGES [OpenResearchLeaves90.raynaudLNM119Normal] by HDec.HSyn.OpenResearchLeaves88_vk_h.raynaudLNM119Normal
+@@ -2079 +2037 @@
+-#discharges: 38 open hypotheses, 26593 theorems checked, 689 discharge one
++#discharges: 36 open hypotheses, 26804 theorems checked, 675 discharge one

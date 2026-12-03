@@ -48,9 +48,15 @@ abbrev stParity : Fin 2 :=
   (ZInQ.Manuscript.RC.MsOddModel.actualE
     (RingHom.id (ZInQ.Manuscript.RC.LocalWeights.coefficientRing F V.v)) st).parity
 
-/-- **MANUSCRIPT (tex 8930–9010, 9450–9480, 9618–9622; isolated, not proved here): the odd
-stage is an actual form of weight `3/2`, and its unary coefficient function is an odd Dirichlet
-character.** See the module docstring. -/
+/-- The odd stage form of weight `3/2` and its unary character (tex 8930–9010, 9450–9480,
+9618–9622). The modular-form statement is a manuscript input here.
+
+The statement is intended for the actual stages, whose local weights are those of `actualPmLocal`.
+An abstract `StageAt` does not impose the modularity or periodicity needed here. If the total
+Schwartz scaling sign `α(-1)` is `-1`, then `f(-x) = -f(x)`. Pairing `x` with `-x` makes every
+stage coefficient zero, so one may take the zero form with an even character of supported level
+agreeing with `±η` at the good primes. The field `unary` is proved for the actual stages in
+`OddStageUnary.lean` (`oddStageForm_unary_faithful`). -/
 structure OddStageForm : Prop where
   form : ∃ (N : ℕ) (_ : NeZero N) (ψ : DirichletCharacter ℂ (4 * N)) (g : Wt32 N ψ),
     HasQSeries g.toFun (fun n => (aQ st n : ℂ)) ∧ (∀ q, q.Prime → q ∣ 4 * N → ¬ T.Good q) ∧

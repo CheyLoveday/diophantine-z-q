@@ -1,0 +1,18 @@
+closure of frozenTarget: 346826 constants
+absent (expected): ZInQ.Manuscript.PoleS12.HRankTwist.BCDT.BCDTThmAPrinted
+absent (expected): ZInQ.Contrib.RC53Assist.BCDTPrint.BCDTThmAPrinted
+absent (expected): ZInQ.Manuscript.PoleS12.HRankV1.newformOfBCDT_holds
+absent (expected): ZInQ.Manuscript.PoleS12.HRankV1.newformOfBCDT_of_printed
+absent (expected): ZInQ.Manuscript.PoleS12.HRankV1.hRankV1Target_of_rows
+absent (expected): ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV
+absent (expected): ZInQ.Manuscript.PoleS12.HRankV1.hRankV1Target_of_interfaces
+absent (expected): sorryAx
+present (expected): ZInQ.Manuscript.PoleS12.HRankV1.ES24
+present (expected): ZInQ.Manuscript.PoleS12.HRankV1.NewformOfCurves
+present (expected): ZInQ.Manuscript.PoleS12.HRankV1.newformOfCurves_of_es24
+present (expected): ZInQ.Manuscript.PoleS12.HRankV1.isModular_qtwist_ecurve
+present (expected): ZInQ.Manuscript.PoleS12.HRankV1.RouteC.exists_cuspForm_twist
+present (expected): ZInQ.Manuscript.PoleS12.HRankV1.hRankV1Target_of_interfaces_curves
+present (expected): ZInQ.Manuscript.PoleS12.HRankV1.hRankV1Target_of_rows_es24
+present (expected): ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV_es24
+present (expected): ZInQ.Contrib.RC53Assist.NewformGlueG0.exists_newform_almost_all_prime_coeff

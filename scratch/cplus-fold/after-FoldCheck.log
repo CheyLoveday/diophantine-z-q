@@ -1,0 +1,21 @@
+closure of frozenTarget: 346072 constants
+absent (expected): ZInQ.Manuscript.PoleS12.HRankTwist.Local.DDTProp212a
+absent (expected): ZInQ.Manuscript.PoleS12.HRankTwist.Local.Serre1972Sec56a
+absent (expected): ZInQ.Manuscript.PoleS12.HRankTwist.Local.DDTThm31ae
+absent (expected): ZInQ.Manuscript.PoleS12.HRankTwist.Local.ALThm3
+absent (expected): ZInQ.Manuscript.PoleS12.HRankTwist.Local.TateThm2
+absent (expected): ZInQ.SerreTate.TraceB.traceB_serre1972Sec41Rem2_of_tateThm2
+absent (expected): ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV_es24
+absent (expected): ZInQ.Manuscript.PoleS12.HRankV1.hRankV1Target_of_rows_es24
+absent (expected): ZInQ.Manuscript.PoleS12.HRankV1.hRankV1Target_of_interfaces_curves
+absent (expected): ZInQ.Manuscript.PoleS12.HRankV1.carayolAbstract_holds
+absent (expected): sorryAx
+present (expected): ZInQ.Manuscript.PoleS12.HRankV1.ES24
+present (expected): ZInQ.Manuscript.PoleS12.HRankV1.RouteC.AtkinLiTwistNewform
+present (expected): ZInQ.Manuscript.PoleS12.HRankV1.RouteC.AllNNewformOfCurves
+present (expected): ZInQ.Manuscript.PoleS12.HRankV1.allNNewformOfCurves_of_atkinLi
+present (expected): ZInQ.Manuscript.PoleS12.HRankV1.hRankV1Target_of_allN
+present (expected): ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV_cplus
+present (expected): ZInQ.Manuscript.PoleS12.HRankV1.RouteC.LFunction_qtwist_ecurve_eq
+present (expected): ZInQ.Manuscript.PoleS12.HRankV1.RouteC.curve_one_LFunction_even
+present (expected): ZInQ.Manuscript.PoleS12.HRankTwist.GZThm73NonTorsionAtLevel

@@ -1,0 +1,81 @@
+before 25613  after 25739  only before 0  only after 126  changed 1
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab None | ZInQKernel.OneProof.H.AbProjChain [] 3944470172 0
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.afCharpolyDS965 None | ZInQKernel.OneProof.H.AbProjChain [] 1531709783 3578753971
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.bergerSurveyF None | ZInQKernel.OneProof.H.AbProjChain [] 1838395926 1065669314
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.buzzardLemma22Full5 None | ZInQKernel.OneProof.H.AbProjChain [] 4203953137 1284630138
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.buzzardXDV15Lit None | ZInQKernel.OneProof.H.AbProjChain [] 1317585661 2092711104
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.carayolThmAFrob None | ZInQKernel.OneProof.H.AbProjChain [] 4129488506 2053770096
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.casesOn None | ZInQKernel.OneProof.H.AbProjChain [u] 3188660084 4109160997
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.cmHeight62 None | ZInQKernel.OneProof.H.AbProjChain [] 1137108304 4072997171
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.deligneCanonicalModelY3EveryPrint None | ZInQKernel.OneProof.H.AbProjChain [] 3911162859 362170254
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.dsThm966Printed None | ZInQKernel.OneProof.H.AbProjChain [] 4041278182 642180343
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.egaIV_9_7_7_OL None | ZInQKernel.OneProof.H.AbProjChain [] 3092475125 523723911
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.fowlerProp27PrintCanonical None | ZInQKernel.OneProof.H.AbProjChain [] 1798469593 3274735947
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.gaudronRemondSec9LowerGR1Weak None | ZInQKernel.OneProof.H.AbProjChain [] 3320498943 3953172468
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.gaudronRemondThm14GR1 None | ZInQKernel.OneProof.H.AbProjChain [] 1088183092 3405507071
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.milneProp207At3 None | ZInQKernel.OneProof.H.AbProjChain [] 2686061218 2515728430
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.milneProp207At5 None | ZInQKernel.OneProof.H.AbProjChain [] 3518033289 1204402855
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.milneThm125Pts None | ZInQKernel.OneProof.H.AbProjChain [] 840350984 1243842140
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.milneTorsionCount None | ZInQKernel.OneProof.H.AbProjChain [] 348765905 3361701624
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.milneZeroPreservingHomLN None | ZInQKernel.OneProof.H.AbProjChain [] 2713026892 993441644
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.mk None | ZInQKernel.OneProof.H.AbProjChain [] 4123371111 0
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.mk._flat_ctor None | ZInQKernel.OneProof.H.AbProjChain [] 4123371111 1906544390
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.modularHTCoeff None | ZInQKernel.OneProof.H.AbProjChain [] 363624836 706247798
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.panThm104F None | ZInQKernel.OneProof.H.AbProjChain [] 2720128305 2070384572
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.pazukiCor13Upper None | ZInQKernel.OneProof.H.AbProjChain [] 1617869776 2133765728
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.rec None | ZInQKernel.OneProof.H.AbProjChain [u] 1950132612 0
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.recOn None | ZInQKernel.OneProof.H.AbProjChain [u] 3188660084 2401734642
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.silverbergZarhinThm34 None | ZInQKernel.OneProof.H.AbProjChain [] 3117051595 173517438
+
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.vonKanelLemma41Print None | ZInQKernel.OneProof.H.AbProjChain [] 333299079 1188254999
+
+  HDec.HSyn.OpenResearchLeaves87_vk_h_ab None | ZInQKernel.OneProof.H.AbProjChain [] 3944470172 0
+
+  HDec.HSyn.OpenResearchLeaves87_vk_h_ab.afCharpolyDS965 None | ZInQKernel.OneProof.H.AbProjChain [] 952163588 165182484
+
+  HDec.HSyn.OpenResearchLeaves87_vk_h_ab.bergerSurveyF None | ZInQKernel.OneProof.H.AbProjChain [] 3766373211 88252733
+
+  HDec.HSyn.OpenResearchLeaves87_vk_h_ab.boutotCarayolPolarizationPrint None | ZInQKernel.OneProof.H.AbProjChain [] 2830334651 1223138687
+
+  HDec.HSyn.OpenResearchLeaves87_vk_h_ab.buzzardLemma22Full5 None | ZInQKernel.OneProof.H.AbProjChain [] 2375922660 1972316381
+
+  HDec.HSyn.OpenResearchLeaves87_vk_h_ab.buzzardXDV15Lit None | ZInQKernel.OneProof.H.AbProjChain [] 2661524726 3686535367
+
+  HDec.HSyn.OpenResearchLeaves87_vk_h_ab.carayolThmAFrob None | ZInQKernel.OneProof.H.AbProjChain [] 1114151356 942634424
+
+  HDec.HSyn.OpenResearchLeaves87_vk_h_ab.casesOn None | ZInQKernel.OneProof.H.AbProjChain [u] 2957735246 1933313721
+
+  HDec.HSyn.OpenResearchLeaves87_vk_h_ab.dsThm966Printed None | ZInQKernel.OneProof.H.AbProjChain [] 4171991791 3162920165
+
+  HDec.HSyn.OpenResearchLeaves87_vk_h_ab.egaIV_9_7_7_OL None | ZInQKernel.OneProof.H.AbProjChain [] 345158448 2118927328
+
+  HDec.HSyn.OpenResearchLeaves87_vk_h_ab.fowlerProp27PrintCanonical None | ZInQKernel.OneProof.H.AbProjChain [] 3328990656 1931421125
+
+  HDec.HSyn.OpenResearchLeaves87_vk_h_ab.gaudronRemondSec9LowerGR1Weak None | ZInQKernel.OneProof.H.AbProjChain [] 3944996529 1445410345
+
