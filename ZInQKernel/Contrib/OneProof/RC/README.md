@@ -12,8 +12,9 @@ directories and the umbrella modules `Assembly.lean` and `HeegnerAlgebra.lean`) 
 files; no file contains `sorry`, so what is not proved sits in hypotheses and structure fields.
 Most declarations are in namespaces under `ZInQ.Manuscript.RC`. The main exceptions are
 `ModelGeneric` to `ModelGeneric4`, `ModelLevels` to `ModelLevels3` and `ModelTorsion`, which use
-namespaces under `WeierstrassCurve.ModelLevels` and `WeierstrassCurve.ModelTorsion`, and
-`ModelInvariants`, which uses `RC.ModelInvariants`.
+namespaces under `WeierstrassCurve.ModelLevels` and `WeierstrassCurve.ModelTorsion`;
+`ModelInvariants`, which uses `RC.ModelInvariants`; and `CalPres` and `CalLocalLengths`, which use
+`ZInQ.Contrib.RC53Assist.Calibration`.
 
 `ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`) has eight hypotheses: the open
 bundles `r : HDec.HSyn.OpenResearchLeaves90`, `t : HDec.HSyn.OpenTextbookLeaves18` and
@@ -109,7 +110,7 @@ closure concludes `RestrictedConverseGenuine`.
 | `Boolean` | 9 | Proves `MissingAddressNode`: Prop `ex:limits-coefficient-transfer` (tex 5647–5739), the Boolean-degree cube argument with the choice (5.10) and the estimate (5.11) giving another address. |
 | `BranchDescends` | 3 | Field of definition of the normalized CM branch (tex 2915–2916): the value form of the CM input gives scoped CM descent at every level via residue fields. |
 | `CCLUnitIndex` | 1 | Shows the unit factor in the Cai–Chen–Liu norm relations equals one for Heegner discriminants, converting `NormRelationsWithUnits` into plain norm relations. |
-| `CMBranch` | 20 | Proves the field `cmField` of `GenusLeaves` (`GenusData/Leaves.lean`) as `cmField_proved` (`Assembly.lean`): the finite-chart coordinates of a Heegner point of conductor `c` on the level-`N` model of `X₀(N)` lie in the ring class field of conductor `c`. Two good primes `ℓ₁`, `ℓ₂` place them in the ring class fields of conductors `cℓ₁` and `cℓ₂` (`PrimeStep.lean`, with `Separation.lean`, `HeegnerValues.lean` and `Primitivity.lean`), whose meet is the ring class field of conductor `c` (`RingClassKernel.lean`, `RingClassMeet.lean`). |
+| `CMBranch` | 20 | Proves the field `cmField` of `GenusLeaves` (`ZInQKernel/Contrib/OneProof/GenusData/Leaves.lean`) as `cmField_proved` (`CMBranch/Assembly.lean`): the finite-chart coordinates of a Heegner point of conductor `c` on the level-`N` model of `X₀(N)` lie in the ring class field of conductor `c`. Two good primes `ℓ₁`, `ℓ₂` place them in the ring class fields of conductors `cℓ₁` and `cℓ₂` (`PrimeStep.lean`, with `Separation.lean`, `HeegnerValues.lean` and `Primitivity.lean`), whose meet is the ring class field of conductor `c` (`RingClassKernel.lean`, `RingClassMeet.lean`). |
 | `CMField2` | 29 | Singular moduli lie in the ring class field; hence CM points and Heegner coordinates descend on the normalized `X₀(N)` model (tex 2915–2917). |
 | `CMScope` | 7 | Pointwise CM descent input and fixed-scale anchor (tex 2839–2844, 2915–2917) for rational evaluation of the parametrization; the conductor-one selector covers the odd filter. |
 | `CalLocalLengths` | 3 | The calibration with its three length fields derived by local duality and central local block orders (tex 4032–4036, 4066–4080). |
