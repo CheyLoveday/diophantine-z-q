@@ -7,8 +7,8 @@ for every positive squarefree `ℓ ≡ 11 (mod 12)`, `corank_{ℤ₂} Sel_{2^∞
 (`ZInQKernel/Contrib/OneProof/SelmerTwoPower.lean`).
 This directory collects work toward its proof, which the manuscript gives in Sections 7–9 and
 Appendices E–G: the printed and textbook inputs stated as Props, constructions over the actual
-objects, and the deductions between them. At 4ea9dee4f it has 154 top-level entries (152
-directories and the umbrella modules `Assembly.lean` and `HeegnerAlgebra.lean`) with 2213 `.lean`
+objects, and the deductions between them. At aaed90ec0 it has 155 top-level entries (153
+directories and the umbrella modules `Assembly.lean` and `HeegnerAlgebra.lean`) with 2218 `.lean`
 files; no file contains `sorry`, so what is not proved sits in hypotheses and structure fields.
 Most declarations are in namespaces under `ZInQ.Manuscript.RC`. The main exceptions are
 `ModelGeneric` to `ModelGeneric4`, `ModelLevels` to `ModelLevels3` and `ModelTorsion`, which use
@@ -109,6 +109,7 @@ closure concludes `RestrictedConverseGenuine`.
 | `Boolean` | 9 | Proves `MissingAddressNode`: Prop `ex:limits-coefficient-transfer` (tex 5647–5739), the Boolean-degree cube argument with the choice (5.10) and the estimate (5.11) giving another address. |
 | `BranchDescends` | 3 | Field of definition of the normalized CM branch (tex 2915–2916): the value form of the CM input gives scoped CM descent at every level via residue fields. |
 | `CCLUnitIndex` | 1 | Shows the unit factor in the Cai–Chen–Liu norm relations equals one for Heegner discriminants, converting `NormRelationsWithUnits` into plain norm relations. |
+| `CMBranch` | 5 | Toward the field `cmField` of `GenusLeaves` (`GenusData/Leaves.lean`): finite-chart sections of the level-`N` model of `X₀(N)` as holomorphic level functions, and a Galois-point lemma for their values (`Sections.lean`, `GaloisPoint.lean`). |
 | `CMField2` | 29 | Singular moduli lie in the ring class field; hence CM points and Heegner coordinates descend on the normalized `X₀(N)` model (tex 2915–2917). |
 | `CMScope` | 7 | Pointwise CM descent input and fixed-scale anchor (tex 2839–2844, 2915–2917) for rational evaluation of the parametrization; the conductor-one selector covers the odd filter. |
 | `CalLocalLengths` | 3 | The calibration with its three length fields derived by local duality and central local block orders (tex 4032–4036, 4066–4080). |
