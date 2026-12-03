@@ -83,8 +83,8 @@ ping, and is released if there is no reply within 7 days of the ping.
 | [`dsThm966Printed`](#dsthm966printed) | the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/48)) | 2026-11-17 |
 | [`carayolThmAFrob`](#carayolthmafrob) | the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-6998146928)) | 2026-11-19 |
 | [`bergerSurveyF`](#bergersurveyf) | the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/231)) | 2026-11-27 |
-| [`afConradThm514`](#afconradthm514) | @zachbaugher ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-7325598243)) | 2026-12-01 |
 | [`hRC`](#hrc) | the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/83)) | 2026-11-17 |
+| [`atkinLiTwistNewform`](#atkinlitwistnewform) | @zachbaugher ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-7365185604)) | 2026-12-03 |
 
 ## Packets
 
@@ -140,7 +140,7 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 | [`vonKanelLemma41Print`](#vonkanellemma41print) | research | published | GLUE | note, strictest | long-pole | T4 | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
 | [`fontaine1982HTAbVar`](#fontaine1982htabvar) | added | published | LEAF | note | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
 | [`milneThm71Projective`](#milnethm71projective) | added | published | LEAF | note | long-pole | T4 | [elliotglazer #84](https://github.com/elliotglazer/diophantine-z-q/issues/84) | 0 | open |
-| [`afConradThm514`](#afconradthm514) | research | published | LEAF | note |  |  | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | held by [@zachbaugher](https://github.com/zachbaugher) ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-7325598243)) |
+| [`afConradThm514`](#afconradthm514) | research | published | LEAF | note |  |  | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | open (last released by [@zachbaugher](https://github.com/zachbaugher): reading done and accepted (report 7337260508, ruling 7362372555). Thank you.) |
 | [`boutotCarayolPolarizationPrint`](#boutotcarayolpolarizationprint) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`buzzardLemma22Full5`](#buzzardlemma22full5) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`egaIV_9_7_7_OL`](#egaiv_9_7_7_ol) | research | published | LEAF | note | long-pole | T4 | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
@@ -154,7 +154,7 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 | [`hCT`](#hct) | frozenTarget | published | LEAF | note |  |  | [Deicyde #83](https://github.com/Deicyde/diophantine-z-q/issues/83) | 0 | open (last released by [@mccorvie](https://github.com/mccorvie): released by the project on 2026-11-30 (the fork owner's decision); the row now rests on Cassels IV, Theorem 1.1 (see OPEN.md).) |
 | [`es24`](#es24) | frozenTarget | published | LEAF | note |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | open |
 | [`gzThm73NonTorsionAtLevel`](#gzthm73nontorsionatlevel) | frozenTarget | published | GLUE | note, strictest |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | open |
-| [`atkinLiTwistNewform`](#atkinlitwistnewform) | frozenTarget | published | LEAF | note |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | open |
+| [`atkinLiTwistNewform`](#atkinlitwistnewform) | frozenTarget | published | LEAF | note |  |  | [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127) | 0 | held by [@zachbaugher](https://github.com/zachbaugher) ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-7365185604)) |
 
 ## The hypotheses
 
@@ -471,7 +471,7 @@ ZInQ.Contrib.ColmezProperModel.MilneThm71Projective
 * Source: K. A. Ribet, Twists of modular forms and endomorphisms of abelian varieties, Math. Ann. 253 (1980) 43–62, §4, pp. 50–51, read in the GDZ scan (sha256 4f9429f0…); re-sourced 2026-12-01 from: B. Conrad, The Shimura construction in weight 2, appendix to K. A. Ribet and W. A. Stein, Lectures on Serre's conjectures, in Arithmetic Algebraic Geometry (Park City, 1999), IAS/Park City Math. Ser. 9, AMS (2001), 143-232, Theorem 5.14, with Definition 5.13, Definition 5.6 and N >= 5 (p. 63), read in the authors' revised version (2010; p. 73 of the appendix) and checked against their version of 15 April 2003, which agree on the theorem's text and number; the manuscript cites Diamond-Shurman, GTM 228, Theorem 9.6.5, p. 404
 * discussion: [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37).
 * Human readings recorded: none.
-* Status: held by [@zachbaugher](https://github.com/zachbaugher) ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-7325598243)).
+* Status: open (last released by [@zachbaugher](https://github.com/zachbaugher): reading done and accepted (report 7337260508, ruling 7362372555). Thank you.).
 
 ```lean
 AfTateLam.Conrad.AfConradThm514
@@ -671,7 +671,7 @@ the manuscript's own theorem; each entry's kind says what the others are. The fo
 
 ### hRC
 
-* Argument `hRC` of `frozenTarget`; kind **manuscript hypothesis**, strict **GLUE**, strictest **GLUE**; flag: reading at one level, textbook facts known (2026-11-30): GLUE: structural: the manuscript's restricted converse, a composite whose subtree is still partly GLUE under this reading; ELLIOT: Theorem 5.3 (restricted converse) as printed, over the genuine 2-power Selmer group (SelmerTwoPower.RestrictedConverseGenuine); proof in progress on #83; 2026-12-01: in the restricted converse's subtree, the theta-product identity, the Atkin–Lehner–Li newform basis, the oldspace principal-series statement, the theta multiplier law and Shimura's unary theta series are proved in Lean (#378), as is the finiteness of an eigenform's coefficient field (#344), Miyake's Thm 4.6.17 is LEAF through Ogg, Math. Ann. 179, Thms 3 and 4, the genus-1 case of Weil, Acta Math. 52, is LEAF with Silverman's textbook supplying the steps Weil's proof gets wrong or leaves open (see DECISIONS, Substitute prints, extended), and the isogeny invariance of ADT I.7.3 at the curves used (`MilneIsogenyInvariance`) and local Tate duality for those curves (`milneLocalDuality`) are LEAF, their perfectness steps repaired (see DECISIONS, One-step repairs inside a read proof) and the sign of the local duality pairing fixed by a Lean theorem, and `nekovarGlobalDuality` (from two NSW prints, #423) and `stageForm` (#416) are proved in Lean; the GLUE inputs either lack a lawful copy (for example Waldspurger 1981 and 1991, Shimura 1973, Kolyvagin, Gross 1984, and Nekovář and Tian as cited in the proof of Cai–Chen–Liu Thm 2.15), are outlines in their own sources (for example Faltings' Satz 3/4), rest on steps not printed or not yet read, or need Lean work; 2026-12-02: 43 printed inputs at the MS7.8 headline: 25 LEAF, 18 GLUE; `tate1974Thm2`, `ddtThm31ae` and `cmDict` (App E's `hD`) are hRC-own inputs, also inputs of App E, counted once in the hRC record; `es24` is shared with this table (docs/research/hrc-one-level-ratings.md).
+* Argument `hRC` of `frozenTarget`; kind **manuscript hypothesis**, strict **GLUE**, strictest **GLUE**; flag: reading at one level, textbook facts known (2026-11-30): GLUE: structural: the manuscript's restricted converse, a composite whose subtree is still partly GLUE under this reading; ELLIOT: Theorem 5.3 (restricted converse) as printed, over the genuine 2-power Selmer group (SelmerTwoPower.RestrictedConverseGenuine); proof in progress on #83; 2026-12-01: in the restricted converse's subtree, the theta-product identity, the Atkin–Lehner–Li newform basis, the oldspace principal-series statement, the theta multiplier law and Shimura's unary theta series are proved in Lean (#378), as is the finiteness of an eigenform's coefficient field (#344), Miyake's Thm 4.6.17 is LEAF through Ogg, Math. Ann. 179, Thms 3 and 4, the genus-1 case of Weil, Acta Math. 52, is LEAF with Silverman's textbook supplying the steps Weil's proof gets wrong or leaves open (see DECISIONS, Substitute prints, extended), and the isogeny invariance of ADT I.7.3 at the curves used (`MilneIsogenyInvariance`) and local Tate duality for those curves (`milneLocalDuality`) are LEAF, their perfectness steps repaired (see DECISIONS, One-step repairs inside a read proof) and the sign of the local duality pairing fixed by a Lean theorem, and `nekovarGlobalDuality` (from two NSW prints, #423) and `stageForm` (#416) are proved in Lean; the GLUE inputs either lack a lawful copy (for example Waldspurger 1981 and 1991, Shimura 1973, Kolyvagin, Gross 1984, and Nekovář and Tian as cited in the proof of Cai–Chen–Liu Thm 2.15), are outlines in their own sources (for example Faltings' Satz 3/4), rest on steps not printed or not yet read, or need Lean work; 2026-12-03: 42 printed inputs at the MS7.8 headline: 25 LEAF, 17 GLUE; `tate1974Thm2`, `ddtThm31ae` and `cmDict` (App E's `hD`) are hRC-own inputs, also inputs of App E, counted once in the hRC record; `es24` is shared with this table (docs/research/hrc-one-level-ratings.md).
 * Source: Glazer, 11/5 manuscript (diophantine_zq.tex), Theorem 5.3 (Restricted converse, hyp:RC), lines 1005-1011: curves y^2 = x(x - l)(x + 3l), positive squarefree l = 11 mod 12, corank_{Z_2} Sel_{2^inf}(E_l/Q) = 1 implies ord_{s=1} L(E_l, s) = 1
 * discussion: [Deicyde #83](https://github.com/Deicyde/diophantine-z-q/issues/83).
 * Human readings recorded: none.
@@ -778,7 +778,7 @@ ZInQ.Manuscript.PoleS12.HRankTwist.GZThm73NonTorsionAtLevel
 * Source: A. O. L. Atkin, W.-C. W. Li, Twists of newforms and pseudo-eigenvalues of W-operators, Invent. Math. 48 (1978), Theorem 3.1(ii)(b), p. 228 (proof pp. 229–230), Theorem 3.2, p. 230 (proof p. 231), Corollary 3.1, p. 231, with F_χ, p. 227, read in the GDZ copy; W.-C. W. Li, Newforms and functional equations, Math. Ann. 212 (1975), Theorem 3, p. 295, read in the GDZ copy; textbook fact: K. Ono, The Web of Modularity, CBMS Reg. Conf. Ser. Math. 102 (2004), Ch. 2; H. Iwaniec, Topics in Classical Automorphic Forms, Grad. Stud. Math. 17 (1997); at D odd, squarefree and prime to 3
 * discussion: [Deicyde #127](https://github.com/Deicyde/diophantine-z-q/issues/127).
 * Human readings recorded: none.
-* Status: open.
+* Status: held by [@zachbaugher](https://github.com/zachbaugher) ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-7365185604)).
 
 ```lean
 ZInQ.Manuscript.PoleS12.HRankV1.RouteC.AtkinLiTwistNewform
@@ -838,4 +838,4 @@ ZInQ.Manuscript.PoleS12.HRankV1.RouteC.AtkinLiTwistNewform
 | ddtProp212a, serre1972Sec56a, ddtThm31ae, alThm3, tate1974Thm2: replaced by atkinLiTwistNewform (Atkin–Li, Invent. Math. 48, Thms 3.1, 3.2, Cor. 3.1) with es24 (ZInQ.Manuscript.PoleS12.HRankV1.allNNewformOfCurves_of_atkinLi) | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/435 |
 
 
-<!-- render stamp: claims-free f4c45c9c5ca759c1, output 7e2b7367764b7679 -->
+<!-- render stamp: claims-free fc2808023e8febf2, output 86c4a2391f3a06c4 -->
