@@ -42,13 +42,9 @@ variables. Regularity at the unknown full-corank-one base is `mem_lambdaHalf_of_
 no lower bound.
 
 The reduction of Theorem 5.3 uses this theorem, over the actual $\mathscr O$, in its proof of
-[(3.5)](../section-7/equation-3-5-arithmetic-lower-bound.md), with both process inputs built from the
-field `PreLeaves.eq35` of [the remaining hypotheses](../remaining-hypotheses.md). The regularity of the
-coordinates $\widetilde u_x$ used in [Proposition 9.8](proposition-9-8-common-denominator.md) comes
-instead from the field `PostLeaves.prim_regular` (through `heightOneTarget_of_HPK`). The docstrings
-record that, granted one residue-fibre complex at each height-one prime (true, not formalized), this
-field is equivalent to the regularity itself, and that it is asserted at the base of every final
-family, while the manuscript proves the base case only at full Selmer corank one over $K$.
+[(3.5)](../section-7/equation-3-5-arithmetic-lower-bound.md). The regularity of the coordinates
+$\widetilde u_x$ used in [Proposition 9.8](proposition-9-8-common-denominator.md) comes instead from
+`heightOneTarget_of_HPK`.
 
 **Proof sketch.** The bound is [(5.5)](equation-5-5-uniform-lower-bound.md). For regularity, at each
 height-one prime $\mathfrak p\ne(2)$ finitely many switches reach fiber dimension one, where the

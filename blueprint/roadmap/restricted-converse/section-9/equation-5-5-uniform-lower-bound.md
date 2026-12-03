@@ -12,9 +12,8 @@ Lean states this for any field with a valuation and any family of coordinates: t
 the hypotheses of [Proposition 8.9](../section-8/proposition-8-9-central-calibration.md) enter only
 through the input, whose fields stand for the steps of the manuscript's proof that use (5.1), (5.3),
 (5.4) and Lemma 9.5. As in the manuscript, the constant comes from an ultrafilter contradiction and is
-not effective. From the field `PreLeaves.eq35` of [the remaining
-hypotheses](../remaining-hypotheses.md), `eq55_of_inputsAR` gives (5.5) over the actual $\mathscr O$,
-for coordinates fixed before $A$, at every companion pair $(h,k')$ with $\omega(k')\le A$.
+not effective. From its own inputs, `eq55_of_inputsAR` gives (5.5) over the actual $\mathscr O$, for
+coordinates fixed before $A$, at every companion pair $(h,k')$ with $\omega(k')\le A$.
 
 The reduction of Theorem 5.3 uses only `uniform_lower_bound_of_switchProcess`, through
 `exLimitsUniformLowerBound`, the theorem of [Proposition 9.6](proposition-9-6-uniform-lower-bound.md), in

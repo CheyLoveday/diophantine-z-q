@@ -36,9 +36,9 @@ $c_{\det}=a+4(h_K+2c_E+2t_K)$ and $L_T(M)=16(d_K+5)M$, with $a$ the paired-funct
 $\Lambda$, $\mathscr O$, $c_{\det}$ and $L_T$ are `ZInQ.Manuscript.RC.Limits.Lambda`,
 `ZInQ.Manuscript.RC.Determinant.OO` (the completion as an inverse limit of Laurent series rings),
 `ZInQ.Manuscript.RC.Boolean.cDet` and `ZInQ.Manuscript.RC.Boolean.LT`. In the reduction of Theorem 5.3
-$d_K$, $h_K$, $c_E$ and $t_K$ are existential, free numbers tied only by the counts of the field
-`PostLeaves.clearing_model`, and the reduction reads neither `Boolean.cDet` nor `Boolean.LT`:
-`ClearingTarget` writes $16(d_K+5)M$ inline, and `MissingAddressNode` takes $L_T$ as a free number.
+$d_K$, $h_K$, $c_E$ and $t_K$ are existential, free numbers, and the reduction reads neither
+`Boolean.cDet` nor `Boolean.LT`: `ClearingTarget` writes $16(d_K+5)M$ inline, and `MissingAddressNode`
+takes $L_T$ as a free number.
 
 ## The items
 
@@ -89,28 +89,14 @@ These lemmas have no page: Lean states them in parts.
 
 - (5.7a)–(5.7d), the cohomology of $C_K$ and the triangle $C_K\to D_c\to Q_r$: no declaration proves
   them for $C_K$; they enter as hypotheses of `fixed_field_budget`, the theorem of
-  [(5.7)](equation-5-7-fixed-field-budget.md). In the reduction the field `PostLeaves.clearing_model`
-  states (5.7d) and the torsion lengths, but replaces (5.7a) by the rank bound of (5.7) itself. The
-  bound on $J_r$ of (5.7c) is proved from Frobenius data by `limit_J_length_le_of_moving_character`,
-  which the reduction does not use.
+  [(5.7)](equation-5-7-fixed-field-budget.md). The bound on $J_r$ of (5.7c) is proved from Frobenius
+  data by `limit_J_length_le_of_moving_character`, which the reduction does not use.
 
 ## Remaining hypotheses that cover Section 9
 
-These fields of [the remaining hypotheses](../remaining-hypotheses.md) cite lines of Section 9 in their
-docstrings, with the kind each docstring gives:
-
-- `PreLeaves.eq35` (ELLIOT and GLUE): the inputs of (3.5), with the size cap of (5.1) and the switch data
-  of Proposition 9.6; the reduction builds from it the two process inputs of Proposition 9.6.
-- `PostLeaves.prim_regular` (ELLIOT and GLUE): height-one switching data for the primitive coordinates at
-  every height-one prime other than $(2)$, the regularity half of Proposition 9.6, asserted also at the
-  base of every final family.
-- `PostLeaves.clearing_model` (ELLIOT and GLUE): the identification with the full-condition triangle
-  (5.6), the cancellation core with the counts of (5.7), and the coordinate identification behind
-  Proposition 9.8.
-
-The last two, like every `PostLeaves` field but the address one, are asked in both branches, though the
-manuscript builds the final family and its coordinates only in the remaining branch. The missing-address
-argument (5.10)–(5.11) needs no field: `missingAddressNode` is proved.
+The hypotheses that Section 9 still rests on in the Lean proof are listed in [the remaining
+hypotheses](../remaining-hypotheses.md). The missing-address argument (5.10)–(5.11) is proved in Lean, as
+`missingAddressNode`.
 
 ## Sources
 

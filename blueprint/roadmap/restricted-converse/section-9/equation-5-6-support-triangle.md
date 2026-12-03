@@ -15,9 +15,7 @@ The manuscript uses the triangle at augmentation of the final family, with $C_{\
 subcomplex of an upper triangular model; the Lean sequence is stated for any such coefficient module
 and set of new places, possibly empty.
 
-The reduction of Theorem 5.3 does not use this theorem. The field `PostLeaves.clearing_model` of [the
-remaining hypotheses](../remaining-hypotheses.md) models (5.6) through this sequence, but its docstring
-records that the deduction uses none of the comparison fields that refer to it.
+The reduction of Theorem 5.3 does not use this theorem.
 
 **Proof sketch.** Restriction from $G_{K_q}$ to $\mathrm{Gal}(K_q^{\rm ur}/K_q)$ is surjective, so
 inflation of cochains along it is injective, and the quotient of the full condition by the unramified

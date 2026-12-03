@@ -25,16 +25,14 @@ not enter. The height-one clause has its own theorem, `pairedFunctionalHeightOne
 conclusions over $\Lambda_{\mathfrak p}$ at every height-one prime $\mathfrak p\ne(2)$, for a cone homotopy
 equivalent to a sum of base changes of tame local models at the places of the primitive constituent.
 
-The reduction of Theorem 5.3 does not use `pairedFunctionalSelmer_proof`: the field `PostLeaves.base_zero`
-of [the remaining hypotheses](../remaining-hypotheses.md) supplies the pairing, the chain map and the
-cocycle, and the functional $\operatorname{PD}(-,\psi(cz))$ is proved closed directly (`baseLam_closed`)
-for [Lemma 8.11](lemma-8-11-base-zero.md). It reaches `pairedFunctionalHeightOne_proof`: in
-`rcSteps_of_leaves`, `primRegularityInputs_of_HPK` turns the field `PostLeaves.prim_regular` into
-regularity inputs, which `heightOneTarget_of_inputs` consumes (for `RCSteps.height_one` and again inside
-`baseZeroTarget_of_LF`), and their terminal step is `regularAtPrime_of_terminalPairedFunctional`, which
-applies the theorem. At the level of terms this is a round trip: `primRegularityInputs_of_HPK` builds
-those inputs from $u_{\rm prim}\in\Lambda[1/2]$, through `primRegularityInputs_iff`, and the theorem
-recovers the same membership.
+The reduction of Theorem 5.3 does not use `pairedFunctionalSelmer_proof`: the functional
+$\operatorname{PD}(-,\psi(cz))$ is proved closed directly (`baseLam_closed`) for [Lemma
+8.11](lemma-8-11-base-zero.md). It reaches `pairedFunctionalHeightOne_proof`: in `rcSteps_of_leaves`,
+`primRegularityInputs_of_HPK` builds regularity inputs, which `heightOneTarget_of_inputs` consumes (for
+`RCSteps.height_one` and again inside `baseZeroTarget_of_LF`), and their terminal step is
+`regularAtPrime_of_terminalPairedFunctional`, which applies the theorem. At the level of terms this is a
+round trip: `primRegularityInputs_of_HPK` builds those inputs from $u_{\rm prim}\in\Lambda[1/2]$, through
+`primRegularityInputs_iff`, and the theorem recovers the same membership.
 
 **Proof sketch.** Each tame local model is contractible: by $h^1(v,w)=A^{-1}v$, $h^2(u)=(0,D^{-1}u)$ when
 $A,D$ are units, and by $h^1(v,w)=C^{-1}w$, $h^2(u)=(-C^{-1}u,0)$ when $C$ is, using $DC=CA$. A finite

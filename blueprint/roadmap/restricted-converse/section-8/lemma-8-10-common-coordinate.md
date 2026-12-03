@@ -1,9 +1,8 @@
 # Lemma 8.10: unused primes and one corrected coordinate
 
-Assume the field `PostLeaves.common_coordinate` of [the remaining hypotheses](../remaining-hypotheses.md)
-(definitions, GLUE and ELLIOT): $E_\ell$ is elliptic, a coefficient datum is fixed (a number field, a set of
-its primes outside which $E[2^\infty]$ is unramified; GLUE Néron–Ogg–Shafarevich), and at every address
-$x$ of a final family the graph primes are good, the class-functional coordinates relaxed at the subsets of
+Assume that $E_\ell$ is elliptic, that a coefficient datum is fixed (a number field, a set of its primes
+outside which $E[2^\infty]$ is unramified; GLUE Néron–Ogg–Shafarevich), and that at every address $x$ of
+a final family the graph primes are good, the class-functional coordinates relaxed at the subsets of
 the unused primes $U_x$ lie in $F=\operatorname{Frac}\Lambda$, the primitive one is regular at $t=0$ with
 $t$-expansion $u_{{\rm prim},x}$, each relaxation step at an unused prime has a triangular model over $F$
 built from the actual Frobenius matrix on $T_2E$ (its trace $a_q$ and determinant $q$ are proved), and the
@@ -15,12 +14,7 @@ as power series, and the same identity holds in $F$ before $t$-expansion (`corre
 
 Here $\eta_x=\prod_{q\in U_x}l_q/e_q^2$ is a definition, evaluated in $F$, where it may have a pole at
 $t=0$; only the product is specialized. The universal correction is defined in $\mathscr O[G]$, so the
-manuscript's integrality of $\eta$ is built in rather than proved. The docstring of the field records that,
-for $\ell>0$ and a support containing $\{2,3\}$ and the primes of $\ell$, the field is equivalent to (4.7)
-at each step, $\varepsilon_x=1$ where no graph prime is unused, and $u_{{\rm prim},x}\in F$; its step models
-are existential and not tied to the actual Selmer complexes, and its coefficient datum is existential (the
-manuscript's is $K=\mathbb Q(\sqrt k)$). The field is also asked in the branch where the odd symbol is a
-unit at the empty configuration.
+manuscript's integrality of $\eta$ is built in rather than proved.
 
 The reduction of Theorem 5.3 uses this theorem in `rcSteps_of_leaves` for the step
 `RCSteps.common_coordinate`, and that step again in the height-one regularity of Section 9

@@ -28,8 +28,7 @@ The first clause of the lemma, (4.5) for the finite classes, is [(4.5)](equation
 stated there only at the base.
 
 The reduction of Theorem 5.3 does not use this theorem: the valuations of the class and functional are
-part of the triangular Kummer model in the field `PostLeaves.calibration` of [the remaining
-hypotheses](../remaining-hypotheses.md), used in [Proposition 8.9](proposition-8-9-central-calibration.md).
+part of the triangular Kummer model assumed in [Proposition 8.9](proposition-8-9-central-calibration.md).
 
 **Proof sketch.** The class coefficient of $z_0$ is $Ln_Pm$ times a unit, since $\kappa$ carries the
 generator to a free-line generator, so its valuation is $v_2L+j+v_2m$. The duality equivalence identifies

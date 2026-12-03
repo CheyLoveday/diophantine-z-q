@@ -32,12 +32,9 @@ hypotheses. `budget_rank` is the form for the Smith data of the remaining comple
 other two bounds, with $h_1$ the sum of the valuations of the Smith entries.
 
 The reduction of Theorem 5.3 does not use `fixed_field_budget`. The first bound of (5.7),
-$\operatorname{rank}_{\rm tot}C_{\rm old}\le2d_K+12$, is an ELLIOT input of the reduction, in place of
-(5.7a) and the mod-2 count of (5.7c) from which the manuscript derives it: the field
-`PostLeaves.clearing_model` of [the remaining hypotheses](../remaining-hypotheses.md) supplies it,
-together with (5.7d), the torsion lengths, the free ranks one and the bound on $J_r$, and `budget_rank`
-derives only the other two bounds, inside the proof of [Proposition
-9.8](proposition-9-8-common-denominator.md).
+$\operatorname{rank}_{\rm tot}C_{\rm old}\le2d_K+12$, is an input of the reduction, in place of (5.7a)
+and the mod-2 count of (5.7c) from which the manuscript derives it, and `budget_rank` derives only the
+other two bounds, inside the proof of [Proposition 9.8](proposition-9-8-common-denominator.md).
 
 **Proof sketch.** By (5.7a) and the reduction of (5.7c), the cohomology of $D_c\otimes\mathbb F_2$ has
 total dimension at most $(2d_K+4)+8$, which bounds the rank; the rank is $2+2m$, so $m\le d_K+5$. By
