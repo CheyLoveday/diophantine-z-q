@@ -19,8 +19,8 @@ bound is for the undivided product. For the even source the depth holds at every
 valid odd stage (`O9_odd_stage`, with $T=\max(0,\delta_o+W_U)+R$) it gives
 $v_2B_U[Jrm^2]\ge\min(R,\omega(r))$ for every $|U|\le W_U$, the manuscript's truncated form.
 
-This theorem is not on the path of the reduction of Theorem 5.3, which reads the sources through the
-trace models of `PostLeaves.address` ([Proposition F.5](proposition-f-5-coefficient-rules.md)).
+This theorem is not on the path of the reduction of Theorem 5.3, which reads the sources through
+trace models ([Proposition F.5](proposition-f-5-coefficient-rules.md)).
 
 **Proof sketch.** First the depth is extended to every index: the shell formulas of (O.6) remove the
 squares of good primes, and the other indices have coefficient zero. Then induct over $U$. At $p\in U$

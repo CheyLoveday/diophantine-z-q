@@ -3,11 +3,10 @@
 Assume:
 
 - height-one regularity, $\widetilde u_x\in\Lambda[1/2]$ at every address of every final family
-  (`HeightOneTarget`), which the reduction of Theorem 5.3 proves from the field `PostLeaves.prim_regular`
-  and the common coordinate [(4.7)](../section-8/equation-4-7-unused-prime-comparison.md) of [Lemma
+  (`HeightOneTarget`), which the reduction of Theorem 5.3 proves using the common coordinate
+  [(4.7)](../section-8/equation-4-7-unused-prime-comparison.md) of [Lemma
   8.10](../section-8/lemma-8-10-common-coordinate.md);
-- the field `PostLeaves.clearing_model` of [the remaining hypotheses](../remaining-hypotheses.md)
-  (`ClearingInputsG3Q2`): a number field $K$ and constants fixed before the family, and at every final
+- `ClearingInputsG3Q2`: a number field $K$ and constants fixed before the family, and at every final
   family an identification of the remaining complex with the full-condition triangle (5.6) (ELLIOT for
   the cancellation core: the lifted family model with the new local blocks, $B_0=\operatorname{diag}(A_q)$,
   $T_0=0$, the central Smith form and the counts of (5.7); GLUE for the Galois comparisons), the actual
@@ -49,15 +48,7 @@ $m\le d_K+5$ of (5.7) and the pole bound $4M$ modulo $2^M$ on the sign-evaluated
 from [(5.8)](equation-5-8-inverse-blocks.md). The proof of this proposition uses both through
 `fixed_field_clearing`, with $a=0$.
 
-The reduction of Theorem 5.3 takes this statement from the theorem. The docstrings of
-`ZInQKernel/Contrib/OneProof/RC/Wiring/Leaves.lean` list `clearing_model` among the conclusion-shaped
-leaves, close to the proposition itself: its objects are existential witnesses that do not constrain
-the actual ones, and the form `ClearingInputsCx` through which the deduction runs follows from a bare
-common-denominator statement (`RC/Wiring/ClearingComplex3.lean`). They also record that
-`OrigCoordLink3` is the definition of the corrected coordinate only for the actual complex, cycle,
-functional, correction and retained basis, whose provenance the existential interface does not
-supply, and that the two-place data and the Galois comparisons of the field carry no weight in the
-deduction.
+The reduction of Theorem 5.3 takes this statement from the theorem.
 
 **Proof sketch.** From the identification the Lean proof derives the Smith model, the entry poles from
 [(5.8)](equation-5-8-inverse-blocks.md) and the counts $m\le d_K+5$ and $h_1\le h_K+2c_E+2t_K$ of

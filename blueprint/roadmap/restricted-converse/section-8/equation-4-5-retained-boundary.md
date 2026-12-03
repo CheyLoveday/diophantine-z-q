@@ -18,13 +18,10 @@ $$z(0)-L\,m\,j(P)=dv.\tag{4.5}$$
 The manuscript states (4.5) at every stage $i$ and every $h$, with $m_i=a_{r_i}-2\chi_h(r_i)$; the Lean
 theorem is the base case $h_0=1$, where $\chi_h$ is trivial, over abstract groups and cochain maps.
 
-The reduction of Theorem 5.3 does not use this theorem: the field `PostLeaves.base_zero` of [the remaining
-hypotheses](../remaining-hypotheses.md) supplies the inner-limit form of (4.5) at the base
-(`InnerLimit45Base`, whose stage boundaries are ELLIOT), from which the limit statement used in
-[Lemma 8.11](lemma-8-11-base-zero.md) is proved. Its stages are `SplitNormStage`s, so the split clause of
-Cai–Chen–Liu at the base is asked inside the field, as `SplitNormStage.hnorm` of each stage (PRINT); the
-stand-alone print is not an input of the reduction, and the clause constrains nothing, since the trivial
-stage meets it. The docstrings record that this data exists exactly when the central cycle is
+The reduction of Theorem 5.3 does not use this theorem: the limit statement used in [Lemma
+8.11](lemma-8-11-base-zero.md) is proved from the inner-limit form of (4.5) at the base
+(`InnerLimit45Base`). The stand-alone print of Cai–Chen–Liu is not an input of the reduction. The
+docstrings record that this data exists exactly when the central cycle is
 $L\,\kappa(P)$ for some additive $\kappa$ and some $L\ne0$ (`nonempty_innerLimit45Base_iff`): no
 constraint when $P$ has infinite order, and a zero central cycle when $P$ is torsion.
 

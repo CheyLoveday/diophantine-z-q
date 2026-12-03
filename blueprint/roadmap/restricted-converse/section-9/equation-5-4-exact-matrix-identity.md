@@ -20,9 +20,7 @@ The manuscript states (5.4) for each instance of a sequence; the Lean theorem tr
 complexes over $\Lambda$ and their localization maps are not in Lean, so the localization matrices are
 abstract and their link to evaluation is the input.
 
-The reduction of Theorem 5.3 does not use this theorem: the switch steps that it serves in
-[Proposition 9.6](proposition-9-6-uniform-lower-bound.md) are part of the fields `PreLeaves.eq35` and
-`PostLeaves.prim_regular` of [the remaining hypotheses](../remaining-hypotheses.md).
+The reduction of Theorem 5.3 does not use this theorem.
 
 **Proof sketch.** The repository's Chebotarev theorem gives at each stage a new prime with a Frobenius
 restricting to $\tau h_i$; the prime is inert in $K$ because $\tau$ moves $\sqrt k$ and $h_i$

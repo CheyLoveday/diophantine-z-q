@@ -28,10 +28,8 @@ reference tuple, and the orientation changes compare the other tuples with it mo
 With stabilizers of order two each orbit is worth $c_0/2$, and the $2^{\omega+1}$ tuples sum to
 $c_0\,2^{\omega(N)}$. No class number is divided out.
 
-In the Lean proof of Theorem 5.3 the theta side and the comparison argument are fields of
-`PreLeaves.odd_staged` in [the remaining hypotheses](../remaining-hypotheses.md); together they amount to
-(3.8) itself. The same field pins the point side: there $\lambda_\theta(D)$ is the genuine reading of
-the Heegner point.
+The hypotheses this step still rests on in the Lean proof are listed in [the remaining
+hypotheses](../remaining-hypotheses.md).
 
 ## Depends on
 

@@ -34,8 +34,7 @@ readings of both sources are packed into `AddressInput`.
 
 The reduction of Theorem 5.3 takes (3.9) from [Proposition 7.17](../section-7/proposition-7-17-final-family.md)
 (`finalFamilyTarget_of`), whose proof applies this theorem in `finalFamilyField_proof`, together with
-`f6_of_isLeast` and `coarseF5_proof`; it derives the address input from the field
-`PostLeaves.address` of [the remaining hypotheses](../remaining-hypotheses.md), with the realization from
+`f6_of_isLeast` and `coarseF5_proof`; it takes the realization in the address input from
 `exists_family_realizesAt`.
 
 **Proof sketch.** The stage choice of Proposition G.3 gives a set $B\in\mathcal U$ of stages valid for the

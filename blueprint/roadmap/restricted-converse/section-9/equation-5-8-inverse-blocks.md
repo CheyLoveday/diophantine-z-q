@@ -17,8 +17,7 @@ $2^M$.
 
 The reduction of Theorem 5.3 uses `newLocal_family_pole_genuine`, which rests on `inv_neumann`, for the
 pole bound on the entries in the proof of [Proposition 9.8](proposition-9-8-common-denominator.md),
-applied to the new local blocks that the field `PostLeaves.clearing_model` of [the remaining
-hypotheses](../remaining-hypotheses.md) supplies.
+applied to the new local blocks.
 
 **Proof sketch.** Every sign is $1$ modulo $2$, so $B_x=\operatorname{diag}(A_q)+2V_x$ with $V_x$ over
 $\Lambda$, and $\operatorname{adj}(A_q)A_q=\det A_q$ gives $B_xC=1+2F$ with poles at most four. The

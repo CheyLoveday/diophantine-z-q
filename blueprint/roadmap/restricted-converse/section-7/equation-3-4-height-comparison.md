@@ -1,8 +1,7 @@
 # (3.4): the height comparison
 
 Assume [the cited results](../printed-results.md) and the Artin factorization of ring-class
-$L$-functions (`ArtinFactorization`, which follows from the cited results and three fields of [the
-remaining hypotheses](../remaining-hypotheses.md), `RCLeaves.artin`).
+$L$-functions (`ArtinFactorization`).
 
 Let $E/\mathbb Q$ be an elliptic curve with $a_1=a_3=0$, $f$ its newform, a period lattice of $E$
 without complex multiplication, and a scale $\kappa$ of the parametrization. Let $h_*$ be a genus
@@ -30,8 +29,7 @@ Each rational free line has index at most two in its native rank-one lattice, wh
 $|\epsilon|\le2$.
 
 In the Lean proof of Theorem 5.3, (3.4) at the companions and at the final $k$ comes from the cited
-results, the Artin factorization and the genuine objects of the field `PreLeaves.odd_staged`
-(`gz34Target_of_genusOdd`).
+results, the Artin factorization and further genuine objects (`gz34Target_of_genusOdd`).
 
 ## Depends on
 

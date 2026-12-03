@@ -25,15 +25,12 @@ needed, and $C=0$. The manuscript's torsion clause is for admissible $D$ of odd 
 every admissible $D$ has odd sign.
 
 The reduction of Theorem 5.3 uses the implication (O.8) (`VisibilityTarget`), through
-`visibilityTarget_of_inputs`. Its inputs come from `PreLeaves.odd_staged` in
-[the remaining hypotheses](../remaining-hypotheses.md) (`visibilityInputs_of_oddInstance`): the
+`visibilityTarget_of_inputs`. Its inputs are given by `visibilityInputs_of_oddInstance`: the
 native-index bound is proved from the fixed multiplier $L$ killing the torsion of every native lattice
-(a field of that leaf; its kind is ELLIOT with Silverman's AEC VII.3.1 as a print in the leaf's
-docstring, and GLUE in the docstring of `MultiplierKillsNativeTorsion`); the torsion clause is proved from Cai, Shu
-and Tian's Theorem 1.1 among [the cited results](../printed-results.md), the Artin factorization
-(derived from modularity, `RCLeaves.artin`) and the odd sign of admissible parameters (GLUE, a field of
-the same leaf); and (O.7) is [Proposition F.3](proposition-f-3-theta-comparison.md) applied to that
-leaf's comparison argument.
+(`MultiplierKillsNativeTorsion`); the torsion clause is proved from Cai, Shu and Tian's Theorem 1.1
+among [the cited results](../printed-results.md), the Artin factorization (derived from modularity) and
+the odd sign of admissible parameters; and (O.7) is [Proposition F.3](proposition-f-3-theta-comparison.md)
+applied to the comparison argument.
 
 **Proof sketch.** By (O.7), if $k\le M_\theta$ and $2^k\mid\lambda_\theta(D)$ then
 $2^k\mid a_\theta(D)$. This gives the two lower bounds. If $v_2a_\theta(D)<M_\theta$, the second

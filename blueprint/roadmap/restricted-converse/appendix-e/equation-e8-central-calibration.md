@@ -22,8 +22,7 @@ cancel against (K3), each active prime contributes $2$, and what remains is boun
 constants. The number of active good primes differs from $\omega(h)$ by at most $\omega(N)$.
 
 The Lean proof of [Proposition 7.2](../section-7/proposition-7-2-even-scalar.md) uses this theorem for
-the central clause of (3.2). In the Lean proof of Theorem 5.3 it is not used: (3.2) enters as a clause
-of the field `PreLeaves.even_upper` of [the remaining hypotheses](../remaining-hypotheses.md).
+the central clause of (3.2). In the Lean proof of Theorem 5.3 it is not used.
 
 ## Depends on
 

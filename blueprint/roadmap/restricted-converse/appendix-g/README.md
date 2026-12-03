@@ -85,23 +85,8 @@ corank one of $E/K$ is `selmerCorankOneOverK_of`, the transported lower bound is
 
 ## Remaining hypotheses that cover Appendix G
 
-These fields of [the remaining hypotheses](../remaining-hypotheses.md) cite lines of Appendix G in their
-docstrings, with the kind each docstring gives:
-
-- `PreLeaves.aux_factor` (definition and ELLIOT): the type data, the even sources with the coefficient
-  rules, a unit seed at each prepared total type, and the meaning of partitionability; the proof of
-  Proposition G.2. The seeds are asked only at the prepared types: the manuscript prepares them for every
-  total type, which the docstring notes is false at negative types of root number $-1$. The leaf repairs
-  this: `PreparedType` asks for a negative squarefree $d\equiv1\pmod8$ of that type, prime to the
-  support, with analytic rank zero, and the proof uses only the total type that actually occurs.
-- `PreLeaves.even_upper` (ELLIOT): (3.3a) at the units of the even symbol, (3.2), and the cubes of units
-  at partitionable parameters; the passage of (F.1) and (F.2).
-- `PostLeaves.address` (ELLIOT and GLUE, with definitions): in the remaining branch, the label data with
-  the intrinsic odd filter, a fresh prime of $k$, models of the odd stage source and of the transported
-  even source, the filters, the $K$-split seed in the conditional form of Lemma 7.16, and the even
-  reading, the conclusion of (F.1) for the transported source; the lines from (F.1) through Proposition
-  G.7.
-- `RCLeaves.hlPrint` (PRINT): the theorem of Hoffstein and Luo, used in Proposition G.1.
+The hypotheses Appendix G still rests on in the Lean proof are listed in
+[the remaining hypotheses](../remaining-hypotheses.md).
 
 ## Sources
 

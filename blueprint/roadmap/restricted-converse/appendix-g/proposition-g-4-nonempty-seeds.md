@@ -52,10 +52,9 @@ for $E^{(k)}$ beside corank one for $E$, is proved from the forward theorem at $
 the simple zero (`rc_of_oddEmptyUnit`); otherwise the bounded-weight odd witness, which gives the
 nonempty odd seed, is derived from the attained odd minimum (`oddWitness_of_dataSpec`). The nonempty
 $K$-split seed is not taken from this theorem: the reduction applies `exists_unitSeed_of_ksplit`
-([Lemma 7.16](../section-7/lemma-7-16-k-split-seed.md)) in `addressInput_of_packageZeroTotal`, and its
-hypothesis, the conditional congruence, is the $K$-split seed clause (ELLIOT) of the field
-`PostLeaves.address` of [the remaining hypotheses](../remaining-hypotheses.md). `app_nonempty_seed` and
-`ksplitCongruence_of_traceData` are not on the reduction path.
+([Lemma 7.16](../section-7/lemma-7-16-k-split-seed.md)) in `addressInput_of_packageZeroTotal`, whose
+hypothesis is the conditional congruence. `app_nonempty_seed` and `ksplitCongruence_of_traceData` are
+not on the reduction path.
 
 **Proof sketch.** The first term of (G.4c) vanishes since $B[p]=b_p$ and $\delta_B=\delta_p$, and each
 summand is even by (G.4a), (G.4b) and $\Theta_{\{p\}}[p-j^2]=0$; so $(d(\phi)f)[p]\in2\mathcal O$. By the
