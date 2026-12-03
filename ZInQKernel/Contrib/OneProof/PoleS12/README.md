@@ -11,19 +11,26 @@ of the explicit 2-Selmer group (`par:descent`, S12 lines 300–454).
 leaves of its Lemma 5.5 as Props over genuine definitions (Mathlib's `L`-function of `E`, the
 2-Selmer group `selmerAt E 1`).
 
-The chain uses the first two. In `Contrib/OneProof/PoleCompletenessFromRCGenuine.lean`,
+At 72e9b78a8 the chain uses the three proofs: `Contrib/OneProof/PoleCompletenessFromRCGenuine.lean`
+imports `Realization.lean`, `CountS12.lean`, `GoodUnram.lean` and `Leaves.lean`, and there
 `ZInQ.Manuscript.PoleS12.simultaneousConstruction` is
 `simultaneousConstruction_of matrixRealization dimThreeCount`, with
 `dimThreeCount := dimThreeCount_S12 localGoodUnram`.
 `PoleS12.SilvermanRank.poleCompleteness_of_pointHyp_casselsIV`
 (`Contrib/OneProof/CasselsIV/RowsFold.lean`) passes it to `PoleRC.poleCompleteness_of_crm`, and at
-ee1636b8c `ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`) obtains pole completeness
-from that theorem through `PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV` (also
-`Contrib/OneProof/CasselsIV/RowsFold.lean`). The earlier routes pass it the same way:
-`SilvermanRank.poleCompleteness_of_rankOne`
-(`Contrib/OneProof/SilvermanRankOne.lean`) before the rank fold (8fa746089), and
-`SilvermanRank.poleCompleteness_of_pointHyp` (`Contrib/OneProof/SilvermanPointHyp.lean`) until
-the Cassels IV re-root (f8f806da7).
+72e9b78a8 `ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`) obtains pole completeness
+from that theorem through `PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV_cplus`, which applies
+it by way of `HRankV1.poleCompleteness_of_allN_casselsIV` (both
+`Contrib/OneProof/HRankV1/RouteC/FoldCplus.lean`). Earlier routes passed it the same way: from
+7b09daa23 until 8fa746089 through `SilvermanRank.poleCompleteness_of_rankOne`
+(`Contrib/OneProof/SilvermanRankOne.lean`), and from 8fa746089 until the Cassels IV re-root
+(f8f806da7) through `HRankV1.poleCompleteness_of_rows` (`Contrib/OneProof/HRankV1/Assembly.lean`),
+which applies `SilvermanRank.poleCompleteness_of_pointHyp`
+(`Contrib/OneProof/SilvermanPointHyp.lean`). After that re-root, `frozenTarget` reached
+`poleCompleteness_of_pointHyp_casselsIV` through `HRankV1.poleCompleteness_of_rows_casselsIV`
+(`Contrib/OneProof/CasselsIV/RowsFold.lean`) until the route C re-root (0674ca289), and through
+`HRankV1.poleCompleteness_of_rows_casselsIV_es24` (`Contrib/OneProof/HRankV1/RouteC/Fold.lean`)
+until the route C+ re-root (0d68861f8).
 
 Notation, all from `ZInQ.Manuscript.PoleRC`: `E_ℓ : y² = x(x − ℓ)(x + 3ℓ)`; `LocM K ℓ a b`
 says that the class of `(a, b)` in `(K*/K*²)²` is in the Kummer image of `E_ℓ(K)` in the
@@ -63,11 +70,11 @@ squarefree integers with `LocM` at `ℝ` and at every `ℚ_p`; `Kmat ℓ` is the
 * The `𝔽₂` linear algebra (`SharpAlg.lean`), on vectors `ℕ → 𝔽₂` read on a finite
   support: `sharp_targets` (if `K1_B = 0`, `aᵗ1 = 0`, `aᵗ1_B = 1` and `ker K♯ = ⟨1⟩` for
   `K♯ = K + λaᵗ`, then `ker K = ⟨1, 1_B⟩` and `λ ∉ im K`), `sharp_ker_of_deleted`
-  (`ker K♯ = ⟨1⟩` from the matrix with the `q₀` row and column deleted),
-  `exists_toggle_injOn` (a matrix nonsingular on `U₀` stays nonsingular on `U₀ ∪ T` after
-  some diagonal toggle supported on `T`, for `T` disjoint from `U₀`) and `block_injOn` (the
+  (`ker K♯ = ⟨1⟩` from `aᵗ1 = 0` and the matrix with the `q₀` row and column deleted),
+  `exists_toggle_injOn` (a matrix nonsingular on `U₀` is nonsingular on `U₀ ∪ T` after some
+  diagonal toggle supported on `T`, for `T` disjoint from `U₀`) and `block_injOn` (the
   deleted block `[[A, C], [Cᵗ, 0]]` is nonsingular under S12's conditions on the symbols,
-  the hypotheses `h1` to `h7`).
+  the hypotheses `h1` to `h4`, `h6` and `h7`).
 * `exists_prime_lsym` (`Primes.lean`): for `r` prime to `12`, a finite set `Q` of primes
   other than `2`, `3`, prescribed symbols `e` and a finite set `F`, some prime `p ∉ F` has
   `p ≡ r (mod 12)` and `[p/q] = e q` for `q ∈ Q` (CRT and Mathlib's Dirichlet theorem).
@@ -83,7 +90,8 @@ squarefree integers with `LocM` at `ℝ` and at every `ℚ_p`; `Kmat ℓ` is the
 
 ## Files
 
-Module paths in the imports column are relative to `ZInQKernel.Contrib`, except
+Module paths in the imports column are relative to `ZInQKernel.Contrib.OneProof.PoleS12` for the
+directory's own files (written without a prefix) and to `ZInQKernel.Contrib` otherwise, except
 `RouteK.Selmer.Two`, which is `ZInQKernel.RouteK.Selmer.Two`.
 
 | File | Imports inside the tree | Content |
@@ -97,9 +105,9 @@ Module paths in the imports column are relative to `ZInQKernel.Contrib`, except
 | `NecS12.lean` | `TwoAdic` | `one_vecMul_kmat`, `e3_of_e2`, `mod4_of_e3`, `necAt_S12` |
 | `Suff.lean` | `NecS12`, `Convert` | `locM_cand`, `sqClass_at_bad`, `sqClass_three`, `LocalGoodUnram`, `cand_mem_S12` |
 | `CountS12.lean` | `Suff` | `dimThreeCount_S12` |
-| `GoodF/KummerF.lean` | `PoleRC.KummerM` | `curveF` (`E_ℓ` over a field `F`), the Kummer maps `kum` and `kum_add`, for `2, 3 ≠ 0` in `F` |
-| `GoodF/DescentF.lean` | `GoodF/KummerF` | `deltaM`, `deltaM_eq_one_imp` (`ker δ ⊆ 2E`), `locM_of_deltaM`, `card_ker_two_nsmul_eq_four_F`, `locM_finite` |
-| `GoodUnram.lean` | `GoodF/DescentF`, `Suff` | `lift_isSquare`, `localGoodUnram` |
+| `GoodF/KummerF.lean` | `PoleRC.KummerM` | `curveF` (`E_ℓ` over a field `F`), the Kummer maps `kum` and their additivity `kum_add`, for `2, 3 ≠ 0` in `F` |
+| `GoodF/DescentF.lean` | `GoodF.KummerF` | `deltaM`, `deltaM_eq_one_imp` (`ker δ ⊆ 2E`), `locM_of_deltaM`, `card_ker_two_nsmul_eq_four_F`, `locM_finite` |
+| `GoodUnram.lean` | `GoodF.DescentF`, `Suff` | `lift_isSquare`, `localGoodUnram` |
 | `Leaves.lean` | `OneProof.SelmerTwoPower`, `PoleRC.CRM`, `PoleRC.LocalP`, `PoleRC.DescentM` | `IsModular`, `BCDTThmA`, `KolyvaginThm1`, `FullTwoTorsion`, `Lemma54`, `KummerSelmerM`, `kolyvaginRankOne_of_printed`, `lemma54At_of_printed`, `selM_support`, `selM_finite` |
 
 ## What the results assume
@@ -136,18 +144,29 @@ the toggles; `localGoodUnram` reduces to `𝔽_p` (the Kummer map of the reduced
   Prop. X.1.4). It is proved outside the directory: `PoleS12.kummerSelmerM`
   (`Contrib/OneProof/PoleCompletenessFromRCGenuineFinal.lean`), from
   `PoleRC.kummerSelmerM_proof`. `lemma54At_of_casselsTate`
-  (`Contrib/OneProof/Lemma54FromCasselsTate.lean`) uses it. At ee1636b8c the chain reaches it
+  (`Contrib/OneProof/Lemma54FromCasselsTate.lean`) uses it. At 72e9b78a8 the chain reaches it
   through `PoleS12.lemma54At_of_casselsTatePairingPS` (`Contrib/OneProof/CasselsTatePS/Basic.lean`),
-  which `SilvermanRank.poleCompleteness_of_pointHyp_casselsIV` takes for Lemma 5.4 at the curves
-  `E_ℓ`; the earlier routes take `PoleS12.lemma54At_of_casselsTatePairing`
-  (`Contrib/OneProof/CasselsTatePairing.lean`).
+  which `SilvermanRank.poleCompleteness_of_pointHyp_casselsIV`
+  (`Contrib/OneProof/CasselsIV/RowsFold.lean`) takes for Lemma 5.4 at the curves `E_ℓ`; the routes
+  from 7b09daa23 until the Cassels IV re-root (f8f806da7) take
+  `PoleS12.lemma54At_of_casselsTatePairing` (`Contrib/OneProof/CasselsTatePairing.lean`).
 
-At ee1636b8c, `frozenTarget` takes none of `Lemma54`, `BCDTThmA` and `KolyvaginThm1` as a
-hypothesis; its pole inputs are `RestrictedConverseGenuine`, `SelmerTwoPower.CasselsIVThm11Elliptic`
-and seven printed inputs, read with the research bundle's `carayolThmAFrob`
-(`ZInQKernel/OneProof/Main.lean`). The rank fold (8fa746089) put eight printed inputs in place of
-`SilvermanRank.SilvermanAEC_C_16_5_5_RankOne`, the trace fold (ed275e0e6) proved one of them, and
-the Cassels IV re-root (f8f806da7) replaced `CasselsTatePairingCurves`.
+At 72e9b78a8, `frozenTarget` takes none of `Lemma54`, `BCDTThmA` and `KolyvaginThm1` as a
+hypothesis; its pole inputs are `hRC : ZInQ.Manuscript.SelmerTwoPower.RestrictedConverseGenuine`,
+`hCT : ZInQ.Manuscript.SelmerTwoPower.CasselsIVThm11Elliptic` and three printed inputs:
+`es24 : PoleS12.HRankV1.ES24`,
+`gzThm73NonTorsionAtLevel : PoleS12.HRankTwist.GZThm73NonTorsionAtLevel` and
+`atkinLiTwistNewform : PoleS12.HRankV1.RouteC.AtkinLiTwistNewform`
+(`ZInQKernel/OneProof/Main.lean`); `poleCompleteness_of_rows_casselsIV_cplus` takes no
+`carayolThmAFrob`. Commit 8fa746089 put eight printed inputs in place of
+`SilvermanRank.SilvermanAEC_C_16_5_5_RankOne`, commit ed275e0e6 derived one of them
+(`serre1972Sec41Rem2Trace`) from another (`tate1974Thm2`), and the Cassels IV re-root (f8f806da7)
+replaced `CasselsTatePairingCurves` by `CasselsIVThm11Elliptic`; at ee1636b8c the pole inputs were
+`RestrictedConverseGenuine`, `SelmerTwoPower.CasselsIVThm11Elliptic` and seven printed inputs, read
+with the research bundle's `carayolThmAFrob`. The route C re-root (0674ca289) replaced
+`bcdtThmAPrinted` by `es24`, Ligozat's newform of level 24, and the route C+ re-root (0d68861f8)
+replaced `ddtProp212a`, `serre1972Sec56a`, `ddtThm31ae`, `alThm3` and `tate1974Thm2` by
+`atkinLiTwistNewform`, Atkin and Li's theorem on twists of newforms.
 
 `docs/research/pc-s12.md` checks each step of the manuscript's lines 1019–1121 and of S12
 against the Lean names of this directory and lists the remaining issues of the source text.
