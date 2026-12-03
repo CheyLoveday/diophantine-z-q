@@ -1,0 +1,3 @@
+constants in the closure of ZInQ.ImagQuadClassNumber.fowlerProp27PrintCanonical_proof: 125456; held constants used: 0 []
+modules in the vendored closure: 11913; held modules there: 0 []
+modules in the bridge closure: 13510, in the consumer closure: 12582; held modules: bridge 1, consumer 1, reached only through the bridge 0 []; held modules of the consumer: [ZInQKernel.Contrib.TauCeti.RepresentationTheory.Homological.ContCohomology.Transgression]

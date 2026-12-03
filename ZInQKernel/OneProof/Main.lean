@@ -1,4 +1,4 @@
-import ZInQKernel.OneProof.H.TailZ119
+import ZInQKernel.OneProof.H.TailZ120
 import ZInQKernel.MainGreenTao
 import ZInQKernel.Contrib.OneProof.DeRhamRange
 import ZInQKernel.Contrib.OneProof.PoleCompletenessFromRCGenuineFinal
@@ -427,6 +427,13 @@ coefficients of `E_ℓ` at every `n > 0` (`HRankV1.allNNewformOfCurves_of_atkinL
 reads directly (`HRankV1.hRankV1Target_of_allN`); the local rows and the trace dictionary are no longer used, and
 the research bundle's `carayolThmAFrob` is used only by the H part (36 → 32 assumptions).
 
+The imq fold (`TailZ120`) removes the research field `fowlerProp27PrintCanonical` (Fowler, Proposition 2·7)
+with no new leaf: `ZInQ.ImagQuadClassNumber.fowlerProp27PrintCanonical_proof` proves it for every `n`
+(`Contrib/OneProof/ImagQuadClassNumber/`), from an explicit lower bound for the class numbers of imaginary
+quadratic fields, vendored with its dependencies under `ImagQuadClassNumber/Vendor/`, and two bounds for orders
+through Tau Ceti's ray class groups. `OpenResearchLeaves91` is the new generation and
+`HDec.HSyn.sixContactMin_of_open113` the new top (32 → 31 assumptions).
+
 The hypotheses of `frozenTarget` are therefore exactly the open statements. Discharging one means replacing a field or
 hypothesis by its proof; the theorem's statement then loses that hypothesis.
 -/
@@ -439,7 +446,7 @@ elliptic curve over ℚ, and three printed inputs that give a point of infinite 
 rank one (Ligozat's newform of level 24, Gross–Zagier's Theorem (7.3), Atkin–Li's theorem on twists of
 newforms). Pole completeness (Theorem 5.2) uses Theorem 5.3, Cassels's theorem and the three printed inputs. -/
 theorem _root_.ZInQ.OneProof.frozenTarget
-    (r : HDec.HSyn.OpenResearchLeaves90) (t : HDec.HSyn.OpenTextbookLeaves18) (l : HDec.HSyn.OpenAddedLeaves31)
+    (r : HDec.HSyn.OpenResearchLeaves91) (t : HDec.HSyn.OpenTextbookLeaves18) (l : HDec.HSyn.OpenAddedLeaves31)
     (hRC : ZInQ.Manuscript.SelmerTwoPower.RestrictedConverseGenuine)
     (hCT : ZInQ.Manuscript.SelmerTwoPower.CasselsIVThm11Elliptic)
     (es24 : ZInQ.Manuscript.PoleS12.HRankV1.ES24)
@@ -447,7 +454,7 @@ theorem _root_.ZInQ.OneProof.frozenTarget
     (atkinLiTwistNewform : ZInQ.Manuscript.PoleS12.HRankV1.RouteC.AtkinLiTwistNewform) :
     ZInQ.FrozenTarget :=
   ZInQ.exists_bounded_integer_polynomial_defining_integers_of_sixContactMin_poleCompleteness
-    (HDec.HSyn.sixContactMin_of_open112 r t l)
+    (HDec.HSyn.sixContactMin_of_open113 r t l)
     (ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV_cplus es24
       gzThm73NonTorsionAtLevel atkinLiTwistNewform hRC hCT)
 
