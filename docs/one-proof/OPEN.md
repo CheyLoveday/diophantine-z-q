@@ -819,6 +819,7 @@ ZInQ.Manuscript.PoleS12.HRankV1.RouteC.AtkinLiTwistNewform
 | egaIV1757SmoothNormal, raynaudLNM119Normal: removed by the abelian-projective route (Y3Buzzard.AbProj.y3FullThreeRepZ30_of_printed_abproj_final) | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/422 |
 | bcdtThmAPrinted: replaced by es24 (Ligozat, Mém. Soc. Math. France 43, Thm 2.2.3) through quadratic twists of Cremona's 24A1 (ZInQ.Manuscript.PoleS12.HRankV1.newformOfCurves_of_es24) | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/430 |
 | ddtProp212a, serre1972Sec56a, ddtThm31ae, alThm3, tate1974Thm2: replaced by atkinLiTwistNewform (Atkin–Li, Invent. Math. 48, Thms 3.1, 3.2, Cor. 3.1) with es24 (ZInQ.Manuscript.PoleS12.HRankV1.allNNewformOfCurves_of_atkinLi) | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/435 |
+| fowlerProp27PrintCanonical: proved (ZInQ.ImagQuadClassNumber.fowlerProp27PrintCanonical_proof, from the class-number bound of cln-imq-2k and Tau Ceti ray class groups) | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/470 |
 
 
-<!-- render stamp: claims-free 5b579c09d505ad93, output 79bdeb57c5a21adf -->
+<!-- render stamp: claims-free a676124538f0f46a, output a8f323da9e00b63f -->
