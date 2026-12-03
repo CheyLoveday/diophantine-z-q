@@ -1,12 +1,10 @@
 # Proposition 7.3: nonvanishing in a signed unit filter
 
-Assume modularity in newform form (`ModularNewform`, which follows from [the cited
-results](../printed-results.md) and three fields of [the remaining hypotheses](../remaining-hypotheses.md),
-`RCLeaves.modularNewform`); in the even case, the theorem of Hoffstein and Luo (the field
-`RCLeaves.hlPrint`); in the odd case, clauses (i) and (ii) of the theorem of Bump, Friedberg and
-Hoffstein (`BFHTheorem`, a printed result that is not an input of the reduction of Theorem 5.3). The
-absolute convergence of $L(E,s)$ on $\operatorname{Re}s>3/2$, a hypothesis of both Lean theorems, and
-the twisted functional equation, a hypothesis of the even one, are proved.
+Assume modularity in newform form (`ModularNewform`); in the even case, the theorem of Hoffstein and Luo;
+in the odd case, clauses (i) and (ii) of the theorem of Bump, Friedberg and Hoffstein (`BFHTheorem`, a
+printed result that is not an input of the reduction of Theorem 5.3). The absolute convergence of
+$L(E,s)$ on $\operatorname{Re}s>3/2$, a hypothesis of both Lean theorems, and the twisted functional
+equation, a hypothesis of the even one, are proved.
 
 Let $E/\mathbb Q$ be an elliptic curve. A signed unit filter $\Phi$ is a finite set $S$ of primes, a sign,
 and a unit squareclass at each $p\in S$; $u\in\Phi$ means that $u\ne0$ has the sign and lies in the
