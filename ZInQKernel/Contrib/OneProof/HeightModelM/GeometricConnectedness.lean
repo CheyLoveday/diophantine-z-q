@@ -48,7 +48,9 @@ theorem isGeomConnFibre_of_isPullback {P X Y S : Scheme.{0}}
 theorem geometricallyIntegral_fiber_of_isGeomConnFibre {X S : Scheme.{0}}
     (f : X ⟶ S) [Smooth f] (s : S) (hne : Nonempty (f.fiber s)) (h : IsGeomConnFibre f s) :
     GeometricallyIntegral (f.fiberToSpecResidueField s) := by
-  have : Smooth (f.fiberToSpecResidueField s) := MorphismProperty.pullback_snd _ _ inferInstance
+  have : Smooth (f.fiberToSpecResidueField s) := by
+    unfold Scheme.Hom.fiberToSpecResidueField
+    infer_instance
   have : GeometricallyConnected (f.fiberToSpecResidueField s) :=
     geometricallyConnected_fiber_of_nonempty f s hne h
   exact TauCeti.AlgebraicGeometry.Smooth.geometricallyIntegral _
