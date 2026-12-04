@@ -3,6 +3,14 @@
 One line per decision: date, what was decided, and where (issue, pull request or comment). Newest first. A decision
 that replaces an older one says so, and the older line stays.
 
+- 2026-12-04 (delegated): Re-roots of manuscript statements at the same count. A manuscript statement that the
+  headline asks may be replaced at the same count by one not known to be comparable with it, when the new one is the
+  manuscript's own statement at its own locator and the old one was a form the manuscript does not define; this is a
+  re-root, not a swap to a stronger statement (as for `hCT`, 2026-11-29). A reading of the manuscript backs the match,
+  the record no longer says that the headline asks less than the previous one, and it discloses the re-root. First
+  applied to the base-zero statement at edition S8 in the restricted converse's records
+  (docs/research/hrc-one-level-ratings.md). Where: rulings of the integrating AI agent under the maintainer's
+  delegation, 2026-12-04.
 - 2026-12-04 (delegated): Identifications asserted inside a read proof. An identification of maps inside a read proof
   that the print asserts without proof, and that the proof rests on, is a reading step under the reading standard (as
   for steps a proof leaves implicit, 2026-11-29) only when the record shows that three lenses verified it from the
