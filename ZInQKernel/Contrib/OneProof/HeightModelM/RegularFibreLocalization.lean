@@ -30,7 +30,8 @@ theorem exists_regular_fibre_element {A B : Type*} [CommRing A] [IsDomain A]
       (1 : E) ⊗ₜ[A] g ∈ nonZeroDivisors (E ⊗[A] B) := by
   let I : Ideal B := Ideal.span {g}
   let Q := B ⧸ I
-  obtain ⟨a, ha, hflat⟩ := Module.Flat.exists_ne_zero_flat_localization_tensorProduct
+  obtain ⟨a, ha, hflat⟩ :=
+    ZInQ.Contrib.CloudW03NeronSurj.FLT.Module.Flat.exists_ne_zero_flat_localization_tensorProduct
     (A := A) (B := B) (M := Q)
   let d := algebraMap A B a
   let Bₐ := Localization.Away d

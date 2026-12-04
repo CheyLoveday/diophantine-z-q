@@ -63,8 +63,8 @@ private theorem exists_open_bad_of_extension
     ext a
     exact (IsScalarTower.algebraMap_apply (𝓞 L) L M a).symm.trans
       (IsScalarTower.algebraMap_apply (𝓞 L) (𝓞 M) M a)
-  let η : PrimeSpectrum (𝓞 L) := ⊥
-  let ξ : PrimeSpectrum (𝓞 M) := ⊥
+  let η : Spec (CommRingCat.of (𝓞 L)) := (⊥ : PrimeSpectrum (𝓞 L))
+  let ξ : Spec (CommRingCat.of (𝓞 M)) := (⊥ : PrimeSpectrum (𝓞 M))
   have hη : IsGenericPoint η Set.univ := by simpa [η] using genericPoint_spec (Spec
     (CommRingCat.of (𝓞 L)))
   have hξ : IsGenericPoint ξ Set.univ := by simpa [ξ] using genericPoint_spec (Spec
@@ -85,10 +85,13 @@ private theorem exists_open_bad_of_extension
   have : QuasiCompact fM :=
     MorphismProperty.IsStableUnderBaseChange.of_isPullback (P := @QuasiCompact)
       (IsPullback.of_hasPullback f g) ‹QuasiCompact f›
-  have : IsLocallyNoetherian (fM.fiber ξ) := by
-    change IsLocallyNoetherian (pullback fM ((Spec (CommRingCat.of (𝓞 M))).fromSpecResidueField ξ))
-    infer_instance
-  have : AlgebraicGeometry.IsNoetherian (fM.fiber ξ) := ⟨inferInstance, inferInstance⟩
+  have : LocallyOfFiniteType (fM.fiberToSpecResidueField ξ) :=
+    MorphismProperty.IsStableUnderBaseChange.of_isPullback (P := @LocallyOfFiniteType)
+      (IsPullback.of_hasPullback fM ((Spec (CommRingCat.of (𝓞 M))).fromSpecResidueField ξ))
+      (show LocallyOfFiniteType fM from inferInstance)
+  have : IsLocallyNoetherian (fM.fiber ξ) :=
+    LocallyOfFiniteType.isLocallyNoetherian (fM.fiberToSpecResidueField ξ)
+  have : AlgebraicGeometry.IsNoetherian (fM.fiber ξ) := .mk
   have hcount := two_le_ncard_components_of_not_connected hnonempty hdisconnected
   obtain ⟨W, hW, hξW, hbadW⟩ :=
     exists_open_not_isGeomConnFibre_of_two_le_generic_ncard fM ξ hξ hcount
@@ -125,9 +128,12 @@ theorem exists_open_bad_of_not_isGeomConnFibre_generic
     · exact he
   let XL : Scheme.{0} := pullback f tL
   have hneL : Nonempty XL := hne.map fun x => e.inv.left x
-  have hgc : ¬ GeometricallyConnected fL := fun h' =>
-    h (isGeomConnFibre_of_geometricallyConnected f η
-      ((MorphismProperty.arrow_mk_iso_iff (P := @GeometricallyConnected) e).1 h'))
+  have hgc : ¬ GeometricallyConnected fL := by
+    intro h'
+    apply h (isGeomConnFibre_of_geometricallyConnected f η ⟨?_⟩)
+    exact MorphismProperty.IsStableUnderBaseChange.of_isPullback
+      (P := geometrically (fun Z : Scheme.{0} => ConnectedSpace Z))
+      (IsPullback.of_horiz_isIso (CommSq.mk e.inv.w)) h'.geometrically_connectedSpace
   by_contra hNone
   apply hgc
   apply (AlgebraicGeometry.geometricallyConnected_iff_forall_finite_separable fL).2
