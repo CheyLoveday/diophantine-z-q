@@ -3,6 +3,17 @@
 One line per decision: date, what was decided, and where (issue, pull request or comment). Newest first. A decision
 that replaces an older one says so, and the older line stays.
 
+- 2026-12-04 (delegated): Identifications asserted inside a read proof. An identification of maps inside a read proof
+  that the print asserts without proof, and that the proof rests on, is a reading step under the reading standard (as
+  for steps a proof leaves implicit, 2026-11-29) only when the record shows that three lenses verified it from the
+  print's own definitions and textbook facts; otherwise it is an announced statement (2026-11-30). In the strict
+  column it is an announced statement. Applied to `PoitouTateH2Tail` and `milneGlobalDimensionTwo` in the restricted
+  converse's records (docs/research/hrc-one-level-ratings.md) until their re-citation to Neukirch–Schmidt–Wingberg
+  (2026-12-04): ADT asserts on p. 61 that the map Ext²(M^D, J_S) → Ext²(M^D, C_S) is γ²; three lenses verified it as a
+  formal evaluation of Yoneda products in degree zero with the normalization inv_C = Σ_v inv_v (Tate, "Global class
+  field theory", in Cassels–Fröhlich, Ch. VII, §11), so both rows were LEAF under the reading standard and GLUE in the
+  strict column on that step. This records the ruling of 2026-12-01 on that step. Where: rulings of the integrating AI
+  agent under the maintainer's delegation, 2026-12-01 and 2026-12-04.
 - 2026-12-04 (delegated): Widening a manuscript group's guard. When a guard inside a manuscript group of the
   restricted converse's headline is stricter than the manuscript, so that the group cannot be met at the manuscript's
   own instance, the guard may be widened to the disjunction of the present guard and the manuscript's condition, as a
