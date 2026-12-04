@@ -58,7 +58,7 @@ private theorem exists_good_affine_chart {A : Type} [CommRing A] [IsDomain A] [C
       (algebraMap A (AlgebraicClosure (FractionRing A))))) : Scheme.{0}))
     (x : X) (hx : x ∈ U) (hfx : f x = (⊥ : PrimeSpectrum A)) :
     ∃ a : A, a ≠ 0 ∧ ∀ (E : Type) [Field E] [Algebra A E], algebraMap A E a ≠ 0 →
-      IsPreconnected ((pullback.fst f (Spec.map (CommRingCat.ofHom (algebraMap A E)))) ⁻¹'
+      _root_.IsPreconnected ((pullback.fst f (Spec.map (CommRingCat.ofHom (algebraMap A E)))) ⁻¹'
         (U : Set X)) := by
   let B := Γ(X, U)
   let φ := Spec.preimage (hU.fromSpec ≫ f)
@@ -92,7 +92,8 @@ private theorem exists_good_affine_chart {A : Type} [CommRing A] [IsDomain A] [C
     x (⊥ : PrimeSpectrum Kbar) (hfx.trans hu.symm)
   have hzRange : z ∈ Set.range (pullback.snd hU.fromSpec (pullback.fst f u)) := by
     rw [Scheme.Pullback.range_snd, hU.range_fromSpec]
-    simpa only [Set.mem_preimage, hz] using hx
+    change pullback.fst f u z ∈ U
+    rwa [hz]
   obtain ⟨z', _⟩ := hzRange
   have : Nonempty (Spec (CommRingCat.of (Kbar ⊗[A] B))) := ⟨(e Kbar).inv z'⟩
   letI := hf
@@ -118,16 +119,19 @@ theorem exists_open_good_of_isGeomConnFibre_generic {A : Type} [CommRing A] [IsD
     ∃ V : Set (Spec (CommRingCat.of A)), IsOpen V ∧ (⊥ : PrimeSpectrum A) ∈ V ∧
       ∀ y ∈ V, IsGeomConnFibre f y := by
   classical
-  let η : PrimeSpectrum A := ⊥
+  let η : Spec (CommRingCat.of A) := (⊥ : PrimeSpectrum A)
   have hI : GeometricallyIntegral (f.fiberToSpecResidueField η) :=
     geometricallyIntegral_fiber_of_isGeomConnFibre f η hne h
-  have hIrr : IrreducibleSpace (f.fiber η) :=
-    GeometricallyIrreducible.irreducibleSpace_of_subsingleton (f := f.fiberToSpecResidueField η)
+  have hInt : IsIntegral (f.fiber η) :=
+    hI.geometrically_isIntegral (K := (Spec (CommRingCat.of A)).residueField η)
+      (𝟙 _) (𝟙 _) (f.fiberToSpecResidueField η) IsPullback.of_id_fst
+  have hIrr : IrreducibleSpace (f.fiber η) := inferInstance
   let ξ := genericPoint (f.fiber η)
   let x := f.fiberι η ξ
   have hfx : f x = η := by
     have hx : x ∈ Set.range (f.fiberι η) := ⟨ξ, rfl⟩
-    simpa only [f.range_fiberι, Set.mem_preimage, Set.mem_singleton_iff] using hx
+    rw [f.range_fiberι] at hx
+    exact Set.mem_singleton_iff.mp hx
   letI : CompactSpace X := QuasiCompact.compactSpace_of_compactSpace f
   have hChart (z : X) : ∃ U : X.Opens, IsAffineOpen U ∧ z ∈ U := by
     obtain ⟨U, hU, hz, _⟩ := exists_isAffineOpen_mem_and_subset (U := ⊤) (Opens.mem_top z)
@@ -146,8 +150,12 @@ theorem exists_open_good_of_isGeomConnFibre_generic {A : Type} [CommRing A] [IsD
     obtain ⟨w, hw⟩ := hr
     have hξ := genericPoint_spec (f.fiber η)
     exact (hξ.mem_open_set_iff ((U i).2.preimage (f.fiberι η).continuous)).2
-      ⟨w, Set.mem_univ _, by simpa only [Set.mem_preimage, hw] using hv⟩
+      ⟨w, Set.mem_univ _, by
+        change f.fiberι η w ∈ U i
+        rw [hw]
+        exact hv⟩
   have hCover : (⋃ i : s, (U i : Set X)) = Set.univ := by
+    change _ = (⊤ : Set X)
     simpa only [Set.iUnion_subtype] using hs
   have hf := integral_geometric_generic_fibre f hI
   choose a ha hGood using fun i : s => exists_good_affine_chart f (U i) (hU i) hf x (hxU i) hfx
@@ -164,7 +172,9 @@ theorem exists_open_good_of_isGeomConnFibre_generic {A : Type} [CommRing A] [IsD
   let u := Spec.map (CommRingCat.ofHom (algebraMap A E))
   have hu : u = t := by simpa [u, RingHom.algebraMap_toAlgebra] using Spec.map_preimage t
   have huy : u (⊥ : PrimeSpectrum E) = y := by
-    simp [hu, t]
+    rw [hu]
+    change (Spec (CommRingCat.of A)).fromSpecResidueField y (v (⊥ : PrimeSpectrum E)) = y
+    exact Scheme.fromSpecResidueField_apply y _
   let T : Scheme.{0} := pullback f u
   let p : T ⟶ X := pullback.fst f u
   have hne' : (⋂ i : s, p ⁻¹' (U i : Set X)).Nonempty := by
@@ -173,7 +183,7 @@ theorem exists_open_good_of_isGeomConnFibre_generic {A : Type} [CommRing A] [IsD
       q (⊥ : PrimeSpectrum E) (hq.trans huy.symm)
     exact ⟨z, Set.mem_iInter.2 fun i => by simpa only [Set.mem_preimage, p, hz] using
       (Set.mem_iInter.1 hqW i)⟩
-  have hEach (i : s) : IsPreconnected (p ⁻¹' (U i : Set X)) := by
+  have hEach (i : s) : _root_.IsPreconnected (p ⁻¹' (U i : Set X)) := by
     apply hGood i E
     have hi := (PrimeSpectrum.mem_basicOpen (a i) y).1 (Set.mem_iInter.1 hy.2 i)
     rw [← huy] at hi
@@ -184,7 +194,7 @@ theorem exists_open_good_of_isGeomConnFibre_generic {A : Type} [CommRing A] [IsD
     ⟨by rw [← hUnion]; exact isPreconnected_iUnion hne' hEach⟩
   have htotal : IsPullback (fst ≫ f.fiberι y) snd f u := by
     rw [hu]
-    exact hpb.paste_vert (IsPullback.of_hasPullback f
+    exact hpb.paste_horiz (IsPullback.of_hasPullback f
       ((Spec (CommRingCat.of A)).fromSpecResidueField y))
   refine ⟨?_⟩
   simpa only [htotal.isoPullback.inv.surjective.range_eq] using
