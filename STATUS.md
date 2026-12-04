@@ -213,6 +213,11 @@ docs/one-proof/kinds.tsv records; the readings are AI readings, and no human rea
 Fork PR #110 reduces Theorem 5.3 in Lean to step-level hypotheses along
 the manuscript's Sections 7–9 and Appendices E–G (`ZInQ.Manuscript.RC.Wiring.restrictedConverseGenuine_of_leaves`);
 `frozenTarget` still takes it as one hypothesis, because some of those steps still state their conclusions directly.
+The current reduction, through successive editions of one headline theorem, is not yet valid at the manuscript's
+instance: the restricted converse's record argues, partly in Lean, that as typed its manuscript leaf `clrIn` is false
+at a base datum of the manuscript's kind, so that the headline proves nothing there; two premises of that argument are
+not yet formalized (docs/research/hrc-one-level-ratings.md, Fidelity disclosure). A planned widening of the leaf's
+guard removes the obstruction found so far; the gap moves no count.
 Appendix E, which proves the even scalar (3.2) that those steps take as a leaf hypothesis, is in Lean on main
 (`ZInQ.Manuscript.RC.Even.AssembledV2.evenScalar32_Ecurve_v220`, edition v2.20, fork PRs #437, #439 and #440, which
 takes `ES24` in place of `bcdtThmAPrinted` and proves the Ribet input `hRib` in Lean; a Lean theorem derives that leaf
