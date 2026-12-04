@@ -3,6 +3,72 @@
 One line per decision: date, what was decided, and where (issue, pull request or comment). Newest first. A decision
 that replaces an older one says so, and the older line stays.
 
+- 2026-12-04 (delegated): Textbooks, Néron models. Results of Bosch–Lütkebohmert–Raynaud, Néron Models, cited by
+  number (for example 2.3/5, 7.2/1 and 7.6/4) are standard textbook facts under the reading standard when they are
+  used as inputs inside a read proof; they are not repairs. First applied to `MilneIsogenyInvariance` in the
+  restricted converse's records (docs/research/hrc-one-level-ratings.md): in Edixhoven, Compositio Math. 81 (1992),
+  the reduction to the strict henselization that opens the proof of Thm 4.2 (p. 296) is BLR 7.2/1, and the input that
+  Rem. 2.1 cites to Grothendieck, FGA, exp. 221, 4c, is BLR 7.6/4; Hensel's lemma, used with ADT Lemma I.7.2 for the
+  local factor at the odd ramified prime, is BLR 2.3/5. Where: rulings of the integrating AI agent under the
+  maintainer's delegation, 2026-12-04.
+- 2026-12-04 (delegated): Naturality, transport of structure. The compatibility of canonically defined maps
+  (restriction to decomposition groups, connecting maps, cup products, the class-field-theory and invariant maps, the
+  Poitou–Tate maps) with the conjugation action of a Galois group holds by transport of structure, and may be supplied
+  as a stated reading step from that textbook fact under the reading standard. This refines the Naturality line of
+  2026-11-30 for conjugation only; a compatibility with restriction or corestriction, a change of field, stays a
+  consequence step under that line. In the strict column the step needs a numbered citation: `p51` in the restricted
+  converse's records (docs/research/hrc-one-level-ratings.md), whose repaired step B10 (below) needs the conjugation
+  compatibility of Neukirch–Schmidt–Wingberg (8.6.12) and (8.6.3), which the book gives only in unnumbered text (pp.
+  170 and 473 of the authors' corrected edition v2.3), is GLUE in the strict column on that step and stays LEAF under
+  the reading standard. Where: rulings of the integrating AI agent under the maintainer's delegation, 2026-12-04.
+- 2026-12-04 (delegated): Strict column and substitute prints. The strict column needs, for each step a proof rests
+  on, the print's own proof or a precise citation (2026-11-29); the substitute-prints lines of 2026-12-01 govern the
+  reading standard and do not lift the strict column. First: `NekovarProp788ii` in the restricted converse's records
+  (docs/research/hrc-one-level-ratings.md) is GLUE in the strict column, since its step C (Nekovář's 9.2.1) is
+  asserted with neither proof nor citation; under the reading standard Milne, ADT II.2.9, closes it. Where: rulings of
+  the integrating AI agent under the maintainer's delegation, 2026-12-04.
+- 2026-12-04 (delegated): One-step repairs inside a read proof, applied to ADT II.2.9. In the proof of Milne, ADT II
+  Prop. 2.9, p. 171, the printed "lim→ Br(L)_ℓ = 0", for the Brauer groups of the fields L, is not what the argument
+  proves: its only input is a class in Br(R_{L,S})_ℓ, and it proves lim→ Br(R_{L,S})_ℓ = 0, which is all the next step
+  (Br(Ũ)(ℓ) = 0) uses; the auxiliary field it builds need not split a class of Br(L)_ℓ outside Br(R_{L,S})_ℓ, so the
+  printed form is not reached. The replacement reads lim→ Br(R_{L,S})_ℓ = 0. It is independent of the repair of the
+  same page in `hAll29` (L ∋ i at ℓ = 2), which is in a different sentence; the two are allowed together under the
+  per-step line of 2026-12-02. Three lenses on three model families verified it. Cited by `hAll29`
+  (docs/research/appe-one-level-ratings.md) and, for its step C, by `NekovarProp788ii` in the restricted converse's
+  records (docs/research/hrc-one-level-ratings.md). Where: rulings of the integrating AI agent under the maintainer's
+  delegation, 2026-12-04.
+- 2026-12-04 (delegated): One-step repairs inside a read proof, applied to `hTS`. In Sen, Invent. Math. 62 (1980), the
+  proof of Prop. 3 (p. 92) uses Prop. 2(d), from Tate's Driebergen Prop. 7 (τ_r − λ is invertible), which Fontaine,
+  Astérisque 295, Ch. 1, the read substitute for Tate's Props. 6, 7 and 9, does not state; the input is unread, not
+  false. Fontaine's Prop. 1.16 (p. 23), which he labels as Sen's Prop. 3, states and proves it, and the substitution
+  replaces Sen's proof of Prop. 3 by Fontaine's, leaving the statement and everything after it unchanged. Three lenses
+  on three model families verified it. Cited by `hTS`'s clause on the twists
+  (docs/research/appe-one-level-ratings.md). Where: rulings of the integrating AI agent under the maintainer's
+  delegation, 2026-12-04.
+- 2026-12-04 (delegated): One-step repairs inside a read proof, applied to `p51`. In the proof of
+  Neukirch–Schmidt–Wingberg (8.7.4) (the authors' corrected edition v2.3), p. 509 uses the identity χ′([μ_p]) =
+  ψ′([μ_p]) as "proven at the beginning of this part", but p. 506 proves it only for K = k(μ_p), while p. 509 needs it
+  at the cyclic extension K|k of degree prime to p to which p. 508 reduces (step B10). The replacement runs the p. 506
+  computation at that K, reading "Let K = k(μ_p)" as "let K|k be a finite Galois subextension of k_S|k with μ_p ⊂ K
+  and p ∤ [K:k]"; p. 506 uses its choice of K only through these two properties, and both hold there. The Galois
+  equivariance it needs is a reading step (transport of structure, above). Three lenses on three model families
+  verified it. Cited by `p51` in the restricted converse's records (docs/research/hrc-one-level-ratings.md). Where:
+  rulings of the integrating AI agent under the maintainer's delegation, 2026-12-04.
+- 2026-12-04 (delegated): One-step repairs inside a read proof, applied to `NekovarProp788ii`. In Nekovář, Selmer
+  complexes, Astérisque 310 (2006), Prop. 7.8.8(i), p. 186, the second map of the exact triangle is printed "(0,
+  inf)"; its composite with the first map is not zero (already on H⁰, with coefficients F_p and trivial action, when
+  S′ ≠ S), so no exact triangle can contain it. The replacement is (res_v, −inf), the map that the printed excision
+  argument produces. Three lenses on three model families verified it. Cited by `NekovarProp788ii` in the restricted
+  converse's records (docs/research/hrc-one-level-ratings.md). Where: rulings of the integrating AI agent under the
+  maintainer's delegation, 2026-12-04.
+- 2026-12-04 (delegated): One-step repairs inside a read proof, applied to `elkik`. In Elkik, Astérisque 183 (1990),
+  two displays are false as printed, in different printed steps, and each is replaced using one textbook fact: on p.
+  64 the weight-two pairing (1/μ)∫_D f·ḡ dx dy/y² by (1/μ)∫_D f·ḡ dx dy, the Petersson product in weight two, which
+  gives the invariance (1) and the strict bound on p. 66; on p. 65 the representatives β_j = α_p⁻¹α_j, which are not
+  integral for j < p, by β_j ∈ Γ(N) with α_p β_j = γ_j α_j, γ_j ∈ Γ(N) (the double-coset lemma), which give the same
+  slash sum. The two repairs are independent. Three lenses on three model families verified each. Cited by `elkik` in
+  the restricted converse's records (docs/research/hrc-one-level-ratings.md). Where: rulings of the integrating AI
+  agent under the maintainer's delegation, 2026-12-04.
 - 2026-12-02 (delegated): One-step repairs inside a read proof, per step. The rule of 2026-12-01 applies to each printed
   step separately, whether the step rests on a justification that is not read, is given only by analogy or is wrong as
   printed: a row's basis may rest on several independent one-step repairs, each in a different printed step, each stated
