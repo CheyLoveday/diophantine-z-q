@@ -78,8 +78,12 @@ private theorem exists_open_bad_of_extension
   have hnonempty : Nonempty (fM.fiber ξ) := hne.map e.hom
   have hdisconnected : ¬ ConnectedSpace (fM.fiber ξ) :=
     fun hc => hbad (e.hom.homeomorph.connectedSpace_iff.mpr hc)
-  have : Smooth fM := by dsimp [fM]; infer_instance
-  have : QuasiCompact fM := by dsimp [fM]; infer_instance
+  have : Smooth fM :=
+    MorphismProperty.IsStableUnderBaseChange.of_isPullback (P := @Smooth)
+      (IsPullback.of_hasPullback f g) ‹Smooth f›
+  have : QuasiCompact fM :=
+    MorphismProperty.IsStableUnderBaseChange.of_isPullback (P := @QuasiCompact)
+      (IsPullback.of_hasPullback f g) ‹QuasiCompact f›
   have : IsLocallyNoetherian (fM.fiber ξ) := by
     change IsLocallyNoetherian (pullback fM ((Spec (CommRingCat.of (𝓞 M))).fromSpecResidueField ξ))
     infer_instance
