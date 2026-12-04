@@ -70,11 +70,11 @@ theorem exists_good_affine_fibres (A B : Type) [CommRing A] [IsDomain A] [CharZe
   have : IsScalarTower A K F := FractionRing.isScalarTower_liftAlgebra A F
   have : Algebra.EssFiniteType A F := Algebra.EssFiniteType.comp A B F
   have : Algebra.EssFiniteType K F := Algebra.EssFiniteType.of_comp A K F
-  let ψ := Algebra.TensorProduct.map (AlgHom.id A Kbar) (IsScalarTower.toAlgHom A B F)
+  let ψ : (Kbar ⊗[A] B) →ₐ[Kbar] (Kbar ⊗[A] F) :=
+    Algebra.TensorProduct.map (AlgHom.id Kbar Kbar) (IsScalarTower.toAlgHom A B F)
   letI : Algebra (Kbar ⊗[A] B) (Kbar ⊗[A] F) := ψ.toAlgebra
   have : IsScalarTower Kbar (Kbar ⊗[A] B) (Kbar ⊗[A] F) :=
-    IsScalarTower.of_algebraMap_eq fun x => by
-      simp [ψ, RingHom.algebraMap_toAlgebra, Algebra.TensorProduct.algebraMap_apply]
+    IsScalarTower.of_algebraMap_eq fun x => (ψ.commutes x).symm
   have hloc : IsLocalization ((nonZeroDivisors B).map j) (Kbar ⊗[A] F) :=
     IsLocalization.tensorProduct_tensorProduct_right A Kbar _ F (by
       ext x
