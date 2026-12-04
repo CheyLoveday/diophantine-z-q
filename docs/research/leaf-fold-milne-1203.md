@@ -237,10 +237,21 @@ and compile with `-DwarningAsError=true` with no output.
     in each module's own constant list). No held print is taken as a hypothesis. **Ruling:** the integrator ruled this
     use acceptable on 2026-12-03, the three duplicate names at 20:44Z (W16-vendored duplicates reached only inside
     W16's vendored proofs) and the residue-trace completion lemma at 21:14Z; the check prints this next to the walk
-    output, and the held-use ledger records the four names at landing.
+    output.
   - The vendored torsion-count theorem's import closure (12,954 modules) has no held module other than the two
     good-reduction modules of the residue-trace completion lemma, and the multiplication-étale module's closure
     (5,718 modules) has none.
+  - **Revised held list (2026-12-04).** The authoritative held list revised on 2026-12-04 matches the residue
+    trace by constant name rather than by module name, and `Transgression` in any module name. Rerun with it,
+    `milneRem84_proof` reaches one more held constant,
+    `ModularCurve.KwF4R1V391a.KwF4R1V391aResidueTraceCompletionCommute` (defining module
+    `CloudB3W16Torsion.Vendor.AnthropicFLT.Definitions.Def_AlgebraicCurve_TateResidueCurrency`, held by its name),
+    reached only inside the good-reduction library's vendored proof of
+    `AlgebraicCurve.residueTheoremK_of_isAlgClosed`; `frozenTarget`'s closure before the fold reaches it too, so the
+    held delta stays 0, and no held print is taken as a hypothesis. The integrating AI agent, under the maintainer's
+    delegation, ruled this use acceptable on 2026-12-04 on the grounds of the 2026-12-03 ruling on the residue-trace
+    completion lemma. Under the revised list the two good-reduction modules of that lemma are no longer held modules
+    (the lemma stays held by its name), and the multiplication rows still reach no held constant.
 
 ## 7. Records
 
