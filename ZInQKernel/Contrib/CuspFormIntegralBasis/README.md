@@ -27,10 +27,10 @@ this reduction is not yet valid at the manuscript's instance. Up to edition FRU 
 `clrIn` could not be met at a base datum with a final family of the kind the record describes, so
 the headline proved nothing there; this is proved in Lean
 (`ZInQ.Contrib.OneProof.GuardUnused.not_clearingInputsE3`), and the manuscript's own families with
-b ≥ 3 are of that kind. Edition FRUG, now the tracked headline, widens the leaf's source guard and so
-removes that obstruction, but that the widened leaf can be met is not yet established; the
-manuscript's construction of the clearing source, in progress, is what would establish it. Shimura's
-theorem is proved outright and depends on neither.
+b ≥ 3 are of that kind. Edition FRUG, now the tracked headline, widens the leaf's source guard and
+so removes that obstruction, but that the widened leaf can be met is not yet established; the
+manuscript's construction of the clearing source, in progress, is what would establish it.
+Shimura's theorem is proved outright and depends on neither.
 
 ## The proof
 
