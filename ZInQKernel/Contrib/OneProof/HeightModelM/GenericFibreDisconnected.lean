@@ -35,19 +35,20 @@ private theorem two_le_ncard_components_of_not_connected {T : Type*} [Topologica
   apply hbad
   have : IrreducibleSpace T := by
     apply (irreducibleSpace_def T).2
+    change IsIrreducible (Set.univ : Set T)
     rw [← sUnion_irreducibleComponents, heq, Set.sUnion_singleton]
     exact isIrreducible_irreducibleComponent
   infer_instance
 
+private def extensionFibre (L M : Type) [Field L] [NumberField L] [Field M] [Algebra L M]
+    {X : Scheme.{0}} (f : X ⟶ Spec (CommRingCat.of (𝓞 L))) : Scheme.{0} :=
+  pullback (pullback.snd f (Spec.map (CommRingCat.ofHom (algebraMap (𝓞 L) L))))
+    (Spec.map (CommRingCat.ofHom (algebraMap L M)))
+
 private theorem exists_open_bad_of_extension
     (L M : Type) [Field L] [NumberField L] [Field M] [Algebra L M] [NumberField M]
     {X : Scheme.{0}} (f : X ⟶ Spec (CommRingCat.of (𝓞 L))) [Smooth f] [QuasiCompact f]
-    (hne : Nonempty
-      (pullback (pullback.snd f (Spec.map (CommRingCat.ofHom (algebraMap (𝓞 L) L))))
-        (Spec.map (CommRingCat.ofHom (algebraMap L M)))))
-    (hbad : ¬ ConnectedSpace
-      (pullback (pullback.snd f (Spec.map (CommRingCat.ofHom (algebraMap (𝓞 L) L))))
-        (Spec.map (CommRingCat.ofHom (algebraMap L M))))) :
+    (hne : Nonempty (extensionFibre L M f)) (hbad : ¬ ConnectedSpace (extensionFibre L M f)) :
     ∃ V : Set (Spec (CommRingCat.of (𝓞 L))), IsOpen V ∧ (⊥ : PrimeSpectrum (𝓞 L)) ∈ V ∧
       ∀ y ∈ V, ¬ IsGeomConnFibre f y := by
   let tL := Spec.map (CommRingCat.ofHom (algebraMap (𝓞 L) L))
@@ -72,7 +73,7 @@ private theorem exists_open_bad_of_extension
     apply PrimeSpectrum.ext
     exact Ideal.comap_bot_of_injective _ (NumberField.RingOfIntegers.algebraMap.injective L M)
   obtain ⟨em⟩ := fractionFieldFibre_arrowIso (K := M) fM
-  let e : pullback (pullback.snd f tL) t ≅ fM.fiber ξ :=
+  let e : extensionFibre L M f ≅ fM.fiber ξ :=
     pullbackLeftPullbackSndIso f tL t ≪≫ pullback.congrHom rfl hmaps ≪≫
       (pullbackLeftPullbackSndIso f g tM).symm ≪≫ Arrow.leftFunc.mapIso em
   have hnonempty : Nonempty (fM.fiber ξ) := hne.map e.hom
@@ -122,7 +123,8 @@ theorem exists_open_bad_of_not_isGeomConnFibre_generic
     rcases isEmpty_or_nonempty (f.fiber η) with he | he
     · exact False.elim (h (isGeomConnFibre_of_isEmpty f η he))
     · exact he
-  have hneL : Nonempty (pullback f tL) := hne.map e.inv.left
+  let XL : Scheme.{0} := pullback f tL
+  have hneL : Nonempty XL := hne.map fun x => e.inv.left x
   have hgc : ¬ GeometricallyConnected fL := fun h' =>
     h (isGeomConnFibre_of_geometricallyConnected f η
       ((MorphismProperty.arrow_mk_iso_iff (P := @GeometricallyConnected) e).1 h'))

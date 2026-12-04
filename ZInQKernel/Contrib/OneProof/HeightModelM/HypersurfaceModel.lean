@@ -18,7 +18,7 @@ algebraic closure. Monicity allows its equation to descend to the base domain.
 -/
 
 open scoped TensorProduct nonZeroDivisors
-open Polynomial MvPolynomial
+open MvPolynomial
 
 namespace ZInQ.HeightModelM
 
@@ -97,6 +97,7 @@ private theorem ker_aeval_eq_span_finLastEquiv_symm (v : Fin (n + 1) → L)
   rw [← aeval_toRingHom_eq_comp_finLastEquiv v hv]
   exact ker_comp_ringEquiv (finLastEquiv K n).toRingEquiv _ hq
 
+open Polynomial in
 private theorem ker_comp_mapRingHom_eq_span_of_monic {A : Type u} {R : Type v} {L : Type w} [CommRing A]
     [CommRing R] [CommRing L] [IsDomain R] (ι : A →+* R) (hι : Function.Injective ι)
     (ψ : Polynomial R →+* L) {P : Polynomial A} (hP : P.Monic)
