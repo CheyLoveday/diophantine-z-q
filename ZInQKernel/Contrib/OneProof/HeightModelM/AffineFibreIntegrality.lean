@@ -26,7 +26,7 @@ private theorem isDomain_fibre_of_common_away {A B C E : Type*} [CommRing A] [Co
   letI := hC
   have hc0 : (1 : E) ⊗ₜ[A] c ≠ 0 := nonZeroDivisors.ne_zero hc
   have : IsDomain (Localization.Away ((1 : E) ⊗ₜ[A] c)) :=
-    IsLocalization.Away.isDomain hc0
+    IsLocalization.Away.isDomain _ hc0
   let eB := IsLocalization.Away.tensorProductEquivTMulRight A E b (Localization.Away b)
   let eC := IsLocalization.Away.tensorProductEquivTMulRight A E c (Localization.Away c)
   let e' := (eB.restrictScalars A).symm.trans

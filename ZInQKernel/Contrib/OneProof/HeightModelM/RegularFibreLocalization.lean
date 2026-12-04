@@ -36,7 +36,7 @@ theorem exists_regular_fibre_element {A B : Type*} [CommRing A] [IsDomain A]
   let d := algebraMap A B a
   let Bₐ := Localization.Away d
   have hd : d ≠ 0 := (map_ne_zero_iff _ hAB).2 ha
-  have : IsDomain Bₐ := IsLocalization.Away.isDomain hd
+  have : IsDomain Bₐ := IsLocalization.Away.isDomain Bₐ hd
   have : Module.Flat A (Bₐ ⊗[B] Q) := hflat
   let π := (Ideal.Quotient.mkₐ B I).toLinearMap
   have hπ : Function.Surjective π := Ideal.Quotient.mk_surjective
@@ -48,8 +48,8 @@ theorem exists_regular_fibre_element {A B : Type*} [CommRing A] [IsDomain A]
   have hconj (x : Bₐ ⊗[B] B) : r ((m.lTensor Bₐ) x) = mA (r x) := by
     have key : r.toLinearMap.comp (m.lTensor Bₐ) =
         (LinearMap.mulLeft B gₐ).comp r.toLinearMap := by
-      ext z b
-      simp [r, m, gₐ, Algebra.smul_def, mul_assoc, mul_left_comm, mul_comm]
+      ext z
+      simp [r, m, gₐ, Algebra.smul_def, mul_comm]
     exact congrArg (fun j : (Bₐ ⊗[B] B) →ₗ[B] Bₐ => j x) key
   have hex : Function.Exact (m.lTensor Bₐ) (π.lTensor Bₐ) :=
     Module.Flat.lTensor_exact Bₐ (exact_mul_quotient g)
@@ -62,9 +62,11 @@ theorem exists_regular_fibre_element {A B : Type*} [CommRing A] [IsDomain A]
       exact ⟨r x, (hconj x).symm.trans (by rw [hx, r.apply_symm_apply])⟩
     · rintro ⟨x, rfl⟩
       exact ⟨r.symm x, r.injective (by simp only [hconj, r.apply_symm_apply])⟩
-  have hmA : Function.Injective mA :=
-    mul_left_cancel₀ ((map_ne_zero_iff _ (IsLocalization.injective (Submonoid.powers d)
-      (Submonoid.powers_le.2 (mem_nonZeroDivisors_iff_ne_zero.2 hd)))).2 hg)
+  have hLoc : Function.Injective (algebraMap B Bₐ) :=
+    IsLocalization.injective Bₐ (M := Submonoid.powers d)
+      (powers_le_nonZeroDivisors_of_noZeroDivisors hd)
+  have hgₐ : gₐ ≠ 0 := (map_ne_zero_iff _ hLoc).2 hg
+  have hmA : Function.Injective mA := fun _ _ h => mul_left_cancel₀ hgₐ h
   have hπA : Function.Surjective πA :=
     (LinearMap.lTensor_surjective Bₐ hπ).comp r.symm.surjective
   refine ⟨a, ha, fun E _ _ haE => ?_⟩
@@ -77,8 +79,8 @@ theorem exists_regular_fibre_element {A B : Type*} [CommRing A] [IsDomain A]
   let e₁ := IsLocalization.Away.tensorProductEquivTMulRight A E d Bₐ
   have hdE : IsUnit ((1 : E) ⊗ₜ[A] d) := by
     have hu : IsUnit (algebraMap A E a) := isUnit_iff_ne_zero.mpr haE
-    have heq : (1 : E) ⊗ₜ[A] d = (algebraMap A E a) ⊗ₜ[A] (1 : B) := by
-      simp [d, ← Algebra.smul_def, TensorProduct.smul_tmul, TensorProduct.tmul_smul]
+    have heq : (1 : E) ⊗ₜ[A] d = (algebraMap A E a) ⊗ₜ[A] (1 : B) :=
+      (Algebra.TensorProduct.tmul_one_eq_one_tmul a).symm
     rw [heq]
     exact hu.map (Algebra.TensorProduct.includeLeft : E →ₐ[A] (E ⊗[A] B))
   let e₂ := IsLocalization.atUnit (E ⊗[A] B) (Localization.Away ((1 : E) ⊗ₜ[A] d)) _ hdE
