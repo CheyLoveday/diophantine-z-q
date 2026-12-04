@@ -3,6 +3,21 @@
 One line per decision: date, what was decided, and where (issue, pull request or comment). Newest first. A decision
 that replaces an older one says so, and the older line stays.
 
+- 2026-12-04 (delegated): Widening a manuscript group's guard. When a guard inside a manuscript group of the
+  restricted converse's headline is stricter than the manuscript, so that the group cannot be met at the manuscript's
+  own instance, the guard may be widened to the disjunction of the present guard and the manuscript's condition, as a
+  disclosed weakening that moves no count, in an edition of its own. Since the present guard implies the disjunction,
+  every source that met it still meets the widened guard, and the headline asks strictly less. The edition shows that
+  the widened guard is met: at every final family, under the headline's own manuscript leaf `pre` (which carries the
+  manuscript's local condition at 2N), a source meets the new disjunct. This removes the identified obstruction. It
+  does not show the leaf satisfiable with all its fields at once, nor the headline non-vacuous; that rests on the
+  manuscript's construction of the source, which is tracked as its own line, and the record keeps the gap disclosed
+  until that construction lands. Every further edition of the restricted converse's record that moves a count lands
+  after the widening edition. First applied to the source guard of the manuscript group `clrIn` (`ClearingInputsE3`),
+  widened to the present guard or the manuscript's universal relaxed family (tex 3433–3436, 3770, 4401), in Lean
+  `E3Gap_genuineStageSource ∨ E3Gap_relaxedUnivSource`. See the restricted converse's records
+  (docs/research/hrc-one-level-ratings.md), Fidelity disclosure. Where: rulings of the integrating AI agent under the
+  maintainer's delegation, 2026-12-04.
 - 2026-12-04 (delegated): Textbooks, Néron models. Results of Bosch–Lütkebohmert–Raynaud, Néron Models, cited by
   number (for example 2.3/5, 7.2/1 and 7.6/4) are standard textbook facts under the reading standard when they are
   used as inputs inside a read proof; they are not repairs. First applied to `MilneIsogenyInvariance` in the
