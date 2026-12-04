@@ -1,0 +1,82 @@
+--- base-DischargesTest.txt (OpenResearchLeaves91 read as OpenResearchLeaves92)
++++ after-DischargesTest.txt
+@@ -1490,6 +1489,0 @@
+-DISCHARGES [OpenResearchLeaves92.milneProp207At3] by HDec.HSyn.OpenResearchLeaves83CMJ.milneProp207At3
+-  still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ]
+-  axioms: [propext, Classical.choice, Quot.sound]
+-DISCHARGES [OpenResearchLeaves92.milneProp207At5] by HDec.HSyn.OpenResearchLeaves83CMJ.milneProp207At5
+-  still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1499,3 +1492,0 @@
+-DISCHARGES [OpenResearchLeaves92.milneTorsionCount] by HDec.HSyn.OpenResearchLeaves83CMJ.milneTorsionCount
+-  still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1535,6 +1525,0 @@
+-DISCHARGES [OpenResearchLeaves92.milneProp207At3] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.milneProp207At3
+-  still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ_vk]
+-  axioms: [propext, Classical.choice, Quot.sound]
+-DISCHARGES [OpenResearchLeaves92.milneProp207At5] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.milneProp207At5
+-  still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ_vk]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1544,3 +1528,0 @@
+-DISCHARGES [OpenResearchLeaves92.milneTorsionCount] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.milneTorsionCount
+-  still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ_vk]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1583,6 +1564,0 @@
+-DISCHARGES [OpenResearchLeaves92.milneProp207At3] by HDec.HSyn.OpenResearchLeaves84CMJ.milneProp207At3
+-  still assumes: [HDec.HSyn.OpenResearchLeaves84CMJ]
+-  axioms: [propext, Classical.choice, Quot.sound]
+-DISCHARGES [OpenResearchLeaves92.milneProp207At5] by HDec.HSyn.OpenResearchLeaves84CMJ.milneProp207At5
+-  still assumes: [HDec.HSyn.OpenResearchLeaves84CMJ]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1592,3 +1567,0 @@
+-DISCHARGES [OpenResearchLeaves92.milneTorsionCount] by HDec.HSyn.OpenResearchLeaves84CMJ.milneTorsionCount
+-  still assumes: [HDec.HSyn.OpenResearchLeaves84CMJ]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1637,6 +1609,0 @@
+-DISCHARGES [OpenResearchLeaves92.milneProp207At3] by HDec.HSyn.OpenResearchLeaves87_vk.milneProp207At3
+-  still assumes: [HDec.HSyn.OpenResearchLeaves87_vk]
+-  axioms: [propext, Classical.choice, Quot.sound]
+-DISCHARGES [OpenResearchLeaves92.milneProp207At5] by HDec.HSyn.OpenResearchLeaves87_vk.milneProp207At5
+-  still assumes: [HDec.HSyn.OpenResearchLeaves87_vk]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1646,3 +1612,0 @@
+-DISCHARGES [OpenResearchLeaves92.milneTorsionCount] by HDec.HSyn.OpenResearchLeaves87_vk.milneTorsionCount
+-  still assumes: [HDec.HSyn.OpenResearchLeaves87_vk]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1694,6 +1657,0 @@
+-DISCHARGES [OpenResearchLeaves92.milneProp207At3] by HDec.HSyn.OpenResearchLeaves87_vk_h.milneProp207At3
+-  still assumes: [HDec.HSyn.OpenResearchLeaves87_vk_h]
+-  axioms: [propext, Classical.choice, Quot.sound]
+-DISCHARGES [OpenResearchLeaves92.milneProp207At5] by HDec.HSyn.OpenResearchLeaves87_vk_h.milneProp207At5
+-  still assumes: [HDec.HSyn.OpenResearchLeaves87_vk_h]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1703,3 +1660,0 @@
+-DISCHARGES [OpenResearchLeaves92.milneTorsionCount] by HDec.HSyn.OpenResearchLeaves87_vk_h.milneTorsionCount
+-  still assumes: [HDec.HSyn.OpenResearchLeaves87_vk_h]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1760,6 +1714,0 @@
+-DISCHARGES [OpenResearchLeaves92.milneProp207At3] by HDec.HSyn.OpenResearchLeaves88_vk.milneProp207At3
+-  still assumes: [HDec.HSyn.OpenResearchLeaves88_vk]
+-  axioms: [propext, Classical.choice, Quot.sound]
+-DISCHARGES [OpenResearchLeaves92.milneProp207At5] by HDec.HSyn.OpenResearchLeaves88_vk.milneProp207At5
+-  still assumes: [HDec.HSyn.OpenResearchLeaves88_vk]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1769,3 +1717,0 @@
+-DISCHARGES [OpenResearchLeaves92.milneTorsionCount] by HDec.HSyn.OpenResearchLeaves88_vk.milneTorsionCount
+-  still assumes: [HDec.HSyn.OpenResearchLeaves88_vk]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1826,6 +1771,0 @@
+-DISCHARGES [OpenResearchLeaves92.milneProp207At3] by HDec.HSyn.OpenResearchLeaves88_vk_h.milneProp207At3
+-  still assumes: [HDec.HSyn.OpenResearchLeaves88_vk_h]
+-  axioms: [propext, Classical.choice, Quot.sound]
+-DISCHARGES [OpenResearchLeaves92.milneProp207At5] by HDec.HSyn.OpenResearchLeaves88_vk_h.milneProp207At5
+-  still assumes: [HDec.HSyn.OpenResearchLeaves88_vk_h]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1833,3 +1772,0 @@
+-  still assumes: [HDec.HSyn.OpenResearchLeaves88_vk_h]
+-  axioms: [propext, Classical.choice, Quot.sound]
+-DISCHARGES [OpenResearchLeaves92.milneTorsionCount] by HDec.HSyn.OpenResearchLeaves88_vk_h.milneTorsionCount
+@@ -1908 +1845 @@
+-#discharges: 31 open hypotheses, 59679 theorems checked, 632 discharge one
++#discharges: 28 open hypotheses, 59699 theorems checked, 611 discharge one

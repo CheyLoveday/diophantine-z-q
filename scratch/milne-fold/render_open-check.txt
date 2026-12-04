@@ -1,0 +1,3 @@
+note: reviews.tsv: pazukiCor13Upper (e1b31749) is an AI-READ row from before the real-text rule and lacks a sha256 of the copy read in edition and a verbatim quote
+note: reviews.tsv: hRC (181efe5b) is an AI-READ row from before the real-text rule and lacks a sha256 of the copy read in edition and a verbatim quote
+ok: 28 open hypotheses, all classified; 4 generated files up to date
