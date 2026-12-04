@@ -751,7 +751,7 @@ ZInQ.Manuscript.PoleS12.HRankV1.RouteC.AtkinLiTwistNewform
 | bcdtThmAPrinted: replaced by es24 (Ligozat, Mém. Soc. Math. France 43, Thm 2.2.3) through quadratic twists of Cremona's 24A1 (ZInQ.Manuscript.PoleS12.HRankV1.newformOfCurves_of_es24) | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/430 |
 | ddtProp212a, serre1972Sec56a, ddtThm31ae, alThm3, tate1974Thm2: replaced by atkinLiTwistNewform (Atkin–Li, Invent. Math. 48, Thms 3.1, 3.2, Cor. 3.1) with es24 (ZInQ.Manuscript.PoleS12.HRankV1.allNNewformOfCurves_of_atkinLi) | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/435 |
 | fowlerProp27PrintCanonical: proved (ZInQ.ImagQuadClassNumber.fowlerProp27PrintCanonical_proof, from the class-number bound of cln-imq-2k and Tau Ceti ray class groups) | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/470 |
-| milneTorsionCount, milneProp207At3, milneProp207At5: proved (Y3Buzzard.Rem84.milneRem84_proof; Y3Buzzard.Prop207.milneProp207_three, milneProp207_five) | proof | project | yes | #PR-MILNE-FOLD |
+| milneTorsionCount, milneProp207At3, milneProp207At5: proved (Y3Buzzard.Rem84.milneRem84_proof; Y3Buzzard.Prop207.milneProp207_three, milneProp207_five) | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/511 |
 
 
-<!-- render stamp: claims-free 85900d0131eb5537, output 95eeb8645ec57b53 -->
+<!-- render stamp: claims-free b639173b39f28fb8, output 4743cea377809f5a -->
