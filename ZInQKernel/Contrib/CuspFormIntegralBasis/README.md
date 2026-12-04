@@ -47,7 +47,9 @@ Only `Shimura71Thm352.lean` imports `Vendor/`. `Vendor/AnthropicFLT/` holds the 
 `Theorems.Thm_CuspForm_exists_basis_gamma1_qCoeff_slash_mem_range_intCast` in
 anthropics/fermats-last-theorem, under Apache-2.0, at the same commit as the copies under
 `CloudB2X0Transitive` and `CloudW02Connectedness`. The closure has 116 modules: 107 are vendored
-here, and the other 9, which those copies already hold (8 and 1), are reached through import shims.
+here, and those copies already hold the other 9 (8 and 1). Each of the 9 has an import shim here;
+5 of the shims are imported, and the other 4 modules are reached only through the
+`CloudB2X0Transitive` copies' own imports.
 Port patches change 8 of the vendored files, for the repository's Lean and Mathlib versions; each
 change is marked by a `-- [port]` comment (the two added imports by a comment at the line that uses
 them). `SOURCE_MANIFEST.json` gives the upstream revision and per-file provenance, hashes and
