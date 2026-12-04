@@ -66,14 +66,15 @@ theorem exists_good_affine_fibres (A B : Type) [CommRing A] [IsDomain A] [CharZe
     simpa only [IsScalarTower.algebraMap_apply A Kbar (Kbar ⊗[A] B)] using eq
   letI : FaithfulSMul A B := (faithfulSMul_iff_algebraMap_injective A B).2 hAB
   let F := FractionRing B
-  letI : Algebra K F := FractionRing.liftAlgebra (R := A)
-  have : IsScalarTower A K F := FractionRing.isScalarTower_liftAlgebra
+  letI : Algebra K F := FractionRing.liftAlgebra A F
+  have : IsScalarTower A K F := FractionRing.isScalarTower_liftAlgebra A F
   have : Algebra.EssFiniteType A F := Algebra.EssFiniteType.comp A B F
   have : Algebra.EssFiniteType K F := Algebra.EssFiniteType.of_comp A K F
   let ψ := Algebra.TensorProduct.map (AlgHom.id A Kbar) (IsScalarTower.toAlgHom A B F)
   letI : Algebra (Kbar ⊗[A] B) (Kbar ⊗[A] F) := ψ.toAlgebra
   have : IsScalarTower Kbar (Kbar ⊗[A] B) (Kbar ⊗[A] F) :=
-    IsScalarTower.of_algebraMap_eq fun x => by simp [ψ, RingHom.algebraMap_toAlgebra]
+    IsScalarTower.of_algebraMap_eq fun x => by
+      simp [ψ, RingHom.algebraMap_toAlgebra, Algebra.TensorProduct.algebraMap_apply]
   have hloc : IsLocalization ((nonZeroDivisors B).map j) (Kbar ⊗[A] F) :=
     IsLocalization.tensorProduct_tensorProduct_right A Kbar _ F (by
       ext x
