@@ -12,8 +12,8 @@ hypotheses and uses only the standard axioms.
 
 Since fork PR #495 (main b006a42a8) it fills an input inside the restricted converse,
 `ZInQ.Manuscript.SelmerTwoPower.RestrictedConverseGenuine` (the manuscript's Theorem 5.3), which
-`ZInQ.OneProof.frozenTarget` takes as the hypothesis `hRC`. The restricted converse is proved from
-printed inputs in successive editions of one headline theorem; edition FR
+`ZInQ.OneProof.frozenTarget` takes as the hypothesis `hRC`. Successive editions of one headline
+theorem derive the restricted converse from printed inputs and manuscript leaves; edition FR
 (`ZInQKernel/Contrib/OneProof/Ms78Final/FitN6EREFR.lean`) is edition F with this theorem filled in
 twice: `ramseyAlgebraicModel_proved` fills the binder `hR` of edition F's headline, and
 `GenusLeaves77NBFR.toNBF` fills the genus-leaf field `shimuraEmbeddings`. Its headline
@@ -21,6 +21,11 @@ twice: `ramseyAlgebraicModel_proved` fills the binder `hR` of edition F's headli
 genus leaves have 8 fields where edition F's have 9. So the restricted converse loses its `hR`
 input, but `frozenTarget` still takes `hRC` as a single hypothesis, and its count of open
 hypotheses is unchanged.
+
+At 68768547a the restricted converse's record (`docs/research/hrc-one-level-ratings.md`) says that
+this reduction is not yet valid: as typed, its manuscript leaf `clrIn` is false at a base datum of
+the manuscript's kind, so the headline proves nothing there until a planned widening of that leaf's
+guard lands. Shimura's theorem is proved outright and does not depend on that fix.
 
 ## The proof
 
