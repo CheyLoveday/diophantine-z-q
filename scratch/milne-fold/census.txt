@@ -1,0 +1,80 @@
+closure of frozenTarget (walk stopping at held constants): 338829 constants, 792 held stops (not classified)
+field milneTorsionCount: carriers (5):
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab [ZInQKernel.OneProof.H.AbProjChain]
+  HDec.HSyn.OpenResearchLeaves87_vk_h_ab [ZInQKernel.OneProof.H.AbProjChain]
+  HDec.HSyn.OpenResearchLeaves88_vk_h_ab [ZInQKernel.OneProof.H.AbProjChain]
+  HDec.HSyn.OpenResearchLeaves90 [ZInQKernel.OneProof.H.TailZ119]
+  HDec.HSyn.OpenResearchLeaves91 [ZInQKernel.OneProof.H.TailZ120]
+field milneTorsionCount: declarations reading the field (5):
+  HDec.HSyn.openResearchLeaves80_of_OpenResearchLeaves83_cmj_vk_ab [ZInQKernel.OneProof.H.AbProjChain] reads [HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.milneTorsionCount] : reader (concludes HDec.HSyn.OpenResearchLeaves80CMJ_vk)
+  HDec.HSyn.openResearchLeaves83CMJ_of_OpenResearchLeaves87_vk_h_ab [ZInQKernel.OneProof.H.AbProjChain] reads [HDec.HSyn.OpenResearchLeaves87_vk_h_ab.milneTorsionCount] : conversion to carrier HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab
+  HDec.HSyn.openResearchLeaves87_of_OpenResearchLeaves88_vk_h_ab [ZInQKernel.OneProof.H.AbProjChain] reads [HDec.HSyn.OpenResearchLeaves88_vk_h_ab.milneTorsionCount] : conversion to carrier HDec.HSyn.OpenResearchLeaves87_vk_h_ab
+  HDec.HSyn.openResearchLeaves88_vk_h_ab_of_OpenResearchLeaves90 [ZInQKernel.OneProof.H.TailZ119] reads [HDec.HSyn.OpenResearchLeaves90.milneTorsionCount] : conversion to carrier HDec.HSyn.OpenResearchLeaves88_vk_h_ab
+  HDec.HSyn.openResearchLeaves90_of_OpenResearchLeaves91 [ZInQKernel.OneProof.H.TailZ120] reads [HDec.HSyn.OpenResearchLeaves91.milneTorsionCount] : conversion to carrier HDec.HSyn.OpenResearchLeaves90
+field milneProp207At3: carriers (5):
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab [ZInQKernel.OneProof.H.AbProjChain]
+  HDec.HSyn.OpenResearchLeaves87_vk_h_ab [ZInQKernel.OneProof.H.AbProjChain]
+  HDec.HSyn.OpenResearchLeaves88_vk_h_ab [ZInQKernel.OneProof.H.AbProjChain]
+  HDec.HSyn.OpenResearchLeaves90 [ZInQKernel.OneProof.H.TailZ119]
+  HDec.HSyn.OpenResearchLeaves91 [ZInQKernel.OneProof.H.TailZ120]
+field milneProp207At3: declarations reading the field (5):
+  HDec.HSyn.openResearchLeaves80_of_OpenResearchLeaves83_cmj_vk_ab [ZInQKernel.OneProof.H.AbProjChain] reads [HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.milneProp207At3] : reader (concludes HDec.HSyn.OpenResearchLeaves80CMJ_vk)
+  HDec.HSyn.openResearchLeaves83CMJ_of_OpenResearchLeaves87_vk_h_ab [ZInQKernel.OneProof.H.AbProjChain] reads [HDec.HSyn.OpenResearchLeaves87_vk_h_ab.milneProp207At3] : conversion to carrier HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab
+  HDec.HSyn.openResearchLeaves87_of_OpenResearchLeaves88_vk_h_ab [ZInQKernel.OneProof.H.AbProjChain] reads [HDec.HSyn.OpenResearchLeaves88_vk_h_ab.milneProp207At3] : conversion to carrier HDec.HSyn.OpenResearchLeaves87_vk_h_ab
+  HDec.HSyn.openResearchLeaves88_vk_h_ab_of_OpenResearchLeaves90 [ZInQKernel.OneProof.H.TailZ119] reads [HDec.HSyn.OpenResearchLeaves90.milneProp207At3] : conversion to carrier HDec.HSyn.OpenResearchLeaves88_vk_h_ab
+  HDec.HSyn.openResearchLeaves90_of_OpenResearchLeaves91 [ZInQKernel.OneProof.H.TailZ120] reads [HDec.HSyn.OpenResearchLeaves91.milneProp207At3] : conversion to carrier HDec.HSyn.OpenResearchLeaves90
+field milneProp207At5: carriers (5):
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab [ZInQKernel.OneProof.H.AbProjChain]
+  HDec.HSyn.OpenResearchLeaves87_vk_h_ab [ZInQKernel.OneProof.H.AbProjChain]
+  HDec.HSyn.OpenResearchLeaves88_vk_h_ab [ZInQKernel.OneProof.H.AbProjChain]
+  HDec.HSyn.OpenResearchLeaves90 [ZInQKernel.OneProof.H.TailZ119]
+  HDec.HSyn.OpenResearchLeaves91 [ZInQKernel.OneProof.H.TailZ120]
+field milneProp207At5: declarations reading the field (5):
+  HDec.HSyn.openResearchLeaves80_of_OpenResearchLeaves83_cmj_vk_ab [ZInQKernel.OneProof.H.AbProjChain] reads [HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.milneProp207At5] : reader (concludes HDec.HSyn.OpenResearchLeaves80CMJ_vk)
+  HDec.HSyn.openResearchLeaves83CMJ_of_OpenResearchLeaves87_vk_h_ab [ZInQKernel.OneProof.H.AbProjChain] reads [HDec.HSyn.OpenResearchLeaves87_vk_h_ab.milneProp207At5] : conversion to carrier HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab
+  HDec.HSyn.openResearchLeaves87_of_OpenResearchLeaves88_vk_h_ab [ZInQKernel.OneProof.H.AbProjChain] reads [HDec.HSyn.OpenResearchLeaves88_vk_h_ab.milneProp207At5] : conversion to carrier HDec.HSyn.OpenResearchLeaves87_vk_h_ab
+  HDec.HSyn.openResearchLeaves88_vk_h_ab_of_OpenResearchLeaves90 [ZInQKernel.OneProof.H.TailZ119] reads [HDec.HSyn.OpenResearchLeaves90.milneProp207At5] : conversion to carrier HDec.HSyn.OpenResearchLeaves88_vk_h_ab
+  HDec.HSyn.openResearchLeaves90_of_OpenResearchLeaves91 [ZInQKernel.OneProof.H.TailZ120] reads [HDec.HSyn.OpenResearchLeaves91.milneProp207At5] : conversion to carrier HDec.HSyn.OpenResearchLeaves90
+other declarations using Y3Buzzard.MilneRem84 (11):
+  Y3Buzzard.AbProj.y3FullThreeRepZ30_of_printed_abproj [ZInQKernel.Contrib.OneProof.AbelianProjective.Interfaces]
+  Y3Buzzard.AbProj.y3FullThreeRepZ30_of_printed_abproj_final [ZInQKernel.Contrib.OneProof.AbelianProjective.Assembly]
+  Y3Buzzard.geomCard3_of_rem84 [ZInQKernel.Contrib.OneProof.BuzzardFrameRepTorsor5.Defs]
+  Y3Buzzard.geomCard5_of_rem84 [ZInQKernel.Contrib.OneProof.BuzzardFrameRepTorsor5.Defs]
+  Y3Buzzard.iotaInj_eq_zero [ZInQKernel.Contrib.OneProof.BuzzardFrameRepTorsor5.IotaInjective]
+  Y3Buzzard.iota_injective [ZInQKernel.Contrib.OneProof.BuzzardFrameRepTorsor5.IotaInjective]
+  Y3Buzzard.serreRigidityFibreZ30_of_leaves [ZInQKernel.Contrib.OneProof.SerreRigidityZ30.Rigidity]
+  Y3Buzzard.serreRigidityFibreZ30_of_printed [ZInQKernel.Contrib.OneProof.SerreRigidityZ30]
+  Y3Buzzard.y3FullThreeRepZ30_of_printed_buzzard22_fsa [ZInQKernel.Contrib.OneProof.SmoothNormal.ChainFSA]
+  Y3Buzzard.y3FullThreeRepZ30_of_printed_rem84_z30_fsa [ZInQKernel.Contrib.OneProof.SmoothNormal.ChainFSA]
+  Y3Buzzard.y3FullThreeRepZ30_of_printed_xdv15_fsa [ZInQKernel.Contrib.OneProof.SmoothNormal.ChainFSA]
+other declarations using Y3Buzzard.MilneProp207 (30):
+  Y3Buzzard.AbProj.y3FullThreeRepZ30_of_printed_abproj [ZInQKernel.Contrib.OneProof.AbelianProjective.Interfaces]
+  Y3Buzzard.AbProj.y3FullThreeRepZ30_of_printed_abproj_final [ZInQKernel.Contrib.OneProof.AbelianProjective.Assembly]
+  Y3Buzzard.LevelM.frameRepM_of [ZInQKernel.Contrib.OneProof.BuzzardFrameRepTorsor5.FrameRepM]
+  Y3Buzzard.XDV15.LocSurj.exists_agree_loci [ZInQKernel.Contrib.OneProof.BuzzardXDV15.LocSurj]
+  Y3Buzzard.XDV15.LocSurj.imageSieve_mem [ZInQKernel.Contrib.OneProof.BuzzardXDV15.LocSurj]
+  Y3Buzzard.XDV15.b1_of_literal [ZInQKernel.Contrib.OneProof.BuzzardXDV15.Bridge]
+  Y3Buzzard.XDV15.buzzardXDV15_of_lit [ZInQKernel.Contrib.OneProof.BuzzardXDV15.Leaf]
+  Y3Buzzard.XDV15.buzzardXDV15_of_lit.match_1_1 [ZInQKernel.Contrib.OneProof.BuzzardXDV15.Leaf]
+  Y3Buzzard.XDV15.invOrb_locallySurjective [ZInQKernel.Contrib.OneProof.BuzzardXDV15.LocSurj]
+  Y3Buzzard.XDV15.levelFibreLit_iff [ZInQKernel.Contrib.OneProof.BuzzardXDV15.Leaf]
+  Y3Buzzard.XDV15.levelPreLitIso [ZInQKernel.Contrib.OneProof.BuzzardXDV15.Leaf]
+  Y3Buzzard.XDV15.levelPreLitIso_hom_mk [ZInQKernel.Contrib.OneProof.BuzzardXDV15.Leaf]
+  Y3Buzzard.XDV15.levelPreLitIso_inv_mk [ZInQKernel.Contrib.OneProof.BuzzardXDV15.Leaf]
+  Y3Buzzard.XDV15.levelStrLitEquiv [ZInQKernel.Contrib.OneProof.BuzzardXDV15.Leaf]
+  Y3Buzzard.XDV15.levelStrLitEquiv_apply [ZInQKernel.Contrib.OneProof.BuzzardXDV15.Leaf]
+  Y3Buzzard.XDV15.litFramesIsoMilne._proof_1 [ZInQKernel.Contrib.OneProof.BuzzardXDV15.LitFrames]
+  Y3Buzzard.XDV15.litOrbitsIsoMilne [ZInQKernel.Contrib.OneProof.BuzzardXDV15.LitFrames]
+  Y3Buzzard.XDV15.orbitsVIsoMilne [ZInQKernel.Contrib.OneProof.BuzzardXDV15.Leaf]
+  Y3Buzzard.b1Prime_of_literal [ZInQKernel.Contrib.OneProof.BuzzardXDV15]
+  Y3Buzzard.buzzardFrameRepTorsor5_of_milne [ZInQKernel.Contrib.OneProof.BuzzardFrameRepTorsor5]
+  Y3Buzzard.frameRepNS3_of [ZInQKernel.Contrib.OneProof.Y3FullThreeRepZ30.FrameRep3Card]
+  Y3Buzzard.torsionRep5_of_milne [ZInQKernel.Contrib.OneProof.Y3FullThreeRepZ30.TorsionRep]
+  Y3Buzzard.torsionRep_of_milne [ZInQKernel.Contrib.OneProof.Y3FullThreeRepZ30.TorsionRep]
+  Y3Buzzard.y3FullThreeRepZ30_of_printed_buzzard22_fsa [ZInQKernel.Contrib.OneProof.SmoothNormal.ChainFSA]
+  Y3Buzzard.y3FullThreeRepZ30_of_printed_milne5_z30_fsa [ZInQKernel.Contrib.OneProof.SmoothNormal.ChainFSA]
+  Y3Buzzard.y3FullThreeRepZ30_of_printed_min5_z30_fsa [ZInQKernel.Contrib.OneProof.SmoothNormal.ChainFSA]
+  Y3Buzzard.y3FullThreeRepZ30_of_printed_min_z30_fsa [ZInQKernel.Contrib.OneProof.SmoothNormal.ChainFSA]
+  Y3Buzzard.y3FullThreeRepZ30_of_printed_rem84_z30_fsa [ZInQKernel.Contrib.OneProof.SmoothNormal.ChainFSA]
+  Y3Buzzard.y3FullThreeRepZ30_of_printed_xdv15_fsa [ZInQKernel.Contrib.OneProof.SmoothNormal.ChainFSA]
+  Y3Buzzard.y3FullThreeRepZ30_of_printed_z30_fsa [ZInQKernel.Contrib.OneProof.SmoothNormal.ChainFSA]
