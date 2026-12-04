@@ -29,7 +29,10 @@ private theorem awayInField_injective (B : Subalgebra A F) (b : B) (hb : b ≠ 0
   apply (IsLocalization.injective_iff_map_algebraMap_eq (Submonoid.powers b)
     (awayInField B b hb).toRingHom).2
   intro x y
-  simp only [AlgHom.coe_toRingHom, awayInField_algebraMap]
+  change algebraMap B (Localization.Away b) x = algebraMap B (Localization.Away b) y ↔
+    awayInField B b hb (algebraMap B (Localization.Away b) x) =
+      awayInField B b hb (algebraMap B (Localization.Away b) y)
+  rw [awayInField_algebraMap, awayInField_algebraMap]
   have hinj : Function.Injective (algebraMap B (Localization.Away b)) :=
     IsLocalization.injective _ (Submonoid.powers_le.2 (mem_nonZeroDivisors_iff_ne_zero.2 hb))
   exact ⟨fun h => congrArg Subtype.val (hinj h),
@@ -45,7 +48,11 @@ private theorem mem_awayInField_iff (B : Subalgebra A F) (b : B) (hb : b ≠ 0) 
   · rintro ⟨n, y, hy⟩
     let t : Localization.Away b := IsLocalization.Away.invSelf b
     have ht : (b : F) * u t = 1 := by
-      simpa [u] using congrArg u (IsLocalization.Away.mul_invSelf (S := Localization.Away b) b)
+      have ht' := congrArg u (IsLocalization.Away.mul_invSelf (S := Localization.Away b) b)
+      change u (algebraMap B (Localization.Away b) b * t) = u 1 at ht'
+      rw [map_mul, map_one, show u (algebraMap B (Localization.Away b) b) = (b : F) by
+        exact awayInField_algebraMap B b hb b] at ht'
+      exact ht'
     refine ⟨algebraMap B (Localization.Away b) y * t ^ n, ?_⟩
     change u (algebraMap B (Localization.Away b) y * t ^ n) = z
     rw [map_mul, map_pow, show u (algebraMap B (Localization.Away b) y) = (y : F) by simp [u],
@@ -69,8 +76,9 @@ private theorem inv_mem_awayInField_mul (B : Subalgebra A F) (b c : B) (hb : b �
     (hc : c ≠ 0) : (b : F)⁻¹ ∈ (awayInField B (b * c) (mul_ne_zero hb hc)).range := by
   apply (mem_awayInField_iff B (b * c) (mul_ne_zero hb hc)).2
   refine ⟨1, c, ?_⟩
+  have hbF : (b : F) ≠ 0 := (map_ne_zero_iff B.val Subtype.val_injective).2 hb
   change (b : F)⁻¹ * ((b : F) * (c : F)) ^ 1 = (c : F)
-  rw [pow_one, ← mul_assoc, inv_mul_cancel₀ ((map_ne_zero_iff B.val Subtype.val_injective).2 hb), one_mul]
+  rw [pow_one, ← mul_assoc, inv_mul_cancel₀ hbF, one_mul]
 
 private theorem exists_le_awayInField (B C : Subalgebra A F) [IsFractionRing B F]
     [Algebra.FiniteType A C] : ∃ (b : B) (hb : b ≠ 0), C ≤ (awayInField B b hb).range := by
@@ -109,11 +117,15 @@ private theorem awayInField_le_of_cross_denominators (B C : Subalgebra A F)
   have hC : C ≤ H := le_awayInField C _ _
   have hcInv : (c : F)⁻¹ ∈ H := inv_mem_awayInField_mul C c y hc hy
   have hyInv : (y : F)⁻¹ ∈ H := by
-    simpa only [mul_comm y c] using inv_mem_awayInField_mul C y c hy hc
+    refine (mem_awayInField_iff C (c * y) (mul_ne_zero hc hy)).2 ⟨1, c, ?_⟩
+    have hyF : (y : F) ≠ 0 := (map_ne_zero_iff C.val Subtype.val_injective).2 hy
+    change (y : F)⁻¹ * ((c : F) * (y : F)) ^ 1 = (c : F)
+    rw [pow_one, mul_comm (c : F) (y : F), ← mul_assoc, inv_mul_cancel₀ hyF, one_mul]
   have hbInv : (b : F)⁻¹ ∈ H := by
+    have hcF : (c : F) ≠ 0 := (map_ne_zero_iff C.val Subtype.val_injective).2 hc
     have hEq : (b : F)⁻¹ = (c : F) ^ n * (y : F)⁻¹ := by
       rw [← hyEq, mul_inv_rev, ← mul_assoc,
-        mul_inv_cancel₀ (pow_ne_zero _ ((map_ne_zero_iff C.val Subtype.val_injective).2 hc)), one_mul]
+        mul_inv_cancel₀ (pow_ne_zero _ hcF), one_mul]
     rw [hEq]
     exact mul_mem (pow_mem (hC c.property) _) hyInv
   have hB : B ≤ H := hBC.trans (awayInField_le C H c hc hC hcInv)

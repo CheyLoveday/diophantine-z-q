@@ -61,7 +61,7 @@ theorem exists_regular_fibre_element {A B : Type*} [CommRing A] [IsDomain A]
     · rintro ⟨x, hx⟩
       exact ⟨r x, (hconj x).symm.trans (by rw [hx, r.apply_symm_apply])⟩
     · rintro ⟨x, rfl⟩
-      exact ⟨r.symm x, r.injective (by rw [hconj, r.apply_symm_apply, r.apply_symm_apply])⟩
+      exact ⟨r.symm x, r.injective (by simp only [hconj, r.apply_symm_apply])⟩
   have hmA : Function.Injective mA :=
     mul_left_cancel₀ ((map_ne_zero_iff _ (IsLocalization.injective (Submonoid.powers d)
       (Submonoid.powers_le.2 (mem_nonZeroDivisors_iff_ne_zero.2 hd)))).2 hg)
