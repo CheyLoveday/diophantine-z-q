@@ -730,7 +730,7 @@ ZInQ.Manuscript.PoleS12.HRankV1.RouteC.AtkinLiTwistNewform
 | ddtProp212a, serre1972Sec56a, ddtThm31ae, alThm3, tate1974Thm2: replaced by atkinLiTwistNewform (Atkin–Li, Invent. Math. 48, Thms 3.1, 3.2, Cor. 3.1) with es24 (ZInQ.Manuscript.PoleS12.HRankV1.allNNewformOfCurves_of_atkinLi) | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/435 |
 | fowlerProp27PrintCanonical: proved (ZInQ.ImagQuadClassNumber.fowlerProp27PrintCanonical_proof, from the class-number bound of cln-imq-2k and Tau Ceti ray class groups) | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/470 |
 | milneTorsionCount, milneProp207At3, milneProp207At5: proved (Y3Buzzard.Rem84.milneRem84_proof; Y3Buzzard.Prop207.milneProp207_three, milneProp207_five) | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/511 |
-| milneZeroPreservingHomLN: proved (Y3Buzzard.ZeroPreservingLN.zeroPreservingIsHomLN_proof) | proof | project | yes | #PR-ZEROPRES-FOLD |
+| milneZeroPreservingHomLN: proved (Y3Buzzard.ZeroPreservingLN.zeroPreservingIsHomLN_proof) | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/523 |
 
 
-<!-- render stamp: claims-free a486796da9fcd128, output 7fd0612a7d12f531 -->
+<!-- render stamp: claims-free 3a2ab838de1daf5c, output 528dfb5be312a565 -->
