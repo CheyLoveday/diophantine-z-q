@@ -23,9 +23,12 @@ input, but `frozenTarget` still takes `hRC` as a single hypothesis, and its coun
 hypotheses is unchanged.
 
 At 68768547a the restricted converse's record (`docs/research/hrc-one-level-ratings.md`) says that
-this reduction is not yet valid: as typed, its manuscript leaf `clrIn` is false at a base datum of
-the manuscript's kind, so the headline proves nothing there until a planned widening of that leaf's
-guard lands. Shimura's theorem is proved outright and does not depend on that fix.
+this reduction is not yet valid at the manuscript's instance. It argues, partly in Lean, that as
+typed the manuscript leaf `clrIn` is false at a base datum of the manuscript's kind, so that the
+headline proves nothing there; two premises of that argument are not yet formalized. A planned
+widening of the leaf's guard removes the obstruction found so far, and the manuscript's
+construction of the clearing source, in progress, is what would make the headline non-vacuous.
+Shimura's theorem is proved outright and depends on neither.
 
 ## The proof
 
