@@ -31,12 +31,13 @@ that replaces an older one says so, and the older line stays.
   Prop. 2.9, p. 171, the printed "lim→ Br(L)_ℓ = 0", for the Brauer groups of the fields L, is not what the argument
   proves: its only input is a class in Br(R_{L,S})_ℓ, and it proves lim→ Br(R_{L,S})_ℓ = 0, which is all the next step
   (Br(Ũ)(ℓ) = 0) uses; the auxiliary field it builds need not split a class of Br(L)_ℓ outside Br(R_{L,S})_ℓ, so the
-  printed form is not reached. The replacement reads lim→ Br(R_{L,S})_ℓ = 0. It is independent of the repair of the
-  same page in `hAll29` (L ∋ i at ℓ = 2), which is in a different sentence; the two are allowed together under the
-  per-step line of 2026-12-02. Three lenses on three model families verified it. Cited by `hAll29`
-  (docs/research/appe-one-level-ratings.md) and, for its step C, by `NekovarProp788ii` in the restricted converse's
-  records (docs/research/hrc-one-level-ratings.md). Where: rulings of the integrating AI agent under the maintainer's
-  delegation, 2026-12-04.
+  printed form is not reached. The replacement reads lim→ Br(R_{L,S})_ℓ = 0. It is independent of the L ∋ i repair of
+  the same page in `hAll29` (the entry of 2026-12-02 on ADT II.2.9 at ℓ = 2), which is in a different sentence; the
+  two are allowed together under the per-step line of 2026-12-02. Three lenses on three model families verified it.
+  Cited by `hAll29` (docs/research/appe-one-level-ratings.md) and, for its step C, by `NekovarProp788ii`, and, for its
+  Euler-characteristic count (which uses II.2.9 in degree 2), by `MilneIsogenyInvariance`, both in the restricted
+  converse's records (docs/research/hrc-one-level-ratings.md). Where: rulings of the integrating AI agent under the
+  maintainer's delegation, 2026-12-04.
 - 2026-12-04 (delegated): One-step repairs inside a read proof, applied to `hTS`. In Sen, Invent. Math. 62 (1980), the
   proof of Prop. 3 (p. 92) uses Prop. 2(d), from Tate's Driebergen Prop. 7 (τ_r − λ is invertible), which Fontaine,
   Astérisque 295, Ch. 1, the read substitute for Tate's Props. 6, 7 and 9, does not state; the input is unread, not
@@ -69,6 +70,16 @@ that replaces an older one says so, and the older line stays.
   slash sum. The two repairs are independent. Three lenses on three model families verified each. Cited by `elkik` in
   the restricted converse's records (docs/research/hrc-one-level-ratings.md). Where: rulings of the integrating AI
   agent under the maintainer's delegation, 2026-12-04.
+- 2026-12-02 (delegated): One-step repairs inside a read proof, applied to ADT II.2.9 at ℓ = 2. In the proof of Milne,
+  ADT II Prop. 2.9, p. 171, the printed "because L has no real primes" does not follow at ℓ = 2, since μ₂ ⊂ K does not
+  remove the real places. The replacement takes L ∋ i, which lies inside K_S since 2 ∈ S, so that L has no real
+  primes; at ℓ = 2 with a real place in S the Brauer-splitting step needs it. Three lenses on three model families
+  verified it, in readings that predate the rule of 2026-12-01. It is independent of the Brauer-limit repair on the
+  same page (the entry of 2026-12-04 on ADT II.2.9), which is in a different sentence. Cited by `hAll29`
+  (docs/research/appe-one-level-ratings.md); 2026-12-04: also by `MilneIsogenyInvariance` in the restricted converse's
+  records (docs/research/hrc-one-level-ratings.md), for its Euler-characteristic count, which uses II.2.9 in degree 2.
+  Where: Appendix E's record of 2026-12-02, under the maintainer's delegation; the note of 2026-12-04 is a ruling of
+  the integrating AI agent under the maintainer's delegation.
 - 2026-12-02 (delegated): One-step repairs inside a read proof, per step. The rule of 2026-12-01 applies to each printed
   step separately, whether the step rests on a justification that is not read, is given only by analogy or is wrong as
   printed: a row's basis may rest on several independent one-step repairs, each in a different printed step, each stated
