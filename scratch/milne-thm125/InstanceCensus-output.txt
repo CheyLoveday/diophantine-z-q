@@ -1,0 +1,76 @@
+vendored modules in the environment: 38; constants: 1132
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_AlgebraicGeometry_NeronSpecialFibreRestriction: 54
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_AlgebraicGeometry_RiemannForm: 21
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_EllipticCurve_TateModule: 173
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_Adic: 86
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_Residual: 39
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_ResidualEquiv: 28
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GoodReductionJacobian_RelativeGroupLawAlgPointsV2: 61
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GoodReductionJacobian_RelativeGroupLawBaseChange: 33
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_Algebra_TensorProduct_isReduced_of_perfectField_of_isReduced: 52
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_AlgebraicGeometry_GeometricallyReduced_of_isReduced_of_perfectField: 3
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_AlgebraicGeometry_Scheme_IdealSheafData_isReduced_subscheme_vanishingIdeal_and_le_ker: 14
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_AlgebraicGeometry_Smooth_exists_smoothOfRelativeDimension_of_preconnectedSpace: 5
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_AlgebraicGeometry_isIntegral_of_smooth_of_preconnectedSpace: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_AlgebraicGeometry_topologicalKrullDim_preimage_pullback_snd_eq_of_smooth_of_isConnected: 4
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_GoodReductionJacobian_AbelianSchemePropertyBundle_baseChange_of_field: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_GoodReductionJacobian_AbelianSchemePropertyBundle_forall_mem_of_isClosed_of_forall_torsion_mem: 13
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_GoodReductionJacobian_RelativeGroupLaw_eq_of_mem_irreducibleComponents_of_apply_closedPoint_mem: 57
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_GoodReductionJacobian_RelativeGroupLaw_exists_isClosedImmersion_isReduced_range_eq_of_isClosed_of_mul_mem: 98
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_GoodReductionJacobian_RelativeGroupLaw_exists_isClosedImmersion_smoothOfRelativeDimension_range_eq_connectedComponent_of_perfectField: 73
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_GoodReductionJacobian_RelativeGroupLaw_exists_isOpenImmersion_geometricallyConnected_range_eq_connectedComponent: 140
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_GoodReductionJacobian_RelativeGroupLaw_exists_isOpenImmersion_irreducibleSpace_range_eq_connectedComponent_finiteIndex: 136
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_GoodReductionJacobian_RelativeGroupLaw_natCard_torsionBy_algPoints_eq_pow_of_topologicalKrullDim_eq: 24
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_GoodReductionJacobian_RelativeGroupLaw_smooth_of_geometricallyReduced_of_locallyOfFiniteType: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_Algebra_TensorProduct_isReduced_of_perfectField_of_isReduced: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_AlgebraicGeometry_GeometricallyReduced_of_isReduced_of_perfectField: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_AlgebraicGeometry_Scheme_IdealSheafData_isReduced_subscheme_vanishingIdeal_and_le_ker: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_AlgebraicGeometry_Smooth_exists_smoothOfRelativeDimension_of_preconnectedSpace: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_AlgebraicGeometry_isIntegral_of_smooth_of_preconnectedSpace: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_AlgebraicGeometry_topologicalKrullDim_preimage_pullback_snd_eq_of_smooth_of_isConnected: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_GoodReductionJacobian_AbelianSchemePropertyBundle_baseChange_of_field: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_GoodReductionJacobian_AbelianSchemePropertyBundle_forall_mem_of_isClosed_of_forall_torsion_mem: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_eq_of_mem_irreducibleComponents_of_apply_closedPoint_mem: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_exists_isClosedImmersion_isReduced_range_eq_of_isClosed_of_mul_mem: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_exists_isClosedImmersion_smoothOfRelativeDimension_range_eq_connectedComponent_of_perfectField: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_exists_isOpenImmersion_geometricallyConnected_range_eq_connectedComponent: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_exists_isOpenImmersion_irreducibleSpace_range_eq_connectedComponent_finiteIndex: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_natCard_torsionBy_algPoints_eq_pow_of_topologicalKrullDim_eq: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_smooth_of_geometricallyReduced_of_locallyOfFiniteType: 1
+instances declared by vendored modules: 16
+  GaloisRepAdic.Equiv._sizeOf_inst [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_Adic]: class SizeOf, priority some (1000), DATA; argument heads: [GaloisRepAdic.Equiv [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_Adic]]
+  GaloisRepAdic._sizeOf_inst [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_Adic]: class SizeOf, priority some (1000), DATA; argument heads: [GaloisRepAdic [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_Adic]]
+  GaloisRepAdic.instAddCommGroup [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_Adic]: class AddCommGroup, priority some (1000), DATA; argument heads: [GaloisRepAdic.V [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_Adic]]
+  GaloisRepAdic.instFinite [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_Adic]: class Module.Finite, priority some (1000), Prop; argument heads: [GaloisRepAdic.V [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_Adic],
+ CommSemiring.toSemiring [Mathlib.Algebra.Ring.Defs],
+ AddCommGroup.toAddCommMonoid [Mathlib.Algebra.Group.Defs],
+ GaloisRepAdic.instModule [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_Adic]]
+  GaloisRepAdic.instFree [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_Adic]: class Module.Free, priority some (1000), Prop; argument heads: [GaloisRepAdic.V [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_Adic],
+ CommSemiring.toSemiring [Mathlib.Algebra.Ring.Defs],
+ AddCommGroup.toAddCommMonoid [Mathlib.Algebra.Group.Defs],
+ GaloisRepAdic.instModule [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_Adic]]
+  GaloisRepAdic.instModule [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_Adic]: class Module, priority some (1000), DATA; argument heads: [GaloisRepAdic.V [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_Adic],
+ CommSemiring.toSemiring [Mathlib.Algebra.Ring.Defs],
+ AddCommGroup.toAddCommMonoid [Mathlib.Algebra.Group.Defs]]
+  GoodReductionJacobian.RelativeGroupLaw.AlgPoints.instAddCommGroup [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GoodReductionJacobian_RelativeGroupLawAlgPointsV2]: class AddCommGroup, priority some (1000), DATA; argument heads: [GoodReductionJacobian.RelativeGroupLaw.AlgPoints [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GoodReductionJacobian_RelativeGroupLawAlgPointsV2]]
+  GoodReductionJacobian.RelativeGroupLaw.AlgPoints.instDistribMulAction [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GoodReductionJacobian_RelativeGroupLawAlgPointsV2]: class DistribMulAction, priority some (1000), DATA; argument heads: [AlgEquiv [Mathlib.Algebra.Algebra.Equiv],
+ GoodReductionJacobian.RelativeGroupLaw.AlgPoints [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GoodReductionJacobian_RelativeGroupLawAlgPointsV2],
+ DivInvMonoid.toMonoid [Mathlib.Algebra.Group.DivInvMonoid],
+ SubNegMonoid.toAddMonoid [Mathlib.Algebra.Group.DivInvMonoid]]
+  GoodReductionJacobian.RelativeGroupLaw.AlgPoints.instInhabited [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GoodReductionJacobian_RelativeGroupLawAlgPointsV2]: class Inhabited, priority some (1000), DATA; argument heads: [GoodReductionJacobian.RelativeGroupLaw.AlgPoints [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GoodReductionJacobian_RelativeGroupLawAlgPointsV2]]
+  ResidualGaloisRep.Equiv._sizeOf_inst [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_ResidualEquiv]: class SizeOf, priority some (1000), DATA; argument heads: [ResidualGaloisRep.Equiv [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_ResidualEquiv]]
+  ResidualGaloisRep._sizeOf_inst [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_Residual]: class SizeOf, priority some (1000), DATA; argument heads: [ResidualGaloisRep [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_Residual]]
+  ResidualGaloisRep.instAddCommGroup [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_Residual]: class AddCommGroup, priority some (1000), DATA; argument heads: [ResidualGaloisRep.V [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_Residual]]
+  ResidualGaloisRep.instModule [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_Residual]: class Module, priority some (1000), DATA; argument heads: [ResidualGaloisRep.V [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_Residual],
+ CommSemiring.toSemiring [Mathlib.Algebra.Ring.Defs],
+ AddCommGroup.toAddCommMonoid [Mathlib.Algebra.Group.Defs]]
+  ResidualGaloisRep.instModuleFinite [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_Residual]: class Module.Finite, priority some (1000), Prop; argument heads: [ResidualGaloisRep.V [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_Residual],
+ CommSemiring.toSemiring [Mathlib.Algebra.Ring.Defs],
+ AddCommGroup.toAddCommMonoid [Mathlib.Algebra.Group.Defs],
+ ResidualGaloisRep.instModule [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GaloisRep_Residual]]
+  TateModule.instModule [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_EllipticCurve_TateModule]: class Module, priority some (1000), DATA; argument heads: [PadicInt [Mathlib.NumberTheory.Padics.PadicIntegers],
+ Subtype [Init.Prelude],
+ CommSemiring.toSemiring [Mathlib.Algebra.Ring.Defs],
+ AddSubmonoidClass.toAddCommMonoid [Mathlib.Algebra.Group.Submonoid.Defs]]
+  TateModule.instSMul [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_EllipticCurve_TateModule]: class SMul, priority some (1000), DATA; argument heads: [PadicInt [Mathlib.NumberTheory.Padics.PadicIntegers],
+ Subtype [Init.Prelude]]
