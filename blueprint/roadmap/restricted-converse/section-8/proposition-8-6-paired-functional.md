@@ -33,9 +33,11 @@ rule, and two homotopy inverses differ by a homotopy, which changes $\lambda_z$ 
 
 ## Lean
 
-The reduction of Theorem 5.3 does not use the main theorem of this page: the functional
+The reduction of Theorem 5.3 does not use the main theorem of this page, `pairedFunctionalSelmer_proof`:
+the functional
 $\operatorname{PD}(-,\psi(cz))$ is proved closed directly (`baseLam_closed`) for [Lemma
-8.11](lemma-8-11-base-zero.md). It reaches the height-one theorem: in `rcSteps_of_leaves`,
+8.11](lemma-8-11-base-zero.md). It reaches the height-one theorem, `pairedFunctionalHeightOne_proof`:
+in `rcSteps_of_leaves`,
 `primRegularityInputs_of_HPK` builds regularity inputs, which `heightOneTarget_of_inputs` consumes (for
 `RCSteps.height_one` and again inside `baseZeroTarget_of_LF`), and their terminal step is
 `regularAtPrime_of_terminalPairedFunctional`, which applies the height-one theorem. At the level of

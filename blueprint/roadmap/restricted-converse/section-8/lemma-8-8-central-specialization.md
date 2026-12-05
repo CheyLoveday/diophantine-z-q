@@ -11,7 +11,7 @@ generated cohomology:
   it is derived separately from statements of Milne and Nekovář (PRINT and GLUE), which are not inputs
   of the reduction of Theorem 5.3;
 - point data: the fixed multiplier $L\ne0$, the point $P$, a free generator of the
-  rank-one lattice with $P\equiv n_P\cdot{\rm gen}$ modulo torsion and $v_2n_P=j$, the Kummer map carrying
+  rank-one lattice with $P\equiv n_P\cdot{\rm gen}$ modulo torsion, $n_P\ne0$ and $v_2n_P=j$, the Kummer map carrying
   the generator to a generator of the free line of $H^1(C_K)$ (GLUE: the Kummer sequence with finite Ш),
   and an involutive conjugate-dual transport $c_K$. In the cited theorems $\kappa$ is any additive map
   carrying the generator to a generator of the free line.

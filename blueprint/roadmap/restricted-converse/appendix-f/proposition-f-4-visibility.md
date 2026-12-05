@@ -11,9 +11,10 @@ admissible $D$ (named inputs, not proved):
   $k\le\min(M_\theta,\,j_{\rm gen}(D)-C)$;
 - the torsion clause: if $D$ is not a simple zero, $2^{M_\theta}\mid\lambda_\theta(D)$.
 
-Then, with $C_{\rm det}=C$, at every stage and admissible $D$: if $D$ is a simple zero,
-$v_2a_\theta(D)\ge\min\{M_\theta,\,j_{\rm gen}(D)-C_{\rm det}\}$; if not, $v_2a_\theta(D)\ge M_\theta$;
-and
+Then at every stage and admissible $D$: if $D$ is a simple zero,
+$v_2a_\theta(D)\ge\min\{M_\theta,\,j_{\rm gen}(D)-C\}$; if not, $v_2a_\theta(D)\ge M_\theta$; and there
+is a constant $C_{\rm det}$, independent of the stage and of $D$, such that at every stage and
+admissible $D$
 $$v_2a_\theta(D)<M_\theta\ \Longrightarrow\ \operatorname{ord}_{s=1}L(E^{(D)},s)=1,\quad
 j_{\rm gen}(D)\le v_2a_\theta(D)+C_{\rm det}.\tag{O.8}$$
 

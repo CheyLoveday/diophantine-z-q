@@ -30,9 +30,10 @@ $\omega(hk')=\omega(h)+\omega(k')$.
 
 ## Lean
 
-Hoffstein–Luo, the twist sign and modularity are the hypothesis `Prints.bcdt`. In the reduction of
-Theorem 5.3 the proposition is used in its target form over the interface data. The theorem that gives
-that form has further hypotheses: the Kummer sequence in rank zero (`KummerCorankZero`), the existence
+Hoffstein–Luo, the twist sign and modularity are the hypotheses `HoffsteinLuo`, `BFHTwistSign` and
+`BCDTThmA` (the last is `Prints.bcdt`). In the reduction of Theorem 5.3 the proposition is used in its
+target form `F3Target` over the interface data. The theorem that gives that form, `f3Target_of`, has
+further hypotheses: the Kummer sequence in rank zero (`KummerCorankZero`), the existence
 of root numbers (`RootNumberExists`), the normalization of $L_*$ (`LstarTarget`), the support and
 prepared-filter specifications (`SupportSpec`, `PreparedSpec`), the auxiliary factor (`AuxFactor`) and
 (3.3b) (`EvenUpper33b`). The manuscript prepares a seed for every total type; the Lean development asks
