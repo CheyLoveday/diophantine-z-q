@@ -15,8 +15,8 @@ differentiability of holomorphic maps of several variables (`Holomorphic.lean`),
 at the stalks (`Conormal.lean`). The directory and the umbrella module contain no `sorry` and
 declare no `axiom`.
 
-At ef9db7fa5 the lattice `ZInQ.HeightDict.printedDetLattice` enters statements that are still open:
-two fields of the bundle `HDec.HSyn.OpenResearchLeaves89` (`ZInQKernel/OneProof/H/TailZ118.lean`),
+At 583a46e94 the lattice `ZInQ.HeightDict.printedDetLattice` enters statements that are still open:
+two fields of the bundle `HDec.HSyn.OpenResearchLeaves90` (`ZInQKernel/OneProof/H/TailZ119.lean`),
 which is the type of the hypothesis `r` of `ZInQ.OneProof.frozenTarget`
 (`ZInQKernel/OneProof/Main.lean`), are stated over a height built on it (last section).
 
@@ -88,10 +88,10 @@ Namespace `ZInQ.HeightDict` unless stated otherwise.
 | `Conormal.lean` | `ZInQKernel.Contrib.HeightBC.OmegaBC` | `theta`, `theta'`, `printedOmegaAt`, `omegaAt_map`, `theta_injective`, `omega_map`, `printedOmega`, `printedOmega_eq` |
 | `../HeightDictionary.lean` (umbrella) | `ZInQKernel.OneProof.H.TailZ4` and the three files above | `anBorel`, `coordMap`, `IsNormalizedBy`, `IsFaltingsMetricSq`, `printedDetLattice`, `IsPrintedStableHeight`, the dictionary theorems, the four printed Props and the kernel rows from them |
 
-Modules outside the directory that import it: `HeightModelM2/GlobalSections.lean` and
-`HeightModelM3/Theta.lean` import `Conormal.lean` (`Theta.lean` adds
-`ZInQ.HeightModelM3.theta_surjective`); `HeightModelM2/GlobalDet.lean`, `JavanpeykarFix/Basic.lean`
-and `PrintedStableHeight.lean` import the umbrella module.
+Modules under `ZInQKernel/` outside the directory that import it:
+`HeightModelM2/GlobalSections.lean` and `HeightModelM3/Theta.lean` import `Conormal.lean`
+(`Theta.lean` adds `ZInQ.HeightModelM3.theta_surjective`); `HeightModelM2/GlobalDet.lean`,
+`JavanpeykarFix/Basic.lean` and `PrintedStableHeight.lean` import the umbrella module.
 
 ## Assumptions, leaves and readings
 
@@ -127,12 +127,16 @@ and `PrintedStableHeight.lean` import the umbrella module.
   `gaudronRemondThm14` and added `bostLowerBoundPrinted` and `gaudronRemondThm14Printed`, typed by
   the `ZInQ.HeightFix` Props rather than this directory's; `TailZ68.lean` removed those two and
   added `bostLowerBoundAn` and `gaudronRemondThm14An`. Later, `TailZ108.lean` added
-  `gaudronRemondThm14GR1` and `TailZ117.lean` added `gaudronRemondDuke163Bost`. No module under
-  `ZInQKernel/OneProof/` names a `ZInQ.HeightDict` declaration. At ef9db7fa5, `Main.lean` imports
-  `H/TailZ118.lean`, and its import closure contains this directory through
+  `gaudronRemondThm14GR1` and `TailZ117.lean` added `gaudronRemondDuke163Bost`; `TailZ119.lean`,
+  with its copy chain `H/AbProjChain.lean`, removed `egaIV1757SmoothNormal` and
+  `raynaudLNM119Normal` and changed no height field. At 583a46e94, no module under
+  `ZInQKernel/OneProof/` names a `ZInQ.HeightDict` declaration, `Main.lean` imports
+  `H/TailZ119.lean`, and its import closure contains this directory through
   `PrintedStableHeight.lean` and `JavanpeykarFix/Basic.lean` (whose
-  `JavanpeykarFix.javanpeykarBound_of_map` uses `isPrintedStableHeight_of`). At ef9db7fa5, the
-  fields `gaudronRemondThm14GR1` and `gaudronRemondDuke163Bost` of `OpenResearchLeaves89` are
+  `JavanpeykarFix.javanpeykarBound_of_map` uses `isPrintedStableHeight_of`). The first generation
+  whose import closure contains it is `H/TailZ61.lean`, through `PrintedStableHeight.lean`;
+  `H/TailZ62.lean` imports `JavanpeykarRebase.lean`, which reaches both. At 583a46e94, the fields
+  `gaudronRemondThm14GR1` and `gaudronRemondDuke163Bost` of `OpenResearchLeaves90` are
   stated over `ZInQ.HeightModelM.IsGR1StableHeightOriginal` (`HeightModelM/GR1Height.lean`; see
   `HeightModelM/README.md`), whose lattice is `printedDetLattice` and whose metric
   `ZInQ.R3Residual.IsAnMetricSq` (`AnalyticStableHeight.lean`) is defined on `anBorel`; its field
