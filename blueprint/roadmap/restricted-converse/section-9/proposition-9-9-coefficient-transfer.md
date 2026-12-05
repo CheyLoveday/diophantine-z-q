@@ -15,21 +15,21 @@ $\widetilde u_0(0)=0$, against the bound $v_2\widetilde u_x(0)\le B$ at the nonz
 $L(E^{(k)},1)\ne0$ and $L(E/K,s)=L(E,s)L(E^{(k)},s)$, $E$ has analytic rank one. In Lean that conclusion
 is the last step of [the reduction](../reduction.md).
 
-`missingAddressNode` uses the pole bound only at the one precision $M$ and gets
+The theorem uses the pole bound only at the one precision $M$ and gets
 $\widetilde u_x\in\Lambda[1/2]$ from the bounded denominators; it states the first inequality of (5.11) in
 norm form, $|\widetilde u_x(0)-\widetilde u_0(0)|_2\le2^{2c-M}$, and leaves $M-2c>B$ to
-`missingAddressNode_gt`, as arithmetic. `coefficient_transfer` states (5.11), both inequalities, from
+a separate arithmetic lemma. A second form states (5.11), both inequalities, from
 (5.9) at every precision, regularity and (5.10).
 
-The per-address step is `difference_estimate`. Assume, as hypotheses of that theorem, at the base and at
+The per-address step is a separate theorem. Assume, as its hypotheses, at the base and at
 one address $x$: the identities $f_0\widetilde u_0=d_0$ (in degree zero) and $f_x\widetilde u_x=d_x$ as
 convergent convolutions; $f_0\in\Lambda$ with $f_0(0)\ne0$ of valuation $c<M$; $\widetilde u_x\in\Lambda[1/2]$;
 every negative coefficient of $f_x$ divisible by $2^M$; and the constant coefficients of $f_x$ and $d_x$
 congruent modulo $2^M$ to those of $f_0$ and $d_0$. Then it gives the first inequality of (5.11) in norm
 form. The proof of this proposition supplies these hypotheses at the missing address.
 
-The reduction of Theorem 5.3 takes this statement from the theorem `missingAddressNode`, which uses
-`difference_estimate`; its last step compares $M-2c$ with $B$ directly, without `missingAddressNode_gt`.
+The reduction of Theorem 5.3 takes this statement from the theorem, which uses the per-address step;
+its last step compares $M-2c$ with $B$ directly, without the arithmetic lemma.
 
 **Proof sketch.** For a coefficient of an element of $\mathscr O[G]$, the bit of index $j\ge1$ of its sign
 values has Boolean degree at most $2^{j-1}$, so $q$ congruences modulo $2^M$ have total Boolean degree at

@@ -1,6 +1,6 @@
 # (E.8): the central calibration of the even scalar
 
-Assume the data of one corank-zero constituent with nonzero central value (`ConstituentOutput`, the
+Assume the data of one corank-zero constituent with nonzero central value (the
 manuscript's own steps with standard readings, not proved): the exact sequences of
 [(E.7)](equation-e7-central-valuation.md); the formula (K3) for the retained class
 $z=F_E(Z_F)_h$, with the smoothing and old-support factors absorbed,
@@ -22,8 +22,7 @@ cancel against (K3), each active prime contributes $2$, and what remains is boun
 constants. The number of active good primes differs from $\omega(h)$ by at most $\omega(N)$.
 
 The Lean proof of [Proposition 7.2](../section-7/proposition-7-2-even-scalar.md) uses this theorem for
-the central clause of (3.2). In the Lean proof of Theorem 5.3 it is not used: (3.2) enters as a clause
-of the field `PreLeaves.even_upper` of [the remaining hypotheses](../remaining-hypotheses.md).
+the central clause of (3.2). In the Lean proof of Theorem 5.3 it is not used.
 
 ## Depends on
 

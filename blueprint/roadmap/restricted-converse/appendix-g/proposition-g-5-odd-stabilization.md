@@ -18,20 +18,24 @@ stage symbols take on a set in $\mathcal U$. No stage common to all cutoffs is c
 
 The Lean statement fixes one finite alphabet for all stages. The manuscript first stabilizes the
 abstract type of the bounded label groups and their projections on a set in $\mathcal U$, a pigeonhole
-step that the Lean proves separately (`label_type_stabilizes`). The common alphabet with the
+step that the Lean proves separately. The common alphabet with the
 stationary tests of $k$, and the statement that $\delta_o$ does not change, are not part of the Lean
 statement.
 
 The reduction of Theorem 5.3 takes the intrinsic odd symbol, its rules and its common stages from
-`odd_stabilization`, applied to the stage symbols of the odd source in
-`addressPackageZeroTotal_of_staged`; the rules of the stage symbols come from the odd models in the field
-`PostLeaves.address` of [the remaining hypotheses](../remaining-hypotheses.md).
+this theorem, applied to the stage symbols of the odd source; the rules of the stage symbols come from
+the odd models.
 
 **Proof sketch.** For a cutoff $W$, the typed graphs with at most $W+1$ vertices have finitely many
 normal forms, so there are finitely many tables, and one of them occurs on a set in $\mathcal U$; on
 valid stages graph dependence makes the table determine the symbol on every graph of the cutoff. The
 tables of two cutoffs agree on the intersection of their sets, so the limit symbol extends each of
 them. A rule instance involves finitely many graphs and holds at the cutoff of their size.
+
+## Lean
+
+The pigeonhole step on the label types is `label_type_stabilizes`. The reduction applies this theorem
+in `addressPackageZeroTotal_of_staged`.
 
 ## Depends on
 

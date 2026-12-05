@@ -44,11 +44,14 @@ jobs:
           set -o pipefail
           lake build 2>&1 | tee build.log
 
+      # The default target does not import OneProof.Main, so build it before asking for its axioms.
       - name: Report sorries and axioms of the main theorem
         if: success()
         run: |
+          set -o pipefail
+          lake build ZInQKernel.OneProof.Main 2>&1 | tail -n 5
           cat > Report.lean <<'LEAN'
-          import ZInQKernel
-          #print axioms ZInQ.exists_bounded_integer_polynomial_defining_integers_of
+          import ZInQKernel.OneProof.Main
+          #print axioms ZInQ.OneProof.frozenTarget
           LEAN
           lake env lean Report.lean

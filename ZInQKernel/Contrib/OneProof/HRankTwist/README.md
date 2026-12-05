@@ -1,34 +1,59 @@
 # HRankTwist: the printed rows behind the rank-one point, and unramified characters
 
-This directory states, as Lean propositions, the printed theorems from which the chain obtains a
-point of infinite order on each curve `E_ℓ` of analytic rank one, and proves a few results around
-them. Nothing here asserts a row. At ef9db7fa5, seven of these rows are arguments of
-`ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`), outside the H bundles:
-`bcdtThmAPrinted`, `gzThm73NonTorsionAtLevel`, `ddtProp212a`, `serre1972Sec56a`, `ddtThm31ae`,
-`alThm3` and `tate1974Thm2`. An eighth, `Local.Serre1972Sec41Rem2`, is proved from
-`Local.TateThm2` by `ZInQ.SerreTate.TraceB.traceB_serre1972Sec41Rem2_of_tateThm2`
-(`ZInQKernel/Contrib/OneProof/SerreTate/TraceOfTate.lean`). `frozenTarget` passes the eight, with
-its hypotheses `hRC` and `hCT` and with `r.carayolThmAFrob`, to
-`ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV`
+This directory states, as Lean propositions, the printed theorems from which the rank route of
+`ZInQKernel/Contrib/OneProof/HRankV1/` obtains a point of infinite order on each curve `E_ℓ` of
+analytic rank one, and proves a few results around them. Nothing here asserts a row.
+
+At f8285faa2, `ZInQKernel/OneProof/Main.lean` imports `ZInQKernel/OneProof/H/TailZ119.lean`, and
+`ZInQ.OneProof.frozenTarget` takes the H bundles `r : HDec.HSyn.OpenResearchLeaves90`,
+`t : HDec.HSyn.OpenTextbookLeaves18` and `l : HDec.HSyn.OpenAddedLeaves31`, then
+`hRC : ZInQ.Manuscript.SelmerTwoPower.RestrictedConverseGenuine`,
+`hCT : ZInQ.Manuscript.SelmerTwoPower.CasselsIVThm11Elliptic`,
+`es24 : ZInQ.Manuscript.PoleS12.HRankV1.ES24`,
+`gzThm73NonTorsionAtLevel : ZInQ.Manuscript.PoleS12.HRankTwist.GZThm73NonTorsionAtLevel` and
+`atkinLiTwistNewform : ZInQ.Manuscript.PoleS12.HRankV1.RouteC.AtkinLiTwistNewform`. It gets
+`ZInQ.SixContactMin` from `HDec.HSyn.sixContactMin_of_open112 r t l`, and pole completeness from
+`ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV_cplus` applied to `es24`,
+`gzThm73NonTorsionAtLevel`, `atkinLiTwistNewform`, `hRC` and `hCT`
+(`ZInQKernel/Contrib/OneProof/HRankV1/RouteC/FoldCplus.lean`). Of the rows stated here, only
+`GZThm73NonTorsionAtLevel` (R1, `Prints.lean`) is an argument of `frozenTarget` at f8285faa2, and
+`docs/one-proof/OPEN.md` lists it there. The newform it is applied to comes from `ES24` (Ligozat's
+newform of level 24, `HRankV1/RouteC/ES24.lean`) and `AtkinLiTwistNewform` (Atkin–Li's theorem on
+twists of newforms, `HRankV1/RouteC/AtkinLiRow.lean`), both stated outside this directory. At
+f8285faa2 none of the rows is a field of a `ZInQKernel/OneProof/H/TailZ<N>.lean` bundle.
+
+Eight of these rows replaced the root argument `hRank` (Silverman's rank-one forward implication)
+in 8fa746089. `ZInQ.SerreTate.TraceB.traceB_serre1972Sec41Rem2_of_tateThm2`
+(`ZInQKernel/Contrib/OneProof/SerreTate/TraceOfTate.lean`, added in a89bafe9a) proves
+`Local.Serre1972Sec41Rem2` from `Local.TateThm2`, and ed275e0e6 used it to drop the root argument
+`serre1972Sec41Rem2Trace` of `frozenTarget`. At ef9db7fa5, seven of these rows were arguments of
+`frozenTarget`, outside the H bundles: `bcdtThmAPrinted`, `gzThm73NonTorsionAtLevel`,
+`ddtProp212a`, `serre1972Sec56a`, `ddtThm31ae`, `alThm3` and `tate1974Thm2`. `frozenTarget` passed
+the seven, `Serre1972Sec41Rem2` obtained from `TateThm2`, its hypotheses `hRC` and `hCT`, and
+`r.carayolThmAFrob` to `ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV`
 (`ZInQKernel/Contrib/OneProof/CasselsIV/RowsFold.lean`), which proves
-`ZInQ.Manuscript.PoleCompleteness` from those eleven inputs. Here `r` is the research bundle
-`HDec.HSyn.OpenResearchLeaves89` (`ZInQKernel/OneProof/H/TailZ118.lean`); its field
-`carayolThmAFrob` was added by `ZInQKernel/OneProof/H/TailZ83.lean`, and no generation up to
-`TailZ118`, the generation `Main.lean` imports at ef9db7fa5, removes it. The eight rows replaced
-the root argument `hRank` (Silverman's rank-one forward implication) in 8fa746089, and ed275e0e6
-proved `Serre1972Sec41Rem2` from `TateThm2`. None of the rows is a field of a
-`ZInQKernel/OneProof/H/TailZ<N>.lean` bundle. `docs/one-proof/OPEN.md` lists the seven at
-ef9db7fa5.
+`ZInQ.Manuscript.PoleCompleteness` from those eleven inputs. There `r` was the research bundle
+`HDec.HSyn.OpenResearchLeaves89` (`ZInQKernel/OneProof/H/TailZ118.lean`, the generation `Main.lean`
+imported at ef9db7fa5); its field `carayolThmAFrob` was added by
+`ZInQKernel/OneProof/H/TailZ83.lean`, and no generation up to `TailZ118` removes it. Commit
+0674ca289 replaced the argument `bcdtThmAPrinted` by `es24`, through
+`HRankV1.poleCompleteness_of_rows_casselsIV_es24` (`HRankV1/RouteC/Fold.lean`), and 0d68861f8
+replaced `ddtProp212a`, `serre1972Sec56a`, `ddtThm31ae`, `alThm3` and `tate1974Thm2` by
+`atkinLiTwistNewform`, through `HRankV1.poleCompleteness_of_rows_casselsIV_cplus`. So at
+f8285faa2 `BCDT.BCDTThmAPrinted`, the rows of `LocalPrints.lean` and the trace theorem are not
+on the route of `frozenTarget`: Ligozat's newform and Atkin–Li's twist row replaced them.
 
 Namespaces: `ZInQ.Manuscript.PoleS12.HRankTwist` (file `Prints.lean`) with the sub-namespaces
 `BCDT`, `Local`, `UnramSign`, `UnramChar`, `UnramCharLim`, `LocalChi`, `LocalChiFinite` and
-`LocalChiGeneral`; `BCDTCuspBound.lean` is in `ZInQ.BCDTCuspBound`. The directory has no umbrella
-module, its sources contain no `sorry`, and they declare no `axiom`.
+`LocalChiGeneral`; `BCDTCuspBound.lean` is in `ZInQ.BCDTCuspBound` and `SplitTateHypotheses.lean`
+in `ZInQ.HRankTwist.SplitTate`. The directory has no umbrella module, its sources contain no
+`sorry`, and they declare no `axiom`.
 
 ## The rows (propositions, asserted by nothing here)
 
 Each docstring quotes the print with its locator and lists the reading steps a reader has to
-accept. The last column gives the name of the `frozenTarget` hypothesis at ef9db7fa5.
+accept. The last column gives the name of the `frozenTarget` hypothesis at ef9db7fa5; at
+f8285faa2 only `gzThm73NonTorsionAtLevel` is one.
 
 | Lean name | Print | Statement in words | Argument of `frozenTarget` |
 |---|---|---|---|
@@ -61,6 +86,14 @@ with byte-identical bodies, in a module that imports only Mathlib and Tau Ceti.
   holomorphic `f`, invariant in weight `k > 0` under a subgroup `Γ` of `GL(2, ℝ)` and satisfying
   that bound, is the underlying function of some `F : CuspForm Γ k`. So a cusp form of weight
   `k > 0` in the sense printed in BCDT (p. 1) is one in Mathlib's sense.
+* `SplitTate.isSquare_neg_c₄_div_c₆_and_one_lt_norm_j_of_hasSplitMultiplicativeReduction`: for a
+  prime `p` with `p ≠ 2` and an elliptic `W` over `ℚ_[p]` with
+  `W.HasSplitMultiplicativeReduction ℤ_[p]`, `-c₄ / c₆` is a square in `ℚ_[p]` and `1 < ‖j‖`
+  (hypotheses (iii) and (ii) of Roquette's criterion for a Tate curve).
+  `SplitTate.isSquare_neg_c₄_div_c₆_and_one_lt_norm_j_of_baseChange` is the same statement for an
+  elliptic `E / ℚ` whose base change to `ℚ_[p]` has split multiplicative reduction, and
+  `SplitTate.hasSplit_El` checks that hypothesis at `p = 3` for `E_l : y² = x (x - l) (x + 3 l)`
+  with `l ≡ 2 (mod 3)`.
 * Unramified characters of `G = Gal(ℚ̄_p/ℚ_p)` (`PadicAlgCl p`, Krull topology). Call `σ`
   residually trivial if `‖σ x − x‖ < 1` for `‖x‖ ≤ 1`, and a residual Frobenius if
   `‖σ x − x^p‖ < 1` for `‖x‖ ≤ 1`. Each result gives a continuous homomorphism `χ`, `1` at every
@@ -73,8 +106,9 @@ with byte-identical bodies, in a module that imports only Mathlib and Tau Ceti.
     with `UnramChar.expo` read off the residue action `UnramChar.resAction`);
   * `UnramCharLim.exists_unramifiedChar_of_norm_eq_one`: `u ∈ ℚ̄_ℓ` with `‖u‖ = 1`, any prime `ℓ`
     (`χ` a limit of finite-order characters).
-* `UnramCharLim.norm_algebraMap_eq_one_of_forall_norm_eq_sqrt`: for `ℓ ≠ p`, an algebraic integer
-  `a` with `|ι a| = √p` at every complex embedding `ι` has `‖ιL a‖ = 1` for every `ιL : ℚ̄ → ℚ̄_ℓ`.
+* `UnramCharLim.norm_algebraMap_eq_one_of_forall_norm_eq_sqrt`: for primes `ℓ ≠ p`, an algebraic
+  integer `a` with `|ι a| = √p` at every complex embedding `ι` has `‖ιL a‖ = 1` for every
+  `ιL : ℚ̄ → ℚ̄_ℓ`.
 * The existence clause of `DDTThm31ae` (e) (a continuous `χ : G_{ℚ_p} → ℚ̄_ℓ^×`, trivial on
   `LadicCond.inertiaSet`, with `χ(σ) = ιL(α_p)` at every `IsLocalArithFrob` element), for the
   row's data `f`, `ιL`, `α` (and, where stated, `ιC` with `ιC(α_n) = a_n(f)`):
@@ -102,46 +136,73 @@ with byte-identical bodies, in a module that imports only Mathlib and Tau Ceti.
 | `LocalChi.lean` | `LocalPrints`, `UnramifiedSign` | `DDTThm127bAt`; the clause of `DDTThm31ae` (e) for `a_p = ±1` (trivial nebentypus) |
 | `LocalChiFinite.lean` | `LocalChi`, `UnramifiedChar` | the clause when `p` is prime to the conductor of `ψ` |
 | `LocalChiGeneral.lean` | `LocalChiFinite`, `UnramifiedCharLim` | `DDTThm127cAt`, `DDTCoeffIntegralAt`; the clause in both cases |
+| `SplitTateHypotheses.lean` | none (Mathlib only) | `sq_c₄_two_mul_add_a₁`, `norm_c₆_eq_one_and_exists_sq`; Roquette's hypotheses (ii) and (iii) from split multiplicative reduction at odd `p`; `isMinimal_of_valuation_c₄_eq_one`, `hasSplit_of_integral`; the check at `E_l`, `p = 3` (`Vl`, `El`, `hasSplit_El`, `El_isElliptic`) |
 
 ## How the chain reads it
 
-At ef9db7fa5, `ZInQKernel/OneProof/Main.lean` imports, among other modules, `HRankV1.Assembly`,
-`SerreTate.TraceOfTate` and `CasselsIV.RowsFold`. `HRankV1.Assembly` imports, among other
-modules, `HRankV1.Skeleton` and `ZInQKernel/Contrib/OneProof/HRankV1/NewformOfBCDT.lean`.
-`Skeleton` imports `ZInQKernel/Contrib/OneProof/HRankV1/Interfaces.lean`, which imports
-`LocalPrints` (hence `Prints`). `NewformOfBCDT.lean` imports `Interfaces` and `BCDTPrint`, and
-proves `ZInQ.Manuscript.PoleS12.HRankV1.newformOfBCDT_holds` from `BCDT.BCDTThmAPrinted`, with
-`HRankV1.bcdtThmAPrinted_original` identifying the copy with the original statement by unfolding.
-`ZInQKernel/Contrib/OneProof/SerreTate/TraceOfTate.lean` imports `LocalPrints` and proves
-`Serre1972Sec41Rem2` from `TateThm2`.
+At f8285faa2, `ZInQKernel/OneProof/Main.lean` imports, among other modules, `HRankV1.Assembly`,
+`SerreTate.TraceOfTate`, `CasselsIV.RowsFold`, `HRankV1.RouteC.Fold` and
+`HRankV1.RouteC.FoldCplus`. `HRankV1.Assembly` imports, among other modules, `HRankV1.Skeleton`
+and `ZInQKernel/Contrib/OneProof/HRankV1/NewformOfBCDT.lean`. `Skeleton` imports
+`ZInQKernel/Contrib/OneProof/HRankV1/Interfaces.lean`, which imports `LocalPrints` (hence
+`Prints`). `NewformOfBCDT.lean` imports `Interfaces`, `BCDTPrint` and
+`RC53Assist.BCDTPrint.Descent`, and proves `ZInQ.Manuscript.PoleS12.HRankV1.newformOfBCDT_holds`
+from `BCDT.BCDTThmAPrinted`, with `HRankV1.bcdtThmAPrinted_original` identifying the copy with the
+original statement by unfolding. `ZInQKernel/Contrib/OneProof/SerreTate/TraceOfTate.lean` imports
+`LocalPrints` and proves `Serre1972Sec41Rem2` from `TateThm2`. `FoldCplus` imports
+`HRankV1.RouteC.AtkinLiRow` (which reaches `Interfaces` through `HRankV1.RouteC.ES24`),
+`HRankV1.RouteC.Twists` and `CasselsIV.RowsFold`.
 
-The complete list of modules outside this directory that import one of its files, at ef9db7fa5:
-`HRankV1/Interfaces.lean` and `SerreTate/TraceOfTate.lean` (import `LocalPrints`),
-`HRankV1/NewformOfBCDT.lean` (imports `BCDTPrint`) and `ZInQKernel/Contrib/AllContrib.lean`
-(imports all ten). So the other seven files (`BCDTCuspBound`, `UnramifiedSign`, `UnramifiedChar`,
-`UnramifiedCharLim`, `LocalChi`, `LocalChiFinite`, `LocalChiGeneral`) are imported outside this
-directory only by `AllContrib.lean`. `frozenTarget` takes `ddtThm31ae` whole, so the chain does
-not use `LocalChiGeneral.DDTThm31ae_existsChi_forall`.
+So `Main.lean`'s imports reach `Prints`, `LocalPrints` and `BCDTPrint`, but at f8285faa2 the
+route of `frozenTarget` to pole completeness takes, of the rows stated here, only
+`GZThm73NonTorsionAtLevel`: `poleCompleteness_of_rows_casselsIV_cplus` passes it, through
+`HRankV1.poleCompleteness_of_allN_casselsIV` and `HRankV1.hRankV1Target_of_rows_allN`, to
+`HRankV1.hRankV1Target_of_allN` (all in `HRankV1/RouteC/FoldCplus.lean`), which applies it at
+each `E_ℓ` to the newform that `HRankV1.allNNewformOfCurves_of_atkinLi` builds from `es24` and
+`atkinLiTwistNewform`. The theorems that take the other rows, `HRankV1.poleCompleteness_of_rows`,
+`HRankV1.poleCompleteness_of_rows_casselsIV`, `HRankV1.poleCompleteness_of_rows_casselsIV_es24`,
+`HRankV1.newformOfBCDT_holds` and `ZInQ.SerreTate.TraceB.traceB_serre1972Sec41Rem2_of_tateThm2`,
+are not called on that route.
+
+The complete list of modules outside this directory that import one of its files, at f8285faa2:
+`HRankV1/Interfaces.lean`, `SerreTate/TraceOfTate.lean`, `Ms7Mx/E25/Bridge.lean` and
+`Ms7Mx/R3/Faltings/Specialize.lean` (import `LocalPrints`), `HRankV1/NewformOfBCDT.lean` and
+`RC/Even/EllBCDTEigenform.lean` (import `BCDTPrint`), all under `ZInQKernel/Contrib/OneProof/`,
+and `ZInQKernel/Contrib/AllContrib.lean` (imports the ten files other than
+`SplitTateHypotheses`). Of the six under `Contrib/OneProof/`, `Main.lean` reaches `Interfaces`,
+`TraceOfTate` and `NewformOfBCDT`. So the other seven files (`BCDTCuspBound`, `UnramifiedSign`,
+`UnramifiedChar`, `UnramifiedCharLim`, `LocalChi`, `LocalChiFinite`, `LocalChiGeneral`) are
+imported outside this directory only by `AllContrib.lean`, and no module imports
+`SplitTateHypotheses`. At f8285faa2 `frozenTarget` does not take `ddtThm31ae`, and `Main.lean`
+does not reach `LocalChiGeneral`, so the chain does not use
+`LocalChiGeneral.DDTThm31ae_existsChi_forall`.
 
 `HRankV1.poleCompleteness_of_rows_casselsIV` (`CasselsIV/RowsFold.lean`) is
-`HRankV1.poleCompleteness_of_rows` with `hCT` replaced by `SelmerTwoPower.CasselsIVThm11Elliptic`;
-it takes the same eight rows, and at ef9db7fa5 it is the form `frozenTarget` uses.
+`HRankV1.poleCompleteness_of_rows` with `hCT : SelmerTwoPower.CasselsIVThm11Elliptic` in place of
+`hCT : PoleS12.CasselsTatePairingCurves`; it takes the same eight rows, and at ef9db7fa5 it is
+the form `frozenTarget` uses. At f8285faa2 `frozenTarget` uses
+`HRankV1.poleCompleteness_of_rows_casselsIV_cplus` instead, which takes `es24`,
+`gzThm73NonTorsionAtLevel`, `atkinLiTwistNewform`, `hRC` and `hCT`.
 
 ## What is assumed or left open
 
-* The seven rows that are arguments of `frozenTarget` at ef9db7fa5 are hypotheses; nothing in
-  the tree proves them. `Serre1972Sec41Rem2` is proved from `TateThm2` (see above). At ef9db7fa5
-  no module outside this directory names the five rows marked "none" above; `AllContrib.lean`
-  imports their modules without naming them.
+* At f8285faa2 `GZThm73NonTorsionAtLevel` is a hypothesis of `frozenTarget`; nothing in the tree
+  proves it, nor the six rows that left `frozenTarget` in 0674ca289 and 0d68861f8.
+  `Serre1972Sec41Rem2` is proved from `TateThm2` (see above). At f8285faa2 no module outside this
+  directory names the five rows marked "none" above; `AllContrib.lean` imports their modules
+  without naming them.
 * Readings named in the docstrings: `BCDTThmAPrinted` does not tie the level to the conductor
   `N(E)`, which the library lacks (a weakening); `GZThm73NonTorsionAtConductor` is the printed
   statement only when `cond E` is the conductor; in the Atkin–Lehner rows a Tau Ceti
-  `Newform m (2 * k)` with `χ = 1` is read as an Atkin–Lehner newform on `Γ₀(m)` (`C⁺(m)` taken
-  as the trivial-character part of the `Γ₁(m)` space of newforms), and in the Gross–Zagier rows
-  a `Newform N 2` with `χ = 1` is read as a newform of weight 2 on `Γ₀(N)`; the level transfer in
-  clause C4 of `ALThm6Converse` is not proved; `Serre1972Sec56a` and `Serre1972Sec56a3` transport
-  Serre's standard model to any integral equation minimal at every prime; `TateThm2` and
-  `Serre1972Sec41Rem2` read Frobenius on `T_ℓ` as the arithmetic Frobenius automorphism.
+  `Newform m (2 * k)` with `χ = 1` is read as an Atkin–Lehner newform on `Γ₀(m)` (for
+  `ALThm6Converse` and `ALThm4` through the identification of `C⁺(m)` with the trivial-character
+  part of the Petersson complement of the `Γ₁(m)` old space; for `ALThm3` the docstring argues,
+  without Atkin–Lehner–Li, that such a newform lies in `C⁺(m)` and is a newform in Atkin–Lehner's
+  sense), and in the Gross–Zagier rows a `Newform N 2` with `χ = 1` is read as a newform of weight
+  2 on `Γ₀(N)`; the level transfer in clause C4 of `ALThm6Converse` is not proved;
+  `Serre1972Sec56a` and `Serre1972Sec56a3` transport Serre's standard model to any integral
+  equation minimal at every prime; `TateThm2` and `Serre1972Sec41Rem2` read Frobenius on `T_ℓ` as
+  the arithmetic Frobenius automorphism.
 * `DDTThm31ae`, reading step (v′): the docstring reads the existence of the unramified `χ` from
   the print's definite description. `LocalChiGeneral.DDTThm31ae_existsChi_forall` proves that
   existence clause, for the row's data with `hα`, from three Props defined here and asserted

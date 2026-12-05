@@ -1,0 +1,13 @@
+roots: 31 constants of the two glue modules
+glue walk: 115384 constants, 6 held stops:
+  AlgebraicCurve.residueTraceCompletionCommute [ZInQKernel.Contrib.CloudB3W16Torsion.Vendor.AnthropicFLT.Theorems.Thm_AlgebraicCurve_residueTraceCompletionCommute]
+  AlgebraicGeometry.GrpObj.isSeparated_hom [ZInQKernel.Contrib.CloudW07JacobiansCurves.Jacobian.AlgebraicGeometry.Group.Separated]
+  AlgebraicGeometry.Scheme.Hom.finrank_eq_zero_of_isEmpty [ZInQKernel.Contrib.CloudW07JacobiansCurves.Jacobian.AlgebraicGeometry.Morphisms.FiniteRank]
+  IsRegularLocalRing.isDomain [ZInQKernel.Contrib.CloudW07JacobiansCurves.Jacobian.RingTheory.RegularLocalRing.Domain]
+  ModularCurve.KwF4R1V391a.KwF4R1V391aResidueTraceCompletionCommute [ZInQKernel.Contrib.CloudB3W16Torsion.Vendor.AnthropicFLT.Definitions.Def_AlgebraicCurve_TateResidueCurrency]
+  topologicalKrullDim.eq_1 [ZInQKernel.Contrib.CloudW07JacobiansCurves.Jacobian.AlgebraicGeometry.Curve.Dimension]
+watch hits: 2
+  AlgebraicGeometry.GrpObj.isSeparated_hom [ZInQKernel.Contrib.CloudW07JacobiansCurves.Jacobian.AlgebraicGeometry.Group.Separated]
+  IsRegularLocalRing.isDomain [ZInQKernel.Contrib.CloudW07JacobiansCurves.Jacobian.RingTheory.RegularLocalRing.Domain]
+frozenTarget walk (after the fold, same environment): 342078 constants, 794 held stops
+glue held stops not held stops of frozenTarget's walk: 0 

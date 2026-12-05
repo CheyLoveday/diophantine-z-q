@@ -10,7 +10,7 @@ web access (`docs/research/locators.md`) read some of them, as marked; the other
 
 ## The decomposition
 
-The minimal height hypothesis is proved from the twenty-nine statements of the chapter in the
+The minimal height hypothesis is proved from the twenty-two statements of the chapter in the
 project's assembly of the proof of the manuscript's Theorem 4.1; the trust assessment of that proof
 is the project-authored note `docs/research/h-trust.md`.
 
@@ -42,12 +42,6 @@ H. Carayol, Ann. Sci. ÉNS (4) 19 (1986), 409–468, Théorème (A), pp. 409–4
 citation, with §0.8, p. 411 (read in the numdam copy); W. Casselman, Math. Ann. 201 (1973), Theorem
 1; K. Ribet, LNM 601 (1977), Theorem 2.3. The numbers of Casselman's and Ribet's theorems are
 unverified.
-
-## Fowler Proposition 2.7
-
-G. Fowler, *Some uniform effective results on André–Oort for sums of powers in $\mathbb C^n$*, Math.
-Proc. Cambridge Philos. Soc. 180 (2026), 607–641, Proposition 2.7, p. 615, with the class number
-defined on p. 613; the manuscript's citation (`diophantine_zq.tex`, lines 588–593).
 
 ## Berger monodromy theorem
 
@@ -101,19 +95,6 @@ K. Buzzard, *Integral models of certain Shimura curves*, Duke Math. J. 87 (1997)
 Lemma 2.2 and Corollary 2.3, read in the author's preprint (pp. 2–7; Theorem 2.1, p. 5; Corollary
 2.3, p. 7). The journal pages are unverified.
 
-## Milne Prop 20.7 at n = 3
-
-J. S. Milne, *Abelian varieties*, in G. Cornell and J. H. Silverman (eds.), *Arithmetic Geometry*,
-Springer (1986), Proposition 20.7, read in the author's retyped edition (p. 44 there; abelian
-schemes are defined on p. 42). The pages of the 1986 printing are unverified.
-
-## Milne Rem 8.4
-
-J. S. Milne, *Abelian varieties*, in G. Cornell and J. H. Silverman (eds.), *Arithmetic Geometry*,
-Springer (1986), Theorem 8.2, Remark 8.4 and §20, read in the author's retyped edition (pp. 13, 14
-and 42 there); the same statement is Remark 7.3 of Milne's course notes *Abelian varieties*, v2.0
-(2008). The pages of the 1986 printing are unverified.
-
 ## Buzzard Lemma 2.2 at N = 5
 
 K. Buzzard, *Integral models of certain Shimura curves*, Duke Math. J. 87 (1997), Definition 1.1 and
@@ -128,35 +109,6 @@ are unverified.
 J. S. Milne, *Abelian varieties*, in G. Cornell and J. H. Silverman (eds.), *Arithmetic Geometry*,
 Springer (1986), Corollary 2.4, Remark 8.4 and Theorem 12.5, read in the author's retyped edition
 (pp. 3, 14 and 21 there). The pages of the 1986 printing are unverified.
-
-## Milne Cor 20.2(a)
-
-J. S. Milne, *Abelian varieties*, in G. Cornell and J. H. Silverman (eds.), *Arithmetic Geometry*,
-Springer (1986), Corollary 20.2(a) and Proposition 20.1, read in the author's retyped edition (p. 43
-there); K.-W. Lan, *Arithmetic compactifications of PEL-type Shimura varieties*, Harvard thesis
-(2008), Corollary 1.3.1.6. The pages of the 1986 printing are unverified, and Mumford's corollary
-was not read.
-
-## EGA IV 17.5.7
-
-A. Grothendieck, *Éléments de géométrie algébrique IV, Étude locale des schémas et des morphismes de
-schémas (quatrième partie)*, Publ. Math. IHÉS 32 (1967), Proposition (17.5.7), p. 70, with (17.1.1),
-(17.1.2), (17.1.6), (17.3.1) and (17.3.7), pp. 56–62; EGA I, Publ. Math. IHÉS 4 (1960), (4.1.4), p.
-37; EGA IV₂, Publ. Math. IHÉS 24 (1965), (5.8.6) and (5.13.5), pp. 108 and 133.
-
-## Raynaud LNM 119 XI 1.4
-
-M. Raynaud, *Faisceaux amples sur les schémas en groupes et les espaces homogènes*, Lecture Notes in
-Mathematics 119, Springer (1970), Chapter XI, §1, p. 159, and Chapter XII, p. 185, not read in a
-lawful copy (the publisher's preview read on 2026-11-27 is withdrawn); A. Grothendieck, EGA II,
-Publ. Math. IHÉS 8 (1961), (4.1.1), (5.1.1)–(5.1.2) and (5.5.1)–(5.5.6), pp. 71, 94 and 103–105; EGA
-IV₂, Publ. Math. IHÉS 24 (1965), (5.13.5), p. 133.
-
-## Milne Prop 20.7 at n = 5
-
-J. S. Milne, *Abelian varieties*, in G. Cornell and J. H. Silverman (eds.), *Arithmetic Geometry*,
-Springer (1986), Proposition 20.7, read in the author's retyped edition (p. 44 there; abelian
-schemes are defined on p. 42). The pages of the 1986 printing are unverified.
 
 ## Voight 43.6.14
 

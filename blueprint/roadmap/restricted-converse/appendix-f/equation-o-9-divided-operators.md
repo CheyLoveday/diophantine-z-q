@@ -2,7 +2,7 @@
 
 Let $a$ be a coefficient function with values in a commutative ring, with a character $\eta$, a set of
 good primes, a stage support and integers $a_q$. Assume they form a coefficient source of integer depth
-$\delta$ truncated at $T$ (`SourceHyp`, named inputs, not proved): the good primes are odd with
+$\delta$ truncated at $T$ (named inputs, not proved): the good primes are odd with
 $a_q\equiv q+1\pmod4$; the recurrence (O.6) of [Proposition F.2](proposition-f-2-odd-theta-form.md)
 holds at every good prime with $(\psi/\eta)(q)=\pm1$; $a(0)=0$; $a$ vanishes at indices with a prime
 factor that is not good and at squarefree parameters off the stage support; $\eta$ is completely
@@ -16,11 +16,11 @@ $$2^{\min(T,\;n_U+\omega(r))}\ \Bigm|\ \Bigl(\prod_{p\in U}(U_p-\eta(p)V_p)\,g\B
 In the full two-torsion family every prime is split, so the weight $w$ of the manuscript is $\omega$,
 the term for simple primes and the parity defect $e_U$ vanish, and $\delta$ is an integer; the Lean
 bound is for the undivided product. For the even source the depth holds at every truncation $T$. At a
-valid odd stage (`O9_odd_stage`, with $T=\max(0,\delta_o+W_U)+R$) it gives
+valid odd stage (with $T=\max(0,\delta_o+W_U)+R$) it gives
 $v_2B_U[Jrm^2]\ge\min(R,\omega(r))$ for every $|U|\le W_U$, the manuscript's truncated form.
 
-This theorem is not on the path of the reduction of Theorem 5.3, which reads the sources through the
-trace models of `PostLeaves.address` ([Proposition F.5](proposition-f-5-coefficient-rules.md)).
+This theorem is not on the path of the reduction of Theorem 5.3, which reads the sources through
+trace models ([Proposition F.5](proposition-f-5-coefficient-rules.md)).
 
 **Proof sketch.** First the depth is extended to every index: the shell formulas of (O.6) remove the
 squares of good primes, and the other indices have coefficient zero. Then induct over $U$. At $p\in U$

@@ -12,83 +12,30 @@ Authors: The Tau Ceti contributors
 see the module docstring below and `NOTICE.md`. The license text is in
 `LICENSE`. -/
 import Mathlib
+import ZInQKernel.Contrib.TauCeti.AlgebraicGeometry.EllipticCurve.Affine.Formula.VariableChange
+import ZInQKernel.Contrib.TauCeti.AlgebraicGeometry.EllipticCurve.IntegralModel
 
 /-!
-# Minimal models, point counting and the curve `y² = x³ − x`, in Lean 4.33.1
+# Minimal models, point counting and the curve `y² = x³ − x`
 
-This file ports to Lean 4.33.1 (Mathlib `0df444a3`) the declarations we need
-that are not available in that version. **It is not our work**:
+Declarations on Weierstrass curves used by the files of this directory. **It is not our work**:
+everything is copied from Tau Ceti (`TauCetiProject/TauCeti`, commit `b608709b`, Apache 2.0,
+"The Tau Ceti contributors"), from the files `AlgebraicGeometry/EllipticCurve/` `PointCount.lean`,
+`IntegralModel.lean`, `MinimalModel/Basic.lean`, `CurveX3SubX.lean`.
 
-* the `UIntegral` section is copied from Mathlib,
-  `Mathlib/AlgebraicGeometry/EllipticCurve/Reduction.lean` at commit `31ce06ea`
-  (Apache 2.0, Mathlib authors);
-* everything else is copied from Tau Ceti (`TauCetiProject/TauCeti`, commit
-  `b608709b`, Apache 2.0, "The Tau Ceti contributors"), from the files
-  `AlgebraicGeometry/EllipticCurve/` `Affine/Formula/VariableChange.lean`,
-  `PointCount.lean`, `IntegralModel.lean`, `MinimalModel/Basic.lean`,
-  `CurveX3SubX.lean`.
+Two lemmas of the original selection, `WeierstrassCurve.Affine.variableChange_equation` and
+`WeierstrassCurve.integralModel_eq_of_baseChange_eq`, are not copied here: they are imported from
+the Tau Ceti modules vendored in `ZInQKernel/Contrib/TauCeti/`.
 
-Modifications: the module system was removed (`public`, `@[expose]`), names were
-adapted where Mathlib changed, and the curve lives in the namespace
-`CMPoints.CurveX3SubX` instead of `TauCeti.CurveX3SubX`.
+Modifications: the module system was removed (`public`, `@[expose]`), names were adapted where
+Mathlib changed, and the curve lives in the namespace `CMPoints.CurveX3SubX` instead of
+`TauCeti.CurveX3SubX`. The notice of the Mathlib file `Reduction.lean` above is kept from the
+source repository, where a section of that file was copied; that section is not in this copy.
 -/
 
 set_option autoImplicit false
 
 open Polynomial
-
-namespace WeierstrassCurve
-
-/-! ## From Mathlib `31ce06ea`: descent of a change of variables -/
-
-end WeierstrassCurve
-
-/-! ## From Tau Ceti: the equation under a change of variables -/
-
-namespace WeierstrassCurve.Affine
-
-variable {R : Type*} [CommRing R] (W : WeierstrassCurve R) (C : VariableChange R)
-
--- Mathlib's `variableChange_aᵢ` state the coefficients of `C • W` with a factor of `u⁻¹ ^ i`.
--- These five clear that factor, and are the only place `u⁻¹` is mentioned in this half of the
--- file: every identity below is a `linear_combination` of them over `R`, with `(C • W).aᵢ` left
--- as an atom. They are `private` because the `variableChange_aᵢ` themselves are the public way to
--- ask what the coefficients are.
-private lemma u_mul_variableChange_a₁ : (C.u : R) * (C • W).a₁ = W.a₁ + 2 * C.s := by
-  simp only [variableChange_a₁, Units.mul_inv_cancel_left]
-
-private lemma u_pow_mul_variableChange_a₂ :
-    (C.u : R) ^ 2 * (C • W).a₂ = W.a₂ - C.s * W.a₁ + 3 * C.r - C.s ^ 2 := by
-  simp only [variableChange_a₂, ← Units.val_pow_eq_pow_val, inv_pow, Units.mul_inv_cancel_left]
-
-private lemma u_pow_mul_variableChange_a₃ :
-    (C.u : R) ^ 3 * (C • W).a₃ = W.a₃ + C.r * W.a₁ + 2 * C.t := by
-  simp only [variableChange_a₃, ← Units.val_pow_eq_pow_val, inv_pow, Units.mul_inv_cancel_left]
-
-private lemma u_pow_mul_variableChange_a₄ :
-    (C.u : R) ^ 4 * (C • W).a₄ = W.a₄ - C.s * W.a₃ + 2 * C.r * W.a₂
-      - (C.t + C.r * C.s) * W.a₁ + 3 * C.r ^ 2 - 2 * C.s * C.t := by
-  simp only [variableChange_a₄, ← Units.val_pow_eq_pow_val, inv_pow, Units.mul_inv_cancel_left]
-
-private lemma u_pow_mul_variableChange_a₆ :
-    (C.u : R) ^ 6 * (C • W).a₆ = W.a₆ + C.r * W.a₄ + C.r ^ 2 * W.a₂ + C.r ^ 3
-      - C.t * W.a₃ - C.t ^ 2 - C.r * C.t * W.a₁ := by
-  simp only [variableChange_a₆, ← Units.val_pow_eq_pow_val, inv_pow, Units.mul_inv_cancel_left]
-
-/-- A point `(x, y)` lies on `C • W` if and only if `(u²x + r, u³y + u²sx + t)` lies on `W`: the
-change of variables scales the Weierstrass polynomial by `u⁶`, and `u` is a unit. -/
-@[simp] lemma variableChange_equation (x y : R) :
-    W.toAffine.Equation ((C.u : R) ^ 2 * x + C.r)
-        ((C.u : R) ^ 3 * y + (C.u : R) ^ 2 * C.s * x + C.t)
-      ↔ (C • W).toAffine.Equation x y := by
-  rw [equation_iff', equation_iff']
-  refine (Eq.congr_left ?_).trans (C.u.isUnit.pow 6).mul_right_eq_zero
-  linear_combination -(C.u : R) ^ 5 * x * y * u_mul_variableChange_a₁ W C
-    + (C.u : R) ^ 4 * x ^ 2 * u_pow_mul_variableChange_a₂ W C
-    - (C.u : R) ^ 3 * y * u_pow_mul_variableChange_a₃ W C
-    + (C.u : R) ^ 2 * x * u_pow_mul_variableChange_a₄ W C + u_pow_mul_variableChange_a₆ W C
-
-end WeierstrassCurve.Affine
 
 /-! ## From Tau Ceti: point counting and the Frobenius trace -/
 
@@ -175,14 +122,6 @@ theorem variableChange_frobeniusTrace [Finite F]
 end PointCount
 
 /-! ## From Tau Ceti: integral model and minimal model -/
-
-/-- **The integral model is determined by its base change.** When `R → K` is injective, an
-equation over `R` whose base change to `K` is `W` is the integral model of `W`. -/
-theorem integralModel_eq_of_baseChange_eq {R : Type*} [CommRing R] {K : Type*} [Field K]
-    [Algebra R K] [FaithfulSMul R K] {W : WeierstrassCurve K} [IsIntegral R W]
-    {W₀ : WeierstrassCurve R} (h : W₀.baseChange K = W) : integralModel R W = W₀ :=
-  map_injective (FaithfulSMul.algebraMap_injective R K)
-    ((baseChange_integralModel_eq R W).trans h.symm)
 
 open IsDiscreteValuationRing IsDedekindDomain.HeightOneSpectrum
 

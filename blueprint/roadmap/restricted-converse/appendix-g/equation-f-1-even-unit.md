@@ -13,11 +13,8 @@ The Lean statement is over an arbitrary index set, with the coefficients, the ce
 valuations as functions; the source and the sign are not formalized there. The constant belongs to the
 fixed source.
 
-In the reduction of Theorem 5.3, (F.1) is not taken from this theorem. At the prepared even sources its
-consequence [(3.3a)](../section-7/equation-3-3a-unit-symbol-bound.md) is a clause of the field
-`PreLeaves.even_upper`; at the transported source of the final companion the field `PostLeaves.address`
-has an even reading clause, which its docstring describes as the conclusion of (F.1) for the chosen
-reading. Both fields are in [the remaining hypotheses](../remaining-hypotheses.md).
+In the reduction of Theorem 5.3, (F.1) is not taken from this theorem. The hypotheses this step still
+rests on in the Lean proof are listed in [the remaining hypotheses](../remaining-hypotheses.md).
 
 **Proof sketch.** The lower bound and the nonzero coefficient make the set of values
 $v_2a(D)-\omega(D)$ nonempty and bounded below, so it has a least element $\delta_e$. At a unit,

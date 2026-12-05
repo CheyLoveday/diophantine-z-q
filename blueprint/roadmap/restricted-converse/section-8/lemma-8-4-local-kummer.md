@@ -1,7 +1,7 @@
 # Lemma 8.4: the derived Kummer condition is its own annihilator
 
 Assume Milne's local Tate duality for elliptic curves over $p$-adic fields
-(`MilneLocalTateDualityKummerCharZero`, PRINT: the Tate pairing $B(F)\times H^1(F,B)\to\mathbb Q/\mathbb Z$
+(PRINT: the Tate pairing $B(F)\times H^1(F,B)\to\mathbb Q/\mathbb Z$
 is nondegenerate in the $H^1$ variable on $H^1(F,B)[m]$ and the Kummer map is adjoint to
 $H^1(F,B[m])\to H^1(F,B)$), a printed result that is not an input of the reduction of Theorem 5.3.
 
@@ -13,21 +13,25 @@ a coboundary in $\mu_{2^i}$. That is, the Kummer image is its exact annihilator 
 The manuscript's lemma also describes the derived condition $B(F)^\wedge_2[-1]\to R\Gamma(F,T_2B)$ and
 its reductions modulo $2^a$, gives integral isotropy homotopies, and identifies the scalar and binary
 conditions at $2N$; the Lean statements are the annihilator clause only, for any elliptic curve over a
-$p$-adic field. Here the isotropy is stated on cocycles: Kummer cocycles cup to coboundaries
-(`compKummerIsotropic`). The chain-level step of the proof is proved separately, over abstract two-term
-models, for the truncated local target that Nekovář's construction uses (`derivedKummerStep_trunc`);
-this matches the target $\mathbb Z_2[-2]$ of the manuscript's restricted cup map. Into the untruncated
-target the null-homotopy can fail when the condition has $2$-torsion (`pairEx_not_nullHomotopic`).
+$p$-adic field. Here the isotropy is stated on cocycles: Kummer cocycles cup to coboundaries. The
+chain-level step of the proof is proved separately, over abstract two-term models, for the truncated
+local target that Nekovář's construction uses; this matches the target $\mathbb Z_2[-2]$ of the
+manuscript's restricted cup map. Into the untruncated target the null-homotopy can fail when the
+condition has $2$-torsion.
 
-The Selmer complex as a cone (4.3), from the lemma's proof, is a definition in Lean: the Selmer data
-`ZInQ.Manuscript.RC.SelmerComplex.selData` of the global restriction and the local conditions, whose
-complex is Nekovář's up to a sign convention.
-
-The reduction of Theorem 5.3 does not use this theorem.
+The Selmer complex as a cone (4.3), from the lemma's proof, is a definition in Lean: the Selmer data of
+the global restriction and the local conditions, whose complex is Nekovář's up to a sign convention.
 
 **Proof sketch.** By Milne's duality the Kummer map is adjoint to $H^1(F,B[2^i])\to H^1(F,B)[2^i]$,
 whose kernel is the Kummer image. Nondegeneracy of the Tate pairing on $H^1(F,B)[2^i]$ makes the Kummer
 image exactly the classes orthogonal to it.
+
+## Lean
+
+Milne's duality is `MilneLocalTateDualityKummerCharZero`. The isotropy on cocycles is
+`compKummerIsotropic`, the chain-level step for the truncated target is `derivedKummerStep_trunc`, and
+the failure for the untruncated target is `pairEx_not_nullHomotopic`. The Selmer data of the cone (4.3)
+are `ZInQ.Manuscript.RC.SelmerComplex.selData`. The reduction of Theorem 5.3 does not use this theorem.
 
 ## Depends on
 

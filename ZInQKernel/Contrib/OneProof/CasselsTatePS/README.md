@@ -7,7 +7,7 @@ element-wise definition of `M_div` on p. 1112. It proves that the row
 `PoleS12.CasselsTatePairingCurves` (`Contrib/OneProof/CasselsTatePairing.lean`) implies this form,
 and that the form suffices for the Cassels–Tate square property and for Lemma 5.4 at the curves
 `E_ℓ : y² = x(x − ℓ)(x + 3ℓ)`, `ℓ` positive, squarefree, `ℓ ≡ 11 (mod 12)`. It serves the root
-hypothesis `hCT` of `ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`): at b9d94c034,
+hypothesis `hCT` of `ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`): at 9b5a86056,
 `hCT` has type `SelmerTwoPower.CasselsIVThm11Elliptic`, and the route of `frozenTarget` to pole
 completeness reads it only through the form stated here (see "Use in the chain").
 
@@ -72,30 +72,37 @@ Outside this directory, `Basic.lean` is imported by
 `ZInQKernel/Contrib/OneProof/CasselsIV/Glue.lean` and `ZInQKernel/Contrib/AllContrib.lean`, and
 `FoldCheck.lean` only by `AllContrib.lean`.
 
-At b9d94c034, `ZInQKernel/OneProof/Main.lean` imports `OneProof.H.TailZ118` and
-`Contrib/OneProof/CasselsIV/RowsFold.lean`, which imports `CasselsIV/Glue.lean`, which imports
+At 9b5a86056, the imports of `ZInQKernel/OneProof/Main.lean` include `OneProof.H.TailZ119`,
+`Contrib/OneProof/CasselsIV/RowsFold.lean` and `Contrib/OneProof/HRankV1/RouteC/FoldCplus.lean`
+(which imports `RowsFold.lean`); `RowsFold.lean` imports `CasselsIV/Glue.lean`, which imports
 `CasselsTatePS/Basic.lean`. `Glue.lean` proves
 `PoleS12.casselsTatePairingCurvesPS_of_casselsIV : CasselsIVThm11Elliptic →
-CasselsTatePairingCurvesPS`. At b9d94c034, `frozenTarget` obtains pole completeness from
-`PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV` (`RowsFold.lean`), which calls
-`PoleS12.SilvermanRank.poleCompleteness_of_pointHyp_casselsIV` (same file); that theorem gets
+CasselsTatePairingCurvesPS`. At 9b5a86056, `frozenTarget` obtains pole completeness from
+`PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV_cplus` (`FoldCplus.lean`), which calls
+`PoleS12.HRankV1.poleCompleteness_of_allN_casselsIV` (same file), which calls
+`PoleS12.SilvermanRank.poleCompleteness_of_pointHyp_casselsIV` (`RowsFold.lean`); that theorem gets
 Lemma 5.4 at `E_ℓ` as `lemma54At_of_casselsTatePairingPS (casselsTatePairingCurvesPS_of_casselsIV
-hCT)`. So `Main.lean` uses `lemma54At_of_casselsTatePairingPS`, and through it
-`casselsTateSquareCurves_of_pairingPS` and `casselsTateSquare_of_pairingPS`. Neither
-`CasselsTatePairingCurves` nor `CasselsTatePairingCurvesPS` is a hypothesis of `frozenTarget` at
-b9d94c034: the re-root f8f806da7 changed the type of `hCT` from `PoleS12.CasselsTatePairingCurves`
-to `SelmerTwoPower.CasselsIVThm11Elliptic`. `ZInQKernel/Contrib/OneProof/CasselsIV/README.md`
-describes the row `CasselsIVThm11Elliptic` and the glue.
+hCT)`. So at 9b5a86056 the route of `frozenTarget` uses `lemma54At_of_casselsTatePairingPS`, called
+in `RowsFold.lean` (which reaches `Basic.lean` through its import of `Glue.lean`), and through it
+`casselsTateSquareCurves_of_pairingPS` and `casselsTateSquare_of_pairingPS`.
+`PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV` (`RowsFold.lean`), through which
+`frozenTarget` reached `poleCompleteness_of_pointHyp_casselsIV` at b9d94c034, is not on the route
+at 9b5a86056. Neither `CasselsTatePairingCurves` nor `CasselsTatePairingCurvesPS` is a hypothesis
+of `frozenTarget` at 9b5a86056: the re-root f8f806da7 changed the type of `hCT` from
+`PoleS12.CasselsTatePairingCurves` to `SelmerTwoPower.CasselsIVThm11Elliptic`.
+`ZInQKernel/Contrib/OneProof/CasselsIV/README.md` describes the row `CasselsIVThm11Elliptic` and
+the glue.
 
 `poleCompleteness_of_rankOne_PS` is not on that route. `CasselsIV/Glue.lean`
 (`poleCompleteness_of_rankOne_casselsIV`), `CasselsIV/FoldCheck.lean` and this directory's
 `FoldCheck.lean` use it. `FoldCheck.lean` is off the route as well: its docstring calls it
 additive evidence that does not fold the swap into `Main.lean`, and its `hCT` is the printed form
 in place of `CasselsTatePairingCurves`, the type `hCT` had before f8f806da7. Its hypothesis list is
-not that of `frozenTarget` at b9d94c034, which takes the bundles `OpenResearchLeaves89`
-(`TailZ118.lean`), `OpenTextbookLeaves18` (`TailZ73.lean`) and `OpenAddedLeaves31`
-(`TailZ113.lean`), `hRC`, `hCT : SelmerTwoPower.CasselsIVThm11Elliptic` and seven printed inputs
-(`bcdtThmAPrinted` through `tate1974Thm2`) in place of `SilvermanAEC_C_16_5_5_RankOne`.
+not that of `frozenTarget` at 9b5a86056, which takes the bundles `OpenResearchLeaves90`
+(`TailZ119.lean`), `OpenTextbookLeaves18` (`TailZ73.lean`) and `OpenAddedLeaves31`
+(`TailZ113.lean`), `hRC`, `hCT : SelmerTwoPower.CasselsIVThm11Elliptic` and three printed inputs
+(`es24`, `gzThm73NonTorsionAtLevel` and `atkinLiTwistNewform`) in place of
+`SilvermanAEC_C_16_5_5_RankOne`.
 
 ## Assumptions and readings
 
@@ -115,5 +122,6 @@ not that of `frozenTarget` at b9d94c034, which takes the bundles `OpenResearchLe
   against Poonen–Stoll's Introduction and Milne's *Arithmetic Duality Theorems*; it does not treat
   `CasselsTatePairingPS`. `docs/research/hct-cassels-iv-readings-1129.md` reads
   `CasselsIVThm11Elliptic`; its §1 describes the route through `CasselsTatePairingPS`, and its §9
-  explains why `CasselsTatePairingCurves` and `CasselsIVThm11Elliptic` both give
-  `CasselsTatePairingPS`, the only form pole completeness reads.
+  explains why `CasselsTatePairingCurves` and `CasselsIVThm11Elliptic` are incomparable and
+  names the theorems by which both give `CasselsTatePairingPS`, the form the route to pole
+  completeness reads.

@@ -28,7 +28,7 @@ flowchart TD
 
 | Route | Lean | Proved in that Lean | Assumed |
 | --- | --- | --- | --- |
-| [Elliot's route](main/main-theorem.md) | this fork's main, `ZInQ.OneProof.frozenTarget` | the construction; Theorem 1.1 from the two inputs; the height input from the open statements of [the height decomposition](height-decomposition/README.md); pole completeness from Theorem 5.3, Cassels' Theorem 1.1, seven printed theorems and Carayol's theorem | the open statements of the height decomposition: published theorems and consequences of published theorems, with their counts in the chapter's overview; Theorem 5.3, the manuscript's own theorem, reduced in Lean to cited results and one structure of remaining hypotheses; Cassels' Theorem 1.1 of 1962 as printed, a pairing on Ш and its $m$-criterion for every elliptic curve over $\mathbb Q$, from which Lean proves the Cassels–Tate pairing on the curves $E_\ell$ in the form Poonen and Stoll print; seven printed theorems that give a point of infinite order on each curve $E_\ell$ of analytic rank one (Breuil–Conrad–Diamond–Taylor's Theorem A, Gross–Zagier's Theorem 7.3, and local statements of Darmon–Diamond–Taylor, Serre, Atkin–Lehner and Tate) |
+| [Elliot's route](main/main-theorem.md) | this fork's main, `ZInQ.OneProof.frozenTarget` | the construction; Theorem 1.1 from the two inputs; the height input from the open statements of [the height decomposition](height-decomposition/README.md); pole completeness from Theorem 5.3, Cassels' Theorem 1.1 and three printed theorems | the open statements of the height decomposition: published theorems and consequences of published theorems, with their counts in the chapter's overview; Theorem 5.3, the manuscript's own theorem, reduced in Lean to cited results and one structure of remaining hypotheses; Cassels' Theorem 1.1 of 1962 as printed, a pairing on Ш and its $m$-criterion for every elliptic curve over $\mathbb Q$, from which Lean proves the Cassels–Tate pairing on the curves $E_\ell$ in the form Poonen and Stoll print; three printed theorems that give a point of infinite order on each curve $E_\ell$ of analytic rank one (Ligozat's newform of level $24$, Atkin–Li's theorem on twists of newforms and Gross–Zagier's Theorem 7.3) |
 | [The congruent-number route](main/main-theorem-reading-a-gross-zagier.md) | the tag `route-k-final` (`ZInQ.Contrib.GaussFE.frozenTarget_of_sixContactMin_tyzThm35ReadingA_grossZagier`) | at that tag: the construction, for a variant of the pole polynomial; Theorem 1.1 from the minimal height hypothesis and the certified rank hypothesis; that hypothesis from the two statements on the right | the minimal height hypothesis, whole; Tian–Yuan–Zhang's Theorem 3.5(2) in reading A, a reading that no refereed text found by the project states (glue); the Gross–Zagier statement, a consequence of Gross–Zagier with an auxiliary field and modularity |
 
 [docs/one-proof/OPEN.md](https://github.com/Deicyde/diophantine-z-q/blob/main/docs/one-proof/OPEN.md)
@@ -47,13 +47,13 @@ project reaches an ineffective height estimate by another route
 polynomial, whose rational zeros put two points on curves $E_\ell:y^2=x(x-\ell)(x+3\ell)$, has a zero for
 every suitably prepared input. The manuscript derives it from its restricted converse theorem
 (Theorem 5.3) by a simultaneous 2-descent (Section 5.1), and so does the Lean:
-`ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV`. Where the manuscript's Lemma 5.5 gives
+`ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV_cplus`. Where the manuscript's Lemma 5.5 gives
 rank one, the Lean needs only a point of infinite order on each curve of analytic rank one, and proves it
-from seven printed theorems and Carayol's theorem on the conductor. Where the manuscript cites the
+from three printed theorems. Where the manuscript cites the
 Cassels–Tate pairing through Poonen and Stoll, the Lean assumes Cassels' Theorem 1.1 as printed and proves
 the form Poonen and Stoll print from it. `ZInQ.OneProof.frozenTarget` takes Theorem 5.3, Cassels'
-Theorem 1.1 and the seven printed theorems as its hypotheses `hRC`, `hCT` and `bcdtThmAPrinted` to
-`tate1974Thm2`; Carayol's theorem is an open statement of the height decomposition.
+Theorem 1.1 and the three printed theorems as its hypotheses `hRC`, `hCT`, `es24`,
+`gzThm73NonTorsionAtLevel` and `atkinLiTwistNewform`.
 
 **The congruent-number route to the pole input.** A variant of the pole polynomial, for the congruent
 number curves $C_\ell:y^2=x(x-\ell)(x+\ell)$, has pole completeness from the certified rank hypothesis,

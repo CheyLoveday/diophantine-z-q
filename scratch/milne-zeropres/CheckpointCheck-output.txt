@@ -1,0 +1,27 @@
+'Y3Buzzard.ZeroPreservingLN.zeroPreservingIsHomLN_of_pushforward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Y3Buzzard.ZeroPreservingLN.isMonHom_of_isMonHom_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+open hypotheses of frozenTarget (base): 28; kinds-row statements: 28
+base walk (frozenTarget): 338877 constants, 794 held stops
+roots walk: 59263 constants, 1 held stops [(AlgebraicGeometry.GrpObj.isSeparated_hom,
+  ZInQKernel.Contrib.CloudW07JacobiansCurves.Jacobian.AlgebraicGeometry.Group.Separated)]
+held stops of the roots not reached by the base: 0 []
+print-row statements reached by the roots: 1 [Y3Buzzard.ZeroPreservingIsHomLN]; not reached by the base: 0 []
+constants reached by the roots and not by the base: 15
+  Y3Buzzard.ZeroPreservingLN.isMonHom_of_isMonHom_lift [ZInQKernel.Contrib.OneProof.ZeroPreservingLN.OfPushforward; statement: false]
+  Y3Buzzard.ZeroPreservingLN.zeroPreservingIsHomLN_of_pushforward [ZInQKernel.Contrib.OneProof.ZeroPreservingLN.OfPushforward; statement: false]
+  ZInQ.Contrib.MumfordRigidity.PushforwardStructureSheaf [ZInQKernel.Contrib.OneProof.MumfordRigidity; statement: true]
+  ZInQ.Contrib.MumfordRigidity.appLE_id_eq [ZInQKernel.Contrib.OneProof.MumfordRigidity; statement: false]
+  ZInQ.Contrib.MumfordRigidity.defect [ZInQKernel.Contrib.OneProof.MumfordRigidity; statement: false]
+  ZInQ.Contrib.MumfordRigidity.defect.eq_1 [ZInQKernel.Contrib.OneProof.MumfordRigidity; statement: false]
+  ZInQ.Contrib.MumfordRigidity.defect_eq_one_of_pushforward [ZInQKernel.Contrib.OneProof.MumfordRigidity; statement: false]
+  ZInQ.Contrib.MumfordRigidity.eq_of_pushforward [ZInQKernel.Contrib.OneProof.MumfordRigidity; statement: false]
+  ZInQ.Contrib.MumfordRigidity.fibre_point_of_field [ZInQKernel.Contrib.OneProof.MumfordRigidity; statement: false]
+  ZInQ.Contrib.MumfordRigidity.isMonHom_of_pushforward [ZInQKernel.Contrib.OneProof.MumfordRigidity; statement: false]
+  ZInQ.Contrib.MumfordRigidity.jl [ZInQKernel.Contrib.OneProof.MumfordRigidity; statement: false]
+  ZInQ.Contrib.MumfordRigidity.jl.eq_1 [ZInQKernel.Contrib.OneProof.MumfordRigidity; statement: false]
+  ZInQ.Contrib.MumfordRigidity.jl_defect [ZInQKernel.Contrib.OneProof.MumfordRigidity; statement: false]
+  ZInQ.Contrib.MumfordRigidity.jl_defect._simp_1_3 [ZInQKernel.Contrib.OneProof.MumfordRigidity; statement: false]
+  ZInQ.Contrib.MumfordRigidity.one_comp_eq_one [ZInQKernel.Contrib.OneProof.MumfordRigidity; statement: false]
+checkpoint check passed: held delta 0, print-row delta 0

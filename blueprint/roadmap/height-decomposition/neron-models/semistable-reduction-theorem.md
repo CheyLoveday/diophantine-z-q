@@ -9,14 +9,16 @@ special fibre over the residue field whose identity component is an extension of
 by a torus, not necessarily split.
 
 It is a published statement: the printed theorem, or a direct instance of it that needs no argument.
-It is Théorème 3.6 of SGA 7 IX for $S=\operatorname{Spec}\mathcal O$, with semistable reduction as
-in its Définition 3.4 and Proposition 3.2(i), read on the Néron model over each localization of the
-normalization of $\mathcal O$ in $E$ (§3.2.1, §3.4.0); Silverberg and Zarhin restate it as their
-Theorem 3.4. The statement takes the Néron model as given; that $A_E$ has a Néron model at each such
-$V$ is proved here, so the statement is equivalent to the form the proof uses. That the valuation
-rings of $E$ over $\mathcal O$ are the localizations of the integral closure of $\mathcal O$ in $E$
-at its maximal ideals, and that a Néron model is unique up to unique isomorphism, are reading steps;
-the second is proved here. The definition of the Néron model (SGA 7 I, §1.1) was compared with
+Its reading against the print or its review is not complete, and until both are the project's strict
+count does not count it as published. It is Théorème 3.6 of SGA 7 IX for
+$S=\operatorname{Spec}\mathcal O$, with semistable reduction as in its Définition 3.4 and
+Proposition 3.2(i), read on the Néron model over each localization of the normalization of
+$\mathcal O$ in $E$ (§3.2.1, §3.4.0); Silverberg and Zarhin restate it as their Theorem 3.4. The
+statement takes the Néron model as given; that $A_E$ has a Néron model at each such $V$ is proved
+here, so the statement is equivalent to the form the proof uses. That the valuation rings of $E$
+over $\mathcal O$ are the localizations of the integral closure of $\mathcal O$ in $E$ at its
+maximal ideals, and that a Néron model is unique up to unique isomorphism, are reading steps; the
+second is proved here. The definition of the Néron model (SGA 7 I, §1.1) was compared with
 Silverberg and Zarhin's (p. 405), not read in SGA 7. It is a hypothesis, not proved here.
 
 ## Depends on

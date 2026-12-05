@@ -17,13 +17,14 @@ for $\tilde p=(p,p^{1/p},\dots)$, Fontaine's $\log[\tilde p]$ with $\log_p(p)=0$
 made for every such $\omega$ and $\varepsilon$.
 
 It is a published statement: the printed theorem, or a direct instance of it that needs no argument.
-It is Théorème 0.7 of Berger's Inventiones paper (Théorème 0.6 in the arXiv version), at the base
-field $\mathbb Q_p$ for representations of the form $E^n$, with potential semistability in
-Fontaine's sense: the representation becomes $B_{\rm st}$-admissible over a finite extension,
-admissibility meaning the equality of dimensions, with $B_{\rm st}$ taken as its image in
-$B_{\rm dR}$, as Fontaine describes it. Berger works over his own variant of $B_{\rm st}$ and states
-that it has the same $D_{\rm st}$ as Fontaine's; reaching Fontaine's ring from his is a step of the
-reading, not a theorem proved here. Its de Rham condition is the one above because
+Its reading against the print or its review is not complete, and until both are the project's strict
+count does not count it as published. It is Théorème 0.7 of Berger's Inventiones paper (Théorème 0.6
+in the arXiv version), at the base field $\mathbb Q_p$ for representations of the form $E^n$, with
+potential semistability in Fontaine's sense: the representation becomes $B_{\rm st}$-admissible over
+a finite extension, admissibility meaning the equality of dimensions, with $B_{\rm st}$ taken as its
+image in $B_{\rm dR}$, as Fontaine describes it. Berger works over his own variant of $B_{\rm st}$
+and states that it has the same $D_{\rm st}$ as Fontaine's; reaching Fontaine's ring from his is a
+step of the reading, not a theorem proved here. Its de Rham condition is the one above because
 $B_{\rm dR}^{G_{\mathbb Q_p}}=\mathbb Q_p$, which is proved here. Colmez prints the conclusion in
 the stronger form of a basis (Théorème 0.1 of his 2008 paper); that form implies this statement,
 which is proved here, and the converse is proved here from two properties of $B_{\rm st}$ that make

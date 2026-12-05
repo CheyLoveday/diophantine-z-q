@@ -1,9 +1,9 @@
 # (E.1): the constituent identity at finite level
 
 Assume Kato's retained-smoothed zeta elements for $E$ with the support-sensitive norm relation of his
-Proposition 8.12 (`KatoZetaInterface812`, interface data: abstract Euler-system and Iwasawa data,
-with `KatoProp812Print`, a draft transcription of Kato's Proposition 8.12 whose locator and
-completeness are unverified; not an input of the reduction of Theorem 5.3), and two transfer laws for
+Proposition 8.12 (interface data: abstract Euler-system and Iwasawa data, with the norm relation in a
+draft transcription whose locator and completeness are unverified; not an input of the reduction of
+Theorem 5.3), and two transfer laws for
 the maps that carry Kato's classes to one constituent (hypotheses of the Lean theorem, not proved): the
 map from the upper level factors through corestriction to the primitive level, and the primitive map is
 semilinear for the weighted coefficient map of [(K10) and (E.2)](equation-k10-coefficient-map.md).
@@ -27,8 +27,14 @@ the Euler factors at the unused primes times $z_{d2^n}$: the smoothing avoids th
 and the primes of the level lie in both supports. Applying the primitive map, the factorization law and
 semilinearity carry the product to $\prod E_q(\chi)$. There is no division by a group order.
 
-In the Lean proof of Theorem 5.3 this theorem is not used: the construction of the retained class lives
-inside the step `AppEFromKato` described in [the overview](README.md).
+In the Lean proof of Theorem 5.3 this theorem is not used.
+
+## Lean
+
+The norm relation inside the interface hypothesis is `KatoProp812Print`, a draft transcription of
+Kato's Proposition 8.12 whose locator and completeness are unverified. In the Lean proof of
+Theorem 5.3 the construction of the retained class lives inside the step `AppEFromKato` described in
+[the overview](README.md).
 
 ## Depends on
 

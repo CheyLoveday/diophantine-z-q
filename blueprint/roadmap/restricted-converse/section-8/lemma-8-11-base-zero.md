@@ -1,18 +1,14 @@
 # Lemma 8.11: the base has zero coordinate if the derivative vanishes
 
 Assume [the cited results](../printed-results.md) (the conductor-one height formula of Cai, Shu and Tian)
-and three hypotheses that the reduction of Theorem 5.3 derives from fields of [the remaining
-hypotheses](../remaining-hypotheses.md):
+and three hypotheses:
 
-- `BaseZeroAssembly.BaseZeroLeafInputs`, from the field `PostLeaves.base_zero` (ELLIOT, with PRINT and
-  GLUE for the Heegner data) and the Artin factorization (`RCLeaves.artin`): the conductor-one Heegner
-  data, a two-term model of the primitive complex at the base with its retained cycle, the central
-  comparison with the Selmer groups of $E$ and $E^{(k)}$, the pairing and chain map defining the paired
-  functional, the coordinate statement of Definition 8.7, and the inner-limit data of
-  [(4.5)](equation-4-5-retained-boundary.md) at the base;
-- `CommonCoordinateInputsLF`, from the field `PostLeaves.common_coordinate`, as in
-  [Lemma 8.10](lemma-8-10-common-coordinate.md);
-- `PrimRegularityInputs`, from the field `PostLeaves.prim_regular` (ELLIOT and GLUE; Section 9).
+- the base-zero inputs: the conductor-one Heegner data, a two-term model of the primitive complex at
+  the base with its retained cycle, the central comparison with the Selmer groups of $E$ and $E^{(k)}$,
+  the pairing and chain map defining the paired functional, the coordinate statement of Definition 8.7,
+  and the inner-limit data of [(4.5)](equation-4-5-retained-boundary.md) at the base;
+- the inputs of the common coordinate, as in [Lemma 8.10](lemma-8-10-common-coordinate.md);
+- the regularity inputs of the primitive coordinate (Section 9).
 
 Let $k$ be the final companion and $K=\mathbb Q(\sqrt k)$. Suppose $E$ has full two-primary Selmer corank
 one over $K$, $L(E^{(k)},1)\ne0$ and $\operatorname{ord}_{s=1}L(E,s)L(E^{(k)},s)\ge2$, that is
@@ -23,21 +19,21 @@ The Selmer group over $K$ is not defined in Lean: its corank one is stated as co
 $\operatorname{Sel}_{2^\infty}(E/\mathbb Q)$ and corank zero for $\operatorname{Sel}_{2^\infty}(E^{(k)}/\mathbb Q)$,
 the identity the manuscript proves with the sum and difference isogenies. The manuscript also concludes
 $u_{{\rm prim},0}(0)=0$ and proves regularity at $(t)$ by a local argument;
-the Lean statement concludes only $\widetilde u_0(0)=0$, and regularity comes from the Section 9 field
-`PostLeaves.prim_regular`. The docstrings record that the field `PostLeaves.base_zero` is conclusion-shaped:
-for a torsion specified point its core is equivalent to "$u_{{\rm prim},0}$ is regular at $(t)$ and
-vanishes at $0$", and its matrix model, cocycle and chain map are not tied to the actual primitive complex,
-class and orthogonal comparison.
+the Lean statement concludes only $\widetilde u_0(0)=0$.
 
-The reduction of Theorem 5.3 uses this theorem in `rcSteps_of_leaves` for the step `RCSteps.base_zero`.
-
-**Proof sketch.** From the field, the Lean proof derives the central rank of the model from the Selmer
+**Proof sketch.** The proof derives the central rank of the model from the Selmer
 hypothesis, the specialization of the cycle from the inner-limit data of (4.5), and the closedness of the
 paired functional from the Leibniz identity. The height formula makes the specified point torsion when
 $L'(E/K,1)=0$, so the central cycle is zero. Over the discrete valuation ring $\Lambda_{(t)}$ the generic and
 central dimensions agree, so the coordinate of the cycle and functional specializes to that of their
 central tensor, which is zero. Finally $\widetilde u_0=\varepsilon_0u_{{\rm prim},0}$ with
 $\varepsilon_0\in\Lambda^\times$ by Lemma 8.10.
+
+## Lean
+
+The three hypotheses are `BaseZeroAssembly.BaseZeroLeafInputs`, `CommonCoordinateInputsLF` and
+`PrimRegularityInputs`. The reduction of Theorem 5.3 uses this theorem in `rcSteps_of_leaves` for the
+step `RCSteps.base_zero`.
 
 ## Depends on
 

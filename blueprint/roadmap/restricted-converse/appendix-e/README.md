@@ -11,6 +11,8 @@ Finally it produces an actual weight $3/2$ form whose coefficients have rational
 obey the good Hecke recurrence and attain a minimum of $v_2a(D)-\omega(D)$ (Proposition E.4); Section 7
 and Appendix G read the even coefficient symbol from this form.
 
+## Lean
+
 In Lean, Propositions E.1–E.3 are one step, `AppEFromKato` (the manuscript's own step, not proved):
 from Kato's zeta elements it gives `AppEOutputs`, which fixes the constants and then, for every
 admissible binary family, provides (`EvenFamilyOutput`) a scalar by its group-basis coefficients, the
@@ -108,23 +110,11 @@ are on this page.
 
 ## Remaining hypotheses that cover Appendix E
 
-Appendix E enters the Lean proof of Theorem 5.3 only through fields of
-[the remaining hypotheses](../remaining-hypotheses.md); its other named inputs (Kato's construction,
-`KatoZetaLeaf`, a printed result; the interface data of [(E.1)](equation-e1-finite-identity.md);
-Waldspurger's two theorems and Ramsey's model, whose kinds are on the page of
-[(E.11)](equation-e11-rational-phase.md)) are not inputs of the reduction. With the kind each
-docstring gives:
-
-- `PreLeaves.odd_staged` (GLUE, ELLIOT, PRINT and definitions) is the only field whose docstring cites
-  lines of Appendix E: the real-period convention for $L_*(h)$, as part of the normalization of
-  $L_*$ (GLUE, Birch–Manin).
-- `PreLeaves.even_upper` (ELLIOT) asks for (3.2), which Appendix E proves through Proposition 7.2, and
-  for [(3.3a)](../section-7/equation-3-3a-unit-symbol-bound.md), which the manuscript reads from the
-  form of Proposition E.4; its docstring cites Section 7 and Appendix G lines.
-- `PostLeaves.address` (ELLIOT and GLUE) contains, in `AddressDensityLeaf`, the clause `EvenReading`
-  (ELLIOT): (F.1)'s conclusion for the final companion's transported even source, which the
-  manuscript reads from (E.11). The field's docstring cites Appendix F and G lines; the clause's own
-  docstring cites the lines of Appendix E that derive it with the Waldspurger comparison.
+The named inputs of Appendix E (Kato's construction, `KatoZetaLeaf`, a printed result; the interface
+data of [(E.1)](equation-e1-finite-identity.md); Waldspurger's two theorems and Ramsey's model, whose
+kinds are on the page of [(E.11)](equation-e11-rational-phase.md)) are not inputs of the reduction of
+Theorem 5.3. The hypotheses Appendix E still rests on in the Lean proof are listed in
+[the remaining hypotheses](../remaining-hypotheses.md).
 
 ## Sources
 

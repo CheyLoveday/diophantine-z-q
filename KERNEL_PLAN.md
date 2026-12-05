@@ -8,25 +8,31 @@
 > Gross–Zagier. Since fork issues #76 and #77 it is not in `main`'s build, because the kernel has
 > one pole polynomial. It is kept at the tag `route-k-final`, nasqret/z-in-q-lean builds on it,
 > and fork issue #104 plans bringing the two together upstream; `docs/research/rs-pole.md`
-> records why it was adopted. `main` carries **Elliot's route**, which follows the manuscript,
+> records why it was adopted. `main` carries **the manuscript's route**: it follows the manuscript
 > apart from route AP, the catalogue bound CAT₈ and the other deviations listed below.
 > `ZInQ.exists_bounded_integer_polynomial_defining_integers_of_sixContactMin_poleCompleteness`
 > (`ZInQKernel/MainGreenTao.lean`) proves the target from the minimal height hypothesis
 > `SixContactMin` and pole completeness `PoleCompleteness`, the manuscript's Theorem 5.2 for its
 > own polynomial (curves `y² = x(x − ℓ)(x + 3ℓ)`). `ZInQ.OneProof.frozenTarget` replaces
-> `SixContactMin` by the open statements listed in `docs/one-proof/OPEN.md`, and proves
-> `PoleCompleteness` from three hypotheses:
+> `SixContactMin` by the open statements listed in `docs/one-proof/OPEN.md`; at that date it
+> proved `PoleCompleteness` from three hypotheses:
 > - the restricted converse theorem (Theorem 5.3, `hRC`);
-> - the Cassels–Tate pairing on the curves `E_ℓ` (`hCT`, Poonen–Stoll's statement of Cassels' theorem), from which
->   Lean proves Lemma 5.4;
+> - the Cassels–Tate pairing on the curves `E_ℓ` (`hCT`, Poonen–Stoll's statement of Cassels'
+>   theorem), from which Lean proves Lemma 5.4;
 > - the rank-one display of Silverman, *The Arithmetic of Elliptic Curves*, 2nd ed., Appendix C,
 >   Evidence 16.5.5, p. 453 (`hRank`).
 >
-> The proof is `ZInQ.Manuscript.PoleS12.SilvermanRank.poleCompleteness_of_rankOne`, reusing the same
-> construction and the proof of Lemma 5.4. Theorem 5.3 stays the hypothesis `hRC`. Fork PR #110 reduces it to step-level hypotheses
-> (`ZInQ.Manuscript.RC.Wiring.restrictedConverseGenuine_of_leaves : Prints → RCLeaves → RestrictedConverseGenuine`),
-> some of which still state their step's conclusion directly and are being restated over the manuscript's objects.
-> Proving those steps is fork issue #83. The rest of this document is kept as a record of the plan.
+> The proof was `ZInQ.Manuscript.PoleS12.SilvermanRank.poleCompleteness_of_rankOne`, reusing the
+> same construction and the proof of Lemma 5.4. Theorem 5.3 stays the hypothesis `hRC`. Fork PR
+> #110 reduces it to step-level hypotheses
+> (`ZInQ.Manuscript.RC.Wiring.restrictedConverseGenuine_of_leaves :
+> Prints → RCLeaves → RestrictedConverseGenuine`), some of which still state their step's
+> conclusion directly and are being restated over the manuscript's objects. Proving those steps
+> is fork issue #83. The rest of this document is kept as a record of the plan. Its Route K
+> passages describe the tag `route-k-final`; at 72e9b78a8 many of the files and declarations they
+> name are not in `main`, for example `ZInQ.poleCompleteness_of_certifiedRank`,
+> `ZInQ.exists_bounded_integer_polynomial_defining_integers_of`, `ZInQKernel/MainLiterature.lean`
+> and `ZInQKernel/RouteK/RankDL.lean`.
 >
 > **Since 2026-11-29.** The rank fold (8fa746089) replaced Silverman's display by eight printed
 > inputs, and the trace fold (ed275e0e6) proved one of them, Serre's 1972 trace formula, from
@@ -36,10 +42,44 @@
 > Tate's Theorem 2), which with the research bundle's `carayolThmAFrob` give a point of infinite
 > order on each `E_ℓ` of analytic rank one. The Cassels IV re-root (f8f806da7) gives `hCT` the
 > type `SelmerTwoPower.CasselsIVThm11Elliptic`, Cassels's Theorem 1.1 of 1962 at `k = ℚ`, in place
-> of `PoleS12.CasselsTatePairingCurves`. The proof of pole completeness is
+> of `PoleS12.CasselsTatePairingCurves`. At ee1636b8c the proof of pole completeness is
 > `ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV`, which runs the
 > construction of `poleCompleteness_of_rankOne` from that point
 > (`SilvermanRank.poleCompleteness_of_pointHyp_casselsIV`).
+>
+> **At 72e9b78a8.** Three commits changed the chain after ee1636b8c. The abproj fold (4d27d0b7d;
+> `TailZ119` and the copy chain `OneProof/H/AbProjChain.lean`) removed the research fields
+> `egaIV1757SmoothNormal` and `raynaudLNM119Normal` and added no leaf. The route C re-root
+> (0674ca289) replaced `bcdtThmAPrinted` by `es24` (`ZInQ.Manuscript.PoleS12.HRankV1.ES24`: the
+> newform of weight 2, level 24 and trivial character of Ligozat, *Courbes modulaires de genre 1*,
+> Theorem 2.2.3, with the coefficients of `E₁ = curve 1` at every `n > 0`). The route C+ re-root
+> (0d68861f8) removed `ddtProp212a`, `serre1972Sec56a`, `ddtThm31ae`, `alThm3` and `tate1974Thm2`
+> and added `atkinLiTwistNewform` (`ZInQ.Manuscript.PoleS12.HRankV1.RouteC.AtkinLiTwistNewform`:
+> Atkin and Li, Invent. Math. 48 (1978), Theorem 3.1, Theorem 3.2 and Corollary 3.1; the twist of
+> a newform of level 24 and trivial character by the quadratic character of `ℚ(√D)`, `D` odd,
+> squarefree and prime to 3, is a newform of trivial character, coefficient by coefficient at
+> every `n > 0`).
+> At 72e9b78a8 `ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`) takes the H bundles
+> `HDec.HSyn.OpenResearchLeaves90`, `HDec.HSyn.OpenTextbookLeaves18` and
+> `HDec.HSyn.OpenAddedLeaves31` and five hypotheses outside the H part:
+> `hRC : ZInQ.Manuscript.SelmerTwoPower.RestrictedConverseGenuine`,
+> `hCT : ZInQ.Manuscript.SelmerTwoPower.CasselsIVThm11Elliptic`,
+> `es24 : ZInQ.Manuscript.PoleS12.HRankV1.ES24`,
+> `gzThm73NonTorsionAtLevel : ZInQ.Manuscript.PoleS12.HRankTwist.GZThm73NonTorsionAtLevel`
+> (Gross–Zagier's Theorem (7.3)) and
+> `atkinLiTwistNewform : ZInQ.Manuscript.PoleS12.HRankV1.RouteC.AtkinLiTwistNewform`. It gets
+> `SixContactMin` from `HDec.HSyn.sixContactMin_of_open112` (`OneProof/H/TailZ119.lean`) and
+> pole completeness from `ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV_cplus`
+> (`Contrib/OneProof/HRankV1/RouteC/FoldCplus.lean`), which takes `es24`,
+> `gzThm73NonTorsionAtLevel`, `atkinLiTwistNewform`, `hRC` and `hCT`:
+> `HRankV1.allNNewformOfCurves_of_atkinLi` gives, at `D = ℓ`, a newform with the coefficients of
+> `E_ℓ` at every `n > 0`; through `HRankV1.poleCompleteness_of_allN_casselsIV`, Gross–Zagier's
+> Theorem (7.3) turns it into a point of infinite order on each `E_ℓ` of analytic rank one
+> (`HRankV1.hRankV1Target_of_rows_allN`, then `PoleRC.poleRCPointHyp_of_hRankV1Target`); and
+> `SilvermanRank.poleCompleteness_of_pointHyp_casselsIV` runs the construction from that point.
+> Breuil–Conrad–Diamond–Taylor's Theorem A, the local rows and Serre's trace formula are not on
+> the route of `frozenTarget` at 72e9b78a8, and the research bundle's `carayolThmAFrob` is read
+> only by the H part.
 
 This fork works toward a Lean proof of the 11/5 manuscript's Theorem 1.1, the statement
 frozen upstream as `ZInQ.exists_bounded_integer_polynomial_defining_integers`
@@ -63,7 +103,7 @@ why. The first three below predate the rule and have not yet been reviewed again
 | Proposition 6.2, used by multiplication | The fixed twenty-two-prime pattern, from Green–Tao linear equations in primes, Möbius–nilsequences and Green–Tao–Ziegler | Route AP: Szemerédi's theorem in the primes (`ZInQ.greenTaoDense`, from the vendored Green–Tao proof) with the weak form of Proposition D (`ZInQ.Density.goodPrimeDensity`) | The manuscript's inputs are not in Lean and would be a hypothesis; route AP's input is proved, so no hypothesis is needed |
 | The catalogue bound CAT, a step in the proof of Proposition 12.1 | The explicit progression estimate of Bennett–Martin–O'Bryant–Rechnitzer, with the catalogue below `2^(W³)` | The weaker form CAT₈ (`ZInQ.catalogueBound8`), with the catalogue below `2^(W⁸)`, from an effective Dirichlet theorem | The weaker bound is all the proof uses and can be proved in Lean |
 | Theorem 4.1, the six-contact height estimate | Stated for all admissible `S` and `R`, with the manuscript's own sourcing of each step | Enters as its one instance `SixContactMin`; the derivation from the literature re-sources some steps of Section 4 and replaces the last one | Recorded step by step in `docs/research/h-trust.md` |
-| Lemma 5.5, forward rank-one step | Modularity and Kolyvagin's forward rank theorem | Use only the rank-one implication in Silverman, *The Arithmetic of Elliptic Curves*, 2nd ed. (2009), Appendix C, Evidence 16.5.5, p. 453 | The pole proof needs the Mordell–Weil rank conclusion, not finiteness of Sha or a modular parametrization; one cited input replaces two root hypotheses without changing Theorem 5.3 or the pole construction |
+| Lemma 5.5, forward rank-one step | Modularity and Kolyvagin's forward rank theorem | At 72e9b78a8, only a point of infinite order on each curve `E_ℓ` with `#SelM ℓ = 8` and analytic rank one (`ZInQ.Manuscript.PoleRC.PoleRCPointHyp`), from three printed inputs: the newform of level 24 of Ligozat, *Courbes modulaires de genre 1*, Theorem 2.2.3 (`es24`), and Atkin and Li's theorem on twists of newforms, Invent. Math. 48 (1978) (`atkinLiTwistNewform`), which together give a newform with the coefficients of `E_ℓ` at every `n > 0`, and Gross and Zagier's Theorem (7.3), Invent. Math. 84 (1986) (`gzThm73NonTorsionAtLevel`), which gives the point. From 2026-11-20 to the rank fold (8fa746089) the Lean used only the rank-one implication in Silverman, *The Arithmetic of Elliptic Curves*, 2nd ed. (2009), Appendix C, Evidence 16.5.5, p. 453 | The pole proof needs a point of infinite order on `E_ℓ`, not finiteness of Sha or a modular parametrization; modularity is needed only at the curves `E_ℓ`, the quadratic twists of `E₁ = curve 1` (Cremona's 24A1), so Ligozat's and Atkin–Li's printed statements about that curve and its twists replace modularity in general, and Gross–Zagier's Theorem (7.3) replaces Kolyvagin's theorem, without changing Theorem 5.3 or the pole construction |
 
 ## What can and cannot be formalized
 
@@ -77,7 +117,7 @@ to computation:
 
 | Input | Deep dependency |
 | --- | --- |
-| H (Theorem 4.1) | refereed theorems (Shimura curve: Shimura, Deligne, Kottwitz, Baba–Granath, Lin–Yang, González–Rotger; SGA 1, SGA 7, Serre–Tate; Faltings 1983; Scholze; Berger; Pan's Theorem 1.0.4; p-adic Hodge theory of modular forms in the Tate-module normalization, at every level (Saito 1997, Scholl 1990 with Scholze, or Kato 2004), with Deligne–Serre 1974 for weight one; Li, Shimura 1973, Eichler–Shimura (Shimura 1971); Carayol; Serre's local fields; Silverberg–Zarhin; Javanpeykar; Gaudron–Rémond; Pazuki; Igusa), plus the manuscript's descent, conductor and transfer arguments (model reviews only: [rv-h-novel](docs/research/rv-h-novel.md), Astra), the manuscript's geometric, twist and theta-height bookkeeping (Astra; the twist and weight step also [rv-h-c8](docs/research/rv-h-c8.md); of three passages new in the 11/5 text, the de Rham lemma reviewed in [rv-h-trust](docs/research/rv-h-trust.md) and [rv-h-c3](docs/research/rv-h-c3.md), the other two in rv-h-trust and [rv-h-a9c9](docs/research/rv-h-a9c9.md)), NoCM ([h-cm](docs/research/h-cm.md), [rv-h-cm](docs/research/rv-h-cm.md)), and Lemma PR in place of the integral model ([h-b1](docs/research/h-b1.md); model review [rv-h-b1](docs/research/rv-h-b1.md)). No unpublished upstream proof supplement. Outline: [docs/research/h-trust.md](docs/research/h-trust.md) |
+| H (Theorem 4.1) | refereed theorems (Shimura curve: Shimura, Deligne, Kottwitz, Baba–Granath, Lin–Yang, González–Rotger; SGA 1, SGA 7, Serre–Tate; Faltings 1983; Scholze; Berger; Pan's Theorem 1.0.4; p-adic Hodge theory of modular forms in the Tate-module normalization, at every level (Saito 1997, Scholl 1990 with Scholze, or Kato 2004), with Deligne–Serre 1974 for weight one; Li, Shimura 1973, Eichler–Shimura (Shimura 1971); Carayol; Serre's local fields; Silverberg–Zarhin; Javanpeykar; Gaudron–Rémond; Pazuki; Igusa), plus the manuscript's descent, conductor and transfer arguments (model reviews only: [rv-h-novel](docs/research/rv-h-novel.md), Astra), the manuscript's geometric, twist and theta-height bookkeeping (Astra; the twist and weight step also [rv-h-c8](docs/research/rv-h-c8.md); of three passages added in the 11/5 text, the de Rham lemma reviewed in [rv-h-trust](docs/research/rv-h-trust.md) and [rv-h-c3](docs/research/rv-h-c3.md), the other two in rv-h-trust and [rv-h-a9c9](docs/research/rv-h-a9c9.md)), NoCM ([h-cm](docs/research/h-cm.md), [rv-h-cm](docs/research/rv-h-cm.md)), and Lemma PR in place of the integral model ([h-b1](docs/research/h-b1.md); model review [rv-h-b1](docs/research/rv-h-b1.md)). No unpublished upstream proof supplement. Outline: [docs/research/h-trust.md](docs/research/h-trust.md) |
 | PC (Theorem 5.2) | the restricted converse (Theorem 5.3): Kato, Waldspurger, Bump–Friedberg–Hoffstein, Nekovář, Gross–Zagier–Kolyvagin, BCDT. Under Route K (pole polynomial with the congruent number curves `x + ℓ`), PC is **proved** from the narrow hypothesis CR₃ (`ZInQ.poleCompleteness_of_certifiedRank`): Tian–Yuan–Zhang with Proposition N ([docs/research/nt-tyz.md](docs/research/nt-tyz.md) §4) and Gross–Zagier with an auxiliary imaginary quadratic field ([docs/research/pc-audit.md](docs/research/pc-audit.md) RK7; Kriz's 2-converse is an alternative that is not needed), for curves `C_d`, `d ≡ 5 (mod 8)`, with a 3-dimensional explicit 2-Selmer system. Outline: [docs/research/cr3-trust.md](docs/research/cr3-trust.md) |
 | 22P (Proposition 6.2), used by M | Green–Tao linear equations in primes, Möbius–nilsequences, Green–Tao–Ziegler. **Replaced** by route AP, whose input is proved in Lean: Szemerédi's theorem in the primes (`ZInQ.greenTaoDense`, from a vendored Green–Tao proof) and the weak form of Proposition D (`ZInQ.Density.goodPrimeDensity`) |
 | CAT (a step in the proof of Proposition 12.1), used by B | the explicit progression estimate of Bennett–Martin–O'Bryant–Rechnitzer; the weaker form CAT₈ that the proof needs is **proved** (`ZInQ.catalogueBound8`, from an effective Dirichlet theorem) |
@@ -105,9 +145,8 @@ theorem ZInQ.exists_bounded_integer_polynomial_defining_integers_of_sixContactMi
     (hH : SixContactMin) (hCR : CertifiedRank) : FrozenTarget
 ```
 
-in `ZInQKernel/MainGreenTao.lean`. Apart from the root module `ZInQKernel.lean`, which imports everything,
-it is the only module that combines the vendored Green–Tao library or the vendored sieve with the
-main construction.
+in `ZInQKernel/MainGreenTao.lean`, the module that adds the vendored Green–Tao library and the
+vendored sieve to the main construction.
 
 The form of the theorem whose hypotheses are closest to the literature, and the fork's headline,
 is
@@ -188,16 +227,16 @@ The pole polynomial is the Route K one: its curves are the congruent number curv
 CR₃ says: if `d > 0` is squarefree with `d ≡ 5 (mod 8)`, `a` is a squarefree divisor of `d` with
 `|a| ≡ 7 (mod 8)`, and the explicit 2-Selmer system `Σ(𝒞_d)` of `d` (`ZInQKernel/RouteK/System/`,
 built from Legendre symbols only) has exactly 8 solutions, one of them with first coordinate the
-class of `a`, then `C_d : y² = x³ − d²x` has a rational point with `x ≠ 0` and `x ∈ aℚ*²`. It follows
-from Proposition 0 (the system is `Sel₂(C_d)`, `docs/research/descent-alt.md` §4.1) with
+class of `a`, then `C_d : y² = x³ − d²x` has a rational point with `x ≠ 0` and `x ∈ aℚ*²`. It
+follows from Proposition 0 (the system is `Sel₂(C_d)`, `docs/research/descent-alt.md` §4.1) with
 Tian–Yuan–Zhang (Theorem 3.5 and the argument of the proof of Theorem 3.5(2), §3.3, as completed in
 `docs/research/nt-tyz.md` §4 by Proposition N, which has two model reviews, `rv-nt-tyz.md` and
 `rv-prop-n.md`) and Gross–Zagier with an auxiliary imaginary quadratic field
 (`docs/research/pc-audit.md` RK7); Kolyvagin's published papers enter only inside Tian–Yuan–Zhang.
 Kriz's 2-converse (arXiv:2002.04767, Theorem 10.13, a preprint) with the corank lemma is an
 alternative that is not needed. The trust statement, with a supplier and a status for every step
-and the residual list, is `docs/research/cr3-trust.md` (reviewed in `docs/research/rv-cr3-trust.md`).
-PC is then
+and the residual list, is `docs/research/cr3-trust.md` (reviewed in
+`docs/research/rv-cr3-trust.md`). PC is then
 a theorem (`ZInQ.poleCompleteness_of_certifiedRank`): the descent lemma DL
 (`ZInQ.RouteK.descent_lemma`, `docs/research/slot-k.md` §2, proved in `ZInQKernel/RouteK/`) gives,
 for every admissible input `B`, a multiplier `m` and two curves `C_{|n|}`, `C_{|nθ|}` certified for
@@ -209,8 +248,8 @@ Two narrower hypotheses are available as variants of the main theorem. Propositi
 Lean (`ZInQKernel/RouteK/Selmer/`, `ZInQ.RouteK.Selmer.prop0Statement`): the explicit system is the
 textbook 2-Selmer group, defined through the local solubility of 2-coverings. So CR₃ follows from
 CR₃^Sel (`ZInQ.RouteK.Selmer.CertifiedRankSel`): for these `d`, if `Sel₂(C_d)` has 8 elements and
-contains a class with `|a| ≡ 7 (mod 8)`, then every Selmer class comes from a rational point, that is
-`Ш(C_d)[2] = 0`. `exists_bounded_integer_polynomial_defining_integers_of_certifiedRankSel` is the
+contains a class with `|a| ≡ 7 (mod 8)`, then every Selmer class comes from a rational point, that
+is `Ш(C_d)[2] = 0`. `exists_bounded_integer_polynomial_defining_integers_of_certifiedRankSel` is the
 main theorem with CR₃^Sel. Next, 22P can be replaced by 22P_AP (`ZInQ.GoodPrimeAP`: the good slope
 primes above `max S_b` contain arithmetic progressions of every length), through a change in the
 completeness proof that leaves the polynomial unchanged (`docs/research/nt-22p.md` §3, Lemma P and
@@ -236,7 +275,8 @@ The weak form of Proposition D is proved in Lean as well: `ZInQ.Density.goodPrim
 PrimeNumberTheoremAnd vendored, unchanged except its import lines, under the Apache License 2.0 in
 `ZInQKernel/Sieve/`. `ZInQKernel/MainGreenTao.lean` discharges both statements:
 `exists_bounded_integer_polynomial_defining_integers_of_goodPrimeDensity` assumes 6C_min, CR₃ and
-GoodPrimeDensity, `exists_bounded_integer_polynomial_defining_integers_of_certifiedRankSel_goodPrimeDensity`
+GoodPrimeDensity,
+`exists_bounded_integer_polynomial_defining_integers_of_certifiedRankSel_goodPrimeDensity`
 assumes 6C_min, CR₃^Sel and GoodPrimeDensity, and
 `exists_bounded_integer_polynomial_defining_integers_of_sixContactMin_certifiedRank` and
 `exists_bounded_integer_polynomial_defining_integers_of_sixContactMin_certifiedRankSel` assume only
@@ -246,18 +286,19 @@ theorem, does not import the vendored library.
 On the CR₃ side, Theorem 4.3 of `docs/research/tyz-5b.md` is proved in Lean
 (`ZInQKernel/RouteK/Rank5b/`, `ZInQ.RouteK.Rank5b.det_M5b_eq_dot`): on a Selmer-minimal curve the
 determinant of Smith's matrix `M_5b` is the parity of the number of primes `≡ 3 (mod 4)` dividing
-the first coordinate of a non-torsion Selmer class. So CR₃^Sel follows from `CertifiedRank5b` (if `Sel₂(C_d)` has 8 elements
-and `det M_5b = 1`, every Selmer class comes from a rational point;
-`ZInQ.RouteK.Rank5b.certifiedRankSel_of_certifiedRank5b`). `CertifiedRank5b` implies CR₃^Sel, so as a
-hypothesis it is at least as strong, but it is stated in the terms of Smith's table, the step toward
-Tian–Yuan–Zhang's own statement (`tyz-5b.md` §3).
+the first coordinate of a non-torsion Selmer class. So CR₃^Sel follows from `CertifiedRank5b` (if
+`Sel₂(C_d)` has 8 elements and `det M_5b = 1`, every Selmer class comes from a rational point;
+`ZInQ.RouteK.Rank5b.certifiedRankSel_of_certifiedRank5b`). `CertifiedRank5b` implies CR₃^Sel, so
+as a hypothesis it is at least as strong, but it is stated in the terms of Smith's table, the step
+toward Tian–Yuan–Zhang's own statement (`tyz-5b.md` §3).
 `exists_bounded_integer_polynomial_defining_integers_of_sixContactMin_certifiedRank5b`
-(`RouteK/Rank5bSec3.lean`) takes only SixContactMin and `CertifiedRank5b`; the older variant
+(`RouteK/Rank5bSec3.lean`) takes only SixContactMin and `CertifiedRank5b`; the variant
 `exists_bounded_integer_polynomial_defining_integers_of_certifiedRank5b` also takes 22P.
 
-That step is done: sections 2 and 3 of `tyz-5b.md` are proved in Lean (`ZInQKernel/RouteK/Rank5b/Sec3/`),
-including the forest lemma and Theorem 3.6, `det M_5b = T_5b(d)` (`ZInQ.RouteK.Rank5b.det_M5b_eq_T5b`),
-where `T_5b(d)` is Tian–Yuan–Zhang's `(7, 3)` genus sum with Rédei's `g` written in Legendre symbols.
+That step is done: sections 2 and 3 of `tyz-5b.md` are proved in Lean
+(`ZInQKernel/RouteK/Rank5b/Sec3/`), including the forest lemma and Theorem 3.6, `det M_5b = T_5b(d)`
+(`ZInQ.RouteK.Rank5b.det_M5b_eq_T5b`), where `T_5b(d)` is Tian–Yuan–Zhang's `(7, 3)` genus sum with
+Rédei's `g` written in Legendre symbols.
 `CertifiedRankTYZ` (for squarefree `d ≡ 5 (mod 8)` with `#Sel₂(C_d) = 8` and `T_5b(d)` odd, every
 Selmer class comes from a rational point) is the hypothesis in their own terms; it is equivalent to
 `CertifiedRank5b` and gives
@@ -310,7 +351,8 @@ one, and `CertifiedRankDLRk → PoleCompleteness`, hence the main theorem from S
 `CertifiedRankDLRk`
 (`exists_bounded_integer_polynomial_defining_integers_of_sixContactMin_certifiedRankDLRk`);
 `CertifiedRankDLAdmRk` quantifies only over admissible `B`
-(`exists_bounded_integer_polynomial_defining_integers_of_sixContactMin_certifiedRankDLAdmRk`). These forms rest on the same literature
+(`exists_bounded_integer_polynomial_defining_integers_of_sixContactMin_certifiedRankDLAdmRk`). These
+forms rest on the same literature
 as `CertifiedRankRk`. What they add is a smaller target for partial results, such as explicit
 points on the curves of some slot choice (`poleSoluble_of_slots_infinite_order`). They depend on the
 internal definitions `Inputs` and `Slots`, so a change to the slot construction changes their
@@ -318,7 +360,7 @@ meaning.
 
 `scripts/check_target.py` checks that `FrozenTarget` is upstream's frozen statement token
 for token. Removing another hypothesis means formalizing its source theorem or finding a
-cheaper route to it; MW and CAT were within reach of current Mathlib.
+cheaper route to it; MW and CAT were within reach of Mathlib.
 
 ## The polynomial is constructed in Lean
 
@@ -347,8 +389,8 @@ certificates (the generator descent and height search, point counts, explicit co
    connect each checker to the mathematical statement. The final build uses no
    `native_decide`.
 3. **Classical inputs.** Formalize any classical input that milestone 1 states as a
-   hypothesis. The Mordell–Weil theorem for `E/K₀` is done, and so is CAT, through an
-   effective Dirichlet theorem ([docs/effective-dirichlet-plan.md](docs/effective-dirichlet-plan.md)).
+   hypothesis. The Mordell–Weil theorem for `E/K₀` is done, and so is CAT, through an effective
+   Dirichlet theorem ([docs/effective-dirichlet-plan.md](docs/effective-dirichlet-plan.md)).
 
 Status (2026-11-07):
 
@@ -392,7 +434,7 @@ scripts; they are not inputs to the proof.
 | --- | --- |
 | `lean/` | Upstream's accepted helper snapshot, unchanged, required as the Lake package `z_in_q` |
 | `ZInQKernel/` | This fork's Lean development (library `ZInQKernel`, namespace `ZInQ`) |
-| `ZInQKernel/Hypotheses/` | The explicit hypotheses, and the statement of MW (now proved) |
+| `ZInQKernel/Hypotheses/` | The explicit hypotheses, and the statement of MW (proved in `ZInQKernel/Model/Descent/MordellWeil.lean`) |
 | `blueprint/` | The Autoform blueprint: the informal dependency graph and its Lean status |
 | `scripts/check_target.py` | Identity check between `FrozenTarget` and the frozen upstream statement |
 | `scripts/print_axioms.lean` | `#print axioms` for the main theorems, their variants and the theorems that replace former hypotheses |
@@ -407,6 +449,8 @@ lake env lean scripts/print_axioms.lean
 ```
 
 The `autoform verify` workflow that used to audit every root-package declaration was removed on
-2026-11-17. The `main build cache` workflow now builds `+ZInQKernel.OneProof.Main` on pushes to
-`main` and fails unless the axioms of `ZInQ.OneProof.frozenTarget` are among `propext`,
-`Quot.sound` and `Classical.choice`. No workflow audits the other declarations.
+2026-11-17. At 72e9b78a8 the `main build cache` workflow builds `+ZInQKernel.OneProof.Main` on
+pushes to `main` and fails unless the axioms of `ZInQ.OneProof.frozenTarget` are among `propext`,
+`Quot.sound` and `Classical.choice`. The `discharge check` workflow (`contrib-discharges.yml`)
+checks the axioms of the theorems a pull request adds under `ZInQKernel/Contrib/OneProof/`. No
+workflow audits the other declarations of the root package.

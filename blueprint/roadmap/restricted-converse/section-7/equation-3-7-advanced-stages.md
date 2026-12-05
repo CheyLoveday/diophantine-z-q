@@ -1,6 +1,6 @@
 # (3.7): arbitrarily advanced stages
 
-Assume Serre's open image theorem (`SerreThm3`, a printed result that is not one of [the cited
+Assume Serre's open image theorem (a printed result that is not one of [the cited
 results](../printed-results.md)). Let $\ell>0$, $D_w>0$ and $h_*<0$, let $A=E_\ell^{(D_w)}$, assumed
 without complex multiplication, let $Q\in A(\mathbb Q)$ have infinite order, and let $F_0$ be a finite
 Galois extension of $\mathbb Q$ containing $\sqrt{D_w}$ and $\sqrt{h_*}$. Then there are $a\ge0$, an
@@ -15,10 +15,7 @@ $$\rho(g)\equiv\rho(\sigma)\pmod{2^M}\ \text{on }T_2E_\ell\text{ and }T_2A,\quad
 
 The detector value $2^{a+1}$ is $2^{c_w}$ with $c_w=a+1<M$. The last clause of the manuscript's (3.7),
 $v_2\lambda_{M}(\bar Q)=c_w$ for the finite-field Kummer map at $\ell_0$, is Appendix F's (O.2) and is
-not part of this theorem; the Lean proof of Theorem 5.3 derives it from the detector outputs, which are
-fields of `PreLeaves.odd_staged` in [the remaining hypotheses](../remaining-hypotheses.md). The
-manuscript applies the theorem to $Q=LP^{\rm gen}_{D_w}$. The deduction of Theorem 5.3 does not use
-`exists_detector_stages`; it shows only that the detector fields can be met.
+not part of this theorem. The manuscript applies the theorem to $Q=LP^{\rm gen}_{D_w}$.
 
 **Proof sketch.** Serre's theorem and the absence of complex multiplication make the Kummer translation
 image of $Q$ a full lattice. This gives an element $h$, trivial on $F_0$ and on $T_2A$, whose translation
@@ -26,6 +23,11 @@ is $2^at_0$ for a vector $t_0$ with $b(t_0)=1$ for a row $b$ fixed by complex co
 $\sigma=hC$, so that $b(c_Q(\sigma^2))=2^{a+1}$. Since $D_w>0>h_*$, $\sigma$ fixes $\sqrt{D_w}$ and
 moves $\sqrt{h_*}$. Finite Chebotarev gives infinitely many primes whose Frobenius agrees with $\sigma$
 on each finite level, and a recursion with a growing exclusion set gives one sequence.
+
+## Lean
+
+Serre's open image theorem is the hypothesis `SerreThm3`. The deduction of Theorem 5.3 does not use
+this theorem, which shows only that the detector conditions can be met.
 
 ## Depends on
 

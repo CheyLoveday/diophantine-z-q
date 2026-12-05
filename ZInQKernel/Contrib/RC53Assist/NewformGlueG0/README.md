@@ -23,7 +23,8 @@ Its declaration text is preserved in
 
 The source modules are `HeckeBridge.lean`, `BrauerNesbitt.lean`,
 `FrobeniusLocal.lean`, `PrintedInputs.lean`, `GaloisCompletion.lean`,
-`VerifiedInputs.lean`, and
+`VerifiedInputs.lean`, `EmbeddedOfThm352.lean` (Shimura's conjugate eigenforms,
+`Shimura1973EmbeddedEigenforms`, from his Theorem 3.52), and
 `GlobalTrace/{CoinvariantReadings,GoodReductionReading,CoinvariantAssembly}.lean`.
 `CompletionNotes.md` describes the two retained routes and their source
 boundaries. `Scratch/` holds historical verification records, not current

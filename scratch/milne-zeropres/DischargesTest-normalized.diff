@@ -1,0 +1,37 @@
+--- base (OpenResearchLeaves92 read as OpenResearchLeaves93)
++++ after
+@@ -1493,3 +1492,0 @@
+-DISCHARGES [OpenResearchLeaves93.milneZeroPreservingHomLN] by HDec.HSyn.OpenResearchLeaves83CMJ.milneZeroPreservingHomLN
+-  still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1529,3 +1525,0 @@
+-DISCHARGES [OpenResearchLeaves93.milneZeroPreservingHomLN] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.milneZeroPreservingHomLN
+-  still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ_vk]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1568,3 +1561,0 @@
+-DISCHARGES [OpenResearchLeaves93.milneZeroPreservingHomLN] by HDec.HSyn.OpenResearchLeaves84CMJ.milneZeroPreservingHomLN
+-  still assumes: [HDec.HSyn.OpenResearchLeaves84CMJ]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1613,3 +1603,0 @@
+-DISCHARGES [OpenResearchLeaves93.milneZeroPreservingHomLN] by HDec.HSyn.OpenResearchLeaves87_vk.milneZeroPreservingHomLN
+-  still assumes: [HDec.HSyn.OpenResearchLeaves87_vk]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1661,3 +1648,0 @@
+-DISCHARGES [OpenResearchLeaves93.milneZeroPreservingHomLN] by HDec.HSyn.OpenResearchLeaves87_vk_h.milneZeroPreservingHomLN
+-  still assumes: [HDec.HSyn.OpenResearchLeaves87_vk_h]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1718,3 +1702,0 @@
+-DISCHARGES [OpenResearchLeaves93.milneZeroPreservingHomLN] by HDec.HSyn.OpenResearchLeaves88_vk.milneZeroPreservingHomLN
+-  still assumes: [HDec.HSyn.OpenResearchLeaves88_vk]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1775,3 +1756,0 @@
+-DISCHARGES [OpenResearchLeaves93.milneZeroPreservingHomLN] by HDec.HSyn.OpenResearchLeaves88_vk_h.milneZeroPreservingHomLN
+-  still assumes: [HDec.HSyn.OpenResearchLeaves88_vk_h]
+-  axioms: [propext, Classical.choice, Quot.sound]
+@@ -1810,3 +1788,0 @@
+-  axioms: [propext, Classical.choice, Quot.sound]
+-DISCHARGES [OpenResearchLeaves93.milneZeroPreservingHomLN] by Y3Buzzard.zeroPreservingIsHomLN_of
+-  still assumes: [Y3Buzzard.ZeroPreservingIsHom]
+@@ -1845 +1821 @@
+-#discharges: 28 open hypotheses, 59699 theorems checked, 611 discharge one
++#discharges: 27 open hypotheses, 59705 theorems checked, 603 discharge one

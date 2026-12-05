@@ -1,0 +1,45 @@
+0. base frozenTarget rebuilt: type hash 1783867501 (base dump 1783867501), value hash 3229469404 (base dump 3229469404)
+1. open hypotheses after the fold: 28; kinds.tsv rows: 28; equal as sets: true; with the fold's three removed rows: 31 rows at the base
+   kinds-row statements (head constants, base): 30
+2. record headline restrictedConverseGenuine_of_leavesMS78N6QEREFR: constants of this environment ending with that name: []
+2. record headline ZInQ.Manuscript.RC.Even.AssembledV2.evenScalar32_Ecurve_v220: constants of this environment ending with that name: []
+   base walk: 338828 constants reached, 792 held stops, 46 print-row statements; constants of Prints modules (listed, not checked): 86
+   root Y3Buzzard.Rem84.milneRem84_proof: held stops not reached by the base: 0 []
+   root Y3Buzzard.Rem84.milneRem84_proof: 113089 constants reached, 4 held stops; print-row statements 1, not reached by the base 0 []; print-bundle fields 0, not reached by the base 0; constants of Prints modules 0, not reached by the base 0 []
+     print-row statement Y3Buzzard.MilneRem84 [ZInQKernel.Contrib.OneProof.BuzzardFrameRepTorsor5.Defs; reached by the base: true]
+   root Y3Buzzard.Prop207.milneProp207_three: held stops not reached by the base: 0 []
+   root Y3Buzzard.Prop207.milneProp207_three: 60432 constants reached, 0 held stops; print-row statements 1, not reached by the base 0 []; print-bundle fields 0, not reached by the base 0; constants of Prints modules 0, not reached by the base 0 []
+     print-row statement Y3Buzzard.MilneProp207 [ZInQKernel.Contrib.OneProof.Y3FullThreeRepZ30.TorsionRep; reached by the base: true]
+   root Y3Buzzard.Prop207.milneProp207_five: held stops not reached by the base: 0 []
+   root Y3Buzzard.Prop207.milneProp207_five: 60432 constants reached, 0 held stops; print-row statements 1, not reached by the base 0 []; print-bundle fields 0, not reached by the base 0; constants of Prints modules 0, not reached by the base 0 []
+     print-row statement Y3Buzzard.MilneProp207 [ZInQKernel.Contrib.OneProof.Y3FullThreeRepZ30.TorsionRep; reached by the base: true]
+   root HDec.HSyn.sixContactMin_of_open114: held stops not reached by the base: 0 []
+   root HDec.HSyn.sixContactMin_of_open114: 317485 constants reached, 792 held stops; print-row statements 41, not reached by the base 0 []; print-bundle fields 352, not reached by the base 20; constants of Prints modules 83, not reached by the base 0 []
+   root ZInQ.OneProof.frozenTarget: held stops not reached by the base: 0 []
+   root ZInQ.OneProof.frozenTarget: 338877 constants reached, 792 held stops; print-row statements 46, not reached by the base 0 []; print-bundle fields 352, not reached by the base 20; constants of Prints modules 86, not reached by the base 0 []
+5. reached from the roots and not from the base: 49 constants; outside the fold's modules and frozenTarget: 1 [(Y3Buzzard.fibreMap_bijective,
+  (ZInQKernel.Contrib.OneProof.Y3FullThreeRepZ30.FibreTransfer, false))]
+6. statements among them: 1 [(HDec.HSyn.OpenResearchLeaves92,
+  ZInQKernel.OneProof.H.TailZ121)]; print-row statements among them (statement-level delta): 0 []
+   field HDec.HSyn.OpenResearchLeaves92.afConradThm514 [ZInQKernel.OneProof.H.TailZ121] projects to some (AfTateLam.Conrad.AfConradThm514): a kinds row reached by the base: true
+   field HDec.HSyn.OpenResearchLeaves92.bergerSurveyF [ZInQKernel.OneProof.H.TailZ121] projects to some (HDec.PkgI4.PanDict.BergerSurveyF): a kinds row reached by the base: true
+   field HDec.HSyn.OpenResearchLeaves92.boutotCarayolPolarizationPrint [ZInQKernel.OneProof.H.TailZ121] projects to some (DelignePS.BoutotCarayolPolarizationPrint): a kinds row reached by the base: true
+   field HDec.HSyn.OpenResearchLeaves92.buzzardLemma22Full5 [ZInQKernel.OneProof.H.TailZ121] projects to some (Y3Buzzard.BuzzardLemma22Full5): a kinds row reached by the base: true
+   field HDec.HSyn.OpenResearchLeaves92.buzzardXDV15Lit [ZInQKernel.OneProof.H.TailZ121] projects to some (Y3Buzzard.XDV15.BuzzardXDV15Lit): a kinds row reached by the base: true
+   field HDec.HSyn.OpenResearchLeaves92.carayolThmAFrob [ZInQKernel.OneProof.H.TailZ121] projects to some (CarayolRefold.CarayolThmAFrob): a kinds row reached by the base: true
+   field HDec.HSyn.OpenResearchLeaves92.dsThm966Printed [ZInQKernel.OneProof.H.TailZ121] projects to some (DSThm966EV.DSThm966Printed): a kinds row reached by the base: true
+   field HDec.HSyn.OpenResearchLeaves92.egaIV_9_7_7_OL [ZInQKernel.OneProof.H.TailZ121] projects to some (ZInQ.HeightModelM.EGAIV_9_7_7_OL): a kinds row reached by the base: true
+   field HDec.HSyn.OpenResearchLeaves92.gaudronRemondDuke163Bost [ZInQKernel.OneProof.H.TailZ121] projects to some (ZInQ.GRDuke163.GaudronRemondDuke163Bost): a kinds row reached by the base: true
+   field HDec.HSyn.OpenResearchLeaves92.gaudronRemondThm14GR1 [ZInQKernel.OneProof.H.TailZ121] projects to some (ZInQ.HeightModelM.GaudronRemondThm14GR1): a kinds row reached by the base: true
+   field HDec.HSyn.OpenResearchLeaves92.milneCanonicalModelPrint [ZInQKernel.OneProof.H.TailZ121] projects to some (DelignePSMilne.MilneCanonicalModelPrint): a kinds row reached by the base: true
+   field HDec.HSyn.OpenResearchLeaves92.milneThm125Pts [ZInQKernel.OneProof.H.TailZ121] projects to some (Y3Buzzard.MilneThm125Pts): a kinds row reached by the base: true
+   field HDec.HSyn.OpenResearchLeaves92.milneZeroPreservingHomLN [ZInQKernel.OneProof.H.TailZ121] projects to some (Y3Buzzard.ZeroPreservingIsHomLN): a kinds row reached by the base: true
+   field HDec.HSyn.OpenResearchLeaves92.modularHTCoeff [ZInQKernel.OneProof.H.TailZ121] projects to some (HTNewAssembly.ModularHTCoeff): a kinds row reached by the base: true
+   field HDec.HSyn.OpenResearchLeaves92.moduliMapHolomorphic [ZInQKernel.OneProof.H.TailZ121] projects to some (DelignePSMilne.ModuliMapHolomorphic): a kinds row reached by the base: true
+   field HDec.HSyn.OpenResearchLeaves92.panThm104F [ZInQKernel.OneProof.H.TailZ121] projects to some (HDec.PkgI4.PanBergerRefereed.PanThm104F): a kinds row reached by the base: true
+   field HDec.HSyn.OpenResearchLeaves92.pazukiCor13Upper [ZInQKernel.OneProof.H.TailZ121] projects to some (ZInQ.HeightSplit.PazukiCor13Upper): a kinds row reached by the base: true
+   field HDec.HSyn.OpenResearchLeaves92.silverbergZarhinThm34Printed [ZInQKernel.OneProof.H.TailZ121] projects to some (ZInQ.OneProof.SZ34Printed.SilverbergZarhinThm34Printed): a kinds row reached by the base: true
+   field HDec.HSyn.OpenResearchLeaves92.voightQMComplexModuliPrint [ZInQKernel.OneProof.H.TailZ121] projects to some (DelignePS.VoightQMComplexModuliPrint): a kinds row reached by the base: true
+   field HDec.HSyn.OpenResearchLeaves92.vonKanelLemma41Print [ZInQKernel.OneProof.H.TailZ121] projects to some (VonKanelJ1.vonKanelLemma41Print): a kinds row reached by the base: true
+7. booked NekovarProp788ii: reached by the roots [], by the base []
+print-row check passed: print-row delta 0

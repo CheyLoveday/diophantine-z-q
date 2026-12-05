@@ -6,15 +6,43 @@ by two printed statements, the other seven hypotheses of that theorem kept: EGA 
 Prop. (17.5.7) (leaf `EGAIV17_5_7`), which makes the moduli scheme `X₁` of false elliptic
 curves with `V₁(5)`-structure over `ℤ[1/30]` normal, and Raynaud, LNM 119, Ch. XI, p. 159 (leaf
 `RaynaudLNM119Normal`), projectivity of abelian schemes over a normal base. `ProjectiveFEC`
-enters the level-three argument only through `fsa_A1`: every finite set of points of the total
-space of the universal false elliptic curve `A1` lies in one affine open. The directory proves
-that property from the two leaves and `BuzzardThm21Cor23V15'` (whose moduli datum `leafD hB1`
-defines `X₁` and `A1`), working over the affine opens of `X₁`.
+enters the level-three argument only through `Y3Buzzard.fsa_A1`
+(`../Y3FullThreeRepZ30/Quotients.lean`): every finite set of points of the total space of the
+universal false elliptic curve `A1` lies in one affine open. The directory proves that property
+from the two leaves and `BuzzardThm21Cor23V15'` (whose moduli datum `leafD hB1` defines `X₁` and
+`A1`), working over the affine opens of `X₁`.
 
-The chain uses it in `ZInQKernel/OneProof/H/TailZ111.lean`, which imports `Raynaud.lean`: there
-`y3FullThreeRepZ30_of_printed_raynaud` fills the field `y3FullThreeRepZ30` of
-`HDec.HSyn.OpenResearchLeaves80` from nine fields of `HDec.HSyn.OpenResearchLeaves83`, among them
-`egaIV1757SmoothNormal : EGAIV17_5_7` and `raynaudLNM119Normal : RaynaudLNM119Normal`.
+`ZInQKernel/OneProof/H/TailZ111.lean` brought the directory onto the chain: it imports
+`Raynaud.lean`, and there `y3FullThreeRepZ30_of_printed_raynaud` fills the field
+`y3FullThreeRepZ30` of `HDec.HSyn.OpenResearchLeaves80` from nine fields of
+`HDec.HSyn.OpenResearchLeaves83`, among them `egaIV1757SmoothNormal : EGAIV17_5_7` and
+`raynaudLNM119Normal : RaynaudLNM119Normal`. The copies of that conversion in the reroute chains,
+for example `HDec.HSyn.openResearchLeaves80_of_OpenResearchLeaves83_cmj_vk`
+(`../VonKanelReroute/Chain7.lean`), fill `y3FullThreeRepZ30` by the same theorem.
+
+At f8285faa2 `y3FullThreeRepZ30_of_printed_raynaud` and the two leaves are off the route of
+`ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`), which takes `ZInQ.SixContactMin`
+from `HDec.HSyn.sixContactMin_of_open112` (`ZInQKernel/OneProof/H/TailZ119.lean`). The generation
+`TailZ119` removed the fields `egaIV1757SmoothNormal` and `raynaudLNM119Normal` and added no leaf.
+At f8285faa2 its copy chain `ZInQKernel/OneProof/H/AbProjChain.lean` fills `y3FullThreeRepZ30` in
+`HDec.HSyn.openResearchLeaves80_of_OpenResearchLeaves83_cmj_vk_ab` by
+`Y3Buzzard.AbProj.y3FullThreeRepZ30_of_printed_abproj_final` (`../AbelianProjective/Assembly.lean`)
+from seven printed rows; that theorem applies
+`Y3Buzzard.AbProj.y3FullThreeRepZ30_of_printed_abproj` (`../AbelianProjective/Interfaces.lean`),
+which applies `y3FullThreeRepZ30_of_printed_xdv15_fsa` (`ChainFSA.lean`) with `hA1` given by
+`Y3Buzzard.AbProj.fsa_A1_of_interfaces` from the abelian-projective interface statements (proved
+in `../AbelianProjective/`) in place of the two leaves. So at f8285faa2 the route uses this
+directory through `../AbelianProjective/Interfaces.lean`, `../AbelianProjective/Bridge.lean` and
+`../AbelianProjective/Utils.lean`, which import `SmoothNormal.Raynaud`: besides
+`y3FullThreeRepZ30_of_printed_xdv15_fsa`, the abelian-projective modules read
+`preimageIsoPullback` (`Raynaud.lean`), `ProjGlue.PNR`, `ProjGlue.finiteSetsInAffines_PNR` and
+`ProjGlue.finiteSetsInAffines_of_isClosedImmersion` (`ProjectiveGlue.lean`) and `smooth_leafD`
+(`Normal.lean`). At f8285faa2 `TailZ111.lean` imports `Raynaud.lean`, and `Main.lean` imports
+`TailZ111.lean` through `TailZ119.lean` and the generations `TailZ112` to `TailZ118`, but the
+conversion in `TailZ111.lean` is not on the route. At f8285faa2
+`../RowsEga1757Bz22/EGAIV1757.lean`, which imports `Normal.lean` for
+`Y3Buzzard.SmoothNormal.egaIV17_5_7_proof : EGAIV17_5_7`, is off the chain: the only module of
+`ZInQKernel` that imports it is `ZInQKernel/Contrib/AllContrib.lean`.
 
 Declarations are in the namespace `Y3Buzzard.SmoothNormal`, except those of `ProjectiveGlue.lean`
 (`Y3Buzzard.ProjGlue`) and `ChainFSA.lean` (`Y3Buzzard`).
@@ -96,7 +124,7 @@ The two leaves are hypotheses throughout; neither is proved here.
   first is a Lean theorem.
 * `LocProjNormal` (`Projective.lean`) is not a printed statement. `locProjNormal_of_raynaud` proves
   it from `RaynaudLNM119Normal`. It asks only for a closed immersion of `A.F.hom ⁻¹ᵁ U` into
-  `PNR Γ(X.left, U) N`, for `X : Over Z30Base` and `U` an affine open with
+  `PNR Γ(X.left, U) N`, for `X : Over Z30Base`, `A : FEC X.left` and `U` an affine open with
   `IsNormalNoeth Γ(X.left, U)`, with no compatibility with the structure map.
 * `y3FullThreeRepZ30_of_printed_raynaud` takes seven hypotheses besides the two leaves (listed
   under Main results). The `_fsa` declarations of `ChainFSA.lean` take the hypotheses of their
@@ -104,9 +132,10 @@ The two leaves are hypotheses throughout; neither is proved here.
   `../SerreRigidityZ30.lean` and `../BuzzardXDV15.lean`) unchanged except `ProjectiveFEC`, for
   example `BuzzardFrameRepTorsor 5`, `SerreRigidityFibreZ30` and
   `SourceDescent.DescentSmoothRelDimFiniteEtale`.
-* Only the umbrella imports `Product.lean`, and no module imports the umbrella, so `TailZ111.lean`
-  does not use `exists_piEquiv_of_normal` or `affine_piEquiv_of_B1`. `exists_piEquiv_of_normal`
-  backs the first step of the p. 185 reading above.
+* At f8285faa2 only the umbrella imports `Product.lean`, and no module imports the umbrella, so
+  neither `TailZ111.lean` nor the abelian-projective route uses `exists_piEquiv_of_normal` or
+  `affine_piEquiv_of_B1`. `exists_piEquiv_of_normal` backs the first step of the p. 185 reading
+  above.
 
 `docs/research/y3-adversarial-readings.md`, sections 10 (`EGAIV17_5_7`) and 11
 (`RaynaudLNM119Normal`), records readings of both leaves against the printed pages, with the

@@ -1,9 +1,9 @@
 # (E.9): the lower bound for $v_2L_*$
 
 Assume [the cited results](../printed-results.md); Kato's construction of zeta elements for elliptic
-curves without complex multiplication (`KatoZetaLeaf`, a printed result that is not an input of the
-reduction of Theorem 5.3); that a rational CM $j$-invariant is an integer (`CMjInteger`, a reading of
-the literature); and the construction of Appendix E on Kato's classes (`AppEFromKato`, the
+curves without complex multiplication (a printed result that is not an input of the
+reduction of Theorem 5.3); that a rational CM $j$-invariant is an integer (a reading of
+the literature); and the construction of Appendix E on Kato's classes (the
 manuscript's own step, not proved). The absolute convergence of $L(E,s)$ on $\operatorname{Re}s>3/2$, also a hypothesis of the Lean
 theorem, is proved.
 
@@ -13,7 +13,7 @@ $$v_2L_*(h)\ge2\omega(h)+s(h)-C.\tag{E.9}$$
 
 The manuscript's constant is $c_E+C_{\rm loc}$; the Lean constant is not split. The manuscript states
 (E.9) for admissible $h$; in Lean every odd squarefree $h$ is admissible as a family of dimension zero.
-A second Lean theorem gives (E.9) for any elliptic curve from the outputs of Appendix E (`AppEOutputs`)
+A second Lean theorem gives (E.9) for any elliptic curve from the outputs of Appendix E
 and the cited results, without Kato's elements.
 
 **Proof sketch.** By the forward rank-zero theorem (modularity, Kolyvagin and the Kummer sequence),
@@ -22,6 +22,12 @@ clearing exponent gives $v_2u_h(0)\ge-C_{\rm ev}$, and the comparison in (3.2) t
 bound. This is the manuscript's use of (E.5) and (E.8) with $G=1$.
 
 In the Lean proof of Theorem 5.3 this theorem is not used.
+
+## Lean
+
+Kato's construction is the hypothesis `KatoZetaLeaf`, the integrality of a rational CM $j$-invariant
+is `CMjInteger`, and the construction of Appendix E is `AppEFromKato`. The second theorem takes the
+outputs `AppEOutputs` in place of Kato's elements.
 
 ## Depends on
 

@@ -1,0 +1,50 @@
+{
+ "repository": "CBirkbeck/AINTLIB",
+ "revision": "160e446617a2168c34c95bbe7a76c4105b392434",
+ "origin_path_prefix": "projects/FltRegularBernoulli/",
+ "received_via": {
+  "repository": "iwaokimura/cln-imq-2k",
+  "revision": "ebe695355f8e8d519264040819309fb6152030fd",
+  "path": "lean/vendor/AINTLIB",
+  "changes_there": "none to the two files vendored here: cln-imq-2k applies the openai/math compatibility patch lean/patches/AINTLIB-lean4341.patch to its copy, and the git blob SHA-1s of these two files there equal those of projects/FltRegularBernoulli/BernoulliRegular/NumberFieldEulerProduct.lean and .../ZetaFactorisation/Basic.lean at the revision above"
+ },
+ "source_lean_options": {
+  "pp.unicode.fun": true,
+  "autoImplicit": false,
+  "relaxedAutoImplicit": false,
+  "maxSynthPendingDepth": 3
+ },
+ "license": "Apache-2.0",
+ "files": [
+  {
+   "upstream_module": "BernoulliRegular.NumberFieldEulerProduct",
+   "local_module": "ZInQKernel.Contrib.OneProof.ImagQuadClassNumber.Vendor.AINTLIB.BernoulliRegular.NumberFieldEulerProduct",
+   "upstream_path": "lean/vendor/AINTLIB/BernoulliRegular/NumberFieldEulerProduct.lean",
+   "upstream_blob_sha": "243002a2566041ba4e046f14eff55841a7f2cf14",
+   "upstream_bytes": 19150,
+   "upstream_sha256": "9433178c967f9dfa57886628c8d468fef736f820bf29a71536775dd5e5acd3b6",
+   "url": "https://github.com/iwaokimura/cln-imq-2k/blob/ebe695355f8e8d519264040819309fb6152030fd/lean/vendor/AINTLIB/BernoulliRegular/NumberFieldEulerProduct.lean",
+   "local_path": "ZInQKernel/Contrib/OneProof/ImagQuadClassNumber/Vendor/AINTLIB/BernoulliRegular/NumberFieldEulerProduct.lean",
+   "local_sha256": "6ef337a671cd9e8a367649dae80cbce3e945886f0750f84702a971a511c1020d",
+   "local_bytes": 20279,
+   "import_names_rewritten": 1,
+   "modified_bodies": true,
+   "patch_note": "Finset.card_preimage_eq_sum_card_image_eq is no longer reached through the imports of this module under Mathlib v4.35.0, so its module Mathlib.Algebra.BigOperators.Ring.Nat is imported (1 line)."
+  },
+  {
+   "upstream_module": "BernoulliRegular.ZetaFactorisation.Basic",
+   "local_module": "ZInQKernel.Contrib.OneProof.ImagQuadClassNumber.Vendor.AINTLIB.BernoulliRegular.ZetaFactorisation.Basic",
+   "upstream_path": "lean/vendor/AINTLIB/BernoulliRegular/ZetaFactorisation/Basic.lean",
+   "upstream_blob_sha": "e75892e8dc060d87d4841f68cb82c3f473be5e1e",
+   "upstream_bytes": 51989,
+   "upstream_sha256": "c0798cbe8dd40ad44c3672c6d6b4a9d8bcd929acc91b7d6a9dbb28e7c3f664d8",
+   "url": "https://github.com/iwaokimura/cln-imq-2k/blob/ebe695355f8e8d519264040819309fb6152030fd/lean/vendor/AINTLIB/BernoulliRegular/ZetaFactorisation/Basic.lean",
+   "local_path": "ZInQKernel/Contrib/OneProof/ImagQuadClassNumber/Vendor/AINTLIB/BernoulliRegular/ZetaFactorisation/Basic.lean",
+   "local_sha256": "538b5a19e4ab639c0043923169483e9881a84668a371747152b17173ab26fb37",
+   "local_bytes": 52744,
+   "import_names_rewritten": 0,
+   "modified_bodies": false,
+   "patch_note": ""
+  }
+ ]
+}

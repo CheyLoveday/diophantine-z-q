@@ -131,31 +131,47 @@ calls the same four Jacobian and genus lemmas, with `JavanpeykarFix.belyiBaseCha
 
 The generation `ZInQKernel/OneProof/H/TailZ62.lean` imports `JavanpeykarRebase` and removes the
 field `javanpeykarBound`, filled by `JavanpeykarRebase.javanpeykarBound_of_printed_rebase_final`.
-It adds the leaves `javanpeykarPrintedMapHF` and `constantFieldExtensionUnramifiedFinite`. Later
-generations treat them as follows:
+It adds the leaves `javanpeykarPrintedMapHF` and `constantFieldExtensionUnramifiedFinite`; the
+type of the first, `JavanpeykarRebase.JavanpeykarPrintedMap`, is stated with this directory's
+`baseChangeCurve`, `genusBar` and `ofVendored`. Later generations treat the two leaves as follows:
 
 - `TailZ65.lean` removes `constantFieldExtensionUnramifiedFinite`, filled by
   `CFExtProof.constantFieldExtensionUnramifiedFinite_proof`.
 - `TailZ67.lean` removes `javanpeykarPrintedMapHF`, filled by
   `JavanpeykarDirect.javanpeykarPrintedMap_of_thm111` from the leaf `javanpeykarThm111` that it
-  adds.
+  adds. The leaf's type `JavanpeykarDirect.JavanpeykarThm111` is stated with this directory's
+  `genusK` and, through `JavanpeykarDirect.IsStableHeightBar`, `ofVendored`.
 - `TailZ78.lean` removes `javanpeykarThm111`, filled by
   `JavanpeykarAnRetype.javanpeykarThm111_of_an` from the leaf `javanpeykarThm111An` that it adds.
+  The leaf's type `JavanpeykarAnRetype.JavanpeykarThm111An` is stated with `genusK` and, through
+  `JavanpeykarAnRetype.IsStableHeightBarAn`, `ofVendored`.
 - `TailZ118.lean` replaces `javanpeykarThm111An` by `vonKanelLemma41Print` (von Känel, Forum Math.
   Sigma 9 (2021), e39, Lemma 4.1). Its docstring says the replacing row does not imply the one it
   replaces, so the generation re-roots the chain instead of filling the field.
 
-At b9d94c034, `ZInQKernel/OneProof/Main.lean` imports `TailZ118`, and `frozenTarget` applies
-`HDec.HSyn.sixContactMin_of_open111`. That theorem applies
-`HDec.HSyn.sixContactMin_of_open110_vk_h`
-(`ZInQKernel/Contrib/OneProof/ModuliHolReroute/Chain1.lean`), which is built on the copies in
-`ZInQKernel/Contrib/OneProof/VonKanelReroute/`, where `vonKanelLemma41Print` takes the place of
-`javanpeykarThm111An` and `javanpeykarBound` (see
+At 583a46e94, `ZInQKernel/OneProof/Main.lean` imports `TailZ119`, and `frozenTarget` takes the
+bundles `r : HDec.HSyn.OpenResearchLeaves90`, `t : HDec.HSyn.OpenTextbookLeaves18` and
+`l : HDec.HSyn.OpenAddedLeaves31` and the hypotheses `hRC`, `hCT`, `es24`,
+`gzThm73NonTorsionAtLevel` and `atkinLiTwistNewform`. It gets `ZInQ.SixContactMin` from
+`HDec.HSyn.sixContactMin_of_open112 r t l`, and pole completeness from
+`ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV_cplus` applied to the last
+five. `sixContactMin_of_open112` (`TailZ119.lean`) applies
+`HDec.HSyn.sixContactMin_of_open110_vk_h_ab` (`ZInQKernel/OneProof/H/AbProjChain.lean`). That file
+copies the bundles `OpenResearchLeaves88_vk_h` and `OpenResearchLeaves87_vk_h` of
+`ZInQKernel/Contrib/OneProof/ModuliHolReroute/Chain1.lean`, the bundle `OpenResearchLeaves83CMJ_vk`
+of `ZInQKernel/Contrib/OneProof/VonKanelReroute/Chain7.lean` and the six theorems between them,
+with the fields `egaIV1757SmoothNormal` and `raynaudLNM119Normal` dropped from the three bundles,
+and hands over to `HDec.HSyn.sixContactMin_of_open101_cmj_vk` (`VonKanelReroute/Chain7.lean`). The
+route thus runs on the copies in `ZInQKernel/Contrib/OneProof/VonKanelReroute/`, where
+`vonKanelLemma41Print` takes the place of `javanpeykarThm111An` and `javanpeykarBound` (see
 `ZInQKernel/Contrib/OneProof/VonKanelReroute/README.md` and
-`ZInQKernel/Contrib/OneProof/ModuliHolReroute/README.md`). Neither copy chain names
-`JavanpeykarDict`, `JavanpeykarFix` or `JavanpeykarRebase`. At b9d94c034 `vonKanelLemma41Print` is
-a field of `HDec.HSyn.OpenResearchLeaves89`, a hypothesis of `frozenTarget`, and
-`docs/one-proof/OPEN.md` lists it. The directory is in the import closure of `Main.lean`:
-`ZInQKernel/OneProof/H/CMOpen.lean`, imported by `TailZ88`, fills `javanpeykarBound` with
-`JavanpeykarRebase.javanpeykarBound_of_printed_rebase_final` in
+`ZInQKernel/Contrib/OneProof/ModuliHolReroute/README.md`). None of `AbProjChain.lean` and the two
+copy chains names `JavanpeykarDict`, `JavanpeykarFix` or `JavanpeykarRebase`, and no field of the
+three bundles of `frozenTarget` is a Javanpeykar leaf, so at 583a46e94 the directory is not on the
+route of `frozenTarget`: von Känel's Lemma 4.1 (`vonKanelLemma41Print`) took the place of the
+Javanpeykar row, whose earlier form `javanpeykarBound` the directory serves. At 583a46e94
+`vonKanelLemma41Print` is a field of `HDec.HSyn.OpenResearchLeaves90`, a hypothesis of
+`frozenTarget`, and `docs/one-proof/OPEN.md` lists it. At 583a46e94 the directory is in the import
+closure of `Main.lean` all the same: `ZInQKernel/OneProof/H/CMOpen.lean`, imported by `TailZ88`,
+fills `javanpeykarBound` with `JavanpeykarRebase.javanpeykarBound_of_printed_rebase_final` in
 `HDec.HSyn.GR9.openResearchLeaves36EBCFSFU_cm_of_54SFU_cm`.

@@ -1,0 +1,24 @@
+closure of frozenTarget (kit walk stopping at held constants): 341409 constants, 794 held stops (not classified)
+field milneThm125Pts: carriers (7):
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab [ZInQKernel.OneProof.H.AbProjChain]
+  HDec.HSyn.OpenResearchLeaves87_vk_h_ab [ZInQKernel.OneProof.H.AbProjChain]
+  HDec.HSyn.OpenResearchLeaves88_vk_h_ab [ZInQKernel.OneProof.H.AbProjChain]
+  HDec.HSyn.OpenResearchLeaves90 [ZInQKernel.OneProof.H.TailZ119]
+  HDec.HSyn.OpenResearchLeaves91 [ZInQKernel.OneProof.H.TailZ120]
+  HDec.HSyn.OpenResearchLeaves92 [ZInQKernel.OneProof.H.TailZ121]
+  HDec.HSyn.OpenResearchLeaves93 [ZInQKernel.OneProof.H.TailZ122]
+field milneThm125Pts: declarations reading the field (7):
+  HDec.HSyn.openResearchLeaves80_of_OpenResearchLeaves83_cmj_vk_ab [ZInQKernel.OneProof.H.AbProjChain] reads [HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.milneThm125Pts] : reader (concludes HDec.HSyn.OpenResearchLeaves80CMJ_vk)
+  HDec.HSyn.openResearchLeaves83CMJ_of_OpenResearchLeaves87_vk_h_ab [ZInQKernel.OneProof.H.AbProjChain] reads [HDec.HSyn.OpenResearchLeaves87_vk_h_ab.milneThm125Pts] : conversion to carrier HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab
+  HDec.HSyn.openResearchLeaves87_of_OpenResearchLeaves88_vk_h_ab [ZInQKernel.OneProof.H.AbProjChain] reads [HDec.HSyn.OpenResearchLeaves88_vk_h_ab.milneThm125Pts] : conversion to carrier HDec.HSyn.OpenResearchLeaves87_vk_h_ab
+  HDec.HSyn.openResearchLeaves88_vk_h_ab_of_OpenResearchLeaves90 [ZInQKernel.OneProof.H.TailZ119] reads [HDec.HSyn.OpenResearchLeaves90.milneThm125Pts] : conversion to carrier HDec.HSyn.OpenResearchLeaves88_vk_h_ab
+  HDec.HSyn.openResearchLeaves90_of_OpenResearchLeaves91 [ZInQKernel.OneProof.H.TailZ120] reads [HDec.HSyn.OpenResearchLeaves91.milneThm125Pts] : conversion to carrier HDec.HSyn.OpenResearchLeaves90
+  HDec.HSyn.openResearchLeaves91_of_OpenResearchLeaves92 [ZInQKernel.OneProof.H.TailZ121] reads [HDec.HSyn.OpenResearchLeaves92.milneThm125Pts] : conversion to carrier HDec.HSyn.OpenResearchLeaves91
+  HDec.HSyn.openResearchLeaves92_of_OpenResearchLeaves93 [ZInQKernel.OneProof.H.TailZ122] reads [HDec.HSyn.OpenResearchLeaves93.milneThm125Pts] : conversion to carrier HDec.HSyn.OpenResearchLeaves92
+other declarations using Y3Buzzard.MilneThm125Pts (6):
+  Y3Buzzard.AbProj.y3FullThreeRepZ30_of_printed_abproj [ZInQKernel.Contrib.OneProof.AbelianProjective.Interfaces]
+  Y3Buzzard.AbProj.y3FullThreeRepZ30_of_printed_abproj_final [ZInQKernel.Contrib.OneProof.AbelianProjective.Assembly]
+  Y3Buzzard.serreRigidityFibreZ30_of_leaves [ZInQKernel.Contrib.OneProof.SerreRigidityZ30.Rigidity]
+  Y3Buzzard.serreRigidityFibreZ30_of_printed [ZInQKernel.Contrib.OneProof.SerreRigidityZ30]
+  Y3Buzzard.y3FullThreeRepZ30_of_printed_buzzard22_fsa [ZInQKernel.Contrib.OneProof.SmoothNormal.ChainFSA]
+  Y3Buzzard.y3FullThreeRepZ30_of_printed_xdv15_fsa [ZInQKernel.Contrib.OneProof.SmoothNormal.ChainFSA]

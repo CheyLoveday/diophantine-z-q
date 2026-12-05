@@ -1,0 +1,58 @@
+before 25798  after 25825  only before 0  only after 27  changed 1
+  HDec.HSyn.OpenResearchLeaves93 None | ZInQKernel.OneProof.H.TailZ122 [] 3944470172 0
+
+  HDec.HSyn.OpenResearchLeaves93.afConradThm514 None | ZInQKernel.OneProof.H.TailZ122 [] 2542352709 2981504375
+
+  HDec.HSyn.OpenResearchLeaves93.bergerSurveyF None | ZInQKernel.OneProof.H.TailZ122 [] 2128350477 1346060450
+
+  HDec.HSyn.OpenResearchLeaves93.boutotCarayolPolarizationPrint None | ZInQKernel.OneProof.H.TailZ122 [] 3831260196 1186428989
+
+  HDec.HSyn.OpenResearchLeaves93.buzzardLemma22Full5 None | ZInQKernel.OneProof.H.TailZ122 [] 2401571136 1296054987
+
+  HDec.HSyn.OpenResearchLeaves93.buzzardXDV15Lit None | ZInQKernel.OneProof.H.TailZ122 [] 2404386555 3139097362
+
+  HDec.HSyn.OpenResearchLeaves93.carayolThmAFrob None | ZInQKernel.OneProof.H.TailZ122 [] 473637296 592851672
+
+  HDec.HSyn.OpenResearchLeaves93.casesOn None | ZInQKernel.OneProof.H.TailZ122 [u] 3167052421 1448739144
+
+  HDec.HSyn.OpenResearchLeaves93.dsThm966Printed None | ZInQKernel.OneProof.H.TailZ122 [] 1402862853 600314839
+
+  HDec.HSyn.OpenResearchLeaves93.egaIV_9_7_7_OL None | ZInQKernel.OneProof.H.TailZ122 [] 421899425 1534817710
+
+  HDec.HSyn.OpenResearchLeaves93.gaudronRemondDuke163Bost None | ZInQKernel.OneProof.H.TailZ122 [] 1512574250 3518153165
+
+  HDec.HSyn.OpenResearchLeaves93.gaudronRemondThm14GR1 None | ZInQKernel.OneProof.H.TailZ122 [] 3809871542 174034010
+
+  HDec.HSyn.OpenResearchLeaves93.milneCanonicalModelPrint None | ZInQKernel.OneProof.H.TailZ122 [] 1595319674 382687119
+
+  HDec.HSyn.OpenResearchLeaves93.milneThm125Pts None | ZInQKernel.OneProof.H.TailZ122 [] 416722787 2260594571
+
+  HDec.HSyn.OpenResearchLeaves93.mk None | ZInQKernel.OneProof.H.TailZ122 [] 2776188829 0
+
+  HDec.HSyn.OpenResearchLeaves93.mk._flat_ctor None | ZInQKernel.OneProof.H.TailZ122 [] 2776188829 2783229079
+
+  HDec.HSyn.OpenResearchLeaves93.modularHTCoeff None | ZInQKernel.OneProof.H.TailZ122 [] 1122388022 1694266315
+
+  HDec.HSyn.OpenResearchLeaves93.moduliMapHolomorphic None | ZInQKernel.OneProof.H.TailZ122 [] 1868656083 2297638905
+
+  HDec.HSyn.OpenResearchLeaves93.panThm104F None | ZInQKernel.OneProof.H.TailZ122 [] 1857486228 3590594499
+
+  HDec.HSyn.OpenResearchLeaves93.pazukiCor13Upper None | ZInQKernel.OneProof.H.TailZ122 [] 747757942 890768084
+
+  HDec.HSyn.OpenResearchLeaves93.rec None | ZInQKernel.OneProof.H.TailZ122 [u] 3383424851 0
+
+  HDec.HSyn.OpenResearchLeaves93.recOn None | ZInQKernel.OneProof.H.TailZ122 [u] 3167052421 4025440740
+
+  HDec.HSyn.OpenResearchLeaves93.silverbergZarhinThm34Printed None | ZInQKernel.OneProof.H.TailZ122 [] 1814968218 1412436063
+
+  HDec.HSyn.OpenResearchLeaves93.voightQMComplexModuliPrint None | ZInQKernel.OneProof.H.TailZ122 [] 2861985330 2415551083
+
+  HDec.HSyn.OpenResearchLeaves93.vonKanelLemma41Print None | ZInQKernel.OneProof.H.TailZ122 [] 3929933022 3687006802
+
+  HDec.HSyn.openResearchLeaves92_of_OpenResearchLeaves93 None | ZInQKernel.OneProof.H.TailZ122 [] 4191316039 1565317698
+
+  HDec.HSyn.sixContactMin_of_open115 None | ZInQKernel.OneProof.H.TailZ122 [] 2616479995 1318184184
+
+  ZInQ.OneProof.frozenTarget ZInQKernel.OneProof.Main [] 1356633481 1775466544
+ | ZInQKernel.OneProof.Main [] 2280145129 2363282742
+

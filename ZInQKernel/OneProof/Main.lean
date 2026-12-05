@@ -1,4 +1,4 @@
-import ZInQKernel.OneProof.H.TailZ119
+import ZInQKernel.OneProof.H.TailZ123
 import ZInQKernel.MainGreenTao
 import ZInQKernel.Contrib.OneProof.DeRhamRange
 import ZInQKernel.Contrib.OneProof.PoleCompletenessFromRCGenuineFinal
@@ -427,6 +427,37 @@ coefficients of `E_ℓ` at every `n > 0` (`HRankV1.allNNewformOfCurves_of_atkinL
 reads directly (`HRankV1.hRankV1Target_of_allN`); the local rows and the trace dictionary are no longer used, and
 the research bundle's `carayolThmAFrob` is used only by the H part (36 → 32 assumptions).
 
+The imq fold (`TailZ120`) removes the research field `fowlerProp27PrintCanonical` (Fowler, Proposition 2·7)
+with no new leaf: `ZInQ.ImagQuadClassNumber.fowlerProp27PrintCanonical_proof` proves it for every `n`
+(`Contrib/OneProof/ImagQuadClassNumber/`), from an explicit lower bound for the class numbers of imaginary
+quadratic fields, vendored with its dependencies under `ImagQuadClassNumber/Vendor/`, and two bounds for orders
+through Tau Ceti's ray class groups. `OpenResearchLeaves91` is the new generation and
+`HDec.HSyn.sixContactMin_of_open113` the new top (32 → 31 assumptions).
+
+The milne fold (`TailZ121`) removes the research fields `milneTorsionCount` (Milne, Abelian varieties (1986),
+Remark 8.4 with Theorem 8.2), `milneProp207At3` and `milneProp207At5` (Proposition 20.7 at `n = 3` and `n = 5`)
+with no new leaf: `Y3Buzzard.Rem84.milneRem84_proof` (`Contrib/OneProof/MilneRem84.lean`) counts the torsion points
+of each geometric fibre with the torsion count of the vendored good-reduction library, and
+`Y3Buzzard.Prop207.milneProp207_three` and `milneProp207_five` (`Contrib/OneProof/MilneProp207.lean`) make
+multiplication by `3` and by `5` finite and étale, from `H101DirectFieldRoute.multiplication_etale` over the charts
+of an affine cover. `OpenResearchLeaves92` is the new generation and `HDec.HSyn.sixContactMin_of_open114` the new
+top (31 → 28 assumptions).
+
+The zero-preserving fold (`TailZ122`) removes the research field `milneZeroPreservingHomLN` (Milne, Abelian
+varieties (1986), Corollary 20.2(a), over locally noetherian bases) with no new leaf:
+`Y3Buzzard.ZeroPreservingLN.zeroPreservingIsHomLN_proof` (`Contrib/OneProof/ZeroPreservingLN/`) turns a morphism of
+FECs that fixes the identity into an endomorphism of their fibre product and applies the endomorphism rigidity of
+`Contrib/OneProof/MumfordRigidity.lean`, with `𝒪_S ≅ p_*𝒪_X` proved from vendored theorems of the Fermat's Last
+Theorem development (`Contrib/ProperPushforward/`). `OpenResearchLeaves93` is the new generation and
+`HDec.HSyn.sixContactMin_of_open115` the new top (28 → 27 assumptions).
+
+The Thm125 fold (`TailZ123`) removes the research field `milneThm125Pts` (Milne, Abelian varieties (1986),
+Theorem 12.5, on points) with no new leaf: `ZInQ.Contrib.TorsionDensity.milneThm125Pts_proof`
+(`Contrib/TorsionDensity/`) applies the density of `ℓ`-power torsion, vendored from the Fermat's Last Theorem
+development (`Contrib/TorsionDensity/Vendor/`), to the closed set where two endomorphisms agree, and concludes from the
+density of the `k`-points. `OpenResearchLeaves94` is the new generation and `HDec.HSyn.sixContactMin_of_open116` the
+new top (27 → 26 assumptions).
+
 The hypotheses of `frozenTarget` are therefore exactly the open statements. Discharging one means replacing a field or
 hypothesis by its proof; the theorem's statement then loses that hypothesis.
 -/
@@ -439,7 +470,7 @@ elliptic curve over ℚ, and three printed inputs that give a point of infinite 
 rank one (Ligozat's newform of level 24, Gross–Zagier's Theorem (7.3), Atkin–Li's theorem on twists of
 newforms). Pole completeness (Theorem 5.2) uses Theorem 5.3, Cassels's theorem and the three printed inputs. -/
 theorem _root_.ZInQ.OneProof.frozenTarget
-    (r : HDec.HSyn.OpenResearchLeaves90) (t : HDec.HSyn.OpenTextbookLeaves18) (l : HDec.HSyn.OpenAddedLeaves31)
+    (r : HDec.HSyn.OpenResearchLeaves94) (t : HDec.HSyn.OpenTextbookLeaves18) (l : HDec.HSyn.OpenAddedLeaves31)
     (hRC : ZInQ.Manuscript.SelmerTwoPower.RestrictedConverseGenuine)
     (hCT : ZInQ.Manuscript.SelmerTwoPower.CasselsIVThm11Elliptic)
     (es24 : ZInQ.Manuscript.PoleS12.HRankV1.ES24)
@@ -447,7 +478,7 @@ theorem _root_.ZInQ.OneProof.frozenTarget
     (atkinLiTwistNewform : ZInQ.Manuscript.PoleS12.HRankV1.RouteC.AtkinLiTwistNewform) :
     ZInQ.FrozenTarget :=
   ZInQ.exists_bounded_integer_polynomial_defining_integers_of_sixContactMin_poleCompleteness
-    (HDec.HSyn.sixContactMin_of_open112 r t l)
+    (HDec.HSyn.sixContactMin_of_open116 r t l)
     (ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV_cplus es24
       gzThm73NonTorsionAtLevel atkinLiTwistNewform hRC hCT)
 

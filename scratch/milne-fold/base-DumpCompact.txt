@@ -1,0 +1,7 @@
+ZInQ.OneProof.frozenTarget : ∀ (r : HDec.HSyn.OpenResearchLeaves91) (t : HDec.HSyn.OpenTextbookLeaves18)
+  (l : HDec.HSyn.OpenAddedLeaves31) (hRC : ZInQ.Manuscript.SelmerTwoPower.RestrictedConverseGenuine)
+  (hCT : ZInQ.Manuscript.SelmerTwoPower.CasselsIVThm11Elliptic) (es24 : ZInQ.Manuscript.PoleS12.HRankV1.ES24)
+  (gzThm73NonTorsionAtLevel : ZInQ.Manuscript.PoleS12.HRankTwist.GZThm73NonTorsionAtLevel)
+  (atkinLiTwistNewform : ZInQ.Manuscript.PoleS12.HRankV1.RouteC.AtkinLiTwistNewform), ZInQ.FrozenTarget
+'ZInQ.OneProof.frozenTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+25770 constants hashed

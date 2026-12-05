@@ -6,8 +6,6 @@ import ZInQKernel.Contrib.OneProof.VonKanelJ1.Print
 #print axioms VonKanelJ1.IsStableFaltingsHeight
 #print axioms VonKanelJ1.SemistableReductionThm
 #print axioms VonKanelJ1.SemistableNeronBaseChange
-#print axioms VonKanelJ1.IsJ0
-#print axioms VonKanelJ1.IsJ
 #print axioms VonKanelJ1.JavanpeykarJ1Restated
 #print axioms VonKanelJ1.stableFaltingsHeight_eq_of_semistable
 #print axioms VonKanelJ1.isStableFaltingsHeight_of_eq

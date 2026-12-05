@@ -1,7 +1,7 @@
 # (5.4): the exact matrix identity at a new prime
 
 Assume that localization at a new prime is evaluation at the square of its Frobenius, to the retained
-precision (`NewPrimeLocalization`, ELLIOT): at each stage $i$, for every prime $\ell$ outside the primes
+precision (ELLIOT): at each stage $i$, for every prime $\ell$ outside the primes
 already used, unramified in the stage compositum and inert in $K$, and every Frobenius $\mathrm{Fr}$ at
 $\ell$, the localization matrix of the basis cochains at $\ell$ agrees with their evaluation at
 $\mathrm{Fr}^2$ modulo $(2^{n(i)},t^{n(i)})$.
@@ -16,18 +16,20 @@ where $L$ is the limit of the localization matrices at the new primes and $E_{\s
 evaluation matrices at $(\tau h_i)^2$.
 
 The manuscript states (5.4) for each instance of a sequence; the Lean theorem treats one instance, and
-`exactChebotarevRealizationGenuine_family` applies it to all of them with one ultrafilter. Selmer
+a family form applies it to all of them with one ultrafilter. Selmer
 complexes over $\Lambda$ and their localization maps are not in Lean, so the localization matrices are
 abstract and their link to evaluation is the input.
 
-The reduction of Theorem 5.3 does not use this theorem: the switch steps that it serves in
-[Proposition 9.6](proposition-9-6-uniform-lower-bound.md) are part of the fields `PreLeaves.eq35` and
-`PostLeaves.prim_regular` of [the remaining hypotheses](../remaining-hypotheses.md).
+The reduction of Theorem 5.3 does not use this theorem.
 
 **Proof sketch.** The repository's Chebotarev theorem gives at each stage a new prime with a Frobenius
 restricting to $\tau h_i$; the prime is inert in $K$ because $\tau$ moves $\sqrt k$ and $h_i$
 fixes it. The input makes the stage matrices agree modulo the stage ideals, and the inner ultralimit
 turns these congruences into an exact identity over $\Lambda$.
+
+## Lean
+
+The input is `NewPrimeLocalization`, and the family form is `exactChebotarevRealizationGenuine_family`.
 
 ## Depends on
 

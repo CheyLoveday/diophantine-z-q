@@ -9,11 +9,8 @@ Appendix G, ELLIOT, a named input, not proved). Then $A$ has a nonempty unit see
 
 In Lean the symbol $A$ is arbitrary: everything that ties it to the positive even source of $E^{(k)}$,
 normalized at index one and read on $K$-split primes, is carried by the hypothesis, and "consisting of
-$K$-split primes" is not part of the conclusion. The unconditional content is that the congruence fails
-(`not_appGCongruence`). Given that, the hypothesis is equivalent to the conclusion. In the Lean proof of
-Theorem 5.3 the reduction applies this theorem in the remaining branch, and its hypothesis is the
-$K$-split seed clause of the field `PostLeaves.address` of [the remaining
-hypotheses](../remaining-hypotheses.md).
+$K$-split primes" is not part of the conclusion. The unconditional content is that the congruence fails.
+Given that, the hypothesis is equivalent to the conclusion.
 
 **Proof sketch.** The fresh prime $q_0$ of $K$ allows a prime $p\notin S$, $p\nmid6k\ell$, with
 $p\equiv1\pmod4$, $(\ell/p)=-1$ and $(k/p)=1$. Since $k$ is a square modulo $p$, the reductions of
@@ -21,6 +18,10 @@ $E^{(k)}$ and $E_\ell$ are isomorphic over $\mathbb F_p$. None of the three poin
 divisible by two, since the required square differences include $-\ell$, $\ell$ and $-4\ell$, all
 nonsquares modulo $p$. So the two-primary part of $E_\ell(\mathbb F_p)$ has order four, that is
 $v_2(p+1-a_p)=2$, and the congruence fails at $p$.
+
+## Lean
+
+In the Lean proof of Theorem 5.3 the reduction applies this theorem in the remaining branch.
 
 ## Depends on
 

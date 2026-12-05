@@ -12,11 +12,10 @@ compatible typed graph $\Gamma$:
 Assume type data for primes (types read from reduced residue classes modulo an even $m$, with sign
 coordinate $(p-1)/2\bmod2$), a reading $R$ of finite sets of good primes, and the readings of
 Appendix F on prime sets: the reading of a new prime depends only on its type and its residue bits with
-the others (`FixedUFactorization`), (O.12) at coefficient one with the product-label rule
-(`O12Reading`), a fresh vertex of trivial type and bits reads zero (`PrimaryReading`), and $a_p$ is even
-at every good prime (`ApEven`). The three readings are named inputs, not proved. `ApEven` is proved for
-the curves of the proof, $E_\ell$ and its twists, through $a_p\equiv p+1\pmod4$
-(`apModFour_curve_typeData`, `apEven_of_apModFour`).
+the others, (O.12) at coefficient one with the product-label rule, a fresh vertex of trivial type and
+bits reads zero, and $a_p$ is even at every good prime. The three readings are named inputs, not
+proved. The evenness of $a_p$ at every good prime is proved for the curves of the proof, $E_\ell$ and
+its twists, through $a_p\equiv p+1\pmod4$.
 
 - If the readings hold at every budget, the symbol $\operatorname{symb}(T,R)$ (the reading of any prime
   realization of a typed graph) satisfies the coefficient rules.
@@ -35,12 +34,13 @@ those of two fresh primes carrying the summed type and bits; in the full two-tor
 even, so the contraction coefficient is one. Primary isolation is the corresponding reading. The limit
 symbol inherits each rule, since each instance involves finitely many configurations.
 
-In the Lean proof of Theorem 5.3 the rules for the even sources are a clause of the field
-`PreLeaves.aux_factor` of [the remaining hypotheses](../remaining-hypotheses.md). In the remaining branch
-the reduction applies all three theorems, with their readings taken from `PostLeaves.address`:
-`coefficientRules_symb` to the transported even source, `rulesUpTo_symb` to each odd stage (through
-`rulesUpTo_stageSymbol`), and `limSymbol_rules` to the stabilized odd symbol (through
-`odd_stabilization`).
+## Lean
+
+The readings are the hypotheses `FixedUFactorization`, `O12Reading` and `PrimaryReading`, and the
+evenness of $a_p$ is `ApEven`, proved for $E_\ell$ and its twists by `apModFour_curve_typeData` and
+`apEven_of_apModFour`. In the remaining branch of the Lean proof of Theorem 5.3 the reduction applies
+all three theorems: the first to the transported even source, the second to each odd stage (through
+`rulesUpTo_stageSymbol`), and the third to the stabilized odd symbol (through `odd_stabilization`).
 
 ## Depends on
 

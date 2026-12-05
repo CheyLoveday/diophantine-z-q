@@ -1,0 +1,3 @@
+OpenResearchLeaves92: 20 fields (OpenResearchLeaves91: 23); frozenTarget takes it; closure walk (stopping at held constants): 338877 constants, 792 held stops, with the three proofs; axioms of frozenTarget: [Classical.choice,
+ Quot.sound,
+ propext], no sorryAx
