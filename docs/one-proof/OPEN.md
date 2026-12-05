@@ -83,6 +83,7 @@ ping, and is released if there is no reply within 7 days of the ping.
 | [`dsThm966Printed`](#dsthm966printed) | the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/48)) | 2026-11-17 |
 | [`carayolThmAFrob`](#carayolthmafrob) | the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-6998146928)) | 2026-11-19 |
 | [`bergerSurveyF`](#bergersurveyf) | the project ([claim](https://github.com/Deicyde/diophantine-z-q/pull/231)) | 2026-11-27 |
+| [`egaIV_9_7_7_OL`](#egaiv_9_7_7_ol) | @CheyLoveday ([claim](https://github.com/Deicyde/diophantine-z-q/pull/527)) | 2026-12-05 |
 | [`hRC`](#hrc) | the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/83)) | 2026-11-17 |
 | [`atkinLiTwistNewform`](#atkinlitwistnewform) | @zachbaugher ([claim](https://github.com/Deicyde/diophantine-z-q/issues/14#issuecomment-7365185604)) | 2026-12-03 |
 
@@ -142,7 +143,7 @@ p-adic Hodge theory and modular Galois representations. Claim it on [Deicyde #14
 | [`afConradThm514`](#afconradthm514) | research | published | LEAF | note |  |  | [elliotglazer #37](https://github.com/elliotglazer/diophantine-z-q/issues/37) | 0 | open (last released by [@zachbaugher](https://github.com/zachbaugher): reading done and accepted (report 7337260508, ruling 7362372555). Thank you.) |
 | [`boutotCarayolPolarizationPrint`](#boutotcarayolpolarizationprint) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`buzzardLemma22Full5`](#buzzardlemma22full5) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
-| [`egaIV_9_7_7_OL`](#egaiv_9_7_7_ol) | research | published | LEAF | note | long-pole | T4 | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | open |
+| [`egaIV_9_7_7_OL`](#egaiv_9_7_7_ol) | research | published | LEAF | note | long-pole | T4 | [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85) | 0 | held by [@CheyLoveday](https://github.com/CheyLoveday) ([claim](https://github.com/Deicyde/diophantine-z-q/pull/527)) |
 | [`voightQMComplexModuliPrint`](#voightqmcomplexmoduliprint) | research | published | LEAF | note |  |  | [elliotglazer #86](https://github.com/elliotglazer/diophantine-z-q/issues/86) | 0 | open |
 | [`hRC`](#hrc) | frozenTarget | manuscript hypothesis | GLUE | note |  |  | [Deicyde #83](https://github.com/Deicyde/diophantine-z-q/issues/83) | 0 | held by the project ([claim](https://github.com/Deicyde/diophantine-z-q/issues/83)) |
 | [`hCT`](#hct) | frozenTarget | published | LEAF | note |  |  | [Deicyde #83](https://github.com/Deicyde/diophantine-z-q/issues/83) | 0 | open (last released by [@mccorvie](https://github.com/mccorvie): released by the project on 2026-11-30 (the fork owner's decision); the row now rests on Cassels IV, Theorem 1.1 (see OPEN.md).) |
@@ -499,7 +500,7 @@ Y3Buzzard.BuzzardLemma22Full5
 * Source: EGA IV₃ (Grothendieck-Dieudonné), Publ. Math. IHÉS 28 (1966), Théorème (9.7.7)(ii), p. 79, with EGA IV₁, Publ. Math. IHÉS 20 (1964), (1.6.1), p. 234; EGA IV₂, Publ. Math. IHÉS 24 (1965), (4.5.1)-(4.5.2), p. 61; EGA 0_III, Publ. Math. IHÉS 11 (1961), (9.1.1), (9.1.2), (9.1.11), pp. 12-14; at S = Spec O_L, L a number field, for smooth, quasi-compact, quasi-separated morphisms
 * packet [R5](#packet-r5); label long-pole (statement checks first; Lean only at Mathlib scale); tier T4 (model triage, unreviewed); discussion: [elliotglazer #85](https://github.com/elliotglazer/diophantine-z-q/issues/85).
 * Human readings recorded: none.
-* Status: open.
+* Status: held by [@CheyLoveday](https://github.com/CheyLoveday) ([claim](https://github.com/Deicyde/diophantine-z-q/pull/527)).
 
 ```lean
 ZInQ.HeightModelM.EGAIV_9_7_7_OL
@@ -712,4 +713,4 @@ ZInQ.Manuscript.PoleS12.HRankV1.RouteC.AtkinLiTwistNewform
 | milneThm125Pts: proved (ZInQ.Contrib.TorsionDensity.milneThm125Pts_proof) | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/532 |
 
 
-<!-- render stamp: claims-free 3e20a245db4ca738, output 7f982f131061a902 -->
+<!-- render stamp: claims-free 3e20a245db4ca738, output 9b4e3c1209a95779 -->
