@@ -1,0 +1,55 @@
+'Y3Buzzard.ZeroPreservingLN.zeroPreservingIsHomLN_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y3Buzzard.ZeroPreservingLN.pushforwardStructureSheaf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Y3Buzzard.ZeroPreservingLN.zeroPreservingIsHomLN_of_pushforward' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+open hypotheses of frozenTarget (base): 28; kinds-row statements: 28
+base walk (frozenTarget): 338877 constants, 794 held stops
+roots walk: 62187 constants, 1 held stops [(AlgebraicGeometry.GrpObj.isSeparated_hom,
+  ZInQKernel.Contrib.CloudW07JacobiansCurves.Jacobian.AlgebraicGeometry.Group.Separated)]
+held stops of the roots not reached by the base: 0 []
+watch list: IsRegularLocalRing.isDomain (defining module containing CloudW07JacobiansCurves): reached false; module ZInQKernel.Contrib.CloudW07JacobiansCurves.Jacobian.RingTheory.RegularLocalRing.Domain
+watch list: AlgebraicGeometry.GrpObj.isSeparated_hom (defining module containing CloudW07JacobiansCurves): reached true; module ZInQKernel.Contrib.CloudW07JacobiansCurves.Jacobian.AlgebraicGeometry.Group.Separated
+watch list: PrintsArith.instDecidableEqQbar (defining module containing PrintsArith): reached false; module current
+watch list: PrintsArith.instDecidableEqPadic_zInQKernel (defining module containing PrintsArith): reached false; module current
+print-row statements reached by the roots: 1 [Y3Buzzard.ZeroPreservingIsHomLN]; not reached by the base: 0 []
+constants reached by the roots and not by the base: 225; statements among them: 7 [(P2MW.S_AlgebraicGeometry_bijective_appTop_of_forall_isMaximal.P2LocAux.A,
+  ZInQKernel.Contrib.ProperPushforward.Vendor.AnthropicFLT.P2M.Sol.S_AlgebraicGeometry_bijective_appTop_of_forall_isMaximal),
+ (P2MW.S_AlgebraicGeometry_bijective_appTop_of_forall_isMaximal.P2LocAux.ΓP,
+  ZInQKernel.Contrib.ProperPushforward.Vendor.AnthropicFLT.P2M.Sol.S_AlgebraicGeometry_bijective_appTop_of_forall_isMaximal),
+ (P2MW.S_AlgebraicGeometry_bijective_appTop_of_isProper_of_flat_of_isAdicComplete.SolH0T2.LiftsAt,
+  ZInQKernel.Contrib.ProperPushforward.Vendor.AnthropicFLT.P2M.Sol.S_AlgebraicGeometry_bijective_appTop_of_isProper_of_flat_of_isAdicComplete),
+ (P2MW.S_AlgebraicGeometry_bijective_appTop_of_isProper_of_flat_of_isAdicComplete.SolH0T2.LocData,
+  ZInQKernel.Contrib.ProperPushforward.Vendor.AnthropicFLT.P2M.Sol.S_AlgebraicGeometry_bijective_appTop_of_isProper_of_flat_of_isAdicComplete),
+ (P2MW.S_AlgebraicGeometry_bijective_appTop_of_isProper_of_flat_of_isAdicComplete.SolH0T2.StepHyp,
+  ZInQKernel.Contrib.ProperPushforward.Vendor.AnthropicFLT.P2M.Sol.S_AlgebraicGeometry_bijective_appTop_of_isProper_of_flat_of_isAdicComplete),
+ (P2MW.S_AlgebraicGeometry_bijective_appTop_of_isProper_of_flat_of_isNoetherianRing_of_isLocalRing.SolH0Nloc.Ahat,
+  ZInQKernel.Contrib.ProperPushforward.Vendor.AnthropicFLT.P2M.Sol.S_AlgebraicGeometry_bijective_appTop_of_isProper_of_flat_of_isNoetherianRing_of_isLocalRing),
+ (ZInQ.Contrib.MumfordRigidity.PushforwardStructureSheaf, ZInQKernel.Contrib.OneProof.MumfordRigidity)]
+their modules: 26 [Mathlib.AlgebraicGeometry.Geometrically.Connected,
+ Mathlib.AlgebraicGeometry.Morphisms.Flat,
+ Mathlib.CategoryTheory.EpiMono,
+ Mathlib.CategoryTheory.Limits.Shapes.Pullback.HasPullback,
+ Mathlib.RingTheory.AdicCompletion.Algebra,
+ ZInQKernel.Contrib.OneProof.MumfordRigidity,
+ ZInQKernel.Contrib.OneProof.PicDictionary,
+ ZInQKernel.Contrib.OneProof.ZeroPreservingLN.OfPushforward,
+ ZInQKernel.Contrib.OneProof.ZeroPreservingLN.Pushforward,
+ ZInQKernel.Contrib.ProperPushforward.Vendor.AnthropicFLT.Definitions.Def_AdicCompletionLocalRing,
+ ZInQKernel.Contrib.ProperPushforward.Vendor.AnthropicFLT.P2M.Sol.S_AdicCompletion_isNoetherianRing_of_isNoetherianRing,
+ ZInQKernel.Contrib.ProperPushforward.Vendor.AnthropicFLT.P2M.Sol.S_AlgebraicGeometry_bijective_appTop_of_forall_isMaximal,
+ ZInQKernel.Contrib.ProperPushforward.Vendor.AnthropicFLT.P2M.Sol.S_AlgebraicGeometry_bijective_appTop_of_isProper_of_flat_of_isAdicComplete,
+ ZInQKernel.Contrib.ProperPushforward.Vendor.AnthropicFLT.P2M.Sol.S_AlgebraicGeometry_bijective_appTop_of_isProper_of_flat_of_isNoetherianRing_of_isLocalRing,
+ ZInQKernel.Contrib.ProperPushforward.Vendor.AnthropicFLT.P2M.Sol.S_AlgebraicGeometry_bijective_appTop_of_universallyClosed_of_geometricallyReduced_of_geometricallyConnected,
+ ZInQKernel.Contrib.ProperPushforward.Vendor.AnthropicFLT.P2M.Sol.S_AlgebraicGeometry_bijective_app_of_bijective_appTop_morphismRestrict,
+ ZInQKernel.Contrib.ProperPushforward.Vendor.AnthropicFLT.P2M.Sol.S_AlgebraicGeometry_bijective_app_of_forall_isAffineOpen,
+ ZInQKernel.Contrib.ProperPushforward.Vendor.AnthropicFLT.P2M.Sol.S_MvPowerSeries_isNoetherianRing_of_finite,
+ ZInQKernel.Contrib.ProperPushforward.Vendor.AnthropicFLT.Theorems.Thm_AdicCompletion_isNoetherianRing_of_isNoetherianRing,
+ ZInQKernel.Contrib.ProperPushforward.Vendor.AnthropicFLT.Theorems.Thm_AlgebraicGeometry_bijective_appTop_of_forall_isMaximal,
+ ZInQKernel.Contrib.ProperPushforward.Vendor.AnthropicFLT.Theorems.Thm_AlgebraicGeometry_bijective_appTop_of_isProper_of_flat_of_isAdicComplete,
+ ZInQKernel.Contrib.ProperPushforward.Vendor.AnthropicFLT.Theorems.Thm_AlgebraicGeometry_bijective_appTop_of_isProper_of_flat_of_isNoetherianRing_of_isLocalRing,
+ ZInQKernel.Contrib.ProperPushforward.Vendor.AnthropicFLT.Theorems.Thm_AlgebraicGeometry_bijective_appTop_of_universallyClosed_of_geometricallyReduced_of_geometricallyConnected,
+ ZInQKernel.Contrib.ProperPushforward.Vendor.AnthropicFLT.Theorems.Thm_AlgebraicGeometry_bijective_app_of_bijective_appTop_morphismRestrict,
+ ZInQKernel.Contrib.ProperPushforward.Vendor.AnthropicFLT.Theorems.Thm_AlgebraicGeometry_bijective_app_of_forall_isAffineOpen,
+ ZInQKernel.Contrib.ProperPushforward.Vendor.AnthropicFLT.Theorems.Thm_MvPowerSeries_isNoetherianRing_of_finite]
+proof check passed: held delta 0, print-row delta 0

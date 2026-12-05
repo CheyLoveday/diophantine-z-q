@@ -3,6 +3,40 @@
 One line per decision: date, what was decided, and where (issue, pull request or comment). Newest first. A decision
 that replaces an older one says so, and the older line stays.
 
+- 2026-12-04 (delegated): Re-roots of manuscript statements at the same count. A manuscript statement that the
+  headline asks may be replaced at the same count by one not known to be comparable with it, when the new one is the
+  manuscript's own statement at its own locator and the old one was a form the manuscript does not define; this is a
+  re-root, not a swap to a stronger statement (as for `hCT`, 2026-11-29). A reading of the manuscript backs the match,
+  the record no longer says that the headline asks less than the previous one, and it discloses the re-root. First
+  applied to the base-zero statement at edition S8 in the restricted converse's records
+  (docs/research/hrc-one-level-ratings.md). Where: rulings of the integrating AI agent under the maintainer's
+  delegation, 2026-12-04.
+- 2026-12-04 (delegated): Identifications asserted inside a read proof. An identification of maps inside a read proof
+  that the print asserts without proof, and that the proof rests on, is a reading step under the reading standard (as
+  for steps a proof leaves implicit, 2026-11-29) only when the record shows that three lenses verified it from the
+  print's own definitions and textbook facts; otherwise it is an announced statement (2026-11-30). In the strict
+  column it is an announced statement. Applied to `PoitouTateH2Tail` and `milneGlobalDimensionTwo` in the restricted
+  converse's records (docs/research/hrc-one-level-ratings.md) until their re-citation to Neukirch–Schmidt–Wingberg
+  (2026-12-04): ADT asserts on p. 61 that the map Ext²(M^D, J_S) → Ext²(M^D, C_S) is γ²; three lenses verified it as a
+  formal evaluation of Yoneda products in degree zero with the normalization inv_C = Σ_v inv_v (Tate, "Global class
+  field theory", in Cassels–Fröhlich, Ch. VII, §11), so both rows were LEAF under the reading standard and GLUE in the
+  strict column on that step. This records the ruling of 2026-12-01 on that step. Where: rulings of the integrating AI
+  agent under the maintainer's delegation, 2026-12-01 and 2026-12-04.
+- 2026-12-04 (delegated): Widening a manuscript group's guard. When a guard inside a manuscript group of the
+  restricted converse's headline is stricter than the manuscript, so that the group cannot be met at the manuscript's
+  own instance, the guard may be widened to the disjunction of the present guard and the manuscript's condition, as a
+  disclosed weakening that moves no count, in an edition of its own. Since the present guard implies the disjunction,
+  every source that met it still meets the widened guard, and the headline asks strictly less. The edition shows that
+  the widened guard is met: at every final family, under the headline's own manuscript leaf `pre` (which carries the
+  manuscript's local condition at 2N), a source meets the new disjunct. This removes the identified obstruction. It
+  does not show the leaf satisfiable with all its fields at once, nor the headline non-vacuous; that rests on the
+  manuscript's construction of the source, which is tracked as its own line, and the record keeps the gap disclosed
+  until that construction lands. Every further edition of the restricted converse's record that moves a count lands
+  after the widening edition. First applied to the source guard of the manuscript group `clrIn` (`ClearingInputsE3`),
+  widened to the present guard or the manuscript's universal relaxed family (tex 3433–3436, 3770, 4401), in Lean
+  `E3Gap_genuineStageSource ∨ E3Gap_relaxedUnivSource`. See the restricted converse's records
+  (docs/research/hrc-one-level-ratings.md), Fidelity disclosure. Where: rulings of the integrating AI agent under the
+  maintainer's delegation, 2026-12-04.
 - 2026-12-04 (delegated): Textbooks, Néron models. Results of Bosch–Lütkebohmert–Raynaud, Néron Models, cited by
   number (for example 2.3/5, 7.2/1 and 7.6/4) are standard textbook facts under the reading standard when they are
   used as inputs inside a read proof; they are not repairs. First applied to `MilneIsogenyInvariance` in the

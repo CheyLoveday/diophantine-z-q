@@ -1,0 +1,29 @@
+closure of frozenTarget (walk stopping at held constants): 338877 constants, 794 held stops (not classified)
+field milneZeroPreservingHomLN: carriers (6):
+  HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab [ZInQKernel.OneProof.H.AbProjChain]
+  HDec.HSyn.OpenResearchLeaves87_vk_h_ab [ZInQKernel.OneProof.H.AbProjChain]
+  HDec.HSyn.OpenResearchLeaves88_vk_h_ab [ZInQKernel.OneProof.H.AbProjChain]
+  HDec.HSyn.OpenResearchLeaves90 [ZInQKernel.OneProof.H.TailZ119]
+  HDec.HSyn.OpenResearchLeaves91 [ZInQKernel.OneProof.H.TailZ120]
+  HDec.HSyn.OpenResearchLeaves92 [ZInQKernel.OneProof.H.TailZ121]
+field milneZeroPreservingHomLN: declarations reading the field (6):
+  HDec.HSyn.openResearchLeaves80_of_OpenResearchLeaves83_cmj_vk_ab [ZInQKernel.OneProof.H.AbProjChain] reads [HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab.milneZeroPreservingHomLN] : reader (concludes HDec.HSyn.OpenResearchLeaves80CMJ_vk)
+  HDec.HSyn.openResearchLeaves83CMJ_of_OpenResearchLeaves87_vk_h_ab [ZInQKernel.OneProof.H.AbProjChain] reads [HDec.HSyn.OpenResearchLeaves87_vk_h_ab.milneZeroPreservingHomLN] : conversion to carrier HDec.HSyn.OpenResearchLeaves83CMJ_vk_ab
+  HDec.HSyn.openResearchLeaves87_of_OpenResearchLeaves88_vk_h_ab [ZInQKernel.OneProof.H.AbProjChain] reads [HDec.HSyn.OpenResearchLeaves88_vk_h_ab.milneZeroPreservingHomLN] : conversion to carrier HDec.HSyn.OpenResearchLeaves87_vk_h_ab
+  HDec.HSyn.openResearchLeaves88_vk_h_ab_of_OpenResearchLeaves90 [ZInQKernel.OneProof.H.TailZ119] reads [HDec.HSyn.OpenResearchLeaves90.milneZeroPreservingHomLN] : conversion to carrier HDec.HSyn.OpenResearchLeaves88_vk_h_ab
+  HDec.HSyn.openResearchLeaves90_of_OpenResearchLeaves91 [ZInQKernel.OneProof.H.TailZ120] reads [HDec.HSyn.OpenResearchLeaves91.milneZeroPreservingHomLN] : conversion to carrier HDec.HSyn.OpenResearchLeaves90
+  HDec.HSyn.openResearchLeaves91_of_OpenResearchLeaves92 [ZInQKernel.OneProof.H.TailZ121] reads [HDec.HSyn.OpenResearchLeaves92.milneZeroPreservingHomLN] : conversion to carrier HDec.HSyn.OpenResearchLeaves91
+other declarations using Y3Buzzard.ZeroPreservingIsHomLN (13):
+  Y3Buzzard.AbProj.y3FullThreeRepZ30_of_printed_abproj [ZInQKernel.Contrib.OneProof.AbelianProjective.Interfaces]
+  Y3Buzzard.AbProj.y3FullThreeRepZ30_of_printed_abproj_final [ZInQKernel.Contrib.OneProof.AbelianProjective.Assembly]
+  Y3Buzzard.actionMulCompatLN_of_B4 [ZInQKernel.Contrib.OneProof.Y3FullThreeRepZ30.ActionMulCompat]
+  Y3Buzzard.serreRigidityFibreZ30_of_leaves [ZInQKernel.Contrib.OneProof.SerreRigidityZ30.Rigidity]
+  Y3Buzzard.serreRigidityFibreZ30_of_printed [ZInQKernel.Contrib.OneProof.SerreRigidityZ30]
+  Y3Buzzard.thetaOf_isMonHom [ZInQKernel.Contrib.OneProof.Y3FullThreeRepZ30.ActionMulCompat]
+  Y3Buzzard.y3FullThreeRepZ30_of_printed_buzzard22_fsa [ZInQKernel.Contrib.OneProof.SmoothNormal.ChainFSA]
+  Y3Buzzard.y3FullThreeRepZ30_of_printed_milne5_z30_fsa [ZInQKernel.Contrib.OneProof.SmoothNormal.ChainFSA]
+  Y3Buzzard.y3FullThreeRepZ30_of_printed_min5_z30_fsa [ZInQKernel.Contrib.OneProof.SmoothNormal.ChainFSA]
+  Y3Buzzard.y3FullThreeRepZ30_of_printed_min_z30_fsa [ZInQKernel.Contrib.OneProof.SmoothNormal.ChainFSA]
+  Y3Buzzard.y3FullThreeRepZ30_of_printed_rem84_z30_fsa [ZInQKernel.Contrib.OneProof.SmoothNormal.ChainFSA]
+  Y3Buzzard.y3FullThreeRepZ30_of_printed_xdv15_fsa [ZInQKernel.Contrib.OneProof.SmoothNormal.ChainFSA]
+  Y3Buzzard.y3FullThreeRepZ30_of_printed_z30_fsa [ZInQKernel.Contrib.OneProof.SmoothNormal.ChainFSA]
