@@ -12,20 +12,25 @@ with no term $v_2|G|$ in the exponent.
 
 In the manuscript the two memberships $u^{\rm ev}\in A[G]$, from (E.4a) and Fourier inversion, and
 $2^{c_E}u^{\rm ev}\in\mathscr O[G]$, from the free rank-two model (E.3) and the integral wedge, come from Kato's
-class; in Lean they are hypotheses. The outputs of Appendix E (`EvenFamilyOutput`, see
-[the overview](README.md)) record the second membership as power series over $\mathbb Z_2$ (the field
-`outer`): every coefficient of $2^{c_E}u_g$ lies in $\mathbb Z_2$, which is already the membership
-$2^{c_E}u^{\rm ev}\in\Lambda[G]$. So `E5_coefficientwise` is immediate from that field and does not use
-$A\cap\mathscr O=\Lambda$. The genuine theorem here is `halfToFracO_mem_range_iff`; it enters a further
-Lean theorem, `outerWitness_of_completed_coefficients`, which produces the field `outer` from
-characterwise bounded denominators and membership in the actual $\mathscr O$, and which the proof of
-Proposition 7.2 does not use.
+class; in Lean they are hypotheses. The outputs of Appendix E (see [the overview](README.md)) record
+the second membership as power series over $\mathbb Z_2$: every coefficient of $2^{c_E}u_g$ lies in
+$\mathbb Z_2$, which is already the membership $2^{c_E}u^{\rm ev}\in\Lambda[G]$. So the coefficientwise
+clause of (E.5), that $u^{\rm ev}\in A[G]$ and $2^{c_E}u^{\rm ev}\in\mathscr O[G]$ give
+$2^{c_E}u^{\rm ev}\in\Lambda[G]$, is immediate from that output and does not use
+$A\cap\mathscr O=\Lambda$. The genuine theorem here is $A\cap\mathscr O=\Lambda$; it enters a further
+Lean theorem, which produces that output from characterwise bounded denominators and membership in
+the actual $\mathscr O$, and which the proof of Proposition 7.2 does not use.
 
 **Proof sketch.** Write $u=g/2^e$ with $g\in\Lambda$. If $g/2^e=y\in\mathscr O$, then $g=2^ey$ reduces to zero in
 $(\mathbb Z/2^e)((t))$, so $2^e$ divides every coefficient of $g$ and $u\in\Lambda$.
 
-The Lean proof of [Proposition 7.2](../section-7/proposition-7-2-even-scalar.md) uses `E5_coefficientwise`
-for the clearing clause of (3.2). In the Lean proof of Theorem 5.3 none of these theorems is used.
+The Lean proof of [Proposition 7.2](../section-7/proposition-7-2-even-scalar.md) uses the coefficientwise
+clause for the clearing clause of (3.2). In the Lean proof of Theorem 5.3 none of these theorems is used.
+
+## Lean
+
+The outputs of Appendix E are the structure `EvenFamilyOutput`, and the second membership is its
+field `outer`.
 
 ## Depends on
 

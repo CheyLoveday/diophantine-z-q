@@ -1,9 +1,9 @@
 # Proposition 7.2: the fixed-form even scalar (3.2)
 
 Assume Kato's construction of zeta elements for elliptic curves without complex multiplication
-(`KatoZetaLeaf`, a printed result that is not one of [the cited results](../printed-results.md)), that a
-rational CM $j$-invariant is an integer (`CMjInteger`, a reading of the literature), and the
-construction of Appendix E on Kato's classes (`AppEFromKato`, the manuscript's own step, not proved).
+(a printed result that is not one of [the cited results](../printed-results.md)), that a rational CM
+$j$-invariant is an integer (a reading of the literature), and the construction of Appendix E on Kato's
+classes (the manuscript's own step, not proved).
 
 Let $\ell>0$, $E=E_\ell$, $N\ne0$, and fix a normalization of the central values: periods
 $\Omega^\pm>0$ and rational numbers $L_*(h)=\sqrt{|h|}\,L(E^{(h)},1)/\Omega^{\operatorname{sign}h}$.
@@ -24,18 +24,23 @@ fixes the constants after $N$ and the normalization, before the family.
 
 The unused-prime factor (3.1), $E_q(\chi)=1-a_q\chi(q)q^{-1}\sigma_q^{-1}+q^{-1}\sigma_q^{-2}$, is not a
 separate statement in Lean: at the centre it equals $(q+1-\chi(q)a_q)/q$, whose $2$-adic valuation for
-odd $q$ is that of $q+1-\chi(q)a_q$ (`unusedFactor_central`).
+odd $q$ is that of $q+1-\chi(q)a_q$.
 
 **Proof sketch.** Lean formalizes only the last step of the manuscript's proof: from the outputs of
-Appendix E (`AppEOutputs`, which `AppEFromKato` supplies from Kato's elements), characterwise
+Appendix E, which the assumed construction supplies from Kato's elements, characterwise
 divisibility and Fourier inversion put $u^{\rm ev}$ in $\Lambda[1/2][G]$ without estimating the Fourier
 denominator, and intersecting coefficientwise with the integral result gives
 $2^{C_{\rm ev}}u^{\rm ev}\in\Lambda[G]$. The central identity is the local formula of Appendix E at each
 corank-zero constituent, with the count of active primes replaced by $\omega(h)$ at the cost of
 $2\omega(N)$. The construction itself (Kato's integral classes, the positive complex and the wedge
-with a connecting class) is inside `AppEFromKato`.
+with a connecting class) is part of the assumed construction of Appendix E.
 
-The hypotheses this step still rests on in the Lean proof are listed in [the remaining
+## Lean
+
+The three assumptions are `KatoZetaLeaf`, `CMjInteger` and `AppEFromKato`. The outputs of Appendix E
+are `AppEOutputs`, which `AppEFromKato` supplies from Kato's elements; Kato's integral classes, the
+positive complex and the wedge with a connecting class are inside `AppEFromKato`. The hypotheses this
+step still rests on in the Lean proof are listed in [the remaining
 hypotheses](../remaining-hypotheses.md).
 
 ## Depends on

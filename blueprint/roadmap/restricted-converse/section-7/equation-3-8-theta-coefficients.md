@@ -3,7 +3,7 @@
 For each stage $\theta$, with precision $M_\theta$, let a finite model of the weighted ternary theta
 form on the definite quaternion algebra be given, with a fixed character ring $\mathscr O$, $m=|h_*|$
 and $\omega=\omega(N)$. Assume, at every stage $\theta$ and admissible $D$, the inputs of the orbit
-count of Appendix F (`ComparisonInputs`, named inputs, not proved): the $2^{\omega+1}$ local orientation
+count of Appendix F (named inputs, not proved): the $2^{\omega+1}$ local orientation
 tuples, the parametrization of the orbits by the tuples and the class group of
 $\mathbb Q(\sqrt{Dh_*})$, the weights along it, the reduction identity at the reference tuple (from
 Theorem 3.1 of Cornut and Jetchev), the orientation changes, stabilizers $\{\pm1\}$, a unit phase at
@@ -28,8 +28,10 @@ reference tuple, and the orientation changes compare the other tuples with it mo
 With stabilizers of order two each orbit is worth $c_0/2$, and the $2^{\omega+1}$ tuples sum to
 $c_0\,2^{\omega(N)}$. No class number is divided out.
 
-The hypotheses this step still rests on in the Lean proof are listed in [the remaining
-hypotheses](../remaining-hypotheses.md).
+## Lean
+
+The inputs of the orbit count are `ComparisonInputs`. The hypotheses this step still rests on in the
+Lean proof are listed in [the remaining hypotheses](../remaining-hypotheses.md).
 
 ## Depends on
 

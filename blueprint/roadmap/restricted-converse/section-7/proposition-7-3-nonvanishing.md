@@ -1,8 +1,8 @@
 # Proposition 7.3: nonvanishing in a signed unit filter
 
-Assume modularity in newform form (`ModularNewform`); in the even case, the theorem of Hoffstein and Luo;
-in the odd case, clauses (i) and (ii) of the theorem of Bump, Friedberg and Hoffstein (`BFHTheorem`, a
-printed result that is not an input of the reduction of Theorem 5.3). The absolute convergence of
+Assume modularity in newform form; in the even case, the theorem of Hoffstein and Luo; in the odd case,
+clauses (i) and (ii) of the theorem of Bump, Friedberg and Hoffstein (a printed result that is not an
+input of the reduction of Theorem 5.3). The absolute convergence of
 $L(E,s)$ on $\operatorname{Re}s>3/2$, a hypothesis of both Lean theorems, and the twisted functional
 equation, a hypothesis of the even one, are proved.
 
@@ -20,15 +20,18 @@ The manuscript fixes $E=E_\ell$, puts $3$ in $S$, and speaks of the root number 
 statement takes any $E$, and its hypothesis on the root number is about every squarefree parameter of
 the filter. The manuscript's root-number check shows that one parameter suffices.
 
-The reduction uses the even case, in the form `nonvanishing_even`, through the genus partner
-(`Nonvanishing.genusPartner`). The two theorems on this page are not used, and the bounded companion
-of Proposition 7.14 uses `fivePrime_four` instead.
-
 **Proof sketch.** Choose by Dirichlet's theorem a signed prime $q_0$ in the prescribed classes, outside
 $S\cup B$. Apply Hoffstein–Luo (even case) or the simple-zero clause of Bump–Friedberg–Hoffstein (odd
 case) to $E^{(q_0)}$, with a positive discriminant $d$ split at $S\cup B\cup\{|q_0|\}$ and at the
 conductor primes. Then $q_0d$ lies in the filter, and Hoffstein–Luo gives at most four primes in $d$,
 so at most five in all.
+
+## Lean
+
+Modularity in newform form is `ModularNewform`, and the theorem of Bump, Friedberg and Hoffstein is
+`BFHTheorem`. The reduction uses the even case, in the form `nonvanishing_even`, through the genus
+partner (`Nonvanishing.genusPartner`). The two theorems on this page are not used, and the bounded
+companion of Proposition 7.14 uses `fivePrime_four` instead.
 
 ## Depends on
 

@@ -15,19 +15,23 @@ $$v_2a_M(D)\ge\min\{M,\ \omega(D)-C_{\rm coarse}\},\qquad C_{\rm coarse}=C_{\rm 
 applies because admissible theta parameters lie in the prepared filter. The valuation of a zero
 coefficient is $+\infty$, and $C_{\rm coarse}$ may be a half-integer.
 
-Over the interface data of [the remaining hypotheses](../remaining-hypotheses.md), `coarseF5_of_leaves`
-gives one $C_{\rm coarse}$ for which (F.5) holds at every admissible $D$ of every stage. Its hypotheses
-are (3.3) and (3.4) at the companions, (3.5), (O.8) and the GLUE that admissible theta parameters are
-prepared; it obtains (F.4) from (3.6). It is not on the reduction path: its callers,
-`oddStageSource_of_leaves` and `coarse_on_filter` (with the rest of `AppGCoarse`), are not used by the
-reduction. The reduction of Theorem 5.3 repeats the computation inside `exists_oddMinimum` and
-`finalFamilyField_proof`, which apply `coarseF5_proof` in the proofs of the attained odd minimum
+Over the interface data of [the remaining hypotheses](../remaining-hypotheses.md), there is one
+$C_{\rm coarse}$ for which (F.5) holds at every admissible $D$ of every stage. The hypotheses of this
+form are (3.3) and (3.4) at the companions, (3.5), (O.8) and the GLUE that admissible theta parameters
+are prepared; it obtains (F.4) from (3.6). It is not on the reduction path. The reduction of Theorem 5.3
+repeats the computation and applies this theorem in the proofs of the attained odd minimum
 ([(F.6)](equation-f-6-odd-minimum.md)) and of (3.9).
 
 **Proof sketch.** If $v_2a_M(D)\ge M$ there is nothing to prove. Otherwise $D$ is visible, so (O.8)
 makes it a simple zero with $j_{\rm gen}(D)\le v_2a_M(D)+C_{\rm det}$, and (F.4) with $s(D)\ge0$ gives
 $2v_2a_M(D)\ge2\omega(D)-C_{\rm gen}-2C_{\rm det}$. A visible coefficient is used only after (O.8) has
 given its simple zero, so no future minimum enters.
+
+## Lean
+
+The callers of the form over the interface data, `oddStageSource_of_leaves` and `coarse_on_filter` (with
+the rest of `AppGCoarse`), are not used by the reduction. The reduction repeats the computation inside
+`exists_oddMinimum` and `finalFamilyField_proof`.
 
 ## Depends on
 

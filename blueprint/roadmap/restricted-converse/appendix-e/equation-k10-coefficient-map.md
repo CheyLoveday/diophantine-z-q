@@ -17,14 +17,18 @@ $$[s]\longmapsto\chi_2(s)\,\chi_{\rm odd}(s)\,[s|_{\Gamma_n}],\qquad n\ge\max\{a
 In Lean these are maps of finite group rings over any coefficient ring, so they hold integrally and
 modulo every power of two. Their application to Kato's classes after Shapiro's lemma is not
 formalized: the comparison of Kato's classes with actual Galois cohomology is a named obligation with
-no witness (`KatoFiniteComparison`).
+no witness.
 
 **Proof sketch.** The weighted map is the lift of the multiplicative map $s\mapsto\chi(s)[b(s)]$. Composing
 two weighted maps multiplies the weights, which gives the specialization; $\chi(g)^{-1}=\chi(g)$ gives the
 equivariance.
 
-In the Lean proof of Theorem 5.3 these theorems are not used: the coefficient maps live inside the
-step `AppEFromKato` described in [the overview](README.md).
+In the Lean proof of Theorem 5.3 these theorems are not used.
+
+## Lean
+
+The comparison obligation is `KatoFiniteComparison`. In the Lean proof of Theorem 5.3 the coefficient
+maps live inside the step `AppEFromKato` described in [the overview](README.md).
 
 ## Depends on
 
