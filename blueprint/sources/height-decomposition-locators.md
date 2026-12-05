@@ -10,7 +10,7 @@ web access (`docs/research/locators.md`) read some of them, as marked; the other
 
 ## The decomposition
 
-The minimal height hypothesis is proved from the twenty-two statements of the chapter in the
+The minimal height hypothesis is proved from the twenty-one statements of the chapter in the
 project's assembly of the proof of the manuscript's Theorem 4.1; the trust assessment of that proof
 is the project-authored note `docs/research/h-trust.md`.
 
@@ -103,12 +103,6 @@ Cornell and J. H. Silverman (eds.), *Arithmetic Geometry*, Springer (1986), Prop
 in the author's retyped edition (p. 44 there); J. Voight, *Quaternion algebras*, Graduate Texts in
 Mathematics 288, Springer (2021), Theorem 15.5.5. The journal pages and those of the 1986 printing
 are unverified.
-
-## Milne Thm 12.5
-
-J. S. Milne, *Abelian varieties*, in G. Cornell and J. H. Silverman (eds.), *Arithmetic Geometry*,
-Springer (1986), Corollary 2.4, Remark 8.4 and Theorem 12.5, read in the author's retyped edition
-(pp. 3, 14 and 21 there). The pages of the 1986 printing are unverified.
 
 ## Voight 43.6.14
 

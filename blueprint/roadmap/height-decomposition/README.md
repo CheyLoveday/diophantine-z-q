@@ -1,7 +1,7 @@
 # The minimal height hypothesis from the literature
 
 This chapter proves the
-[minimal height hypothesis](../multiplication/certificate/six-contact-min.md) from twenty-two
+[minimal height hypothesis](../multiplication/certificate/six-contact-min.md) from twenty-one
 statements: theorems from the literature, some of them specialized, weakened or combined. The
 manuscript's route to the hypothesis uses twenty-three research-level theorems, thirty-five textbook
 theorems and twenty glue steps; the project has split these into smaller statements, proved many of
@@ -9,17 +9,17 @@ them, and replaced others by published statements from which it derives them. Wh
 here, grouped by the theory each statement comes from; the groups follow the project's own
 classification, and their boundaries are a matter of convenience.
 
-Of the twenty-two statements from the literature, nineteen are published statements: the printed
+Of the twenty-one statements from the literature, eighteen are published statements: the printed
 theorem, or a direct instance of it that needs no argument. Three are consequences of published
 theorems, which take further theorems to reach from the print. The project's strict convention,
 which counts a published statement only once its reading against the print and its review are
-complete and find it in its printed form, counts eight of the twenty-two as published (fifteen
-without the strictest reading of seven flagged statements). None of the twenty-two is proved here,
+complete and find it in its printed form, counts seven of the twenty-one as published (fourteen
+without the strictest reading of seven flagged statements). None of the twenty-one is proved here,
 and every step from them to the minimal height hypothesis is.
 
 ## The theorem
 
-- [The minimal height hypothesis from twenty-two statements](minimal-height-from-leaves.md)
+- [The minimal height hypothesis from twenty-one statements](minimal-height-from-leaves.md)
 
 ## The statements from the literature
 
