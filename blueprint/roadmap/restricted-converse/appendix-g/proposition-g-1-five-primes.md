@@ -1,13 +1,11 @@
 # Proposition G.1: nonvanishing with at most five primes
 
-Assume the theorem of Hoffstein and Luo over newforms and modularity in newform form (`ModularNewform`,
-which follows from [the cited results](../printed-results.md) and
-[the remaining hypotheses](../remaining-hypotheses.md)). The twisted functional equation and the
-absolute convergence of $L(A,s)$ on $\operatorname{Re}s>3/2$, also hypotheses of
-`fivePrime_four_of_prints`, are proved. The form
-`fivePrime_four` takes instead three consequences of these as hypotheses: Hoffstein–Luo for elliptic
-curves with at most four primes, the twist sign of Bump–Friedberg–Hoffstein, and Theorem A of
-Breuil–Conrad–Diamond–Taylor.
+Assume the theorem of Hoffstein and Luo over newforms, and modularity in newform form, which follows
+from [the cited results](../printed-results.md) and [the remaining hypotheses](../remaining-hypotheses.md).
+The twisted functional equation and the absolute convergence of $L(A,s)$ on $\operatorname{Re}s>3/2$,
+also hypotheses of the theorem, are proved. A second form takes instead three consequences of these as
+hypotheses: Hoffstein–Luo for elliptic curves with at most four primes, the twist sign of
+Bump–Friedberg–Hoffstein, and Theorem A of Breuil–Conrad–Diamond–Taylor.
 
 Let $A/\mathbb Q$ be an elliptic curve, $S$ a finite set of primes containing $2$ and every prime of bad
 reduction, $B$ a finite set of primes, and $\Phi$ a signed unit filter at $S$, as on the page of
@@ -18,16 +16,15 @@ $$\omega(u)\le5,\qquad L(A^{(u)},1)\ne0.$$
 The manuscript speaks of the root number of the filter and puts $3$ in $S$; the Lean statement asks for
 root number $+1$ at every squarefree parameter of the filter and does not need $3\in S$. With the root
 number read off one squarefree parameter, as the manuscript states it, the proposition is
-`fivePrime_of_mem_integral`, for a model over $\mathbb Z$ whose discriminant primes lie in $S\ni3$; it
-also assumes Desjardins' root-number theorem for signed unit filters, a composite printed result with a
-GLUE reading (`DesjardinsRootNumberFilter`), outside the reduction of Theorem 5.3. As in the manuscript,
+proved for a model over $\mathbb Z$ whose discriminant primes lie in $S\ni3$; that form also assumes
+Desjardins' root-number theorem for signed unit filters, a composite printed result with a GLUE reading,
+outside the reduction of Theorem 5.3. As in the manuscript,
 $u$ need not be a fundamental discriminant and nothing is claimed about the size of its primes.
 
-In the reduction of Theorem 5.3 the proposition is used as `fivePrime_four`, in two places. The proof of
+In the reduction of Theorem 5.3 the proposition is used in its second form, in two places. The proof of
 [Proposition 7.14](../section-7/proposition-7-14-rough-companion.md) applies it to the curve $E^{(ha)}$.
-Through the even case of [Proposition 7.3](../section-7/proposition-7-3-nonvanishing.md)
-(`nonvanishing_even`), it is applied to $E_\ell$ for the genus partner (`exists_genusPartner`, in
-`branchPackageNode_of_leaves`).
+Through the even case of [Proposition 7.3](../section-7/proposition-7-3-nonvanishing.md), it is applied
+to $E_\ell$ for the genus partner.
 
 **Proof sketch.** By CRT and Dirichlet's theorem choose a signed prime $q_0$ in the classes of $\Phi$,
 outside $S\cup B$. Apply Hoffstein–Luo to $A^{(q_0)}$, which has root number $+1$, with splitting set
@@ -35,6 +32,12 @@ $S\cup B\cup\{|q_0|\}$; this set contains the bad primes of $A^{(q_0)}$. It give
 discriminant $d$ with at most four prime factors, split at that set, with $L(A^{(q_0d)},1)\ne0$. The
 twist sign forces $d>0$ and splitting at $2$ gives $d\equiv1\pmod8$, so $q_0d$ lies in $\Phi$, is odd,
 squarefree and prime to $B$, and has at most five prime factors.
+
+## Lean
+
+Modularity in newform form is the hypothesis `ModularNewform`, and Desjardins' root-number theorem is
+`DesjardinsRootNumberFilter`. In the reduction, the even case of Proposition 7.3 is `nonvanishing_even`,
+and the genus partner comes from `exists_genusPartner`, in `branchPackageNode_of_leaves`.
 
 ## Depends on
 

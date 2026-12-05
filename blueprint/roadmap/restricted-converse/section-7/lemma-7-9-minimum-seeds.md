@@ -13,9 +13,7 @@ Assume that $A$ satisfies [the coefficient rules](lemma-7-6-coefficient-rules.md
    is partitionable.
 
 In Lean a contraction certificate is a forest on the vertices of $\Gamma$ whose contraction has symbol
-one; its trees are the contraction trees of the clusters. The reduction of Theorem 5.3 uses
-`partitionable_of_anchors`, which applies `minSeed_bits_irrelevant`, through `auxFactor_of_inputs`; in
-the remaining branch it uses all three parts through `final_family_graphs`.
+one; its trees are the contraction trees of the clusters.
 
 **Proof sketch.** If $r\ge2$, a nonzero derivative in an internal bit would, by the contraction rule,
 give a unit seed on $r-1$ nonempty vertices, contradicting minimality; if $r=1$ there is no internal
@@ -23,6 +21,11 @@ bit. Iterating the contraction rule along a forest gives the contracted symbol, 
 output one makes the iterated difference, and hence the polynomial, nonzero. For the third part keep
 the anchors as singleton clusters and merge the remainder into one cluster; equal total types force
 its type to be that of $s$, and by the first part the internal bits do not matter.
+
+## Lean
+
+The reduction of Theorem 5.3 uses the third part, whose proof applies the first, through
+`auxFactor_of_inputs`; in the remaining branch it uses all three parts through `final_family_graphs`.
 
 ## Depends on
 

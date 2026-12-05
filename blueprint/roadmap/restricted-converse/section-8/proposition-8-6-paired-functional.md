@@ -21,18 +21,8 @@ The manuscript states this for the retained inner-limit diagrams over $\mathscr 
 primitive scalar constituent, at every height-one prime $\mathfrak p\ne(2)$ of $\Lambda$; the Lean
 statement is algebraic, over any $S$ and abstract complexes, so each localization is an instance in
 which its cone hypothesis must be supplied. The genuine Galois Selmer complexes and the inner limit do
-not enter. The height-one clause has its own theorem, `pairedFunctionalHeightOne_proof`: the same
-conclusions over $\Lambda_{\mathfrak p}$ at every height-one prime $\mathfrak p\ne(2)$, for a cone homotopy
+not enter. The height-one clause is a separate theorem: the same conclusions over $\Lambda_{\mathfrak p}$ at every height-one prime $\mathfrak p\ne(2)$, for a cone homotopy
 equivalent to a sum of base changes of tame local models at the places of the primitive constituent.
-
-The reduction of Theorem 5.3 does not use `pairedFunctionalSelmer_proof`: the functional
-$\operatorname{PD}(-,\psi(cz))$ is proved closed directly (`baseLam_closed`) for [Lemma
-8.11](lemma-8-11-base-zero.md). It reaches `pairedFunctionalHeightOne_proof`: in `rcSteps_of_leaves`,
-`primRegularityInputs_of_HPK` builds regularity inputs, which `heightOneTarget_of_inputs` consumes (for
-`RCSteps.height_one` and again inside `baseZeroTarget_of_LF`), and their terminal step is
-`regularAtPrime_of_terminalPairedFunctional`, which applies the theorem. At the level of terms this is a
-round trip: `primRegularityInputs_of_HPK` builds those inputs from $u_{\rm prim}\in\Lambda[1/2]$, through
-`primRegularityInputs_iff`, and the theorem recovers the same membership.
 
 **Proof sketch.** Each tame local model is contractible: by $h^1(v,w)=A^{-1}v$, $h^2(u)=(0,D^{-1}u)$ when
 $A,D$ are units, and by $h^1(v,w)=C^{-1}w$, $h^2(u)=(-C^{-1}u,0)$ when $C$ is, using $DC=CA$. A finite
@@ -40,6 +30,20 @@ sum of contractible complexes is contractible, so the cone of $f$ is, and the in
 cones is a homotopy equivalence over $S$. Then $z^\perp$ is a cocycle because $j^{-1}$ is a chain map,
 $j(z^\perp)-c(z)$ is a boundary by the homotopy $jj^{-1}\simeq1$, $\lambda_z$ is closed by the Leibniz
 rule, and two homotopy inverses differ by a homotopy, which changes $\lambda_z$ by a coboundary.
+
+## Lean
+
+The reduction of Theorem 5.3 does not use the main theorem of this page, `pairedFunctionalSelmer_proof`:
+the functional
+$\operatorname{PD}(-,\psi(cz))$ is proved closed directly (`baseLam_closed`) for [Lemma
+8.11](lemma-8-11-base-zero.md). It reaches the height-one theorem, `pairedFunctionalHeightOne_proof`:
+in `rcSteps_of_leaves`,
+`primRegularityInputs_of_HPK` builds regularity inputs, which `heightOneTarget_of_inputs` consumes (for
+`RCSteps.height_one` and again inside `baseZeroTarget_of_LF`), and their terminal step is
+`regularAtPrime_of_terminalPairedFunctional`, which applies the height-one theorem. At the level of
+terms this is a round trip: `primRegularityInputs_of_HPK` builds those inputs from
+$u_{\rm prim}\in\Lambda[1/2]$, through `primRegularityInputs_iff`, and the height-one theorem recovers
+the same membership.
 
 ## Depends on
 

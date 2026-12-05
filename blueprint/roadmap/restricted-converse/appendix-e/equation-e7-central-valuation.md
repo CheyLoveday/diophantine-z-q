@@ -1,7 +1,7 @@
 # (E.7): the central valuation before the local terms
 
 Assume the exact sequences of the central calibration at one corank-zero constituent, with their
-lengths (`CentralLengthInput`, the manuscript's own steps with standard readings, not proved): the
+lengths (the manuscript's own steps with standard readings, not proved): the
 sequence of [(E.6)](equation-e6-global-h2-length.md); the real map
 $\rho:H^1_{\rm glob}\to H^1(\mathbb R,T)$, with $r_1=\ell H^1(\mathbb R,T)$, global torsion of length $g$, and
 $K=\ker\rho$ of torsion length $k$ and free index $m$; the positive cone $0\to T^+\to P\to K\to0$ with

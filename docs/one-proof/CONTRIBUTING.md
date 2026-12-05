@@ -159,1795 +159,1774 @@ hypotheses. Its output (generated from `scratch/contrib-kit/DischargesTest-outpu
 <!-- worked-example:begin -->
 ```
 scratch/contrib-kit/DischargesTest.lean:13:8: warning: declaration uses `sorry`
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by CarayolRefold.frob_of_DDT31
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by CarayolRefold.frob_of_DDT31
   still assumes: [CarayolDDT.CarayolDDT31]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.moduliMapHolomorphic] by DelignePSMilne.moduliMapHolomorphic_of_prints
+DISCHARGES [OpenResearchLeaves94.moduliMapHolomorphic] by DelignePSMilne.moduliMapHolomorphic_of_prints
   still assumes: [DelignePSMilne.BoutotCarayolRepresentabilityPrint, DelignePSMilne.MilneShimuraFamilyPrint]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves14GMEBSFU_y3cNOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves14GMEBSFU_y3cNOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves14GMEBSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves14GMEBSFU_y3cNOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves14GMEBSFU_y3cNOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves14GMEBSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves14GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves14GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves14GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves14GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves14GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves14GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves15GMEBSFU_y3cNOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves15GMEBSFU_y3cNOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves15GMEBSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves15GMEBSFU_y3cNOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves15GMEBSFU_y3cNOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves15GMEBSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves15GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves15GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves15GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves15GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves15GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves15GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves16GMEBSFU_y3cNOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves16GMEBSFU_y3cNOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves16GMEBSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves16GMEBSFU_y3cNOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves16GMEBSFU_y3cNOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves16GMEBSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves16GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves16GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves16GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves16GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves16GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves16GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves17GMEBSFU_y3cNOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves17GMEBSFU_y3cNOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves17GMEBSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves17GMEBSFU_y3cNOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves17GMEBSFU_y3cNOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves17GMEBSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves17GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves17GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves17GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves17GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves17GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves17GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves18GMEBSFU_y3cNOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves18GMEBSFU_y3cNOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves18GMEBSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves18GMEBSFU_y3cNOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves18GMEBSFU_y3cNOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves18GMEBSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves18GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves18GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves18GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves18GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves18GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves18GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves19GMEBSFU_y3cNOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves19GMEBSFU_y3cNOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves19GMEBSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves19GMEBSFU_y3cNOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves19GMEBSFU_y3cNOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves19GMEBSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves19GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves19GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves19GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves19GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves19GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves19GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves20GMEBSFU_y3cNOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves20GMEBSFU_y3cNOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves20GMEBSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves20GMEBSFU_y3cNOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves20GMEBSFU_y3cNOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves20GMEBSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves20GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves20GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves20GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves20GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves20GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves20GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves21GMEBSFU_y3cNOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves21GMEBSFU_y3cNOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves21GMEBSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves21GMEBSFU_y3cNOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves21GMEBSFU_y3cNOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves21GMEBSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves21GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves21GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves21GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves21GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves21GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves21GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves22GMEBSFU_y3cNOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves22GMEBSFU_y3cNOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves22GMEBSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves22GMEBSFU_y3cNOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves22GMEBSFU_y3cNOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves22GMEBSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves22GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves22GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves22GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves22GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves22GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves22GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves23GMEBSFU_y3cNOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves23GMEBSFU_y3cNOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves23GMEBSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves23GMEBSFU_y3cNOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves23GMEBSFU_y3cNOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves23GMEBSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves23GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves23GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves23GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves23GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves23GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves23GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves24GMEBSFU_y3cNOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves24GMEBSFU_y3cNOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves24GMEBSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves24GMEBSFU_y3cNOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves24GMEBSFU_y3cNOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves24GMEBSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves24GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves24GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves24GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves24GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves24GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves24GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves25GMEBSFU_y3cNOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves25GMEBSFU_y3cNOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves25GMEBSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves25GMEBSFU_y3cNOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves25GMEBSFU_y3cNOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves25GMEBSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves25GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves25GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves25GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves25GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves25GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves25GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves26GMEBSFU_y3cNOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves26GMEBSFU_y3cNOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves26GMEBSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves26GMEBSFU_y3cNOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves26GMEBSFU_y3cNOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves26GMEBSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves26GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves26GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves26GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves26GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves26GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves26GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves27GMEBSFU_y3cNOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves27GMEBSFU_y3cNOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves27GMEBSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves27GMEBSFU_y3cNOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves27GMEBSFU_y3cNOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves27GMEBSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves27GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves27GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves27GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves27GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves27GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves27GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOS.dsThm966Printed
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS.dsThm966Printed
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS_vk.dsThm966Printed
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves28GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOS.dsThm966Printed
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOSDS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOSDS.dsThm966Printed
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOSDS_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOSDS_vk.dsThm966Printed
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves29GMEBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOS.dsThm966Printed
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOSDS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOSDS.dsThm966Printed
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOSDS_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOSDS_vk.dsThm966Printed
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves31EBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOS.dsThm966Printed
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOSDS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOSDS.dsThm966Printed
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOSDS_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOSDS_vk.dsThm966Printed
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves32EBCFSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOS.dsThm966Printed
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOSDS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOSDS.dsThm966Printed
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOSDS_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOSDS_vk.dsThm966Printed
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves33EBCFSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves34EBCFSFU_y3cNOS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves34EBCFSFU_y3cNOS.dsThm966Printed
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves34EBCFSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves34EBCFSFU_y3cNOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves34EBCFSFU_y3cNOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves34EBCFSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves34EBCFSFU_y3cNOSDS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves34EBCFSFU_y3cNOSDS.dsThm966Printed
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves34EBCFSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves34EBCFSFU_y3cNOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves34EBCFSFU_y3cNOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves34EBCFSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves34EBCFSFU_y3cNOSDS_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves34EBCFSFU_y3cNOSDS_vk.dsThm966Printed
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves34EBCFSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves34EBCFSFU_y3cNOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves34EBCFSFU_y3cNOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves34EBCFSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves34EBCFSFU_y3cNOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves34EBCFSFU_y3cNOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves34EBCFSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves35EBCFSFU_y3x6NOS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves35EBCFSFU_y3x6NOS.dsThm966Printed
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves35EBCFSFU_y3x6NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves35EBCFSFU_y3x6NOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves35EBCFSFU_y3x6NOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves35EBCFSFU_y3x6NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves35EBCFSFU_y3x6NOSDS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves35EBCFSFU_y3x6NOSDS.dsThm966Printed
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves35EBCFSFU_y3x6NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves35EBCFSFU_y3x6NOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves35EBCFSFU_y3x6NOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves35EBCFSFU_y3x6NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves35EBCFSFU_y3x6NOSDS_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves35EBCFSFU_y3x6NOSDS_vk.dsThm966Printed
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves35EBCFSFU_y3x6NOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves35EBCFSFU_y3x6NOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves35EBCFSFU_y3x6NOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves35EBCFSFU_y3x6NOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves35EBCFSFU_y3x6NOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves35EBCFSFU_y3x6NOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves35EBCFSFU_y3x6NOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves36EBCFSFU_y3x6NOS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves36EBCFSFU_y3x6NOS.dsThm966Printed
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves36EBCFSFU_y3x6NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves36EBCFSFU_y3x6NOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves36EBCFSFU_y3x6NOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves36EBCFSFU_y3x6NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves36EBCFSFU_y3x6NOSDS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves36EBCFSFU_y3x6NOSDS.dsThm966Printed
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves36EBCFSFU_y3x6NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves36EBCFSFU_y3x6NOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves36EBCFSFU_y3x6NOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves36EBCFSFU_y3x6NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves36EBCFSFU_y3x6NOSDS_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.GR9.OpenResearchLeaves36EBCFSFU_y3x6NOSDS_vk.dsThm966Printed
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves36EBCFSFU_y3x6NOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves36EBCFSFU_y3x6NOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves36EBCFSFU_y3x6NOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves36EBCFSFU_y3x6NOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves36EBCFSFU_y3x6NOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves36EBCFSFU_y3x6NOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves36EBCFSFU_y3x6NOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves8EBSFU_y3cNOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves8EBSFU_y3cNOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves8EBSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves8EBSFU_y3cNOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves8EBSFU_y3cNOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves8EBSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves8EBSFU_y3cNOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves8EBSFU_y3cNOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves8EBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves8EBSFU_y3cNOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves8EBSFU_y3cNOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves8EBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves9EBSFU_y3cNOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves9EBSFU_y3cNOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves9EBSFU_y3cNOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves9EBSFU_y3cNOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves9EBSFU_y3cNOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves9EBSFU_y3cNOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves9EBSFU_y3cNOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.GR9.OpenResearchLeaves9EBSFU_y3cNOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves9EBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves9EBSFU_y3cNOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.GR9.OpenResearchLeaves9EBSFU_y3cNOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.GR9.OpenResearchLeaves9EBSFU_y3cNOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves14GMEB_r5.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves14GMEB_r5.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves14GMEB_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves15GMEB_r5.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves15GMEB_r5.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves15GMEB_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves16GMEB_r5.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves16GMEB_r5.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves16GMEB_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves17GMEB_r5.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves17GMEB_r5.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves17GMEB_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves18GMEB_r5.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves18GMEB_r5.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves18GMEB_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves19GMEB_r5.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves19GMEB_r5.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves19GMEB_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves20GMEB_r5.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves20GMEB_r5.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves20GMEB_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves21GMEB_r5.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves21GMEB_r5.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves21GMEB_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves22GMEB_r5.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves22GMEB_r5.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves22GMEB_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves23GMEB_r5.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves23GMEB_r5.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves23GMEB_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves24GMEB_r5.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves24GMEB_r5.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves24GMEB_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves25GMEB_r5.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves25GMEB_r5.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves25GMEB_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves26GMEB_r5.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves26GMEB_r5.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves26GMEB_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves27GMEB_r5.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves27GMEB_r5.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves27GMEB_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves28GMEB_r5.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves28GMEB_r5.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves28GMEB_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves28GMEB_r5.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves28GMEB_r5.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves28GMEB_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves29GMEB_r5.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves29GMEB_r5.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves29GMEB_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves29GMEB_r5.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves29GMEB_r5.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves29GMEB_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves31EB_r5.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves31EB_r5.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves31EB_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves31EB_r5.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves31EB_r5.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves31EB_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves32EBCF_r5.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves32EBCF_r5.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves32EBCF_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves32EBCF_r5.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves32EBCF_r5.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves32EBCF_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves33EBCF_r5.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves33EBCF_r5.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves33EBCF_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves33EBCF_r5.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves33EBCF_r5.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves33EBCF_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves34EBCF_r5.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves34EBCF_r5.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves34EBCF_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves34EBCF_r5.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves34EBCF_r5.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves34EBCF_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOS.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOS.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOS.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOS.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOS.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS_vk.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS_vk.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS_vk.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS_vk.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS_vk.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves54SFU_y3x6NOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves59_y3x6NOS.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves59_y3x6NOS.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves59_y3x6NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves59_y3x6NOS.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves59_y3x6NOS.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves59_y3x6NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves59_y3x6NOS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves59_y3x6NOS.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves59_y3x6NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves59_y3x6NOS.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves59_y3x6NOS.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves59_y3x6NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves59_y3x6NOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves59_y3x6NOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves59_y3x6NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS_vk.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS_vk.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS_vk.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS_vk.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS_vk.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS_vk.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS_vk.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves59_y3x6NOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves60_y3x6NOS.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves60_y3x6NOS.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves60_y3x6NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves60_y3x6NOS.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves60_y3x6NOS.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves60_y3x6NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves60_y3x6NOS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves60_y3x6NOS.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves60_y3x6NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves60_y3x6NOS.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves60_y3x6NOS.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves60_y3x6NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves60_y3x6NOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves60_y3x6NOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves60_y3x6NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS_vk.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS_vk.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS_vk.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS_vk.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS_vk.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS_vk.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS_vk.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves60_y3x6NOSDS_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves63NOS.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves63NOS.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves63NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves63NOS.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves63NOS.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves63NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves63NOS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves63NOS.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves63NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves63NOS.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves63NOS.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves63NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves63NOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves63NOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves63NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves63NOSDS.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves63NOSDS.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves63NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves63NOSDS.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves63NOSDS.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves63NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves63NOSDS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves63NOSDS.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves63NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves63NOSDS.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves63NOSDS.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves63NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves63NOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves63NOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves63NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves63NOSDSCMJ.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves63NOSDSCMJ.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves63NOSDSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves63NOSDSCMJ.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves63NOSDSCMJ.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves63NOSDSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves63NOSDSCMJ.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves63NOSDSCMJ.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves63NOSDSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves63NOSDSCMJ.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves63NOSDSCMJ.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves63NOSDSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves63NOSDSCMJ.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves63NOSDSCMJ.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves63NOSDSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves63NOSDSCMJ_vk.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves63NOSDSCMJ_vk.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves63NOSDSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves63NOSDSCMJ_vk.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves63NOSDSCMJ_vk.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves63NOSDSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves63NOSDSCMJ_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves63NOSDSCMJ_vk.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves63NOSDSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves63NOSDSCMJ_vk.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves63NOSDSCMJ_vk.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves63NOSDSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves63NOSDSCMJ_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves63NOSDSCMJ_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves63NOSDSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves63NOSDSCMJ_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves63NOSDSCMJ_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves63NOSDSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves64NOS.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves64NOS.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves64NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves64NOS.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves64NOS.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves64NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves64NOS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves64NOS.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves64NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves64NOS.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves64NOS.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves64NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves64NOS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves64NOS.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves64NOS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves64NOSDS.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves64NOSDS.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves64NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves64NOSDS.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves64NOSDS.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves64NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves64NOSDS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves64NOSDS.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves64NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves64NOSDS.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves64NOSDS.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves64NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves64NOSDS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves64NOSDS.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves64NOSDS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves64NOSDSCMJ.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves64NOSDSCMJ.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves64NOSDSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves64NOSDSCMJ.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves64NOSDSCMJ.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves64NOSDSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves64NOSDSCMJ.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves64NOSDSCMJ.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves64NOSDSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves64NOSDSCMJ.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves64NOSDSCMJ.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves64NOSDSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves64NOSDSCMJ.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves64NOSDSCMJ.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves64NOSDSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves64NOSDSCMJ_vk.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves64NOSDSCMJ_vk.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves64NOSDSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves64NOSDSCMJ_vk.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves64NOSDSCMJ_vk.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves64NOSDSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves64NOSDSCMJ_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves64NOSDSCMJ_vk.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves64NOSDSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves64NOSDSCMJ_vk.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves64NOSDSCMJ_vk.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves64NOSDSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves64NOSDSCMJ_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves64NOSDSCMJ_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves64NOSDSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves64NOSDSCMJ_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves64NOSDSCMJ_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves64NOSDSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves65DS.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves65DS.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves65DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves65DS.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves65DS.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves65DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves65DS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves65DS.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves65DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves65DS.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves65DS.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves65DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves65DS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves65DS.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves65DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves65DSCMJ.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves65DSCMJ.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves65DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves65DSCMJ.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves65DSCMJ.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves65DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves65DSCMJ.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves65DSCMJ.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves65DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves65DSCMJ.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves65DSCMJ.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves65DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves65DSCMJ.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves65DSCMJ.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves65DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves65DSCMJ_vk.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves65DSCMJ_vk.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves65DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves65DSCMJ_vk.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves65DSCMJ_vk.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves65DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves65DSCMJ_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves65DSCMJ_vk.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves65DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves65DSCMJ_vk.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves65DSCMJ_vk.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves65DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves65DSCMJ_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves65DSCMJ_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves65DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves65DSCMJ_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves65DSCMJ_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves65DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves66DS.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves66DS.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves66DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves66DS.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves66DS.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves66DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves66DS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves66DS.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves66DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves66DS.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves66DS.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves66DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves66DS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves66DS.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves66DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves66DSCMJ.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves66DSCMJ.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves66DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves66DSCMJ.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves66DSCMJ.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves66DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves66DSCMJ.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves66DSCMJ.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves66DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves66DSCMJ.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves66DSCMJ.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves66DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves66DSCMJ.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves66DSCMJ.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves66DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves66DSCMJ_vk.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves66DSCMJ_vk.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves66DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves66DSCMJ_vk.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves66DSCMJ_vk.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves66DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves66DSCMJ_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves66DSCMJ_vk.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves66DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves66DSCMJ_vk.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves66DSCMJ_vk.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves66DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves66DSCMJ_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves66DSCMJ_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves66DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves66DSCMJ_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves66DSCMJ_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves66DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves67DS.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves67DS.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves67DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves67DS.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves67DS.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves67DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves67DS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves67DS.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves67DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves67DS.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves67DS.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves67DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves67DS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves67DS.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves67DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves67DSCMJ.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves67DSCMJ.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves67DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves67DSCMJ.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves67DSCMJ.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves67DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves67DSCMJ.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves67DSCMJ.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves67DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves67DSCMJ.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves67DSCMJ.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves67DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves67DSCMJ.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves67DSCMJ.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves67DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves67DSCMJ_vk.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves67DSCMJ_vk.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves67DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves67DSCMJ_vk.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves67DSCMJ_vk.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves67DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves67DSCMJ_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves67DSCMJ_vk.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves67DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves67DSCMJ_vk.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves67DSCMJ_vk.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves67DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves67DSCMJ_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves67DSCMJ_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves67DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves67DSCMJ_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves67DSCMJ_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves67DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves68DS.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves68DS.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves68DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves68DS.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves68DS.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves68DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves68DS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves68DS.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves68DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves68DS.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves68DS.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves68DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves68DS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves68DS.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves68DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves68DSCMJ.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves68DSCMJ.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves68DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves68DSCMJ.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves68DSCMJ.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves68DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves68DSCMJ.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves68DSCMJ.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves68DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves68DSCMJ.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves68DSCMJ.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves68DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves68DSCMJ.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves68DSCMJ.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves68DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves68DSCMJ_vk.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves68DSCMJ_vk.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves68DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves68DSCMJ_vk.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves68DSCMJ_vk.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves68DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves68DSCMJ_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves68DSCMJ_vk.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves68DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves68DSCMJ_vk.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves68DSCMJ_vk.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves68DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves68DSCMJ_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves68DSCMJ_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves68DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves68DSCMJ_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves68DSCMJ_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves68DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves69DS.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves69DS.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves69DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves69DS.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves69DS.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves69DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves69DS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves69DS.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves69DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves69DS.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves69DS.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves69DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves69DS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves69DS.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves69DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves69DSCMJ.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves69DSCMJ.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves69DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves69DSCMJ.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves69DSCMJ.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves69DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves69DSCMJ.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves69DSCMJ.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves69DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves69DSCMJ.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves69DSCMJ.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves69DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves69DSCMJ.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves69DSCMJ.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves69DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves69DSCMJ_vk.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves69DSCMJ_vk.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves69DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves69DSCMJ_vk.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves69DSCMJ_vk.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves69DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves69DSCMJ_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves69DSCMJ_vk.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves69DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves69DSCMJ_vk.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves69DSCMJ_vk.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves69DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves69DSCMJ_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves69DSCMJ_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves69DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves69DSCMJ_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves69DSCMJ_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves69DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves70DS.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves70DS.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves70DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves70DS.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves70DS.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves70DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves70DS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves70DS.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves70DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves70DS.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves70DS.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves70DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves70DS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves70DS.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves70DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves70DSCMJ.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves70DSCMJ.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves70DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves70DSCMJ.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves70DSCMJ.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves70DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves70DSCMJ.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves70DSCMJ.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves70DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves70DSCMJ.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves70DSCMJ.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves70DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves70DSCMJ.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves70DSCMJ.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves70DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves70DSCMJ_vk.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves70DSCMJ_vk.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves70DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves70DSCMJ_vk.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves70DSCMJ_vk.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves70DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves70DSCMJ_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves70DSCMJ_vk.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves70DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves70DSCMJ_vk.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves70DSCMJ_vk.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves70DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves70DSCMJ_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves70DSCMJ_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves70DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves70DSCMJ_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves70DSCMJ_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves70DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves71DS.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves71DS.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves71DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves71DS.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves71DS.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves71DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves71DS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves71DS.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves71DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves71DS.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves71DS.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves71DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves71DS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves71DS.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves71DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves71DSCMJ.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves71DSCMJ.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves71DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves71DSCMJ.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves71DSCMJ.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves71DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves71DSCMJ.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves71DSCMJ.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves71DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves71DSCMJ.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves71DSCMJ.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves71DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves71DSCMJ.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves71DSCMJ.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves71DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves71DSCMJ_vk.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves71DSCMJ_vk.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves71DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves71DSCMJ_vk.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves71DSCMJ_vk.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves71DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves71DSCMJ_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves71DSCMJ_vk.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves71DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves71DSCMJ_vk.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves71DSCMJ_vk.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves71DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves71DSCMJ_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves71DSCMJ_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves71DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves71DSCMJ_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves71DSCMJ_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves71DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves72DS.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves72DS.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves72DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves72DS.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves72DS.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves72DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves72DS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves72DS.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves72DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves72DS.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves72DS.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves72DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves72DS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves72DS.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves72DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves72DSCMJ.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves72DSCMJ.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves72DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves72DSCMJ.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves72DSCMJ.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves72DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves72DSCMJ.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves72DSCMJ.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves72DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves72DSCMJ.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves72DSCMJ.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves72DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves72DSCMJ.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves72DSCMJ.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves72DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves72DSCMJ_vk.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves72DSCMJ_vk.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves72DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves72DSCMJ_vk.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves72DSCMJ_vk.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves72DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves72DSCMJ_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves72DSCMJ_vk.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves72DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves72DSCMJ_vk.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves72DSCMJ_vk.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves72DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves72DSCMJ_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves72DSCMJ_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves72DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves72DSCMJ_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves72DSCMJ_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves72DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves73DS.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves73DS.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves73DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves73DS.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves73DS.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves73DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves73DS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves73DS.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves73DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves73DS.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves73DS.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves73DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves73DS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves73DS.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves73DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves73DSCMJ.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves73DSCMJ.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves73DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves73DSCMJ.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves73DSCMJ.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves73DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves73DSCMJ.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves73DSCMJ.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves73DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves73DSCMJ.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves73DSCMJ.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves73DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves73DSCMJ.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves73DSCMJ.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves73DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves73DSCMJ_vk.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves73DSCMJ_vk.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves73DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves73DSCMJ_vk.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves73DSCMJ_vk.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves73DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves73DSCMJ_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves73DSCMJ_vk.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves73DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves73DSCMJ_vk.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves73DSCMJ_vk.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves73DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves73DSCMJ_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves73DSCMJ_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves73DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves73DSCMJ_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves73DSCMJ_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves73DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves74DS.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves74DS.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves74DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves74DS.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves74DS.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves74DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves74DS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves74DS.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves74DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves74DS.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves74DS.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves74DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves74DS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves74DS.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves74DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves74DSCMJ.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves74DSCMJ.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves74DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves74DSCMJ.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves74DSCMJ.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves74DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves74DSCMJ.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves74DSCMJ.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves74DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves74DSCMJ.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves74DSCMJ.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves74DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves74DSCMJ.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves74DSCMJ.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves74DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves74DSCMJ_vk.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves74DSCMJ_vk.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves74DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves74DSCMJ_vk.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves74DSCMJ_vk.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves74DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves74DSCMJ_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves74DSCMJ_vk.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves74DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves74DSCMJ_vk.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves74DSCMJ_vk.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves74DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves74DSCMJ_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves74DSCMJ_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves74DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves74DSCMJ_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves74DSCMJ_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves74DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves75DS.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves75DS.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves75DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves75DS.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves75DS.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves75DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves75DS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves75DS.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves75DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves75DS.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves75DS.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves75DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves75DS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves75DS.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves75DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves75DSCMJ.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves75DSCMJ.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves75DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves75DSCMJ.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves75DSCMJ.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves75DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves75DSCMJ.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves75DSCMJ.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves75DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves75DSCMJ.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves75DSCMJ.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves75DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves75DSCMJ.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves75DSCMJ.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves75DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves75DSCMJ_vk.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves75DSCMJ_vk.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves75DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves75DSCMJ_vk.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves75DSCMJ_vk.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves75DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves75DSCMJ_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves75DSCMJ_vk.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves75DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves75DSCMJ_vk.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves75DSCMJ_vk.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves75DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves75DSCMJ_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves75DSCMJ_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves75DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves75DSCMJ_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves75DSCMJ_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves75DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves76DS.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves76DS.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves76DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves76DS.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves76DS.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves76DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves76DS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves76DS.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves76DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves76DS.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves76DS.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves76DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves76DS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves76DS.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves76DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves76DSCMJ.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves76DSCMJ.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves76DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves76DSCMJ.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves76DSCMJ.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves76DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves76DSCMJ.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves76DSCMJ.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves76DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves76DSCMJ.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves76DSCMJ.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves76DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves76DSCMJ.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves76DSCMJ.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves76DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves76DSCMJ_vk.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves76DSCMJ_vk.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves76DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves76DSCMJ_vk.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves76DSCMJ_vk.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves76DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves76DSCMJ_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves76DSCMJ_vk.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves76DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves76DSCMJ_vk.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves76DSCMJ_vk.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves76DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves76DSCMJ_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves76DSCMJ_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves76DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves76DSCMJ_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves76DSCMJ_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves76DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves77DS.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves77DS.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves77DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves77DS.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves77DS.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves77DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves77DS.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves77DS.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves77DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves77DS.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves77DS.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves77DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.panThm104F] by HDec.HSyn.OpenResearchLeaves77DS.panThm104F
+DISCHARGES [OpenResearchLeaves94.panThm104F] by HDec.HSyn.OpenResearchLeaves77DS.panThm104F
   still assumes: [HDec.HSyn.OpenResearchLeaves77DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves77DS.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves77DS.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves77DS]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves77DSCMJ.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves77DSCMJ.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves77DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves77DSCMJ.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves77DSCMJ.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves77DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves77DSCMJ.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves77DSCMJ.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves77DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves77DSCMJ.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves77DSCMJ.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves77DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.panThm104F] by HDec.HSyn.OpenResearchLeaves77DSCMJ.panThm104F
+DISCHARGES [OpenResearchLeaves94.panThm104F] by HDec.HSyn.OpenResearchLeaves77DSCMJ.panThm104F
   still assumes: [HDec.HSyn.OpenResearchLeaves77DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves77DSCMJ.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves77DSCMJ.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves77DSCMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves77DSCMJ_vk.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves77DSCMJ_vk.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves77DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves77DSCMJ_vk.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves77DSCMJ_vk.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves77DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves77DSCMJ_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves77DSCMJ_vk.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves77DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves77DSCMJ_vk.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves77DSCMJ_vk.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves77DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.panThm104F] by HDec.HSyn.OpenResearchLeaves77DSCMJ_vk.panThm104F
+DISCHARGES [OpenResearchLeaves94.panThm104F] by HDec.HSyn.OpenResearchLeaves77DSCMJ_vk.panThm104F
   still assumes: [HDec.HSyn.OpenResearchLeaves77DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves77DSCMJ_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves77DSCMJ_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves77DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves77DSCMJ_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves77DSCMJ_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves77DSCMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves78CMJ.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves78CMJ.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves78CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves78CMJ.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves78CMJ.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves78CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves78CMJ.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves78CMJ.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves78CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves78CMJ.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves78CMJ.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves78CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.panThm104F] by HDec.HSyn.OpenResearchLeaves78CMJ.panThm104F
+DISCHARGES [OpenResearchLeaves94.panThm104F] by HDec.HSyn.OpenResearchLeaves78CMJ.panThm104F
   still assumes: [HDec.HSyn.OpenResearchLeaves78CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves78CMJ.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves78CMJ.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves78CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves78CMJ_vk.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves78CMJ_vk.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves78CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves78CMJ_vk.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves78CMJ_vk.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves78CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves78CMJ_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves78CMJ_vk.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves78CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves78CMJ_vk.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves78CMJ_vk.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves78CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.panThm104F] by HDec.HSyn.OpenResearchLeaves78CMJ_vk.panThm104F
+DISCHARGES [OpenResearchLeaves94.panThm104F] by HDec.HSyn.OpenResearchLeaves78CMJ_vk.panThm104F
   still assumes: [HDec.HSyn.OpenResearchLeaves78CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves78CMJ_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves78CMJ_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves78CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves78CMJ_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves78CMJ_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves78CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves79CMJ.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves79CMJ.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves79CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves79CMJ.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves79CMJ.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves79CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves79CMJ.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves79CMJ.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves79CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves79CMJ.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves79CMJ.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves79CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.panThm104F] by HDec.HSyn.OpenResearchLeaves79CMJ.panThm104F
+DISCHARGES [OpenResearchLeaves94.panThm104F] by HDec.HSyn.OpenResearchLeaves79CMJ.panThm104F
   still assumes: [HDec.HSyn.OpenResearchLeaves79CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves79CMJ.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves79CMJ.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves79CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves79CMJ_vk.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves79CMJ_vk.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves79CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves79CMJ_vk.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves79CMJ_vk.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves79CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves79CMJ_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves79CMJ_vk.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves79CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves79CMJ_vk.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves79CMJ_vk.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves79CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.panThm104F] by HDec.HSyn.OpenResearchLeaves79CMJ_vk.panThm104F
+DISCHARGES [OpenResearchLeaves94.panThm104F] by HDec.HSyn.OpenResearchLeaves79CMJ_vk.panThm104F
   still assumes: [HDec.HSyn.OpenResearchLeaves79CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves79CMJ_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves79CMJ_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves79CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves79CMJ_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves79CMJ_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves79CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves80CMJ.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves80CMJ.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves80CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves80CMJ.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves80CMJ.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves80CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves80CMJ.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves80CMJ.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves80CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.egaIV_9_7_7_OL] by HDec.HSyn.OpenResearchLeaves80CMJ.egaIV_9_7_7_OL
+DISCHARGES [OpenResearchLeaves94.egaIV_9_7_7_OL] by HDec.HSyn.OpenResearchLeaves80CMJ.egaIV_9_7_7_OL
   still assumes: [HDec.HSyn.OpenResearchLeaves80CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.gaudronRemondThm14GR1] by HDec.HSyn.OpenResearchLeaves80CMJ.gaudronRemondThm14GR1
+DISCHARGES [OpenResearchLeaves94.gaudronRemondThm14GR1] by HDec.HSyn.OpenResearchLeaves80CMJ.gaudronRemondThm14GR1
   still assumes: [HDec.HSyn.OpenResearchLeaves80CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves80CMJ.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves80CMJ.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves80CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.panThm104F] by HDec.HSyn.OpenResearchLeaves80CMJ.panThm104F
+DISCHARGES [OpenResearchLeaves94.panThm104F] by HDec.HSyn.OpenResearchLeaves80CMJ.panThm104F
   still assumes: [HDec.HSyn.OpenResearchLeaves80CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves80CMJ.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves80CMJ.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves80CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves80CMJ_vk.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves80CMJ_vk.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves80CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves80CMJ_vk.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves80CMJ_vk.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves80CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves80CMJ_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves80CMJ_vk.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves80CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.egaIV_9_7_7_OL] by HDec.HSyn.OpenResearchLeaves80CMJ_vk.egaIV_9_7_7_OL
+DISCHARGES [OpenResearchLeaves94.egaIV_9_7_7_OL] by HDec.HSyn.OpenResearchLeaves80CMJ_vk.egaIV_9_7_7_OL
   still assumes: [HDec.HSyn.OpenResearchLeaves80CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.gaudronRemondThm14GR1] by HDec.HSyn.OpenResearchLeaves80CMJ_vk.gaudronRemondThm14GR1
+DISCHARGES [OpenResearchLeaves94.gaudronRemondThm14GR1] by HDec.HSyn.OpenResearchLeaves80CMJ_vk.gaudronRemondThm14GR1
   still assumes: [HDec.HSyn.OpenResearchLeaves80CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves80CMJ_vk.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves80CMJ_vk.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves80CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.panThm104F] by HDec.HSyn.OpenResearchLeaves80CMJ_vk.panThm104F
+DISCHARGES [OpenResearchLeaves94.panThm104F] by HDec.HSyn.OpenResearchLeaves80CMJ_vk.panThm104F
   still assumes: [HDec.HSyn.OpenResearchLeaves80CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves80CMJ_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves80CMJ_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves80CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves80CMJ_vk.vonKanelLemma41Print
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves80CMJ_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves80CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves83CMJ.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves83CMJ.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.buzzardLemma22Full5] by HDec.HSyn.OpenResearchLeaves83CMJ.buzzardLemma22Full5
+DISCHARGES [OpenResearchLeaves94.buzzardLemma22Full5] by HDec.HSyn.OpenResearchLeaves83CMJ.buzzardLemma22Full5
   still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.buzzardXDV15Lit] by HDec.HSyn.OpenResearchLeaves83CMJ.buzzardXDV15Lit
+DISCHARGES [OpenResearchLeaves94.buzzardXDV15Lit] by HDec.HSyn.OpenResearchLeaves83CMJ.buzzardXDV15Lit
   still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves83CMJ.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves83CMJ.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves83CMJ.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves83CMJ.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.egaIV_9_7_7_OL] by HDec.HSyn.OpenResearchLeaves83CMJ.egaIV_9_7_7_OL
+DISCHARGES [OpenResearchLeaves94.egaIV_9_7_7_OL] by HDec.HSyn.OpenResearchLeaves83CMJ.egaIV_9_7_7_OL
   still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.gaudronRemondThm14GR1] by HDec.HSyn.OpenResearchLeaves83CMJ.gaudronRemondThm14GR1
+DISCHARGES [OpenResearchLeaves94.gaudronRemondThm14GR1] by HDec.HSyn.OpenResearchLeaves83CMJ.gaudronRemondThm14GR1
   still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.milneThm125Pts] by HDec.HSyn.OpenResearchLeaves83CMJ.milneThm125Pts
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves83CMJ.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves83CMJ.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.panThm104F] by HDec.HSyn.OpenResearchLeaves83CMJ.panThm104F
   still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.panThm104F] by HDec.HSyn.OpenResearchLeaves83CMJ.panThm104F
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves83CMJ.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves83CMJ.pazukiCor13Upper
-  still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ]
-  axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.buzzardLemma22Full5] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.buzzardLemma22Full5
+DISCHARGES [OpenResearchLeaves94.buzzardLemma22Full5] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.buzzardLemma22Full5
   still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.buzzardXDV15Lit] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.buzzardXDV15Lit
+DISCHARGES [OpenResearchLeaves94.buzzardXDV15Lit] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.buzzardXDV15Lit
   still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.egaIV_9_7_7_OL] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.egaIV_9_7_7_OL
+DISCHARGES [OpenResearchLeaves94.egaIV_9_7_7_OL] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.egaIV_9_7_7_OL
   still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.gaudronRemondThm14GR1] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.gaudronRemondThm14GR1
+DISCHARGES [OpenResearchLeaves94.gaudronRemondThm14GR1] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.gaudronRemondThm14GR1
   still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.milneThm125Pts] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.milneThm125Pts
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.panThm104F] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.panThm104F
   still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.panThm104F] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.panThm104F
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves83CMJ_vk.vonKanelLemma41Print
-  still assumes: [HDec.HSyn.OpenResearchLeaves83CMJ_vk]
-  axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves84CMJ.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves84CMJ.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves84CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.buzzardLemma22Full5] by HDec.HSyn.OpenResearchLeaves84CMJ.buzzardLemma22Full5
+DISCHARGES [OpenResearchLeaves94.buzzardLemma22Full5] by HDec.HSyn.OpenResearchLeaves84CMJ.buzzardLemma22Full5
   still assumes: [HDec.HSyn.OpenResearchLeaves84CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.buzzardXDV15Lit] by HDec.HSyn.OpenResearchLeaves84CMJ.buzzardXDV15Lit
+DISCHARGES [OpenResearchLeaves94.buzzardXDV15Lit] by HDec.HSyn.OpenResearchLeaves84CMJ.buzzardXDV15Lit
   still assumes: [HDec.HSyn.OpenResearchLeaves84CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves84CMJ.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves84CMJ.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves84CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves84CMJ.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves84CMJ.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves84CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.egaIV_9_7_7_OL] by HDec.HSyn.OpenResearchLeaves84CMJ.egaIV_9_7_7_OL
+DISCHARGES [OpenResearchLeaves94.egaIV_9_7_7_OL] by HDec.HSyn.OpenResearchLeaves84CMJ.egaIV_9_7_7_OL
   still assumes: [HDec.HSyn.OpenResearchLeaves84CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.gaudronRemondThm14GR1] by HDec.HSyn.OpenResearchLeaves84CMJ.gaudronRemondThm14GR1
+DISCHARGES [OpenResearchLeaves94.gaudronRemondThm14GR1] by HDec.HSyn.OpenResearchLeaves84CMJ.gaudronRemondThm14GR1
   still assumes: [HDec.HSyn.OpenResearchLeaves84CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.milneThm125Pts] by HDec.HSyn.OpenResearchLeaves84CMJ.milneThm125Pts
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves84CMJ.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves84CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves84CMJ.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.panThm104F] by HDec.HSyn.OpenResearchLeaves84CMJ.panThm104F
   still assumes: [HDec.HSyn.OpenResearchLeaves84CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.panThm104F] by HDec.HSyn.OpenResearchLeaves84CMJ.panThm104F
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves84CMJ.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves84CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves84CMJ.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.voightQMComplexModuliPrint] by HDec.HSyn.OpenResearchLeaves84CMJ.voightQMComplexModuliPrint
   still assumes: [HDec.HSyn.OpenResearchLeaves84CMJ]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.voightQMComplexModuliPrint] by HDec.HSyn.OpenResearchLeaves84CMJ.voightQMComplexModuliPrint
-  still assumes: [HDec.HSyn.OpenResearchLeaves84CMJ]
-  axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves87_vk.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves87_vk.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.boutotCarayolPolarizationPrint] by HDec.HSyn.OpenResearchLeaves87_vk.boutotCarayolPolarizationPrint
+DISCHARGES [OpenResearchLeaves94.boutotCarayolPolarizationPrint] by HDec.HSyn.OpenResearchLeaves87_vk.boutotCarayolPolarizationPrint
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.buzzardLemma22Full5] by HDec.HSyn.OpenResearchLeaves87_vk.buzzardLemma22Full5
+DISCHARGES [OpenResearchLeaves94.buzzardLemma22Full5] by HDec.HSyn.OpenResearchLeaves87_vk.buzzardLemma22Full5
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.buzzardXDV15Lit] by HDec.HSyn.OpenResearchLeaves87_vk.buzzardXDV15Lit
+DISCHARGES [OpenResearchLeaves94.buzzardXDV15Lit] by HDec.HSyn.OpenResearchLeaves87_vk.buzzardXDV15Lit
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves87_vk.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves87_vk.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves87_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves87_vk.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.egaIV_9_7_7_OL] by HDec.HSyn.OpenResearchLeaves87_vk.egaIV_9_7_7_OL
+DISCHARGES [OpenResearchLeaves94.egaIV_9_7_7_OL] by HDec.HSyn.OpenResearchLeaves87_vk.egaIV_9_7_7_OL
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.gaudronRemondThm14GR1] by HDec.HSyn.OpenResearchLeaves87_vk.gaudronRemondThm14GR1
+DISCHARGES [OpenResearchLeaves94.gaudronRemondThm14GR1] by HDec.HSyn.OpenResearchLeaves87_vk.gaudronRemondThm14GR1
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.milneCanonicalModelPrint] by HDec.HSyn.OpenResearchLeaves87_vk.milneCanonicalModelPrint
+DISCHARGES [OpenResearchLeaves94.milneCanonicalModelPrint] by HDec.HSyn.OpenResearchLeaves87_vk.milneCanonicalModelPrint
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.milneThm125Pts] by HDec.HSyn.OpenResearchLeaves87_vk.milneThm125Pts
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves87_vk.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves87_vk.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.panThm104F] by HDec.HSyn.OpenResearchLeaves87_vk.panThm104F
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.panThm104F] by HDec.HSyn.OpenResearchLeaves87_vk.panThm104F
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves87_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves87_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.voightQMComplexModuliPrint] by HDec.HSyn.OpenResearchLeaves87_vk.voightQMComplexModuliPrint
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.voightQMComplexModuliPrint] by HDec.HSyn.OpenResearchLeaves87_vk.voightQMComplexModuliPrint
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves87_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves87_vk.vonKanelLemma41Print
-  still assumes: [HDec.HSyn.OpenResearchLeaves87_vk]
-  axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves87_vk_h.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves87_vk_h.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.boutotCarayolPolarizationPrint] by HDec.HSyn.OpenResearchLeaves87_vk_h.boutotCarayolPolarizationPrint
+DISCHARGES [OpenResearchLeaves94.boutotCarayolPolarizationPrint] by HDec.HSyn.OpenResearchLeaves87_vk_h.boutotCarayolPolarizationPrint
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.buzzardLemma22Full5] by HDec.HSyn.OpenResearchLeaves87_vk_h.buzzardLemma22Full5
+DISCHARGES [OpenResearchLeaves94.buzzardLemma22Full5] by HDec.HSyn.OpenResearchLeaves87_vk_h.buzzardLemma22Full5
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.buzzardXDV15Lit] by HDec.HSyn.OpenResearchLeaves87_vk_h.buzzardXDV15Lit
+DISCHARGES [OpenResearchLeaves94.buzzardXDV15Lit] by HDec.HSyn.OpenResearchLeaves87_vk_h.buzzardXDV15Lit
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves87_vk_h.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves87_vk_h.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves87_vk_h.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves87_vk_h.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.egaIV_9_7_7_OL] by HDec.HSyn.OpenResearchLeaves87_vk_h.egaIV_9_7_7_OL
+DISCHARGES [OpenResearchLeaves94.egaIV_9_7_7_OL] by HDec.HSyn.OpenResearchLeaves87_vk_h.egaIV_9_7_7_OL
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.gaudronRemondThm14GR1] by HDec.HSyn.OpenResearchLeaves87_vk_h.gaudronRemondThm14GR1
+DISCHARGES [OpenResearchLeaves94.gaudronRemondThm14GR1] by HDec.HSyn.OpenResearchLeaves87_vk_h.gaudronRemondThm14GR1
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.milneCanonicalModelPrint] by HDec.HSyn.OpenResearchLeaves87_vk_h.milneCanonicalModelPrint
+DISCHARGES [OpenResearchLeaves94.milneCanonicalModelPrint] by HDec.HSyn.OpenResearchLeaves87_vk_h.milneCanonicalModelPrint
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.milneThm125Pts] by HDec.HSyn.OpenResearchLeaves87_vk_h.milneThm125Pts
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves87_vk_h.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves87_vk_h.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.moduliMapHolomorphic] by HDec.HSyn.OpenResearchLeaves87_vk_h.moduliMapHolomorphic
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.moduliMapHolomorphic] by HDec.HSyn.OpenResearchLeaves87_vk_h.moduliMapHolomorphic
+DISCHARGES [OpenResearchLeaves94.panThm104F] by HDec.HSyn.OpenResearchLeaves87_vk_h.panThm104F
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.panThm104F] by HDec.HSyn.OpenResearchLeaves87_vk_h.panThm104F
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves87_vk_h.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves87_vk_h.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.voightQMComplexModuliPrint] by HDec.HSyn.OpenResearchLeaves87_vk_h.voightQMComplexModuliPrint
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.voightQMComplexModuliPrint] by HDec.HSyn.OpenResearchLeaves87_vk_h.voightQMComplexModuliPrint
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves87_vk_h.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves87_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves87_vk_h.vonKanelLemma41Print
-  still assumes: [HDec.HSyn.OpenResearchLeaves87_vk_h]
-  axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.afConradThm514] by HDec.HSyn.OpenResearchLeaves88_vk.afConradThm514
+DISCHARGES [OpenResearchLeaves94.afConradThm514] by HDec.HSyn.OpenResearchLeaves88_vk.afConradThm514
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves88_vk.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves88_vk.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.boutotCarayolPolarizationPrint] by HDec.HSyn.OpenResearchLeaves88_vk.boutotCarayolPolarizationPrint
+DISCHARGES [OpenResearchLeaves94.boutotCarayolPolarizationPrint] by HDec.HSyn.OpenResearchLeaves88_vk.boutotCarayolPolarizationPrint
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.buzzardLemma22Full5] by HDec.HSyn.OpenResearchLeaves88_vk.buzzardLemma22Full5
+DISCHARGES [OpenResearchLeaves94.buzzardLemma22Full5] by HDec.HSyn.OpenResearchLeaves88_vk.buzzardLemma22Full5
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.buzzardXDV15Lit] by HDec.HSyn.OpenResearchLeaves88_vk.buzzardXDV15Lit
+DISCHARGES [OpenResearchLeaves94.buzzardXDV15Lit] by HDec.HSyn.OpenResearchLeaves88_vk.buzzardXDV15Lit
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves88_vk.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves88_vk.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves88_vk.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves88_vk.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.egaIV_9_7_7_OL] by HDec.HSyn.OpenResearchLeaves88_vk.egaIV_9_7_7_OL
+DISCHARGES [OpenResearchLeaves94.egaIV_9_7_7_OL] by HDec.HSyn.OpenResearchLeaves88_vk.egaIV_9_7_7_OL
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.gaudronRemondDuke163Bost] by HDec.HSyn.OpenResearchLeaves88_vk.gaudronRemondDuke163Bost
+DISCHARGES [OpenResearchLeaves94.gaudronRemondDuke163Bost] by HDec.HSyn.OpenResearchLeaves88_vk.gaudronRemondDuke163Bost
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.gaudronRemondThm14GR1] by HDec.HSyn.OpenResearchLeaves88_vk.gaudronRemondThm14GR1
+DISCHARGES [OpenResearchLeaves94.gaudronRemondThm14GR1] by HDec.HSyn.OpenResearchLeaves88_vk.gaudronRemondThm14GR1
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.milneCanonicalModelPrint] by HDec.HSyn.OpenResearchLeaves88_vk.milneCanonicalModelPrint
+DISCHARGES [OpenResearchLeaves94.milneCanonicalModelPrint] by HDec.HSyn.OpenResearchLeaves88_vk.milneCanonicalModelPrint
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.milneThm125Pts] by HDec.HSyn.OpenResearchLeaves88_vk.milneThm125Pts
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves88_vk.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves88_vk.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.panThm104F] by HDec.HSyn.OpenResearchLeaves88_vk.panThm104F
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.panThm104F] by HDec.HSyn.OpenResearchLeaves88_vk.panThm104F
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves88_vk.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves88_vk.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.silverbergZarhinThm34Printed] by HDec.HSyn.OpenResearchLeaves88_vk.silverbergZarhinThm34Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.silverbergZarhinThm34Printed] by HDec.HSyn.OpenResearchLeaves88_vk.silverbergZarhinThm34Printed
+DISCHARGES [OpenResearchLeaves94.voightQMComplexModuliPrint] by HDec.HSyn.OpenResearchLeaves88_vk.voightQMComplexModuliPrint
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.voightQMComplexModuliPrint] by HDec.HSyn.OpenResearchLeaves88_vk.voightQMComplexModuliPrint
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves88_vk.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves88_vk.vonKanelLemma41Print
-  still assumes: [HDec.HSyn.OpenResearchLeaves88_vk]
-  axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.afConradThm514] by HDec.HSyn.OpenResearchLeaves88_vk_h.afConradThm514
+DISCHARGES [OpenResearchLeaves94.afConradThm514] by HDec.HSyn.OpenResearchLeaves88_vk_h.afConradThm514
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves88_vk_h.bergerSurveyF
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.HSyn.OpenResearchLeaves88_vk_h.bergerSurveyF
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.boutotCarayolPolarizationPrint] by HDec.HSyn.OpenResearchLeaves88_vk_h.boutotCarayolPolarizationPrint
+DISCHARGES [OpenResearchLeaves94.boutotCarayolPolarizationPrint] by HDec.HSyn.OpenResearchLeaves88_vk_h.boutotCarayolPolarizationPrint
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.buzzardLemma22Full5] by HDec.HSyn.OpenResearchLeaves88_vk_h.buzzardLemma22Full5
+DISCHARGES [OpenResearchLeaves94.buzzardLemma22Full5] by HDec.HSyn.OpenResearchLeaves88_vk_h.buzzardLemma22Full5
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.buzzardXDV15Lit] by HDec.HSyn.OpenResearchLeaves88_vk_h.buzzardXDV15Lit
+DISCHARGES [OpenResearchLeaves94.buzzardXDV15Lit] by HDec.HSyn.OpenResearchLeaves88_vk_h.buzzardXDV15Lit
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves88_vk_h.carayolThmAFrob
+DISCHARGES [OpenResearchLeaves94.carayolThmAFrob] by HDec.HSyn.OpenResearchLeaves88_vk_h.carayolThmAFrob
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves88_vk_h.dsThm966Printed
+DISCHARGES [OpenResearchLeaves94.dsThm966Printed] by HDec.HSyn.OpenResearchLeaves88_vk_h.dsThm966Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.egaIV_9_7_7_OL] by HDec.HSyn.OpenResearchLeaves88_vk_h.egaIV_9_7_7_OL
+DISCHARGES [OpenResearchLeaves94.egaIV_9_7_7_OL] by HDec.HSyn.OpenResearchLeaves88_vk_h.egaIV_9_7_7_OL
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.gaudronRemondDuke163Bost] by HDec.HSyn.OpenResearchLeaves88_vk_h.gaudronRemondDuke163Bost
+DISCHARGES [OpenResearchLeaves94.gaudronRemondDuke163Bost] by HDec.HSyn.OpenResearchLeaves88_vk_h.gaudronRemondDuke163Bost
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.gaudronRemondThm14GR1] by HDec.HSyn.OpenResearchLeaves88_vk_h.gaudronRemondThm14GR1
+DISCHARGES [OpenResearchLeaves94.gaudronRemondThm14GR1] by HDec.HSyn.OpenResearchLeaves88_vk_h.gaudronRemondThm14GR1
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.milneCanonicalModelPrint] by HDec.HSyn.OpenResearchLeaves88_vk_h.milneCanonicalModelPrint
+DISCHARGES [OpenResearchLeaves94.milneCanonicalModelPrint] by HDec.HSyn.OpenResearchLeaves88_vk_h.milneCanonicalModelPrint
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.milneThm125Pts] by HDec.HSyn.OpenResearchLeaves88_vk_h.milneThm125Pts
+DISCHARGES [OpenResearchLeaves94.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves88_vk_h.modularHTCoeff
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.modularHTCoeff] by HDec.HSyn.OpenResearchLeaves88_vk_h.modularHTCoeff
+DISCHARGES [OpenResearchLeaves94.moduliMapHolomorphic] by HDec.HSyn.OpenResearchLeaves88_vk_h.moduliMapHolomorphic
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.moduliMapHolomorphic] by HDec.HSyn.OpenResearchLeaves88_vk_h.moduliMapHolomorphic
+DISCHARGES [OpenResearchLeaves94.panThm104F] by HDec.HSyn.OpenResearchLeaves88_vk_h.panThm104F
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.panThm104F] by HDec.HSyn.OpenResearchLeaves88_vk_h.panThm104F
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves88_vk_h.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves88_vk_h.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.silverbergZarhinThm34Printed] by HDec.HSyn.OpenResearchLeaves88_vk_h.silverbergZarhinThm34Printed
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.silverbergZarhinThm34Printed] by HDec.HSyn.OpenResearchLeaves88_vk_h.silverbergZarhinThm34Printed
+DISCHARGES [OpenResearchLeaves94.voightQMComplexModuliPrint] by HDec.HSyn.OpenResearchLeaves88_vk_h.voightQMComplexModuliPrint
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.voightQMComplexModuliPrint] by HDec.HSyn.OpenResearchLeaves88_vk_h.voightQMComplexModuliPrint
+DISCHARGES [OpenResearchLeaves94.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves88_vk_h.vonKanelLemma41Print
   still assumes: [HDec.HSyn.OpenResearchLeaves88_vk_h]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.vonKanelLemma41Print] by HDec.HSyn.OpenResearchLeaves88_vk_h.vonKanelLemma41Print
-  still assumes: [HDec.HSyn.OpenResearchLeaves88_vk_h]
-  axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves8EB_r5.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves8EB_r5.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves8EB_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves9EB_r5.pazukiCor13Upper
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by HDec.HSyn.OpenResearchLeaves9EB_r5.pazukiCor13Upper
   still assumes: [HDec.HSyn.OpenResearchLeaves9EB_r5]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.PkgI4.PanBergerRefereed.bergerSurveyF_of_colmez
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.PkgI4.PanBergerRefereed.bergerSurveyF_of_colmez
   still assumes: [HDec.PkgI4.PanBergerRefereed.ColmezThm01]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.bergerSurveyF] by HDec.PkgI4.PanDict.bergerSurveyF_of_basis
+DISCHARGES [OpenResearchLeaves94.bergerSurveyF] by HDec.PkgI4.PanDict.bergerSurveyF_of_basis
   still assumes: [HDec.PkgI4.PanDict.BergerSurveyFBasis]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by ZInQ.ChevFree.pazukiCor13Upper_of_printed_free
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by ZInQ.ChevFree.pazukiCor13Upper_of_printed_free
   still assumes: [ZInQ.HeightFix.PazukiCor13UpperPrinted,
  BPAnalytic.Uniformization.UniformizationLeafAll,
  AvSplit.MumfordTorsionAlgClosed]
@@ -1955,30 +1934,30 @@ DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by ZInQ.ChevFree.pazukiCor13U
 DISCHARGES [OpenAddedLeaves31.colmez1992DeRhamAbVarModel] by ZInQ.Contrib.ColmezProperModel.colmez1992DeRhamAbVarModel_of_printed
   still assumes: [DeRhamScholze.TatePrints.ColmezPrinted.Colmez1992DeRhamAbVarPrinted]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.gaudronRemondDuke163Bost] by ZInQ.GRDuke163.duke163_of_gaudronRemondSec9LowerGR1Weak
+DISCHARGES [OpenResearchLeaves94.gaudronRemondDuke163Bost] by ZInQ.GRDuke163.duke163_of_gaudronRemondSec9LowerGR1Weak
   still assumes: [ZInQ.HeightModelM.GaudronRemondSec9LowerGR1Weak]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by ZInQ.HeightDict.pazukiCor13Upper_of_printed
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by ZInQ.HeightDict.pazukiCor13Upper_of_printed
   still assumes: [ZInQ.HeightDict.PazukiCor13UpperPrinted,
  BPAnalytic.Uniformization.UniformizationLeafAll,
  AvSplit.MumfordTorsionAlgClosed]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by ZInQ.HeightFix.pazukiCor13Upper_of_printed
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by ZInQ.HeightFix.pazukiCor13Upper_of_printed
   still assumes: [ZInQ.HeightFix.PazukiCor13UpperPrinted,
  BPAnalytic.Uniformization.UniformizationLeafAll,
  AvSplit.MumfordTorsionAlgClosed,
  ZInQ.HeightFix.SemiAbelianDescendsPerfect]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.silverbergZarhinThm34Printed] by ZInQ.OneProof.SZ34Printed.silverbergZarhinThm34Printed_of_row
+DISCHARGES [OpenResearchLeaves94.silverbergZarhinThm34Printed] by ZInQ.OneProof.SZ34Printed.silverbergZarhinThm34Printed_of_row
   still assumes: [SZRaynaud.SilverbergZarhinThm34]
   axioms: [propext, Classical.choice, Quot.sound]
-DISCHARGES [OpenResearchLeaves93.pazukiCor13Upper] by ZInQ.SemiAbDescend.pazukiCor13Upper_of_printed_chevalley
+DISCHARGES [OpenResearchLeaves94.pazukiCor13Upper] by ZInQ.SemiAbDescend.pazukiCor13Upper_of_printed_chevalley
   still assumes: [ZInQ.HeightFix.PazukiCor13UpperPrinted,
  BPAnalytic.Uniformization.UniformizationLeafAll,
  AvSplit.MumfordTorsionAlgClosed,
  ZInQ.SemiAbDescend.ChevalleyPerfect]
   axioms: [propext, Classical.choice, Quot.sound]
-#discharges: 27 open hypotheses, 59705 theorems checked, 603 discharge one
+#discharges: 26 open hypotheses, 59705 theorems checked, 596 discharge one
 ```
 <!-- worked-example:end -->
 

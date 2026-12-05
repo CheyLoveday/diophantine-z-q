@@ -10,7 +10,6 @@ functions, and $G_K$ acts on it through its action on $\overline K$. The duality
 cohomology group and the Tate module carries the comparison theorems of $p$-adic Hodge theory, which
 are stated for cohomology, over to Tate modules.
 
-All two are published statements; none is proved here.
+It is not proved here.
 
-- [Endomorphisms agreeing on l-power torsion are equal](milne-tate-module-injectivity.md)
 - [Every abelian variety is projective](abelian-varieties-are-projective.md)

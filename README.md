@@ -24,7 +24,7 @@ rational number `q` is an integer exactly when `P(q, w) = 0` for some `w ∈ ℚ
 `ZInQ.FrozenTarget` ([`ZInQKernel/Target.lean`](ZInQKernel/Target.lean)).
 
 **The result is conditional.** One theorem, [`ZInQ.OneProof.frozenTarget`](ZInQKernel/OneProof/Main.lean), proves
-`ZInQ.FrozenTarget` from 27 open hypotheses, statements not yet proved in Lean. They are premises, not axioms: Lean
+`ZInQ.FrozenTarget` from 26 open hypotheses, statements not yet proved in Lean. They are premises, not axioms: Lean
 proves "if they all hold, then ℤ is Diophantine in ℚ". Lean's kernel checks the theorem with no `sorry` and only the
 standard axioms `propext`, `Classical.choice` and `Quot.sound`; everything else, including every finite computation, is
 proved in Lean. GitHub's hosted runners rebuild it after each push to `main` that changes Lean
@@ -36,7 +36,7 @@ The Lean follows the manuscript, kept here as [`diophantine_zq.tex`](diophantine
 when a step cannot be formalized as written; each deviation and its reason is in
 [`KERNEL_PLAN.md`](KERNEL_PLAN.md#reference-text-and-deviations).
 
-Of the 27 hypotheses, 22 belong to the six-contact height estimate (the manuscript's Theorem 4.1). The other five
+Of the 26 hypotheses, 21 belong to the six-contact height estimate (the manuscript's Theorem 4.1). The other five
 supply pole completeness (Theorem 5.2):
 - the manuscript's restricted converse theorem (Theorem 5.3);
 - Cassels' Theorem 1.1 of 1962 as printed, from which Lean proves the Cassels–Tate pairing on the curves

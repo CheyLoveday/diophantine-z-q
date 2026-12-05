@@ -25,12 +25,12 @@ The open statements of the current proof (generated from docs/one-proof/OPEN.md;
 and glue are defined in the Glossary at the end):
 
 <!-- open-count:begin -->
-**Headline count: 11 LEAF / 16 GLUE** of the 27 open hypotheses (8/14 in the H part, 3/2 outside it), under the reading standard of 2026-11-30 (docs/DECISIONS.md): a LEAF is a theorem printed with proof in a refereed published work read in a lawful copy, an author's copy included, whose cited results are read one level down or proved in Lean, standard textbook facts counting as known. Readings pending: `vonKanelLemma41Print`.
+**Headline count: 10 LEAF / 16 GLUE** of the 26 open hypotheses (7/14 in the H part, 3/2 outside it), under the reading standard of 2026-11-30 (docs/DECISIONS.md): a LEAF is a theorem printed with proof in a refereed published work read in a lawful copy, an author's copy included, whose cited results are read one level down or proved in Lean, standard textbook facts counting as known. Readings pending: `vonKanelLemma41Print`.
 
-**22 hypotheses of the H part** (in the bundles `OpenAddedLeaves31`, `OpenResearchLeaves93`), plus five hypotheses outside the H part (`hRC`, `hCT`, `es24`, `gzThm73NonTorsionAtLevel`, `atkinLiTwistNewform`, from which Lean proves pole completeness, Theorem 5.2 of the 11/5 manuscript), listed at the end of docs/one-proof/OPEN.md.
+**21 hypotheses of the H part** (in the bundles `OpenAddedLeaves31`, `OpenResearchLeaves94`), plus five hypotheses outside the H part (`hRC`, `hCT`, `es24`, `gzThm73NonTorsionAtLevel`, `atkinLiTwistNewform`, from which Lean proves pole completeness, Theorem 5.2 of the 11/5 manuscript), listed at the end of docs/one-proof/OPEN.md.
 
-* **Strict column** (kept for reference; a precise citation of a refereed source meets the proof condition): 19 LEAF / 8 GLUE (15/7 in the H part, 4/1 outside it).
-* By kind: consequence 3, published 19.
+* **Strict column** (kept for reference; a precise citation of a refereed source meets the proof condition): 18 LEAF / 8 GLUE (14/7 in the H part, 4/1 outside it).
+* By kind: consequence 3, published 18.
 * Generated from docs/one-proof/OPEN.md by scripts/one_proof/render_open.py.
 <!-- open-count:end -->
 
@@ -47,17 +47,17 @@ and glue are defined in the Glossary at the end):
   infinite order on each curve E_ℓ of analytic rank one. The construction is the manuscript's; the printed theorems
   replace the rank-one line of Silverman's *The Arithmetic of Elliptic Curves* (Appendix C, Evidence 16.5.5), which the
   proof used until the rank fold.
-- **Reduced in Lean:** H follows from 22 statements that are still open, and Lean proves every step from them to H
-  (`HDec.HSyn.sixContactMin_of_open115`, the H part of `ZInQ.OneProof.frozenTarget`). By the project's ratings, most of
+- **Reduced in Lean:** H follows from 21 statements that are still open, and Lean proves every step from them to H
+  (`HDec.HSyn.sixContactMin_of_open116`, the H part of `ZInQ.OneProof.frozenTarget`). By the project's ratings, most of
   them are published theorems (some specialized or weakened) and the rest are consequences of published theorems. The
   block above gives the split, and how many are literature leaves under the headline count (the reading standard of
   2026-11-30) and under the strict count, kept for reference; both require that a reader has checked the statement
   against a named copy of its source. Since 2026-11-26, with no human reader available, an adversarial AI reading stands
   in for the human one (docs/DECISIONS.md).
-- **Open:** the 22 statements behind H and the 5 other hypotheses from which Lean proves pole completeness: the
+- **Open:** the 21 statements behind H and the 5 other hypotheses from which Lean proves pole completeness: the
   manuscript's Theorem 5.3, Cassels's Theorem 1.1, and the three printed theorems.
 
-These 27 statements are exactly the hypotheses of `ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`).
+These 26 statements are exactly the hypotheses of `ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`).
 Folding in a proof can remove a hypothesis from that theorem. The count block above is generated from the Lean type.
 
 ## How far to trust each part
@@ -66,8 +66,8 @@ Folding in a proof can remove a hypothesis from that theorem. The count block ab
 | --- | --- |
 | The construction of P and every finite computation about it (variables, degree, coefficients) | proved in Lean, no hypotheses |
 | Theorem 1.1 from H and pole completeness | proved in Lean (`ZInQ.exists_bounded_integer_polynomial_defining_integers_of_sixContactMin_poleCompleteness`) |
-| H, the manuscript's Theorem 4.1 (one instance) | unrefereed; its new arguments reviewed only by AI models; in Lean, derived from 22 open statements (next row) |
-| H from 22 open statements | proved in Lean, in the module chain under `ZInQKernel/OneProof/H/` and `ZInQKernel/Contrib/OneProof/` (built with `ZInQKernel/OneProof/Main.lean`, outside the default library target) |
+| H, the manuscript's Theorem 4.1 (one instance) | unrefereed; its new arguments reviewed only by AI models; in Lean, derived from 21 open statements (next row) |
+| H from 21 open statements | proved in Lean, in the module chain under `ZInQKernel/OneProof/H/` and `ZInQKernel/Contrib/OneProof/` (built with `ZInQKernel/OneProof/Main.lean`, outside the default library target) |
 | Pole completeness, the manuscript's Theorem 5.2 | proved in Lean from five hypotheses, with the manuscript's Lemma 5.4 proved from Cassels's Theorem 1.1 (`ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV_cplus`) |
 | Theorem 5.3 (restricted converse) of the manuscript | unrefereed; assumed |
 | Cassels's Theorem 1.1 (1962) | published theorem; assumed; ratings in Pole completeness below |
@@ -94,7 +94,7 @@ The headline Lean theorem is
 `ZInQ.exists_bounded_integer_polynomial_defining_integers_of_sixContactMin_poleCompleteness`
 (`ZInQKernel/MainGreenTao.lean`), with the two hypotheses `hH : SixContactMin` and `hPC : PoleCompleteness`.
 `ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`) applies it to H and to pole completeness. It takes the
-open statements of H as the fields of `HDec.HSyn.OpenResearchLeaves93` and `HDec.HSyn.OpenAddedLeaves31` (the third
+open statements of H as the fields of `HDec.HSyn.OpenResearchLeaves94` and `HDec.HSyn.OpenAddedLeaves31` (the third
 bundle, `HDec.HSyn.OpenTextbookLeaves18`, has no open field left), and the other inputs of pole completeness as the
 hypotheses `hRC` (Theorem 5.3), `hCT` (Cassels's Theorem 1.1 of 1962 for every elliptic curve over Q, from which
 Lean proves the Cassels–Tate pairing on the curves of Theorem 5.3 and Lemma 5.4), and the three printed theorems
@@ -102,18 +102,18 @@ Lean proves the Cassels–Tate pairing on the curves of Theorem 5.3 and Lemma 5.
 
 ## The open statements
 
-### H, the six-contact height estimate (22)
+### H, the six-contact height estimate (21)
 
 docs/one-proof/OPEN.md gives each statement's Lean form, source, rating and holder. They come from these areas:
 
-- the Shimura curve of discriminant 6 with level-three structure (7): Lean derives Deligne's canonical model from
+- the Shimura curve of discriminant 6 with level-three structure (6): Lean derives Deligne's canonical model from
   printed statements of Voight (Quaternion Algebras, §43.6), Boutot–Carayol (Astérisque 196–197, Ch. III) and Milne
   (Introduction to Shimura varieties, §14), with the holomorphy of the moduli map, a consequence of Milne's
-  Theorem 14.8 and Boutot–Carayol III 1.4; it derives an integral model over Z[1/30] from three printed statements
-  of Buzzard (Duke 1997) and Milne (Abelian varieties, 1986), through the abelian-projective route
-  (`ZInQKernel/Contrib/OneProof/AbelianProjective/`), which replaced EGA IV (17.5.7) and Raynaud (LNM 119), the
-  route's four other statements of Milne (Remark 8.4, Proposition 20.7 at 3 and at 5, and Corollary 20.2(a)) being
-  proved in Lean; and it derives the map to the projective line from these two;
+  Theorem 14.8 and Boutot–Carayol III 1.4; it derives an integral model over Z[1/30] from two printed statements
+  of Buzzard (Duke 1997), through the abelian-projective route (`ZInQKernel/Contrib/OneProof/AbelianProjective/`),
+  which replaced EGA IV (17.5.7) and Raynaud (LNM 119), the route's five statements of Milne (Abelian varieties,
+  1986: Remark 8.4, Theorem 12.5 on points, Proposition 20.7 at 3 and at 5, and Corollary 20.2(a)) being proved in
+  Lean; and it derives the map to the projective line from these two;
 - abelian varieties: Lean derives Faltings' semisimplicity and Tate theorems (1983, §5) from Gaudron–Rémond's
   Theorem 1.4 and Silverberg–Zarhin's Theorem 3.4, through their Theorem 3.5 and the existence of Néron models,
   which Lean proves (all below);

@@ -1,0 +1,3 @@
+topologicalKrullDim.eq_1: ZInQKernel.Contrib.CloudB3W16Torsion.Vendor.AnthropicFLT.P2M.Sol.S_AlgebraicGeometry_SmoothOfRelativeDimension_topologicalKrullDim_le
+IsRegularLocalRing.isDomain: ZInQKernel.Contrib.CloudB3W16Torsion.Vendor.AnthropicFLT.Theorems.Thm_IsRegularLocalRing_isDomain
+AlgebraicGeometry.Scheme.Hom.finrank_eq_zero_of_isEmpty: ZInQKernel.Contrib.CloudW07JacobiansCurves.Jacobian.AlgebraicGeometry.Morphisms.FiniteRank

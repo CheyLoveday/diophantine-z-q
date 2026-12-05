@@ -1,0 +1,52 @@
+'HDec.HSyn.sixContactMin_of_open116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HDec.HSyn.openResearchLeaves93_of_OpenResearchLeaves94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ZInQ.Contrib.TorsionDensity.milneThm125Pts_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+fidelity: field HDec.HSyn.OpenResearchLeaves93.milneThm125Pts codomain Y3Buzzard.MilneThm125Pts; proof type Y3Buzzard.MilneThm125Pts; Expr == : true
+base walk (from base-walk.txt): 341409 constants, 794 held stops, 2 watch hits, 27 kinds rows
+open hypotheses after the fold: 26; kinds rows 26; removed [Y3Buzzard.MilneThm125Pts]; added []
+walk after the fold: 342078 constants, 794 held stops, watch hits: AlgebraicGeometry.GrpObj.isSeparated_hom [ZInQKernel.Contrib.CloudW07JacobiansCurves.Jacobian.AlgebraicGeometry.Group.Separated]; IsRegularLocalRing.isDomain [ZInQKernel.Contrib.CloudW07JacobiansCurves.Jacobian.RingTheory.RegularLocalRing.Domain]
+held stops after the fold not held stops of the base: 0 
+watch hits after the fold not hits of the base: 0 
+print-row statements reached after the fold: 43; not reached by the base: 0 []
+constants reached after the fold and not at the base: 669; statements among them: 6 AlgebraicGeometry.RiemannForm.Pt [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_AlgebraicGeometry_RiemannForm]; GoodReductionJacobian.RelativeGroupLaw.AlgPoints [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GoodReductionJacobian_RelativeGroupLawAlgPointsV2]; HDec.HSyn.OpenResearchLeaves94 [ZInQKernel.OneProof.H.TailZ123]; P2MW.S_Algebra_TensorProduct_isReduced_of_perfectField_of_isReduced.F1.MinP [ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_Algebra_TensorProduct_isReduced_of_perfectField_of_isReduced]; ZInQ.Contrib.TorsionDensity.KPt [ZInQKernel.Contrib.TorsionDensity.MilneThm125]; ZInQ.Contrib.TorsionDensity.Pts [ZInQKernel.Contrib.TorsionDensity.Bridges]
+their modules: 39
+  ZInQKernel.Contrib.CloudB3W16Torsion.Vendor.AnthropicFLT.Definitions.Def_AlgebraicGeometry_RelativeGroupLaw: 1
+  ZInQKernel.Contrib.CloudB3W16Torsion.Vendor.AnthropicFLT.Definitions.Def_GoodReductionJacobian_RelativeGroupLawKernel: 2
+  ZInQKernel.Contrib.CloudB3W16Torsion.Vendor.AnthropicFLT.P2M.Sol.S_GoodReductionJacobian_RelativeGroupLaw_exists_smoothOfRelativeDimension_of_smooth_of_isLocalRing: 1
+  ZInQKernel.Contrib.TorsionDensity.Bridges: 25
+  ZInQKernel.Contrib.TorsionDensity.MilneThm125: 10
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_AlgebraicGeometry_RiemannForm: 4
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GoodReductionJacobian_RelativeGroupLawAlgPointsV2: 20
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GoodReductionJacobian_RelativeGroupLawBaseChange: 24
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_Algebra_TensorProduct_isReduced_of_perfectField_of_isReduced: 43
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_AlgebraicGeometry_GeometricallyReduced_of_isReduced_of_perfectField: 3
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_AlgebraicGeometry_Scheme_IdealSheafData_isReduced_subscheme_vanishingIdeal_and_le_ker: 12
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_AlgebraicGeometry_Smooth_exists_smoothOfRelativeDimension_of_preconnectedSpace: 5
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_AlgebraicGeometry_isIntegral_of_smooth_of_preconnectedSpace: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_AlgebraicGeometry_topologicalKrullDim_preimage_pullback_snd_eq_of_smooth_of_isConnected: 4
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_GoodReductionJacobian_AbelianSchemePropertyBundle_baseChange_of_field: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_GoodReductionJacobian_AbelianSchemePropertyBundle_forall_mem_of_isClosed_of_forall_torsion_mem: 12
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_GoodReductionJacobian_RelativeGroupLaw_eq_of_mem_irreducibleComponents_of_apply_closedPoint_mem: 44
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_GoodReductionJacobian_RelativeGroupLaw_exists_isClosedImmersion_isReduced_range_eq_of_isClosed_of_mul_mem: 84
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_GoodReductionJacobian_RelativeGroupLaw_exists_isClosedImmersion_smoothOfRelativeDimension_range_eq_connectedComponent_of_perfectField: 66
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_GoodReductionJacobian_RelativeGroupLaw_exists_isOpenImmersion_geometricallyConnected_range_eq_connectedComponent: 121
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_GoodReductionJacobian_RelativeGroupLaw_exists_isOpenImmersion_irreducibleSpace_range_eq_connectedComponent_finiteIndex: 123
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_GoodReductionJacobian_RelativeGroupLaw_natCard_torsionBy_algPoints_eq_pow_of_topologicalKrullDim_eq: 24
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.P2M.Sol.S_GoodReductionJacobian_RelativeGroupLaw_smooth_of_geometricallyReduced_of_locallyOfFiniteType: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_Algebra_TensorProduct_isReduced_of_perfectField_of_isReduced: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_AlgebraicGeometry_GeometricallyReduced_of_isReduced_of_perfectField: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_AlgebraicGeometry_Scheme_IdealSheafData_isReduced_subscheme_vanishingIdeal_and_le_ker: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_AlgebraicGeometry_Smooth_exists_smoothOfRelativeDimension_of_preconnectedSpace: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_AlgebraicGeometry_isIntegral_of_smooth_of_preconnectedSpace: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_AlgebraicGeometry_topologicalKrullDim_preimage_pullback_snd_eq_of_smooth_of_isConnected: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_GoodReductionJacobian_AbelianSchemePropertyBundle_baseChange_of_field: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_GoodReductionJacobian_AbelianSchemePropertyBundle_forall_mem_of_isClosed_of_forall_torsion_mem: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_eq_of_mem_irreducibleComponents_of_apply_closedPoint_mem: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_exists_isClosedImmersion_isReduced_range_eq_of_isClosed_of_mul_mem: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_exists_isClosedImmersion_smoothOfRelativeDimension_range_eq_connectedComponent_of_perfectField: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_exists_isOpenImmersion_geometricallyConnected_range_eq_connectedComponent: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_exists_isOpenImmersion_irreducibleSpace_range_eq_connectedComponent_finiteIndex: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_natCard_torsionBy_algPoints_eq_pow_of_topologicalKrullDim_eq: 1
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Theorems.Thm_GoodReductionJacobian_RelativeGroupLaw_smooth_of_geometricallyReduced_of_locallyOfFiniteType: 1
+  ZInQKernel.OneProof.H.TailZ123: 23
+fold check passed: Expr == true, held delta 0, watch delta 0, print-row delta 0, kinds rows = base minus MilneThm125Pts
