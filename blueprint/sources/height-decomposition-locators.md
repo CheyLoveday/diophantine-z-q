@@ -10,7 +10,7 @@ web access (`docs/research/locators.md`) read some of them, as marked; the other
 
 ## The decomposition
 
-The minimal height hypothesis is proved from the twenty-six statements of the chapter in the
+The minimal height hypothesis is proved from the twenty-two statements of the chapter in the
 project's assembly of the proof of the manuscript's Theorem 4.1; the trust assessment of that proof
 is the project-authored note `docs/research/h-trust.md`.
 
@@ -95,19 +95,6 @@ K. Buzzard, *Integral models of certain Shimura curves*, Duke Math. J. 87 (1997)
 Lemma 2.2 and Corollary 2.3, read in the author's preprint (pp. 2–7; Theorem 2.1, p. 5; Corollary
 2.3, p. 7). The journal pages are unverified.
 
-## Milne Prop 20.7 at n = 3
-
-J. S. Milne, *Abelian varieties*, in G. Cornell and J. H. Silverman (eds.), *Arithmetic Geometry*,
-Springer (1986), Proposition 20.7, read in the author's retyped edition (p. 44 there; abelian
-schemes are defined on p. 42). The pages of the 1986 printing are unverified.
-
-## Milne Rem 8.4
-
-J. S. Milne, *Abelian varieties*, in G. Cornell and J. H. Silverman (eds.), *Arithmetic Geometry*,
-Springer (1986), Theorem 8.2, Remark 8.4 and §20, read in the author's retyped edition (pp. 13, 14
-and 42 there); the same statement is Remark 7.3 of Milne's course notes *Abelian varieties*, v2.0
-(2008). The pages of the 1986 printing are unverified.
-
 ## Buzzard Lemma 2.2 at N = 5
 
 K. Buzzard, *Integral models of certain Shimura curves*, Duke Math. J. 87 (1997), Definition 1.1 and
@@ -122,20 +109,6 @@ are unverified.
 J. S. Milne, *Abelian varieties*, in G. Cornell and J. H. Silverman (eds.), *Arithmetic Geometry*,
 Springer (1986), Corollary 2.4, Remark 8.4 and Theorem 12.5, read in the author's retyped edition
 (pp. 3, 14 and 21 there). The pages of the 1986 printing are unverified.
-
-## Milne Cor 20.2(a)
-
-J. S. Milne, *Abelian varieties*, in G. Cornell and J. H. Silverman (eds.), *Arithmetic Geometry*,
-Springer (1986), Corollary 20.2(a) and Proposition 20.1, read in the author's retyped edition (p. 43
-there); K.-W. Lan, *Arithmetic compactifications of PEL-type Shimura varieties*, Harvard thesis
-(2008), Corollary 1.3.1.6. The pages of the 1986 printing are unverified, and Mumford's corollary
-was not read.
-
-## Milne Prop 20.7 at n = 5
-
-J. S. Milne, *Abelian varieties*, in G. Cornell and J. H. Silverman (eds.), *Arithmetic Geometry*,
-Springer (1986), Proposition 20.7, read in the author's retyped edition (p. 44 there; abelian
-schemes are defined on p. 42). The pages of the 1986 printing are unverified.
 
 ## Voight 43.6.14
 
