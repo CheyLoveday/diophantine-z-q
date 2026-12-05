@@ -1,10 +1,11 @@
 # JavanpeykarFix: `JavanpeykarBound` from Javanpeykar's theorem in its printed terms
 
-The field `javanpeykarBound : ZInQ.HeightSplit.JavanpeykarBound` of the H bundles (the row is
-defined in `ZInQKernel/OneProof/H/TailY.lean`) is Javanpeykar's bound (*Algebra Number Theory* 8
-(2014), Thm 1.1.1) for an `IsCurve` `X` over a number field `K` with `X` integral, a `K`-point
-`P₀`, a Jacobian `J` of `X` (`LeafModCurves.IsJacobian X P₀ J aj`) with `dim J = g ≥ 1`, and a
-Belyi function `t ∈ K(X)` over `K` with `[K(X) : K(t)] = d > 0`: every `x` with
+The field `javanpeykarBound : ZInQ.HeightSplit.JavanpeykarBound`, which the H bundles carried until
+`ZInQKernel/OneProof/H/TailZ62.lean` removed it (the row is defined in
+`ZInQKernel/OneProof/H/TailY.lean`), is Javanpeykar's bound (*Algebra Number Theory* 8 (2014),
+Thm 1.1.1) for an `IsCurve` `X` over a number field `K` with `X` integral, a `K`-point `P₀`, a
+Jacobian `J` of `X` (`LeafModCurves.IsJacobian X P₀ J aj`) with `dim J = g ≥ 1`, and a Belyi
+function `t ∈ K(X)` over `K` with `[K(X) : K(t)] = d > 0`: every `x` with
 `ZInQ.HeightSplit.IsStableFaltingsHeight J x` satisfies `x ≤ 13·10⁶ · g · d⁵`
 (`ZInQ.LeafPush2.javanpeykarBound`). The sibling directory
 `ZInQKernel/Contrib/OneProof/JavanpeykarDict/` derived the row
@@ -73,11 +74,12 @@ Module names in the table are relative to `ZInQKernel.Contrib`.
 
 ## How the chain uses it
 
-`javanpeykarBound_of_printed_fix` is not called outside the directory. The one module that imports
-the umbrella, `ZInQKernel/Contrib/OneProof/JavanpeykarRebase.lean`, restates `JavanpeykarPrintedMap`
-verbatim over `ZInQ.HeightFix.IsPrintedStableHeight` (as `JavanpeykarRebase.JavanpeykarPrintedMap`,
-with this directory's `P1` and `IsBelyiMap`) and replaces `ConstantFieldExtensionUnramifiedFull` by
-its finite case `JavanpeykarRebase.ConstantFieldExtensionUnramifiedFinite` (`full_of_finite`,
+At 583a46e94, `javanpeykarBound_of_printed_fix` is not called outside the directory, and the one
+module in `ZInQKernel/` that imports the umbrella is
+`ZInQKernel/Contrib/OneProof/JavanpeykarRebase.lean`. It restates `JavanpeykarPrintedMap` verbatim
+over `ZInQ.HeightFix.IsPrintedStableHeight` (as `JavanpeykarRebase.JavanpeykarPrintedMap`, with
+this directory's `P1` and `IsBelyiMap`) and replaces `ConstantFieldExtensionUnramifiedFull` by its
+finite case `JavanpeykarRebase.ConstantFieldExtensionUnramifiedFinite` (`full_of_finite`,
 `finite_of_full`); its `javanpeykarBound_of_printed_rebase` calls `belyiBaseChange_of_full`,
 `belyiMapOfFunction_proof`, `exists_closedImmersion_projectiveSpace` and `exists_jacBar`.
 
@@ -92,32 +94,49 @@ The generations that carried the row:
 - `TailZ67.lean` removed `javanpeykarPrintedMapHF` with
   `JavanpeykarDirect.javanpeykarPrintedMap_of_thm111` and added the leaf `javanpeykarThm111`.
 - `TailZ78.lean` removed `javanpeykarThm111` with `JavanpeykarAnRetype.javanpeykarThm111_of_an`
-  (and `mumfordTorsionAlgClosed_proof`) and added the leaf `javanpeykarThm111An`.
+  (and `ZInQ.Contrib.CloudB3W16Torsion.mumfordTorsionAlgClosed_proof`) and added the leaf
+  `javanpeykarThm111An`.
 
-The copy `HDec.HSyn.GR9.openResearchLeaves36EBCFSFU_cm_of_54SFU_cm` in
+At 583a46e94, the copy `HDec.HSyn.GR9.openResearchLeaves36EBCFSFU_cm_of_54SFU_cm` in
 `ZInQKernel/OneProof/H/CMOpen.lean` composes these: it fills `javanpeykarBound` from
-`javanpeykarThm111An` through `JavanpeykarAnRetype`, `JavanpeykarDirect` and the rebase. The
-definitions `P1` and `IsBelyiMap` are reused by `JavanpeykarDirect.HasBelyiMapOfDegree` and by
-`AnalyticStableHeight.lean`, and the glue theorems by `JavanpeykarJacK.lean` and
+`javanpeykarThm111An` through `JavanpeykarAnRetype`, `JavanpeykarDirect` and the rebase. At that
+commit the definitions `P1` and `IsBelyiMap` are reused by `JavanpeykarDirect.HasBelyiMapOfDegree`
+and by `AnalyticStableHeight.lean`, and the glue theorems by `JavanpeykarJacK.lean` and
 `JavanpeykarJacKReader.lean`; apart from each other and `JavanpeykarJacKEx.lean`, only
-`ZInQKernel/Contrib/AllContrib.lean` imports these two.
+`ZInQKernel/Contrib/AllContrib.lean` imports these two in `ZInQKernel/`.
 
-At b9d94c034, `ZInQKernel/OneProof/Main.lean` imports `TailZ118.lean`, and
-`ZInQ.OneProof.frozenTarget` reaches `ZInQ.SixContactMin` through
-`HDec.HSyn.sixContactMin_of_open111`. `TailZ118` replaced `javanpeykarThm111An` by the field
-`vonKanelLemma41Print : VonKanelJ1.vonKanelLemma41Print` (von Känel, Forum Math. Sigma 9 (2021),
-e39, Lemma 4.1). This is a re-root, not a proof of the old field: `sixContactMin_of_open111` calls
-`sixContactMin_of_open110_vk_h` in `ZInQKernel/Contrib/OneProof/ModuliHolReroute/Chain1.lean`,
-which runs through the copies `ZInQKernel/Contrib/OneProof/VonKanelReroute/Chain1` to `Chain9`.
-These copies carry neither `javanpeykarThm111An` nor `javanpeykarBound` and do not refer to
+At 583a46e94, `ZInQKernel/OneProof/Main.lean` imports `TailZ119.lean`, and
+`ZInQ.OneProof.frozenTarget` takes the bundles `HDec.HSyn.OpenResearchLeaves90`,
+`HDec.HSyn.OpenTextbookLeaves18` and `HDec.HSyn.OpenAddedLeaves31` and the hypotheses
+`hRC : ZInQ.Manuscript.SelmerTwoPower.RestrictedConverseGenuine`,
+`hCT : ZInQ.Manuscript.SelmerTwoPower.CasselsIVThm11Elliptic`,
+`es24 : ZInQ.Manuscript.PoleS12.HRankV1.ES24`,
+`gzThm73NonTorsionAtLevel : ZInQ.Manuscript.PoleS12.HRankTwist.GZThm73NonTorsionAtLevel` and
+`atkinLiTwistNewform : ZInQ.Manuscript.PoleS12.HRankV1.RouteC.AtkinLiTwistNewform`. It reaches
+`ZInQ.SixContactMin` through `HDec.HSyn.sixContactMin_of_open112 r t l`, and pole completeness
+through `ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV_cplus`, applied to
+`es24`, `gzThm73NonTorsionAtLevel`, `atkinLiTwistNewform`, `hRC` and `hCT`. `TailZ118` replaced
+`javanpeykarThm111An` by the field `vonKanelLemma41Print : VonKanelJ1.vonKanelLemma41Print`
+(von Känel, Forum Math. Sigma 9 (2021), e39, Lemma 4.1). This is a re-root, not a proof of the
+old field: its top `sixContactMin_of_open111` calls `sixContactMin_of_open110_vk_h` in
+`ZInQKernel/Contrib/OneProof/ModuliHolReroute/Chain1.lean`, which runs through the copies
+`ZInQKernel/Contrib/OneProof/VonKanelReroute/Chain1` to `Chain9`. `TailZ119` removed the fields
+`egaIV1757SmoothNormal` and `raynaudLNM119Normal` through the copy chain
+`ZInQKernel/OneProof/H/AbProjChain.lean`, which copies bundles and theorems of
+`ModuliHolReroute/Chain1.lean` and `VonKanelReroute/Chain7.lean` without the two fields. At
+583a46e94, `sixContactMin_of_open112` calls the copy `sixContactMin_of_open110_vk_h_ab`, and the
+copy chain hands over to the original `sixContactMin_of_open101_cmj_vk`
+(`VonKanelReroute/Chain7.lean`). None of `AbProjChain.lean`, `ModuliHolReroute/` and
+`VonKanelReroute/` carries `javanpeykarThm111An` or `javanpeykarBound` or refers to
 `JavanpeykarRebase` or `JavanpeykarFix` (see
-`ZInQKernel/Contrib/OneProof/VonKanelReroute/README.md`). So at b9d94c034 none of the bundles
-`HDec.HSyn.OpenResearchLeaves89`, `HDec.HSyn.OpenTextbookLeaves18` and
-`HDec.HSyn.OpenAddedLeaves31` that `frozenTarget` takes has a Javanpeykar field, and the bound on
-the height of `J₁(N)` that the chain reads comes from von Känel's lemma, not from this directory.
-At that commit the directory remains in the import closure of `Main.lean`: `TailZ62.lean` imports
-`JavanpeykarRebase.lean`, and `TailZ118.lean` reaches `TailZ62.lean` through the imports of the
-generations in between (from `TailZ88.lean` by way of `CMOpen.lean`).
+`ZInQKernel/Contrib/OneProof/VonKanelReroute/README.md`). So at 583a46e94 none of the three
+bundles that `frozenTarget` takes has a Javanpeykar field (`OpenResearchLeaves90` carries
+`vonKanelLemma41Print`), none of its other hypotheses is a Javanpeykar statement, and the bound
+on the height of `J₁(N)` that the chain reads comes from von Känel's lemma: this directory is not
+on the route of `frozenTarget`, and `vonKanelLemma41Print` took its place. At that commit the
+directory remains in the import closure of `Main.lean`: `TailZ62.lean` imports
+`JavanpeykarRebase.lean`, and `TailZ119.lean` reaches `TailZ62.lean` through `TailZ118.lean` and
+the generations in between (from `TailZ88.lean` by way of `CMOpen.lean`).
 
 ## What the theorems assume
 
@@ -126,28 +145,28 @@ generations in between (from `TailZ88.lean` by way of `CMOpen.lean`).
   has a closed immersion over `ℚ̄` into some `ℙ(n; Spec ℚ̄)`, then for every tensor-compatible
   representative `W/ℚ̄` of `Pic⁰_{X/ℚ̄}`, every `V/K` with `V_ℚ̄ ≅ W`, `genusBar X₀ ≥ 1`, every
   `β` with `IsBelyiMap X β d` and `d > 0`, and every `x` with
-  `ZInQ.HeightDict.IsPrintedStableHeight (ofVendored V) x`, `x ≤ 13·10⁶ · genusBar X₀ · d⁵`. No
-  theorem in the tree concludes it, and no generation carries it as a field. It reads `deg_B(X)`
-  as the degree of a given Belyi map (the bound is increasing in `deg_B`) and the stable height
-  over `ℚ̄` as that of a model over `K`. `JavanpeykarRebase.lean` moves it to
-  `ZInQ.HeightFix.IsPrintedStableHeight`, citing a soundness defect in the metric definition of
-  height-dict's height and its unproved step R3; `JavanpeykarRebase.javanpeykarPrintedMap_of_fix`
-  shows that the moved leaf follows from this one given `ZInQ.LeafPush2.UniformizationExists` and
-  `AVGlue.GeomConnOfRationalPoint`. The moved leaf's history in the chain is in the previous
-  section.
+  `ZInQ.HeightDict.IsPrintedStableHeight (JavanpeykarDict.ofVendored V) x`,
+  `x ≤ 13·10⁶ · genusBar X₀ · d⁵`. At 583a46e94, no theorem in `ZInQKernel/` concludes it, and no
+  generation carries it as a field. It reads `deg_B(X)` as the degree of a given Belyi map (the
+  bound is increasing in `deg_B`) and the stable height over `ℚ̄` as that of a model over `K`.
+  `JavanpeykarRebase.lean` moves it to `ZInQ.HeightFix.IsPrintedStableHeight`, citing a soundness
+  defect in the metric definition of height-dict's height and its unproved step R3;
+  `JavanpeykarRebase.javanpeykarPrintedMap_of_fix` shows that the moved leaf follows from this one
+  given `ZInQ.LeafPush2.UniformizationExists` and `AVGlue.GeomConnOfRationalPoint`. The moved
+  leaf's history in the chain is in the previous section.
 - **`ConstantFieldExtensionUnramifiedFull`** (leaf). Stichtenoth, *Algebraic Function Fields and
   Codes*, 2nd ed., GTM 254, Thm 3.6.3(a), with his standing hypothesis that `K` is the full
   constant field of `F`: for `F/K` of characteristic `0` with `F/K(t)` finite for a transcendental
-  `t`, `L/K` algebraic and `F ⊗_K L ≅ FL`, a uniformizer `π` of the place `w ∩ F` is a uniformizer
-  of every valuation subring `w ⊇ L` of `FL`. The research note gives the theorem number as from
-  memory, UNVERIFIED. Outside the directory, `JavanpeykarRebase.full_of_finite` derives it from
-  `JavanpeykarRebase.ConstantFieldExtensionUnramifiedFinite`, which
+  `t`, `L/K` algebraic and `F ⊗_K L ≅ FL`, and for every valuation subring `w ⊇ L` of `FL`, a
+  uniformizer `π` of `w ∩ F` is a uniformizer of `w`. The research note gives the theorem number
+  as from memory, UNVERIFIED. Outside the directory, `JavanpeykarRebase.full_of_finite` derives it
+  from `JavanpeykarRebase.ConstantFieldExtensionUnramifiedFinite`, which
   `CFExtProof.constantFieldExtensionUnramifiedFinite_proof`
-  (`ZInQKernel/Contrib/OneProof/ConstantFieldExtensionUnramifiedFinite.lean`) proves; `TailZ65.lean`
-  removed the field `constantFieldExtensionUnramifiedFinite` with it.
+  (`ZInQKernel/Contrib/OneProof/ConstantFieldExtensionUnramifiedFinite.lean`) proves;
+  `TailZ65.lean` removed the field `constantFieldExtensionUnramifiedFinite` with it.
 - **The textbook fields.** `UniformizationLeafAll` is given by `uniformizationLeafAll_proof`
-  (`ZInQKernel/Contrib/OneProof/UniformizationLeafAll.lean`), with which `TailZ44.lean` removed the
-  field `uniformizationLeafAll`, and `MumfordTorsionAlgClosed` by
+  (`ZInQKernel/Contrib/OneProof/UniformizationLeafAll.lean`), with which `TailZ44.lean` removed
+  the field `uniformizationLeafAll`, and `MumfordTorsionAlgClosed` by
   `ZInQ.Contrib.CloudB3W16Torsion.mumfordTorsionAlgClosed_proof`
   (`ZInQKernel/Contrib/OneProof/MumfordTorsionAlgClosed.lean`), with which `TailZ64.lean` removed
   the field `mumfordTorsionAlgClosed`; this directory takes both as hypotheses.
