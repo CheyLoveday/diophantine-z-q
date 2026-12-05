@@ -31,9 +31,10 @@ b ≥ 3 are of that kind. Edition FRUG, which the later editions S8 and PA keep,
 source guard and so removes that obstruction, but that the widened leaf can be met is not yet
 established. A design review in the record indicates that, as typed, a clearing source alone cannot
 establish it: the headline chooses its corrected coordinate separately at each address, where the
-manuscript defines it once as a family element. So the reduction waits for both the manuscript's
-construction of the clearing source and a planned edition that defines the coordinate as the
-manuscript does. Shimura's theorem is proved outright and depends on neither.
+manuscript defines it once as a family element. A later edition that defines the coordinate as the
+manuscript does is planned; that the widened leaf can then be met, its budget and transport
+condition included, is not yet established. Shimura's theorem is proved outright and depends on none
+of this.
 
 ## The proof
 
