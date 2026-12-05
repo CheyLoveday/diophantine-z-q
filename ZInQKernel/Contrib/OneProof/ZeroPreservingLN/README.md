@@ -1,4 +1,4 @@
-# Zero-preserving morphisms are homomorphisms: Milne's Corollary 20.2(a) proved
+# Zero-preserving morphisms are homomorphisms: a special case of Milne's Corollary 20.2(a) proved
 
 ## Status
 
