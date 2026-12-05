@@ -20,6 +20,8 @@ comes from a moving character. In order:
    primes change the coordinate by an explicit factor (4.7), corrected by a unit (Lemma 8.10); and at the
    base the corrected coordinate vanishes when $L'(E/K,1)=0$ (Lemma 8.11).
 
+## Lean
+
 The reduction of Theorem 5.3 takes (4.6), Lemma 8.10 (with (4.7) at each step) and Lemma 8.11 from
 their theorems, in `rcSteps_of_leaves`. It reaches the height-one clause of Proposition 8.6 through the
 height-one regularity inputs (see [its page](proposition-8-6-paired-functional.md)). The other proved

@@ -11,6 +11,8 @@ Finally it produces an actual weight $3/2$ form whose coefficients have rational
 obey the good Hecke recurrence and attain a minimum of $v_2a(D)-\omega(D)$ (Proposition E.4); Section 7
 and Appendix G read the even coefficient symbol from this form.
 
+## Lean
+
 In Lean, Propositions E.1–E.3 are one step, `AppEFromKato` (the manuscript's own step, not proved):
 from Kato's zeta elements it gives `AppEOutputs`, which fixes the constants and then, for every
 admissible binary family, provides (`EvenFamilyOutput`) a scalar by its group-basis coefficients, the

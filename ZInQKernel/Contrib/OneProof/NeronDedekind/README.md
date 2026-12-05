@@ -12,7 +12,7 @@ The three modules generalize the gluing, spreading and local comparison that `Ne
 `𝓞_L`: `Glue.lean` works over a Noetherian domain, `Spread.lean` over a domain and `Near.lean`
 over a Dedekind domain, each with fraction field `L`.
 
-The only modules outside the directory that import it are in `NeronDVR`
+The only modules outside the directory and its umbrella that import one of them are in `NeronDVR`
 (`ZInQKernel/Contrib/OneProof/NeronDVR/README.md`): `NeronDVR/StrictHenselization.lean` imports
 the umbrella and `NeronDVR/EtaleNeighborhoods.lean` imports `NeronDedekind.Near`. In
 `StrictHenselization.lean`,
@@ -30,13 +30,19 @@ bundle (`OpenResearchLeaves31`, in place of `mumfordGroupLawConn`).
 `ZInQKernel/OneProof/H/TailZ99.lean` imports `NeronDVR.RelativeSquare`, lists the field under
 "Fields removed" and fills it with `NeronDVR.neronSchemeExtensionDedekind_proof` in
 `HDec.HSyn.openResearchLeaves72_of_OpenResearchLeaves73`, which also passes that theorem to the
-proofs of `r9a` and `r9b`. At b9d94c034, `ZInQKernel/OneProof/Main.lean` imports `TailZ118`, and
-`neronSchemeExtensionDedekind` is not a hypothesis of `ZInQ.OneProof.frozenTarget`: it is no
-field of `HDec.HSyn.OpenResearchLeaves89`, `OpenTextbookLeaves18` or `OpenAddedLeaves31`, and
-`docs/one-proof/OPEN.md` names it only in its Credits section. At that commit the route of
-`frozenTarget` runs from `HDec.HSyn.sixContactMin_of_open111` (`TailZ118.lean`) through the
-re-rooted copies in `ModuliHolReroute/Chain1.lean` and `VonKanelReroute/Chain7.lean`, and the
-step that drops the field is the copy
+proofs of `r9a` and `r9b`. At 583a46e94, `ZInQKernel/OneProof/Main.lean` imports `TailZ119`, and
+`neronSchemeExtensionDedekind` is not a hypothesis of `ZInQ.OneProof.frozenTarget`. It is no field
+of the bundles `HDec.HSyn.OpenResearchLeaves90`, `OpenTextbookLeaves18` and `OpenAddedLeaves31`,
+and the other binders (`hRC`, `hCT`, `es24`, `gzThm73NonTorsionAtLevel` and `atkinLiTwistNewform`)
+are the hypotheses of `ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV_cplus`,
+which gives pole completeness. `docs/one-proof/OPEN.md` names `neronSchemeExtensionDedekind` only
+in its Credits section. At that commit `frozenTarget` takes `ZInQ.SixContactMin` from
+`HDec.HSyn.sixContactMin_of_open112` (`TailZ119.lean`). Its route runs through
+`ZInQKernel/OneProof/H/AbProjChain.lean` (copies, without the fields `egaIV1757SmoothNormal` and
+`raynaudLNM119Normal`, of the declarations of `ModuliHolReroute/Chain1.lean` and
+`VonKanelReroute/Chain7.lean` that the route used at b9d94c034 down to the reader of those fields)
+and then through the original `HDec.HSyn.sixContactMin_of_open101_cmj_vk`
+(`VonKanelReroute/Chain7.lean`). At 583a46e94 the step that drops the field is the copy
 `HDec.HSyn.openResearchLeaves72_of_OpenResearchLeaves73_ds_cmj_vk`
 (`ZInQKernel/Contrib/OneProof/VonKanelReroute/Chain6.lean`), which fills it with the same
 `NeronDVR.neronSchemeExtensionDedekind_proof`.

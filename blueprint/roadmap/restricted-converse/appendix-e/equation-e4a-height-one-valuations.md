@@ -19,9 +19,13 @@ positive complex or Kato's class, and only the Smith step is proved for an actua
 $\ell_R(R^n/XR^n)=v(\det X)$, which is the sum of the valuations of the Smith entries. Substituting
 this and the index identity, the inequality is (K2).
 
-In the Lean proof of Theorem 5.3 this theorem is not used. The membership $u^{\rm ev}_x\in\Lambda[1/2]$
-that (E.4a) yields is the field `charEval_mem` of `EvenFamilyOutput`, the per-family part of
-`AppEOutputs` (see [the overview](README.md)), and no Lean theorem derives that field from this one.
+In the Lean proof of Theorem 5.3 this theorem is not used.
+
+## Lean
+
+The membership $u^{\rm ev}_x\in\Lambda[1/2]$ that (E.4a) yields is the field `charEval_mem` of
+`EvenFamilyOutput`, the per-family part of `AppEOutputs` (see [the overview](README.md)), and no Lean
+theorem derives that field from this one.
 
 ## Depends on
 

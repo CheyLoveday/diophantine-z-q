@@ -3,7 +3,7 @@
 Fix type data for primes (types read from residue classes, with sign coordinate $(p-1)/2\bmod2$), a
 reading $R$ of finite sets of good primes, integers $a_p$, and a character of $G_{\mathbb Q}$ that reads
 the type of each good prime at its Frobenius elements. Assume a trace model of the source within the
-vertex budget $W+1$ (`GaloisTraceModel`, named inputs, not proved): a vector space $M$ over
+vertex budget $W+1$ (named inputs, not proved): a vector space $M$ over
 $\mathbb F_2$, the reduced integral trace module, with operators $t(g)$ and $d(g)$ for
 $g\in G_{\mathbb Q}$, forms $F_U$ (the reductions of $\theta H_U$, $\theta=1+2\sum q^{m^2}$) and
 coefficient-one functionals $\mathrm{read}_U$ for the sets $U$ of good primes in the budget, and genuine
@@ -34,29 +34,21 @@ reading is a field. The divisions are proved separately for an abstract coeffici
 [(O.11)](equation-o-11-halved-operator.md). As in the manuscript, nothing is asserted beyond the budget
 or at an empty contraction output.
 
-The ELLIOT fields `det_orbit` and `two_fresh` are the manuscript's trace-orbit argument (tex
+The two ELLIOT identities of the second clause are the manuscript's trace-orbit argument (tex
 9719–9745). Its passage at tex 9725–9729 from the coefficientwise identity to the abstract residual
-orbit is recorded as an error (`docs/research/rc-trace-limits.md`). The leaf does not rely on that
-passage: the model's module may be $\Lambda$ modulo its largest operator-stable submodule inside the
-kernel of coefficientwise reduction, where both identities follow from the coefficientwise ones
-(`GaloisConstituentModel.toGaloisDensityModel`, with `det_orbit'` and `two_fresh'`). No saturation is
-needed there; saturation is the separate hypothesis `Saturated`, used only by the bridge
-`ConstituentModelRel`. The coefficientwise `det_orbit` is proved (`detOrbit_coefficient`) only for
-`TraceLimits.buildConstituentModel`, which by its docstring is not a discharge for the genuine
-added-prime packets.
+orbit is recorded as an error. The leaf does not rely on that passage: the model's module may be
+$\Lambda$ modulo its largest operator-stable submodule inside the kernel of coefficientwise reduction,
+where both identities follow from the coefficientwise ones. No saturation is needed there. The
+coefficientwise form of the first identity is proved only for one auxiliary construction, which is not
+a discharge for the genuine added-prime packets.
 
-In the reduction of Theorem 5.3 the theorems of this page are unused:
-`GaloisTraceModel.rulesUpTo_of_model` and `coefficientRules_of_galois` are not on its path. The models
-the reduction reads are `GaloisDensityModel`s, in which Chebotarev's theorem and the finite index are
-proved from the openness of $N_U$ and its unramifiedness at the good primes outside $U$ and a
-finite set (GLUE) by the density theorem. For the odd source `oddReadings_of_galois` turns the models
-into the readings (in `addressGenuineLeaf_of_densityLeaf` and `addressPackageStagedLeaf_of_galois`),
-and `rulesUpTo_stageSymbol`, the form of Lemma 7.6 that takes readings, gives the rules for the odd
-stage symbols within each budget (in `addressPackageStaged_of_genuine`). For the transported even
-source `evenReadings_of_galois` gives the even readings (in `addressPackageStagedLeaf_of_galois`), and
-`CoefficientDictionary.coefficientRules_symb` gives the rules at every budget (in
-`addressPackageStaged_of_genuine`). The evenness of $a_p$ comes from $a_p\equiv p+1\pmod4$, proved
-for the actual curves.
+In the reduction of Theorem 5.3 the theorems of this page are unused. The models the reduction reads
+are density models, in which Chebotarev's theorem and the finite index are proved from the openness
+of $N_U$ and its unramifiedness at the good primes outside $U$ and a finite set (GLUE) by the density
+theorem. For the odd source the models give the readings, and the
+form of Lemma 7.6 that takes readings gives the rules for the odd stage symbols within each budget. For
+the transported even source the models give the even readings, and the rules hold at every budget.
+The evenness of $a_p$ comes from $a_p\equiv p+1\pmod4$, proved for the actual curves.
 
 **Proof sketch.** Two traces kill $F_U$ and $d$ is trivial on its trace orbit, so the trace identity
 gives $t(gh^2)F_U=t(g)F_U$: the map $g\mapsto t(g)F_U$ is invariant under squares and, by Kummer theory,
@@ -64,6 +56,24 @@ factors through the elementary quadratic quotient cut out by the type and the ch
 Chebotarev, the reading of a fresh prime depends only on its type and its bits with $U$; a fresh vertex
 with trivial label reads like $t(1)F_U=2F_U=0$; and (O.12) at coefficient one, realized by fresh primes,
 gives the product-label rule. These are the readings of Lemma 7.6, which gives the rules.
+
+## Lean
+
+The trace model is the structure `GaloisTraceModel`, and the two ELLIOT identities are its fields
+`det_orbit` and `two_fresh`. The error at tex 9725–9729 is recorded in
+`docs/research/rc-trace-limits.md`. On the quotient module the identities come from the
+coefficientwise ones in `GaloisConstituentModel.toGaloisDensityModel`, with `det_orbit'` and
+`two_fresh'`; saturation is the separate hypothesis `Saturated`, used only by the bridge
+`ConstituentModelRel`. The coefficientwise `det_orbit` is proved (`detOrbit_coefficient`) only for
+`TraceLimits.buildConstituentModel`, which by its docstring is not a discharge for the genuine
+added-prime packets.
+
+The density models are `GaloisDensityModel`s. For the odd source the models become readings in
+`addressGenuineLeaf_of_densityLeaf` and `addressPackageStagedLeaf_of_galois`, and
+`rulesUpTo_stageSymbol` gives the rules within each budget in `addressPackageStaged_of_genuine`. For
+the transported even source `evenReadings_of_galois` gives the even readings in
+`addressPackageStagedLeaf_of_galois`, and `CoefficientDictionary.coefficientRules_symb` gives the
+rules at every budget in `addressPackageStaged_of_genuine`.
 
 ## Depends on
 

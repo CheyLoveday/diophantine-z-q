@@ -21,10 +21,14 @@ then discards the nonnegative terms: with $2j_{\rm rc}(h_x,k)\le4\omega(h_x)+C_J
 Section 9 contradicts this bound when the base coordinate vanishes.
 
 The reduction of Theorem 5.3 does not use this theorem: its upper bound on $v_2\widetilde u_x(0)$ at the
-nonzero addresses (`central_upper_bound`) combines (4.6), (4.7), (3.4) and
+nonzero addresses combines (4.6), (4.7), (3.4) and
 [(3.9)](../section-7/proposition-7-17-final-family.md) directly.
 
 **Proof sketch.** The valuation is additive on nonzero products and $v_2e_x=0$.
+
+## Lean
+
+The upper bound of the reduction at the nonzero addresses is `central_upper_bound`.
 
 ## Depends on
 

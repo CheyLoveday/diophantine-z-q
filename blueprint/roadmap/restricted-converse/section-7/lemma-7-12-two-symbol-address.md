@@ -13,11 +13,9 @@ $A_2$. Then there is a compatible $\Gamma'\supseteq\Gamma$ such that:
 The zero address is unchanged, since no new vertex is present there.
 
 The two symbols read the same alphabet in Lean; symbols reading projections of a common alphabet, as
-in the manuscript, are composed with the projections, which preserves the rules
-(`coefficientRules_comp`). One symbol is the case $A_1=A_2$. The manuscript's hypotheses that each
-$\Gamma_x$ is nonempty and in every filter are implied, and its clause on prime representatives is not
-part of the statement. The reduction of Theorem 5.3 uses this theorem in the remaining branch, through
-`final_family_graphs` inside `addressInput_of_address_zeroTotal`.
+in the manuscript, are composed with the projections, which preserves the rules. One symbol is the
+case $A_1=A_2$. The manuscript's hypotheses that each $\Gamma_x$ is nonempty and in every filter are
+implied, and its clause on prime representatives is not part of the statement.
 
 **Proof sketch.** As in the manuscript, by the network construction of Appendix G. The anchors give
 the row-sum identity on every active restriction. A degree count on the product of the two top forms,
@@ -25,6 +23,12 @@ in the ordinary polynomial ring before Boolean reduction, has a nonzero coeffici
 singular or varying program per variable, and installing the corresponding networks gives a single
 assignment that works for both symbols at every nonzero address. The symbols need no common nonzero
 value beforehand.
+
+## Lean
+
+Composition with a projection of alphabets preserves the rules by `coefficientRules_comp`. The
+reduction of Theorem 5.3 uses this theorem in the remaining branch, through `final_family_graphs`
+inside `addressInput_of_address_zeroTotal`.
 
 ## Depends on
 

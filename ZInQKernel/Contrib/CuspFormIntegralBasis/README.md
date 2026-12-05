@@ -12,15 +12,29 @@ hypotheses and uses only the standard axioms.
 
 Since fork PR #495 (main b006a42a8) it fills an input inside the restricted converse,
 `ZInQ.Manuscript.SelmerTwoPower.RestrictedConverseGenuine` (the manuscript's Theorem 5.3), which
-`ZInQ.OneProof.frozenTarget` takes as the hypothesis `hRC`. The restricted converse is proved from
-printed inputs in successive editions of one headline theorem; edition FR
-(`ZInQKernel/Contrib/OneProof/Ms78Final/FitN6EREFR.lean`) is edition F with this theorem filled in
-twice: `ramseyAlgebraicModel_proved` fills the binder `hR` of edition F's headline, and
-`GenusLeaves77NBFR.toNBF` fills the genus-leaf field `shimuraEmbeddings`. Its headline
+`ZInQ.OneProof.frozenTarget` takes as the hypothesis `hRC`. Successive editions of one headline
+theorem derive the restricted converse from printed inputs and from manuscript, interface and data
+inputs; edition FR (`ZInQKernel/Contrib/OneProof/Ms78Final/FitN6EREFR.lean`) is edition F with this
+theorem filled in twice: `ramseyAlgebraicModel_proved` fills the binder `hR` of edition F's
+headline, and `GenusLeaves77NBFR.toNBF` fills the genus-leaf field `shimuraEmbeddings`. Its headline
 `restrictedConverseGenuine_of_leavesMS78N6QEREFR` has 23 binders where edition F's has 24, and its
 genus leaves have 8 fields where edition F's have 9. So the restricted converse loses its `hR`
-input, but `frozenTarget` still takes `hRC` as a single hypothesis, and its count of open
-hypotheses is unchanged.
+input, but `frozenTarget` still takes `hRC` as a single hypothesis, and its count of open hypotheses
+is unchanged.
+
+At dee29f9ae the restricted converse's record (`docs/research/hrc-one-level-ratings.md`) says that
+this reduction is not yet valid at the manuscript's instance. Up to edition FRU the manuscript leaf
+`clrIn` could not be met at a base datum with a final family of the kind the record describes, so
+the headline proved nothing there; this is proved in Lean
+(`ZInQ.Contrib.OneProof.GuardUnused.not_clearingInputsE3`), and the manuscript's own families with
+b ≥ 3 are of that kind. Edition FRUG, which the later editions S8 and PA keep, widens the leaf's
+source guard and so removes that obstruction, but that the widened leaf can be met is not yet
+established. A design review in the record indicates that, as typed, a clearing source alone cannot
+establish it: the headline chooses its corrected coordinate separately at each address, where the
+manuscript defines it once as a family element. A later edition that defines the coordinate as the
+manuscript does is planned; that the widened leaf can then be met, its budget and transport
+condition included, is not yet established. Shimura's theorem is proved outright and depends on none
+of this.
 
 ## The proof
 

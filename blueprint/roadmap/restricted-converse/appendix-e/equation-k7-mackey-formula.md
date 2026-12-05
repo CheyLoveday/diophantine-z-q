@@ -22,8 +22,12 @@ application to Kato's classes is not formalized.
 restriction to $V$ splits, term by term, into the sum over the double cosets; the identity holds on
 inhomogeneous cochains and so on cohomology.
 
-In the Lean proof of Theorem 5.3 this theorem is not used: the transfer argument lives inside the
-step `AppEFromKato` described in [the overview](README.md).
+In the Lean proof of Theorem 5.3 this theorem is not used.
+
+## Lean
+
+In the Lean proof of Theorem 5.3 the transfer argument lives inside the step `AppEFromKato` described
+in [the overview](README.md).
 
 ## Depends on
 

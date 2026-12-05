@@ -2,8 +2,11 @@
 
 ## Status
 
-`ZInQ.Manuscript.PoleS12.BCDTThmA`, formerly the main row's leaf hB (`ZInQ.OneProof.frozenTarget`
-no longer takes hB), follows from the printed statement:
+All declarations of this directory are in the namespace `ZInQ.Contrib.RC53Assist.BCDTPrint`;
+`All.lean` imports its six modules.
+
+`ZInQ.Manuscript.PoleS12.BCDTThmA`, formerly the main row's leaf hB (at f8285faa2,
+`ZInQ.OneProof.frozenTarget` takes neither hB nor the print), follows from the printed statement:
 
 ```lean
 theorem bcdtThmA_of_printed (hB : BCDTThmAPrinted) : ZInQ.Manuscript.PoleS12.BCDTThmA
@@ -13,8 +16,49 @@ theorem bcdtThmA_of_printed (hB : BCDTThmAPrinted) : ZInQ.Manuscript.PoleS12.BCD
 condition (2) of the Introduction, over Mathlib's cusp forms on `Γ₁(N)` and the vendored Hecke
 operators, with one deliberate weakening: the level is an unspecified positive integer rather
 than the conductor `N(E)` (the library has no conductor of an elliptic curve). The passage
-`Γ₁(N) → Γ₀(N)` (trivial nebentypus) that made `BCDTThmA` a GLUE row is proved. Every
+`Γ₁(N) → Γ₀(N)` (trivial nebentypus), the step from the print to `BCDTThmA`, is proved. Every
 declaration depends only on `propext`, `Classical.choice` and `Quot.sound`.
+
+## Chain status
+
+The chain took the print twice: first in place of the leaf hB, through `bcdtThmA_of_printed`,
+until the forward-rank step replaced the root arguments hB and hK by the rank-one line of
+Silverman (`hRank`); then through the rank rows (`Contrib/OneProof/HRankV1/`), which replaced
+`hRank` and took the print as the root argument `bcdtThmAPrinted` of
+`ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows`
+(`Contrib/OneProof/HRankV1/Assembly.lean`), in the restatement
+`ZInQ.Manuscript.PoleS12.HRankTwist.BCDT.BCDTThmAPrinted`
+(`Contrib/OneProof/HRankTwist/BCDTPrint.lean`: copies of `IsBCDTEigenform`, `cuspLSeries`,
+`Condition2At` and `BCDTThmAPrinted` from `Statement.lean`, with identical bodies).
+`HRankV1.newformOfBCDT_holds` (`Contrib/OneProof/HRankV1/NewformOfBCDT.lean`) reads it through
+`HRankV1.newformOfBCDT_of_printed`, which takes this directory's `BCDTThmAPrinted` and uses
+`coeff_eq_of_eq_cuspLSeries` and `mem_cuspFormCharSpace_one_of_eigen`. Commit 0674ca289 replaced
+that root argument by `es24` (`ZInQ.Manuscript.PoleS12.HRankV1.ES24`: a newform of weight 2,
+level 24 and trivial character with the coefficients of `E₁ = curve 1` at every `n > 0`,
+Ligozat's Theorem 2.2.3).
+
+At f8285faa2 this directory is not on the route of `ZInQ.OneProof.frozenTarget`
+(`ZInQKernel/OneProof/Main.lean`), which takes the H bundles `HDec.HSyn.OpenResearchLeaves90`,
+`HDec.HSyn.OpenTextbookLeaves18` and `HDec.HSyn.OpenAddedLeaves31` and the root arguments
+`hRC : ZInQ.Manuscript.SelmerTwoPower.RestrictedConverseGenuine`,
+`hCT : ZInQ.Manuscript.SelmerTwoPower.CasselsIVThm11Elliptic`,
+`es24 : ZInQ.Manuscript.PoleS12.HRankV1.ES24`,
+`gzThm73NonTorsionAtLevel : ZInQ.Manuscript.PoleS12.HRankTwist.GZThm73NonTorsionAtLevel` and
+`atkinLiTwistNewform : ZInQ.Manuscript.PoleS12.HRankV1.RouteC.AtkinLiTwistNewform`.
+`HDec.HSyn.sixContactMin_of_open112` (`OneProof/H/TailZ119.lean`, the newest generation) gives
+`ZInQ.SixContactMin`, and `ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV_cplus`
+(`Contrib/OneProof/HRankV1/RouteC/FoldCplus.lean`) gives pole completeness from `es24`,
+`gzThm73NonTorsionAtLevel`, `atkinLiTwistNewform`, `hRC` and `hCT`. The newform of each curve
+`E_ℓ` comes from `es24` and Atkin–Li's twist row (`HRankV1.allNNewformOfCurves_of_atkinLi`), not
+from Theorem A. At f8285faa2 no theorem on this route reads a declaration of this directory (a
+check of the route's sources and import closures, not a kernel dependency print); only imports
+remain. `Main.lean` imports `BCDTPrint.Descent` directly; its imports `HRankV1.Assembly`,
+`CasselsIV.RowsFold`, `HRankV1.RouteC.Fold` and `HRankV1.RouteC.FoldCplus` reach the directory
+only through `HRankV1/NewformOfBCDT.lean` (`FoldCplus.lean` through `CasselsIV/RowsFold.lean`,
+which imports `HRankV1/Assembly.lean`, which imports `NewformOfBCDT.lean`). The theorems in these
+modules that take a print are off the route: `HRankV1.newformOfBCDT_of_printed` (this
+directory's `BCDTThmAPrinted`), `HRankV1.newformOfBCDT_holds`, `HRankV1.poleCompleteness_of_rows`
+and `HRankV1.poleCompleteness_of_rows_casselsIV` (the restatement).
 
 ## The print
 
@@ -85,9 +129,10 @@ For `level = N(E)` the last is the printed statement word for word; it implies
   uniqueness of Dirichlet coefficients; no growth bound for `a_n(E)` is assumed).
 * `diamondOpCuspNat_eq_self_of_good`: at a prime of good reduction, a `T_p`-eigenvector with the
   coefficients of `E` is fixed by `⟨p⟩`. The Hecke coefficient formula
-  `a_m(T_p f) = a_{pm}(f) + p a_{m/p}(⟨p⟩ f)` (Diamond–Shurman, Prop. 5.3.1; proved in the
-  vendored library for every cusp form on `Γ₁(N)`, with no nebentypus) is compared with the
-  good-prime recurrence `a_{pm}(E) = a_p(E) a_m(E) − p a_{m/p}(E)` of the Euler product.
+  `a_m(T_p f) = a_{pm}(f) + p a_{m/p}(⟨p⟩ f)` in weight 2 (Diamond–Shurman, Prop. 5.3.1, with
+  `p^{k−1}` in weight `k`; proved in the vendored library for every cusp form on `Γ₁(N)`, with no
+  nebentypus) is compared with the good-prime recurrence `a_{pm}(E) = a_p(E) a_m(E) − p a_{m/p}(E)`
+  of the Euler product.
 * `diamondOpCusp_eq_self_of_eigen`: by Dirichlet's theorem (Mathlib,
   `Nat.forall_exists_prime_gt_and_eq_mod`) every unit modulo `N` is the class of a prime of good
   reduction prime to `N`; so every diamond operator fixes `f`, i.e. the nebentypus is trivial.
@@ -113,15 +158,23 @@ For `level = N(E)` the last is the printed statement word for word; it implies
   `not_isBCDTEigenform_zero`; the discriminant is an eigenform of weight 12 and level 1
   (`isBCDTEigenform_discriminant`, `isPrintedEigenform_discriminant`).
 
-## Consumers (`Cite.lean`)
+## Citations (`Cite.lean`)
 
-* `kolyvaginRankOne_of_bcdtPrinted`: `PoleS12.kolyvaginRankOne_of_printed` with the print.
+* `kolyvaginRankOne_of_bcdtPrinted`: `PoleS12.kolyvaginRankOne_of_printed` with the print; it
+  also takes Kolyvagin's Theorem 1 (`hK : ZInQ.Manuscript.PoleS12.KolyvaginThm1`).
 * `modularNewform_of_bcdtPrinted`: `PrintsAnalytic.modularNewform_of_printed`, unchanged, with
-  the print in place of `PoleS12.BCDTThmA`.
+  the print in place of `PoleS12.BCDTThmA`; it also takes the four printed corollaries
+  `Shimura1973ConjugateEigenforms`, `Carayol1986RationalNewformEulerFactors`,
+  `Faltings1983EulerFactorRigidityQ` (namespace `ZInQ.Contrib.RC53Assist.NewformGlueG0.Descent`)
+  and `Li1975StrongMultiplicityOneWeightTwo` (namespace `ZInQ.Contrib.RC53Assist.NewformGlueG0`).
+
+Outside the directory, `Contrib/OneProof/HRankV1/NewformOfBCDT.lean` (see Chain status) and
+`Contrib/OneProof/RC/ClassicalEulerFactors/Combined.lean` (through `bcdtThmA_of_printed`) also
+use its declarations.
 
 ## What remains
 
 * The print itself, `BCDTThmAPrinted`, is the only input (a proposition, not an axiom).
 * The level of the print is the conductor `N(E)`. It is not formalized: the library has no
   conductor of an elliptic curve. `BCDTThmAPrintedAtLevel` takes the level as a parameter, so a
-  future conductor makes the statement literal without changing the proof.
+  conductor in the library would make the statement literal without changing the proof.

@@ -86,17 +86,20 @@ and declare no `axiom`.
 
 ## How the chain uses it
 
-Two modules outside the directory import it: `ZInQKernel/Contrib/OneProof/R5fpCountLe.lean`
-(imports `Bound`) and `ZInQKernel/Contrib/OneProof/GR512Bridge.lean` (imports `Order`).
+At 583a46e94, two modules of the `ZInQKernel` library outside the directory import it:
+`ZInQKernel/Contrib/OneProof/R5fpCountLe.lean` (imports `Bound`) and
+`ZInQKernel/Contrib/OneProof/GR512Bridge.lean` (imports `Order`).
 
 * `R5fpCountLe.lean`: its `EichlerBound.eichlerOptEmbBound6` restates `conjRel_card_le`, and
   `EichlerBound.r5fpCountLe_proof` proves `GR56.R5fpCountLe` from it and `GR56.card_cmSet_le`
   (`#CM(R) ≤ #(Emb(R, 𝒪)/𝒪^×)` when the right side is finite, in
   `ZInQKernel/Contrib/OneProof/GR56Lattice.lean`), taking
   `BPAnalytic.Uniformization.UniformizationLeafAll`, `ZInQ.HomLattice.GAGAMorphism` and
-  `AvSplit.MumfordTorsionAlgClosed` as hypotheses (the bundle fields `uniformizationLeafAll`,
-  `gagaMorphism`, `mumfordTorsionAlgClosed`). `ZInQKernel/Contrib/OneProof/R5fpCountLeHF.lean`
-  imports it, supplies `uniformizationLeafAll_proof` in `EichlerBound.r5fpCountLe_of_two`, and
+  `AvSplit.MumfordTorsionAlgClosed` as hypotheses (the fields `uniformizationLeafAll`,
+  `gagaMorphism` and `mumfordTorsionAlgClosed` of older textbook bundles, for example
+  `HDec.HSyn.OpenTextbookLeaves10` in `ZInQKernel/OneProof/H/TailZ11.lean`).
+  `ZInQKernel/Contrib/OneProof/R5fpCountLeHF.lean` imports it, supplies
+  `uniformizationLeafAll_proof` in `EichlerBound.r5fpCountLe_of_two`, and
   gives readers of the count that take `GR56.R5fpCountLe`
   (`HDec.FS5NoCM.fibreComTrivialFull_of_leaves_hf'_le` and
   `HDec.FS5NoCM.fibreComTrivialFull_of_leaves_hf''_le`).
@@ -109,21 +112,27 @@ Two modules outside the directory import it: `ZInQKernel/Contrib/OneProof/R5fpCo
   textbook fields: `HDec.HSyn.openTextbookLeaves16_of_OpenTextbookLeaves17` fills them with
   `ZInQ.Contrib.CloudB3W16Torsion.mumfordTorsionAlgClosed_proof` and
   `ZInQ.Contrib.OneProof.GAGAMorphism.gagaMorphism_proof`.
-* At 37abc100c, the proof of `ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`)
-  applies `HDec.HSyn.sixContactMin_of_open111` (`TailZ118`). Its proof term passes through
-  `HDec.HSyn.sixContactMin_of_open110_vk_h`
-  (`ZInQKernel/Contrib/OneProof/ModuliHolReroute/Chain1.lean`) down to
-  `HDec.HSyn.sixContactMin_of_open82_nos_ds_vp_cmj_vk`
-  (`ZInQKernel/Contrib/OneProof/VonKanelReroute/Chain7.lean`), which applies
+* At 583a46e94, the proof of `ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`)
+  applies `HDec.HSyn.sixContactMin_of_open112` (`TailZ119`) for `ZInQ.SixContactMin`, and
+  `ZInQ.Manuscript.PoleS12.HRankV1.poleCompleteness_of_rows_casselsIV_cplus` of the binders
+  `es24`, `gzThm73NonTorsionAtLevel`, `atkinLiTwistNewform`, `hRC` and `hCT` for pole
+  completeness. The proof term of `sixContactMin_of_open112` passes through the copy chain
+  `ZInQKernel/OneProof/H/AbProjChain.lean` (`HDec.HSyn.sixContactMin_of_open110_vk_h_ab` down to
+  `HDec.HSyn.sixContactMin_of_open104_cmj_vk_ab`), which hands over to
+  `HDec.HSyn.sixContactMin_of_open101_cmj_vk`
+  (`ZInQKernel/Contrib/OneProof/VonKanelReroute/Chain7.lean`) and from there down to
+  `HDec.HSyn.sixContactMin_of_open82_nos_ds_vp_cmj_vk` (same file), which applies
   `HDec.HSyn.GR9.openResearchLeaves36EBCFSFU_y3x6_of_54SFU_y3x6_nos_ds_vk`
   (`ZInQKernel/Contrib/OneProof/VonKanelReroute/Chain4.lean`). That theorem sets the field
   `gonzalezRotgerProp56X6` to `EichlerBound.r5fpCountLe_of_two` applied to the `gagaMorphism` and
   `mumfordTorsionAlgClosed` fields of `openTextbookLeaves16_of_OpenTextbookLeaves17`, that is, to
   the two proofs above. The docstring of `sixContactMin_of_open82_nos_ds_vp_cmj_vk` says its
-  CM-branch route reads no González–Rotger statement. At 37abc100c none of the hypotheses of
+  CM-branch route reads no González–Rotger statement. At 583a46e94 none of the hypotheses of
   `r5fpCountLe_proof` is a hypothesis of `frozenTarget`: they are not fields of
-  `HDec.HSyn.OpenResearchLeaves89`, `HDec.HSyn.OpenTextbookLeaves18` (which has no fields) or
-  `HDec.HSyn.OpenAddedLeaves31`, and `docs/one-proof/OPEN.md` does not list them.
+  `HDec.HSyn.OpenResearchLeaves90`, `HDec.HSyn.OpenTextbookLeaves18` (which has no fields) or
+  `HDec.HSyn.OpenAddedLeaves31`, nor among the binders `hRC`, `hCT`, `es24`,
+  `gzThm73NonTorsionAtLevel` and `atkinLiTwistNewform`, and `docs/one-proof/OPEN.md` does not list
+  them.
 * `GR512Bridge.lean` imports `Order` and no other module of this directory: its
   `GR512Bridge.N1.O_maximal` (`LeafQM.O` is a maximal order of `B`) uses `nrd` and `trd`.
 
@@ -133,8 +142,8 @@ Two modules outside the directory import it: `ZInQKernel/Contrib/OneProof/R5fpCo
   intermediate results also take a `QBasis R`, which `exists_qbasis` supplies. No leaf or named
   Prop enters.
 * Only the inequality is proved. Eichler's equality
-  `#(Emb(R, 𝒪)/𝒪^×) = h(R) · ∏_{p ∣ 6} (1 − (k/p))`, the Prop `GRCountX6.EichlerOptEmbCount6`, is
-  neither proved nor used here.
+  `#(Emb(R, 𝒪)/𝒪^×) = h(R) · ∏_{p ∣ 6} (1 − (k/p))`, the Prop `GRCountX6.EichlerOptEmbCount6`
+  (stated for totally complex `k`), is neither proved nor used here.
 * Readings of the definitions: `conductor R` (`LeafQM.AV.conductor`) is the additive index
   `[𝒪_k : R]`, `0` if infinite; `b(k)` is `inertCount6 k`, defined by `p𝒪_k` prime for `p = 2, 3`.
   The docstring of `inertCount6` (`ZInQKernel/HDecomp/QM/Leaves.lean`) identifies it with

@@ -27,22 +27,45 @@ of `ProjectiveFEC`; it does not use `y3FullThreeRepZ30_of_printed_buzzard22` or 
 of `Chain.lean` from `quotientDataOfLeaves_z30` on, all of which take `ProjectiveFEC`. See
 `../SmoothNormal/README.md` and `../BuzzardXDV15/README.md`.
 
-At b9d94c034 the route of `ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`) runs from
+At b9d94c034 the route of `ZInQ.OneProof.frozenTarget` (`ZInQKernel/OneProof/Main.lean`) ran from
 `HDec.HSyn.sixContactMin_of_open111` (`ZInQKernel/OneProof/H/TailZ118.lean`) through
 `../ModuliHolReroute/Chain1.lean` to
 `HDec.HSyn.openResearchLeaves80_of_OpenResearchLeaves83_cmj_vk` (`../VonKanelReroute/Chain7.lean`),
 which fills the field `y3FullThreeRepZ30` of `HDec.HSyn.OpenResearchLeaves80CMJ_vk`, a rerouted
 variant of `OpenResearchLeaves80` with the same `y3FullThreeRepZ30` field, with
 `SmoothNormal.y3FullThreeRepZ30_of_printed_raynaud`. So on that route
-the chain uses `serreRigidityFibreZ30_of_printed` and `hfix_z30` from this directory, and
+the chain used `serreRigidityFibreZ30_of_printed` and `hfix_z30` from this directory, and
 `TailZ110`'s filler `y3FullThreeRepZ30_of_printed_xdv15` is off it.
 
-Outside the directory, `../RowsEga1757Bz22/BuzzardLemma22.lean` imports `Leaves.lean`, and
-`../BuzzardXDV15.lean` and `../SmoothNormal/ChainFSA.lean` import the umbrella
+At 9b5a86056 that route is replaced. `ZInQKernel/OneProof/H/TailZ119.lean` removed the fields
+`egaIV1757SmoothNormal` and `raynaudLNM119Normal` with no new field, and `frozenTarget` gets
+`ZInQ.SixContactMin` from `HDec.HSyn.sixContactMin_of_open112 r t l` (`TailZ119.lean`); its bundle
+`HDec.HSyn.OpenResearchLeaves90` is the type of the hypothesis `r`. The copy chain
+`ZInQKernel/OneProof/H/AbProjChain.lean` carries the route through `_ab` copies of the bundles and
+theorems of `../ModuliHolReroute/Chain1.lean` and `../VonKanelReroute/Chain7.lean` to
+`HDec.HSyn.openResearchLeaves80_of_OpenResearchLeaves83_cmj_vk_ab`, which fills the field
+`y3FullThreeRepZ30` of `OpenResearchLeaves80CMJ_vk` with
+`Y3Buzzard.AbProj.y3FullThreeRepZ30_of_printed_abproj_final` (`../AbelianProjective/Assembly.lean`)
+in place of `SmoothNormal.y3FullThreeRepZ30_of_printed_raynaud`, which is off the route. That
+theorem takes `XDV15.BuzzardXDV15Lit`, `MilneProp207 3`, `MilneRem84`, `BuzzardLemma22Full5`,
+`MilneThm125Pts`, `ZeroPreservingIsHomLN` and `MilneProp207 5`, and applies
+`Y3Buzzard.AbProj.y3FullThreeRepZ30_of_printed_abproj` (`../AbelianProjective/Interfaces.lean`),
+which applies `y3FullThreeRepZ30_of_printed_xdv15_fsa` (`../SmoothNormal/ChainFSA.lean`) with the
+finite-sets-in-affines hypothesis built from the eight interface statements of
+`../AbelianProjective/`. So at 9b5a86056 the chain uses `serreRigidityFibreZ30_of_printed`
+(umbrella) and `hfix_z30` (`Chain.lean`) from this directory: `ChainFSA.lean` imports the umbrella
+and applies them in `y3FullThreeRepZ30_of_printed_buzzard22_fsa` and
+`quotientDataOfLeaves_z30_fsa`. `y3FullThreeRepZ30_of_printed_buzzard22` and the declarations of
+`Chain.lean` from `quotientDataOfLeaves_z30` on stay off the route.
+
+At 9b5a86056, outside the directory, `../RowsEga1757Bz22/BuzzardLemma22.lean` imports
+`Leaves.lean`, and `../BuzzardXDV15.lean` and `../SmoothNormal/ChainFSA.lean` import the umbrella
 `../SerreRigidityZ30.lean`; no module under `ZInQKernel/OneProof/` imports `ThreeAdic.lean`,
 `Leaves.lean`, `Rigidity.lean`, `Chain.lean` or the umbrella directly (`TailZ110` imports
-`../BuzzardXDV15.lean`, and `TailZ111` imports `../SmoothNormal/Raynaud.lean`, which reaches the
-umbrella through `Projective.lean` and `ChainFSA.lean`).
+`../BuzzardXDV15.lean`; `TailZ111` imports `../SmoothNormal/Raynaud.lean`, which reaches the
+umbrella through `Projective.lean` and `ChainFSA.lean`; `TailZ119` and `H/AbProjChain.lean` import
+`../AbelianProjective/Assembly.lean`, which reaches `Raynaud.lean` through the modules of
+`../AbelianProjective/` that import it, among them `Interfaces.lean`).
 
 ## Main results
 
@@ -128,14 +151,16 @@ take these named hypotheses:
   (`../Y3FullThreeRepZ30/PacketOfLeaves.lean`) and supplied in `y3Packet_of_parts_z30`.
 
 At b9d94c034 the bundle `HDec.HSyn.OpenResearchLeaves89` (`ZInQKernel/OneProof/H/TailZ118.lean`),
-the type of the hypothesis `r` of `frozenTarget`, has the fields `buzzardLemma22Full5`,
+then the type of the hypothesis `r` of `frozenTarget`, had the fields `buzzardLemma22Full5`,
 `milneThm125Pts`, `milneTorsionCount : MilneRem84` and
-`milneZeroPreservingHomLN : ZeroPreservingIsHomLN`, and `docs/one-proof/OPEN.md` lists all four;
-no generation from `TailZ111` to `TailZ118` removes any of them. `ThreeAdicStmt` is not a field:
-`threeAdicStmt_holds` supplies it. `../RowsEga1757Bz22/BuzzardLemma22.lean` derives
-`BuzzardLemma22Full5` from `XDV15.BuzzardXDV15Lit`, `MilneProp207 5` and `MilneRem84`
-(`buzzardLemma22Full5_of_xdv15`); at b9d94c034 only `ZInQKernel/Contrib/AllContrib.lean` imports
-that module, and nothing under `ZInQKernel/OneProof/` does.
+`milneZeroPreservingHomLN : ZeroPreservingIsHomLN`. At 9b5a86056 the bundle
+`HDec.HSyn.OpenResearchLeaves90` (`ZInQKernel/OneProof/H/TailZ119.lean`), the type of `r`, has the
+same four fields, and `docs/one-proof/OPEN.md` lists all four; no generation from `TailZ111` to
+`TailZ119` removes any of them. `ThreeAdicStmt` is not a field: `threeAdicStmt_holds` supplies it.
+`../RowsEga1757Bz22/BuzzardLemma22.lean` derives `BuzzardLemma22Full5` from
+`XDV15.BuzzardXDV15Lit`, `MilneProp207 5` and `MilneRem84` (`buzzardLemma22Full5_of_xdv15`); at
+9b5a86056, among the modules under `ZInQKernel/`, only `ZInQKernel/Contrib/AllContrib.lean`
+imports that module, and nothing under `ZInQKernel/OneProof/` does.
 
 Research notes: `docs/research/y3-adversarial-readings.md`, section 8 (units U9 and U10), reads
 the two leaves of `Leaves.lean` against page images of Buzzard's preprint and Milne's text.
