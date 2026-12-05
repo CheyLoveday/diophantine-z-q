@@ -1,0 +1,10 @@
+(1) roots: 22 constants of ZInQKernel.Contrib.TorsionDensity.Bridges
+(1) bridge walk: 60577 constants, 2 held stops: AlgebraicGeometry.GrpObj.isSeparated_hom [ZInQKernel.Contrib.CloudW07JacobiansCurves.Jacobian.AlgebraicGeometry.Group.Separated]; IsRegularLocalRing.isDomain_of_spanFinrank_eq [ZInQKernel.Contrib.CloudW07JacobiansCurves.Jacobian.RingTheory.RegularLocalRing.Domain]; watch hits: AlgebraicGeometry.GrpObj.isSeparated_hom [ZInQKernel.Contrib.CloudW07JacobiansCurves.Jacobian.AlgebraicGeometry.Group.Separated]
+(2) frozenTarget walk: 341410 constants, 793 held stops, watch hits: AlgebraicGeometry.GrpObj.isSeparated_hom [ZInQKernel.Contrib.CloudW07JacobiansCurves.Jacobian.AlgebraicGeometry.Group.Separated]
+(3) held delta: 0 ; watch delta: 0 
+(4) axioms of the 14 theorems: [Quot.sound, Classical.choice, propext]
+(5) instances declared: 0 []
+(6) D: 34 constants in 2 modules:
+  ZInQKernel.Contrib.TorsionDensity.Bridges: 27
+  ZInQKernel.Contrib.TorsionDensity.Vendor.AnthropicFLT.Definitions.Def_GoodReductionJacobian_RelativeGroupLawAlgPointsV2: 7
+(6) Prop-valued definitions in D: 0 []
