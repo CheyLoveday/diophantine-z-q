@@ -10,7 +10,7 @@ web access (`docs/research/locators.md`) read some of them, as marked; the other
 
 ## The decomposition
 
-The minimal height hypothesis is proved from the twenty-three statements of the chapter in the
+The minimal height hypothesis is proved from the twenty-two statements of the chapter in the
 project's assembly of the proof of the manuscript's Theorem 4.1; the trust assessment of that proof
 is the project-authored note `docs/research/h-trust.md`.
 
@@ -109,14 +109,6 @@ are unverified.
 J. S. Milne, *Abelian varieties*, in G. Cornell and J. H. Silverman (eds.), *Arithmetic Geometry*,
 Springer (1986), Corollary 2.4, Remark 8.4 and Theorem 12.5, read in the author's retyped edition
 (pp. 3, 14 and 21 there). The pages of the 1986 printing are unverified.
-
-## Milne Cor 20.2(a)
-
-J. S. Milne, *Abelian varieties*, in G. Cornell and J. H. Silverman (eds.), *Arithmetic Geometry*,
-Springer (1986), Corollary 20.2(a) and Proposition 20.1, read in the author's retyped edition (p. 43
-there); K.-W. Lan, *Arithmetic compactifications of PEL-type Shimura varieties*, Harvard thesis
-(2008), Corollary 1.3.1.6. The pages of the 1986 printing are unverified, and Mumford's corollary
-was not read.
 
 ## Voight 43.6.14
 
