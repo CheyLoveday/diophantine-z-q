@@ -709,7 +709,7 @@ ZInQ.Manuscript.PoleS12.HRankV1.RouteC.AtkinLiTwistNewform
 | fowlerProp27PrintCanonical: proved (ZInQ.ImagQuadClassNumber.fowlerProp27PrintCanonical_proof, from the class-number bound of cln-imq-2k and Tau Ceti ray class groups) | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/470 |
 | milneTorsionCount, milneProp207At3, milneProp207At5: proved (Y3Buzzard.Rem84.milneRem84_proof; Y3Buzzard.Prop207.milneProp207_three, milneProp207_five) | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/511 |
 | milneZeroPreservingHomLN: proved (Y3Buzzard.ZeroPreservingLN.zeroPreservingIsHomLN_proof) | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/523 |
-| milneThm125Pts: proved (ZInQ.Contrib.TorsionDensity.milneThm125Pts_proof) | proof | project | yes | #PR-THM125-FOLD |
+| milneThm125Pts: proved (ZInQ.Contrib.TorsionDensity.milneThm125Pts_proof) | proof | project | yes | https://github.com/Deicyde/diophantine-z-q/pull/532 |
 
 
-<!-- render stamp: claims-free 5f9cb75ac43a0e8b, output d335e4c9849635ea -->
+<!-- render stamp: claims-free 3e20a245db4ca738, output 7f982f131061a902 -->
