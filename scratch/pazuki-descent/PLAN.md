@@ -4,6 +4,8 @@
 
 The [8 December interface-first draft](interface-first/README.md) gives a second route for the normalized class, with a source review and prepared worker checks.
 
+The [odProof focused-check inputs](focused-checks/README.md) bind the algebra and geometry selections for that route, with typed consumers and theorem-specific axiom checks.
+
 **The first theorem to attempt recovers the given symmetric line-bundle class.** Fix a number field $K$, an abelian variety $A/K$, an embedding $\sigma:K\hookrightarrow\mathbb C$, and a symmetric class $L$ on $A_\sigma$. Under the two Picard hypotheses used by the fork, construct one finite extension $E/K$, an embedding $e:E\hookrightarrow\mathbb C$ extending $\sigma$, and a symmetric class $M$ on $A_E$ such that $\pi_e^*M=L$. Here $\pi_e$ is the projection in the archived consumer. The eventual arithmetic theorem also asks for ampleness and one-dimensional global sections when $L$ has those properties. It ranges over abelian varieties of every dimension. The height application uses dimension two. [Arithmetic consumer][consumer] · [Definition of symmetric principal][principal]
 
 ## What the existing proof supplies

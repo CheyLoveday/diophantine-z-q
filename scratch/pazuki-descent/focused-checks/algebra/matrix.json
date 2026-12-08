@@ -1,0 +1,27 @@
+{
+  "checks": [
+    {
+      "id": "build-matrix",
+      "requires": [],
+      "module": "MatrixIdempotentRigidity"
+    },
+    {
+      "id": "matrix",
+      "requires": [
+        "build-matrix"
+      ],
+      "scratch": "scratch/Wave1Matrix.lean",
+      "sha256": "89983f9f10df17a34ab3eb53a7b9039436bb2889c11cda439d69f753f6e5740d",
+      "axioms": {
+        "ZInQ.PazukiGlobalRigidity.idempotent_eq_zero_of_map_eq_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "type_witnesses": {
+        "ZInQ.PazukiGlobalRigidity.idempotent_eq_zero_of_map_eq_zero": "PazukiFocused.matrix"
+      }
+    }
+  ]
+}

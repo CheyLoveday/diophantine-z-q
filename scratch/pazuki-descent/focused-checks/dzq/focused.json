@@ -1,0 +1,131 @@
+{
+  "checks": [
+    {
+      "id": "build-overlap",
+      "requires": [],
+      "module": "ZInQKernel.Contrib.OneProof.PazukiGlobalDescent.DoublingOverlap"
+    },
+    {
+      "id": "overlap",
+      "requires": [
+        "build-overlap"
+      ],
+      "scratch": "scratch/Wave3Overlap.lean",
+      "sha256": "ecf5e9b5da0e25c6e74ff9f2c1972c06640ae1ebb02bd24ee53ec0faff557987",
+      "axioms": {
+        "ZInQ.PazukiGlobalDescent.overlap_isPullback_scheme": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ZInQ.PazukiGlobalDescent.swap_first": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ZInQ.PazukiGlobalDescent.swap_second": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ZInQ.PazukiGlobalDescent.swap_toKernelParameter": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "type_witnesses": {
+        "ZInQ.PazukiGlobalDescent.overlap_isPullback_scheme": "PazukiFocused.overlap_pullback",
+        "ZInQ.PazukiGlobalDescent.swap_first": "PazukiFocused.swap_first_leg",
+        "ZInQ.PazukiGlobalDescent.swap_second": "PazukiFocused.swap_second_leg",
+        "ZInQ.PazukiGlobalDescent.swap_toKernelParameter": "PazukiFocused.swap_kernel_parameter"
+      }
+    },
+    {
+      "id": "build-overlap-functions",
+      "requires": [
+        "overlap"
+      ],
+      "module": "ZInQKernel.Contrib.OneProof.PazukiGlobalDescent.OverlapFunctions"
+    },
+    {
+      "id": "build-cocycle",
+      "requires": [],
+      "module": "ZInQKernel.Contrib.OneProof.PazukiGlobalDescent.Cocycle"
+    },
+    {
+      "id": "cocycle",
+      "requires": [
+        "build-overlap-functions",
+        "build-cocycle"
+      ],
+      "scratch": "scratch/Wave4Cocycle.lean",
+      "sha256": "23a3449eeb1cdfa0b54f84a96c44aeae6399bfca738cf7e5c7d86cf988eb41be",
+      "axioms": {
+        "ZInQ.PazukiGlobalDescent.overlapFunctions_specialize": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ZInQ.PazukiGlobalDescent.value_square_of_swap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ZInQ.PazukiGlobalDescent.specialized_value_eq_one": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "type_witnesses": {
+        "ZInQ.PazukiGlobalDescent.overlapFunctions_specialize": "PazukiFocused.overlap_specialization",
+        "ZInQ.PazukiGlobalDescent.value_square_of_swap": "PazukiFocused.swap_sign",
+        "ZInQ.PazukiGlobalDescent.specialized_value_eq_one": "PazukiFocused.restricted_ratio"
+      }
+    },
+    {
+      "id": "build-descent",
+      "requires": [
+        "cocycle"
+      ],
+      "module": "ZInQKernel.Contrib.OneProof.PazukiGlobalDescent"
+    },
+    {
+      "id": "descent",
+      "requires": [
+        "build-descent"
+      ],
+      "scratch": "scratch/Wave5Descent.lean",
+      "sha256": "5e8f6939817b5c8f8d09436200ea574294ee5040b20d7576df6f06107d00543b",
+      "axioms": {
+        "ZInQ.PazukiGlobalDescent.descend_trivialization": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ZInQ.PazukiGlobalDescent.normalized_class_eq_one": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ZInQ.PazukiGlobalDescent.recover_class_on_field_fiber": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ZInQ.PazukiGlobalDescent.specialClass_symmetric": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "type_witnesses": {
+        "ZInQ.PazukiGlobalDescent.descend_trivialization": "PazukiFocused.chosen_trivialization",
+        "ZInQ.PazukiGlobalDescent.normalized_class_eq_one": "PazukiFocused.normalized_class",
+        "ZInQ.PazukiGlobalDescent.recover_class_on_field_fiber": "PazukiFocused.original_field_fibre",
+        "ZInQ.PazukiGlobalDescent.specialClass_symmetric": "PazukiFocused.symmetric_special_class"
+      }
+    }
+  ]
+}

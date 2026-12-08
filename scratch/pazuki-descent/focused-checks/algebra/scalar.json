@@ -1,0 +1,33 @@
+{
+  "checks": [
+    {
+      "id": "build-scalar",
+      "requires": [],
+      "module": "ZInQKernel.Contrib.OneProof.PazukiGlobalDescent.ScalarRigidity"
+    },
+    {
+      "id": "scalar",
+      "requires": [
+        "build-scalar"
+      ],
+      "scratch": "scratch/Wave2Scalar.lean",
+      "sha256": "b70c1d1031fea86e3af87ddebfab418e482c9b3d1642ee0e56edd4088150cd5e",
+      "axioms": {
+        "ZInQ.PazukiGlobalDescent.tensor_idempotent_eq_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ZInQ.PazukiGlobalDescent.tensor_sign_eq_one": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "type_witnesses": {
+        "ZInQ.PazukiGlobalDescent.tensor_idempotent_eq_zero": "PazukiFocused.tensor_idempotent",
+        "ZInQ.PazukiGlobalDescent.tensor_sign_eq_one": "PazukiFocused.tensor_sign"
+      }
+    }
+  ]
+}
