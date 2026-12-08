@@ -1,0 +1,27 @@
+{
+  "scalar": {
+    "algebra": "F3[t] tensor (F3 x F3 x F3[u]/(u^2+1))",
+    "polynomials": 6561,
+    "degree_at_most": 1,
+    "square_one": 8,
+    "square_one_with_each_identity_specialization": [
+      1,
+      1,
+      1
+    ]
+  },
+  "overlaps": [
+    {
+      "group_order": 6,
+      "multiplier": 2,
+      "pairs": 12,
+      "swaps_changing_kernel_coordinate": 0
+    },
+    {
+      "group_order": 6,
+      "multiplier": 3,
+      "pairs": 18,
+      "swaps_changing_kernel_coordinate": 12
+    }
+  ]
+}
